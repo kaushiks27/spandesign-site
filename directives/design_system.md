@@ -152,6 +152,18 @@ sections is `--space-4xl` (9rem). Grids and tables scroll inside their own
 `overflow-x: auto` container so the page body never scrolls sideways. Built
 mobile-first from 375px; checked at 375 / 768 / 1280.
 
+### Never draw hairlines by letting the container show through
+
+A grid with `gap-px` over a darker background looks like a flush hairline table
+and is the wrong construction. Any cell the last row does not fill is painted in
+the container colour, so a five-item list in a three-column grid renders a solid
+grey rectangle where the sixth card would be. S-2 shipped that in three
+components before a screenshot caught it (lesson L18).
+
+Separated cards with a real `gap` and a border each. An incomplete row then has
+no cell to leave empty, at any item count and any breakpoint. `BranchTiles` was
+already built this way; match it.
+
 ## 6. Rules for anyone extending this
 
 1. **No hardcoded hex in a component.** Add a token here first.
@@ -160,3 +172,7 @@ mobile-first from 375px; checked at 375 / 768 / 1280.
    file's first draft.
 4. **Never recolour the logo.** It is the source the palette was measured from.
 5. Extend the ramp rather than forking it; a new one-off grey is a bug.
+6. **No painted-gap grids.** See §5. Separated bordered cards, always.
+7. **Look at the rendered page before handing over.** The measured sweeps in
+   `directives/checkpoints/s2_tools/` catch contrast, overflow and broken images.
+   They cannot see an empty cell, a collision or a wrong gap.

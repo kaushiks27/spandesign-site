@@ -15,8 +15,9 @@
 | `templates/slicing_plan_example.md` | Gate 1 output format. |
 | `project_state_part_2.md` | Superseded "Current" blocks, newest first. |
 | `design_system.md` | **Read before any UI work.** Where every token came from: the logo pixel counts, the two-blue rule and why, the scrim arithmetic, type and motion. |
-| `checkpoints/spandesign_site_in_progress.md` | Rolling checkpoint. Current: S-1 done. |
-| `checkpoints/s1_tools/` | The measured contrast sweep, overflow probe and photo-contrast sampler. Lessons L15 and L16 require these on every user-facing slice; `README.md` there has the setup and commands. |
+| `checkpoints/spandesign_site_in_progress.md` | Rolling checkpoint. Current: S-2 done. |
+| `checkpoints/s1_tools/` | The CDP drivers (`cdp2.py`, `cdp3.py`), the contrast sweep and photo-contrast sampler, and the `.venv` all of it needs. `README.md` has the setup. |
+| `checkpoints/s2_tools/` | **Run these on every user-facing slice.** `sweep_all.py` drives one headless Chrome over every url at 375 and 1280 and asserts contrast, overflow and image decode in one pass; `copy_lint.py` fails the slice on an em dash or a banned word; `build_projects.py`, `build_downloads.py`, `build_page_images.py` and `build_signoff_docs.py` generate every content file and both of Michael's documents from the scraped sources. |
 | `checkpoints/workspace_setup_in_progress.md` | Bootstrap checkpoint (B-0). Superseded by the above. |
 
 ## Active feature bundle — `01092026_spandesign_site/` (120 MB)
@@ -29,6 +30,8 @@ Read in this order: `README.md` → `slicing_plan.md` → `spandesign_brief.md`.
 | `slicing_plan.md` | **The locked plan.** Roadmap tracker B-0 → S-6 + X-1..X-4, the 16 locked defaults L1–L16, decision→slice coverage | session start |
 | `spandesign_brief.md` | One page on the company, Michael's words about the site, the 36 references, the copy rules. Every fact carries its source | S-1, S-2, S-3 |
 | `decisions_log_b2_website.md` | The 16 interview questions and answers behind L1–L16 | when a default is questioned |
+| `copy_signoff_s2.md` + `copy_signoff_s2_part_2.md` | **Every Dutch line on the 13 S-2 pages**, generated from `messages/nl.json` so it cannot drift from the site. Ends with 5 open questions for Michael. Do not hand-edit: re-run `s2_tools/build_signoff_docs.py` | Michael's copy sign-off |
+| `project_tags_for_michael.csv` | All 36 projects with the branch and product tags we set, the evidence for each, and a column for his answer. 20 high confidence, 16 need him. Exempted by name in `.gitignore` from the blanket `*.csv` ban | Michael's tag confirmation, then S-3 |
 | `seo_aeo_research.md` | The 3–5 techniques, each with a before/after number and a `[read]` source | S-5 |
 | `hero_video_walkthrough.md` | The 8 photos, the upscale prompt, the video prompt per shot, the cut, the export spec | S-1, Kaushik's Higgsfield run |
 | `assets/` + `assets/manifest.json` | All 298 files spandesign.nl serves today (281 jpg, 15 pdf, 2 png), 120 MB, each with source url, sha256, and referencing pages | S-1, S-2, S-3, S-6 |
@@ -46,25 +49,34 @@ Next.js 16 App Router, TypeScript, Tailwind 4, `next-intl` 4. Dutch at `/`, Engl
 
 | File | Purpose |
 |---|---|
-| `src/i18n/routing.ts` | The locale contract. `localePrefix: "as-needed"` keeps Dutch on `/`; `localeDetection: false` is what forbids a browser-language redirect (L15). Also holds `LOCALE_LABELS`, the language endonyms — config, not translatable copy. |
+| `src/i18n/routing.ts` | The locale contract **and the published URL map**. `localePrefix: "as-needed"` keeps Dutch on `/`; `localeDetection: false` forbids a browser-language redirect (L15). `pathnames` maps each internal route to its Dutch and English URL: **every Dutch slug is byte-identical to the WordPress one it replaces**, which is why those pages need no 301 at S-5. Do not tidy a slug here. Also holds `LOCALE_LABELS` and `LOCALE_LABELS_SHORT` (endonyms — config, not translatable copy). |
 | `src/i18n/navigation.ts` | Locale-aware `Link`, `usePathname`, `getPathname`. Components import navigation from here, never from `next/link` or `next/navigation`, or a language switch loses the current page. |
 | `src/i18n/request.ts` | Loads `messages/<locale>.json` per request. |
 | `src/proxy.ts` | Locale routing at the edge. Next 16's rename of `middleware.ts` (L10). |
 | `src/app/[locale]/layout.tsx` | Root shell. Derives `<html lang>` from the route, which is the permanent fix for known issue #3. Emits hreflang; the absolute URLs land at S-5. |
 | `src/app/[locale]/page.tsx` | The home page. Composes the seven S-1 sections in the slicing plan's order; every one is a server component. |
+| `src/app/[locale]/product/[product]/page.tsx` | All four product pages from one route, keyed by `PRODUCTS`. Copy comes from `messages.productPages.<key>`. |
+| `src/app/[locale]/branch/[branch]/page.tsx` | All six branch pages from one route, keyed by `BRANCHES`. Lists the real projects `projects.json` supports for that branch and nothing more: `zorg` shows one, and that is the data telling the truth. |
+| `src/app/[locale]/about|faq|downloads|contact/page.tsx` | The four single pages. `/contact` carries no form on purpose; S-4 replaces it with the quiz. |
+| `src/lib/metadata.ts` | Per-page hreflang built from `getPathname`. The layout used to hardcode `{nl:"/", en:"/en"}`, which was right only for the home page. |
 | `src/app/globals.css` | **The token layer.** Measured colour, the two-blue rule, the 0.65 scrim, type tracking/leading, spacing, motion curves, and the three accessibility preference blocks. No component may hardcode a hex. Explained in `directives/design_system.md`. |
-| `src/lib/content.ts` | Typed access to `content/*.json`. Holds `BRANCHES` and `PRODUCTS` (locked default L5) and returns `null` rather than a placeholder for a missing branch photo, so a gap is visible instead of silently shipping. |
+| `src/lib/content.ts` | Typed access to `content/*.json`. Holds `BRANCHES` and `PRODUCTS` (locked default L5), the project/download/image lookups, and returns `null` rather than a placeholder for a missing photo, so a gap is visible instead of silently shipping. |
 | `src/lib/hero.ts` | Checks on disk at build time whether `hero.webm`/`hero.mp4` exist. Dropping the Higgsfield export into `public/hero/` ships the video with no code change. Server-only. |
 | `src/components/Hero.tsx` | Poster-first hero with the conditional video and the measured scrim gradient. |
-| `src/components/SiteHeader.tsx` | Sticky translucent header. `data-translucent` is the hook that makes it solid under reduced-transparency and high contrast. |
+| `src/components/SiteHeader.tsx` | Sticky translucent header and **the whole site navigation**. `data-translucent` makes it solid under reduced-transparency and high contrast. Both menus are native `<details>`, so navigation ships no JavaScript. Before S-2 there was no mobile nav at all: below `md` the site could reach only the home page. |
 | `src/components/BranchTiles.tsx` | The six branch tiles on real project photography. Deliberately all normal flow with `mt-auto`: the explored variant absolutely-positioned a label that landed on the CTA, and this structure makes that impossible. |
-| `src/components/ProductTiles.tsx` · `PromiseLine.tsx` · `QuizEntry.tsx` · `ProofStrip.tsx` · `ContactBlock.tsx` | The remaining home sections. `QuizEntry` is the front door for S-4; `ProofStrip` renders only rows that exist in `proof.json`. |
-| `content/proof.json` | 15 named buildings for the proof strip. **Generated** from `site_text/*.json` where `page_type == "project"`; each row carries `source_url` and `source_file`. Superseded by `projects.json` at S-3. |
+| `src/components/ProductTiles.tsx` · `PromiseLine.tsx` · `QuizEntry.tsx` · `ProofStrip.tsx` · `ContactBlock.tsx` | The remaining home sections. `QuizEntry` is the front door for S-4; `ProofStrip` renders only rows that exist in the data. |
+| `src/components/PageHero.tsx` · `Breadcrumbs.tsx` · `ProseSection.tsx` · `SpecList.tsx` · `ProjectList.tsx` · `FaqList.tsx` · `DownloadList.tsx` · `RelatedLinks.tsx` | The S-2 content-page kit, shared by all 13 pages. `FaqList` is native `<details>`, so no JavaScript ships for it. `ProjectList` scrolls its table inside its own container. **`SpecList`, `DownloadList` and `RelatedLinks` use separated bordered cards, never a `gap-px` grid over a tinted ground** — that construction paints unfilled last-row cells as grey blocks (L18, design_system.md §5). |
+| `src/components/SiteFooter.tsx` | Sitemap, address, and the single consumer line pointing at the Wuijts showroom (L9, the dropped `particulieren` page). |
+| `content/projects.json` | **All 36 reference projects, tagged branch × product.** Generated by `s2_tools/build_projects.py`; every tag names the source field it was read from and the build fails if that field no longer contains the quoted fragment. `branch: null` on 10 of them is an ANSWER (a house, a shop, a showroom, or a page with no text), not a gap to fill. Superseded `content/proof.json`, which is deleted rather than kept as a second copy. S-3 builds the grid on this. |
+| `content/downloads.json` | The 17 downloads with group, format, KB and sha256. The YouTube film is a link, never an embed: an embed sets cookies before consent (L13). |
+| `content/page-images.json` | The seven product and about photographs, each recording the old page that used it for that subject. |
 | `content/branch-images.json` | One photograph per branch, each recording the `assets/` file and project slug it came from. |
 | `public/hero/hero-poster.jpg` | Zwembad Ooghduyne, cut from `assets/2019/07/BDF2110.jpg`. Full 3:2 frame at 206 KB; the hero crops responsively in CSS rather than the crop being baked in. |
-| `public/branches/*.jpg` · `public/brand/spandesign-logo.png` | Six branch photos (540 KB total) and the header logo. |
+| `public/branches/*.jpg` · `public/brand/spandesign-logo.png` · `public/pages/*.jpg` | Six branch photos (540 KB), the header logo, and the seven S-2 page photographs (1.8 MB). |
+| `public/downloads/` | The 16 documents the old site serves, 22 MB. See known issue #10 before S-6: this is now the bulk of the deploy image. |
 | `src/components/LanguageToggle.tsx` | Header language switch. Uses plain `<a>` with `getPathname` on purpose — `next-intl`'s `<Link locale=...>` forces a locale prefix and renders Dutch as `/nl` (L11). |
-| `messages/nl.json`, `messages/en.json` | All user-facing copy. Key parity between the two is a release gate. |
+| `messages/nl.json`, `messages/en.json` | All user-facing copy, 239 keys each. Key parity is a release gate, and `s2_tools/copy_lint.py` is the mechanical half of principle 9 (em dashes, banned words, banned constructions). The judgement half is the `humanizer` skill, run before Step 4. |
 | `.env.example` | The keys, by slice. `.env.local` is gitignored; prod values are Fly secrets. |
 | `Dockerfile`, `fly.toml` | Fly deploy. `output: "standalone"`, region `ams`, org `aura-442`. |
 | `pnpm-workspace.yaml` | `allowBuilds` for Next's native deps. The pnpm 10 key name is silently ignored by pnpm 11 (L9). |
