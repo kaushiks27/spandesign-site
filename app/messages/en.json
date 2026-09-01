@@ -542,5 +542,38 @@
     "eyebrow": "Contact",
     "heading": "Let us talk about your room",
     "lead": "Tell us what is going on: the reverberation, the damp, a ceiling that is finished, or a design you need a contractor for. We think along about the material and the acoustics."
+  },
+  "referencesPage": {
+    "metaTitle": "References: stretch ceilings and acoustics in real buildings | SPANdesign",
+    "metaDescription": "Thirty-six SPANdesign projects: swimming pools, offices, schools, hotels, museums and care buildings. Filter by sector and product and see the photos.",
+    "eyebrow": "References",
+    "heading": "Where our work hangs",
+    "lead": "Thirty-six projects on this site. Pick a sector and a product and see only the rooms that look like yours.",
+    "filtersLabel": "Filter the projects",
+    "filterBranch": "Sector",
+    "filterProduct": "Product",
+    "all": "All",
+    "count": "{shown} of {total} projects",
+    "empty": "No project with this combination on this site. Pick another sector or another product.",
+    "reset": "Clear all filters",
+    "photoAlt": "{name} in {city}",
+    "photoAltNoCity": "{name}"
+  },
+  "projectPage": {
+    "metaTitle": "{name}, {city}: reference | SPANdesign",
+    "metaTitleNoCity": "{name}: reference | SPANdesign",
+    "metaDescription": "Reference project {name} in {city}. Photos, products used and other SPANdesign projects.",
+    "metaDescriptionNoCity": "Reference project {name}. Photos, products used and other SPANdesign projects.",
+    "eyebrow": "Reference",
+    "factsHeading": "In short",
+    "factCity": "Place",
+    "factBranch": "Sector",
+    "factProducts": "Products",
+    "factMaterials": "Sheet",
+    "galleryHeading": "Photos",
+    "photoAlt": "{name}, {city}: photo {n} of {total}",
+    "photoAltNoCity": "{name}: photo {n} of {total}",
+    "relatedHeading": "Other projects",
+    "allLink": "All references"
   }
 }

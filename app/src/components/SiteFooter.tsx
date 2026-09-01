@@ -42,6 +42,7 @@ export function SiteFooter() {
     {
       heading: t("companyHeading"),
       links: [
+        { href: "/references", label: tn("references") },
         { href: "/about", label: tn("about") },
         { href: "/faq", label: tn("faq") },
         { href: "/downloads", label: tn("downloads") },

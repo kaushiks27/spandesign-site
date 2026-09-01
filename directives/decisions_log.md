@@ -4,6 +4,29 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 01-09-2026 — S-3 intent lock (references grid)
+
+**Slice (locked).** `/referenties` (EN `/en/references`): all 36 projects as a photo card grid with branch × product filters synced to the URL; 36 project detail pages with the old page's photos in page order, its own text, tags with evidence, related projects; the S-2 project tables become links; "Referenties" enters the header. NOT in slice: new tags, reconciling Michael's tag sheet, deploy, quiz, Lighthouse.
+
+**Q&A this round (one round, all four answered with the default):**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Dutch detail URL | **Root, byte-identical to WordPress**: `/zwembad-aquamar-katwijk`. Zero 301s. English at `/en/references/<slug>`. next-intl sorts static templates before dynamic ones, so `/faq` and friends still win. |
+| 2 | Photo budget | **All 234 photos**, long edge capped at 1400px, only downscaled when larger. Adds roughly 35 to 45 MB; known issue #10 tracks the weight. |
+| 3 | Grid scope | **All 36**, including the 10 with `branch: null`. Any branch filter hides them; the home proof strip keeps excluding them. |
+| 4 | Gate 3 | **Run 3 open-design variants** of the grid page, Kaushik picks one. |
+
+**Defaults taken without asking:** filtering is client-side with `router.replace` keeping `?branche=&product=` in the URL, so the page stays prerendered; English param names and values come from the routing slugs (`?sector=swimming-pool&product=acoustic`), one source; related projects = same branch first, then a shared product, never self, max 3; per-project text lives in `content/project-text.json` (NL from the source page, humanizer pass, then EN, each entry carrying `source_url`); the 8 projects whose source page has only a title and photographs get no body paragraph rather than an invented one (L5); photos and their order come from `site_text/<slug>.md`, filtered against `manifest.json`, so every image carries its source url.
+
+**Mid-slice decisions, same day.**
+
+- **Gate 3 pick: variant B, immersive** (Kaushik, from three open-design renders in project `spandesign-references-s3`: A editorial, B immersive, C architectural). Photography leads, text on the photo over the scrim gradient, sticky translucent filter bar. C's per-chip counts were folded in.
+- **The "Schermafbeelding" files ship.** They were opened before deciding: they are screen grabs of room photographs (the lit wall at Interpolis, the light cylinders at the Biënnale), and for four projects they are the only photographs. My first exclusion regex also matched the word "logo" inside At Sea's photographer-named files (`H0A4038-HDR-LOGO_72dpi.jpg`); exclusion is now by exact path of the two theme logo files. Result: 241 photos, 51.9 MB, every project has at least one.
+- **Two cities corrected at the generator, not in the output.** The extractor had written a note into `wenteltrap-utrecht`'s city field ("Veghel (paginatitel vermeldt Utrecht; de tekst noemt Veghel)"), and S-2's tables were printing it. The page title and the page text disagree, so under L5 that project publishes no city; HAS drops its "(Den Bosch)" alias. Both raw values survive as `city_raw`. Michael is asked about Wenteltrap in `project-text.json`'s note.
+- **Humanizer pass, read as one set:** two sentences said something the source did not ("dat maakt lawaai" about the Ooghduyne slide, "in een oude kerk galmt het" about Esbeek). Both removed. `copy_lint.py` now checks `project-text.json` too: 682 strings, 0 findings.
+- **Unit tests run under plain Node** (`node --test`, type stripping, no new dependency). That forced two small structural choices: the taxonomy moved out of `content.ts` (which imports JSON) into `lib/taxonomy.ts`, and `lib/projects.ts` uses relative `.ts` imports (`allowImportingTsExtensions`), because Node resolves neither the `@/` alias nor an extensionless import.
+
 ## 01-09-2026 — S-2 intent lock (content pages)
 
 **Slice (locked).** 13 content pages in Dutch and English: 4 product, 6 branch, about, FAQ, downloads. Reuses the S-1 tokens and components. NOT in this slice: the references grid and project detail pages (S-3), the quiz (S-4), JSON-LD / 301s / GA4 (S-5).

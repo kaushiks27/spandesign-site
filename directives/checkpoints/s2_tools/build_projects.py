@@ -112,14 +112,27 @@ def field_text(extracted, field):
     return str(v).lower()
 
 
-def display_name(extracted):
+# Projects whose client_name would print the same name on two cards. SPANdesign's
+# own entrance and office both carry client_name "SPANdesign"; the page titles
+# ("Entree SPANdesign", "Kantoor SPANdesign") tell them apart. Wenteltrap's
+# client_name is "Mars Food Europe" (see known issue #11): the page's own title
+# is the only name that page can vouch for. Still never typed by hand: the
+# value comes from project_name on the same page.
+NAME_FROM_PROJECT_TITLE = {
+    "entree-spandesign-tilburg",
+    "kantoor-spandesign-tilburg",
+    "wenteltrap-utrecht",
+}
+
+
+def display_name(extracted, slug=None):
     """
     Never hand-written. client_name carries the correct casing where it exists;
     otherwise project_name with a duplicated trailing city removed.
     Same rule S-1 used for proof.json, kept identical so the two agree.
     """
     client = extracted.get("client_name")
-    if client:
+    if client and slug not in NAME_FROM_PROJECT_TITLE:
         return client, "client_name"
     raw = extracted["project_name"]
     city = extracted.get("city")
@@ -127,8 +140,20 @@ def display_name(extracted):
     if city and name.lower().rstrip().endswith(city.lower()):
         name = name[: -len(city)].rstrip().rstrip(",").rstrip()
     if name.isupper():
-        name = name.title()
+        name = name.title().replace("Spandesign", "SPANdesign")
     return name, "project_name"
+
+
+# slug -> city to publish, where the extracted city field is not a plain city.
+# S-3 found two: the extractor wrote a note into wenteltrap-utrecht's city
+# ("Veghel (paginatitel vermeldt Utrecht; de tekst noemt Veghel)") because the
+# page title says Utrecht and the page text says Veghel. A disputed fact does not
+# go on the page (lesson L5), so it publishes no city; the raw value survives in
+# city_raw for Michael's sheet. HAS carried the alias "(Den Bosch)" in the field.
+CITY_OVERRIDES = {
+    "wenteltrap-utrecht": None,
+    "has-hogeschool-s-hertogenbosch": "'s-Hertogenbosch",
+}
 
 
 def main():
@@ -169,13 +194,14 @@ def main():
                 )
             product_rows.append({"product": product, "field": pf, "quote": pfrag})
 
-        name, name_from = display_name(e)
+        name, name_from = display_name(e, slug)
         rows.append({
             "slug": slug,
             "display_name": name,
             "display_name_from": name_from,
             "project_name_raw": e["project_name"],
-            "city": e.get("city"),
+            "city": CITY_OVERRIDES.get(slug, e.get("city")) if slug in CITY_OVERRIDES else e.get("city"),
+            "city_raw": e.get("city"),
             "branch": branch,
             "branch_confidence": conf,
             "branch_evidence": (

@@ -24,6 +24,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "AARTS & CO, TILBURG",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -44,6 +45,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Appartement, Nesselande",
       "city": "Nesselande",
+      "city_raw": "Nesselande",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -74,6 +76,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "At Sea",
       "city": "Dronten",
+      "city_raw": "Dronten",
       "branch": "hotel-horeca",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -94,6 +97,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Biënnale Brabant 2012, Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "museum-cultuur",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -131,6 +135,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Biënnale Brabant 2015",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "museum-cultuur",
       "branch_confidence": "medium",
       "branch_evidence": {
@@ -151,6 +156,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "De Huyskamer | Gilze",
       "city": "Gilze",
+      "city_raw": "Gilze",
       "branch": "hotel-horeca",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -190,6 +196,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "De Kuyper Royal Distillers, Schiedam",
       "city": "Schiedam",
+      "city_raw": "Schiedam",
       "branch": "museum-cultuur",
       "branch_confidence": "medium",
       "branch_evidence": {
@@ -216,10 +223,11 @@
     },
     {
       "slug": "entree-spandesign-tilburg",
-      "display_name": "SPANdesign",
-      "display_name_from": "client_name",
+      "display_name": "Entree SPANdesign",
+      "display_name_from": "project_name",
       "project_name_raw": "ENTREE SPANDESIGN, TILBURG",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -257,6 +265,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "First Impression, Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -276,7 +285,8 @@
       "display_name": "HAS Hogeschool",
       "display_name_from": "client_name",
       "project_name_raw": "HAS Hogeschool 's Hertogenbosch",
-      "city": "'s-Hertogenbosch (Den Bosch)",
+      "city": "'s-Hertogenbosch",
+      "city_raw": "'s-Hertogenbosch (Den Bosch)",
       "branch": "school",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -307,6 +317,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Heilige Adrianus Kerk",
       "city": "Esbeek",
+      "city_raw": "Esbeek",
       "branch": "school",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -337,6 +348,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Huis Roodenburch",
       "city": "Dordrecht",
+      "city_raw": "Dordrecht",
       "branch": "museum-cultuur",
       "branch_confidence": "medium",
       "branch_evidence": {
@@ -367,6 +379,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "IJsbaan Stappegoor, Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -397,6 +410,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "IJsselland Ziekenhuis",
       "city": "Capelle aan den IJssel",
+      "city_raw": "Capelle aan den IJssel",
       "branch": "zorg",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -427,6 +441,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "INTERPOLIS ACHMEA, TILBURG",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -457,6 +472,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "IT Support Groep, Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -484,10 +500,11 @@
     },
     {
       "slug": "kantoor-spandesign-tilburg",
-      "display_name": "SPANdesign",
-      "display_name_from": "client_name",
+      "display_name": "Kantoor SPANdesign",
+      "display_name_from": "project_name",
       "project_name_raw": "Kantoor SPANdesign, Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -525,6 +542,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "Kookstudio van Beckhoven, Oisterwijk",
       "city": "Oisterwijk",
+      "city_raw": "Oisterwijk",
       "branch": "hotel-horeca",
       "branch_confidence": "medium",
       "branch_evidence": {
@@ -556,6 +574,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "Mars Food Europe, Veghel",
       "city": "Veghel",
+      "city_raw": "Veghel",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -578,6 +597,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Ons Koningsoord",
       "city": "Berkel Enschot",
+      "city_raw": "Berkel Enschot",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -598,6 +618,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Passage",
       "city": "Oisterwijk",
+      "city_raw": "Oisterwijk",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -618,6 +639,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "PRICE WATERHOUSE COOPER",
       "city": null,
+      "city_raw": null,
       "branch": "kantoor",
       "branch_confidence": "low",
       "branch_evidence": {
@@ -638,6 +660,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "Prins Heerlijk, Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "hotel-horeca",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -658,6 +681,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "RECEPTIE ENDEMOL, AMSTERDAM",
       "city": "Amsterdam",
+      "city_raw": "Amsterdam",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -688,6 +712,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "RMR® | Inspiratieruimtes",
       "city": "Moergestel",
+      "city_raw": "Moergestel",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -718,6 +743,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "Scholengemeenschap De Rooi Pannen, Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "school",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -754,6 +780,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "SLAGERIJ HEIN HENDRIKS | TILBURG",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -785,6 +812,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "SONOS, HILVERSUM",
       "city": "Hilversum",
+      "city_raw": "Hilversum",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -821,6 +849,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Subtropisch zwembad Ooghduyne",
       "city": "Julianadorp",
+      "city_raw": "Julianadorp",
       "branch": "zwembad",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -851,6 +880,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Theaters Tilburg",
       "city": "Tilburg",
+      "city_raw": "Tilburg",
       "branch": "museum-cultuur",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -867,10 +897,11 @@
     },
     {
       "slug": "wenteltrap-utrecht",
-      "display_name": "Mars Food Europe",
-      "display_name_from": "client_name",
+      "display_name": "Wenteltrap Utrecht",
+      "display_name_from": "project_name",
       "project_name_raw": "Wenteltrap Utrecht",
-      "city": "Veghel (paginatitel vermeldt Utrecht; de tekst noemt Veghel)",
+      "city": null,
+      "city_raw": "Veghel (paginatitel vermeldt Utrecht; de tekst noemt Veghel)",
       "branch": "kantoor",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -893,6 +924,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "WOONHUIS, GILZE",
       "city": "Gilze",
+      "city_raw": "Gilze",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -913,6 +945,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "WOONHUIS, GOIRLE",
       "city": "Goirle",
+      "city_raw": "Goirle",
       "branch": null,
       "branch_confidence": "none",
       "branch_evidence": {
@@ -949,6 +982,7 @@
       "display_name_from": "client_name",
       "project_name_raw": "XELION, DELFT",
       "city": "Delft",
+      "city_raw": "Delft",
       "branch": "kantoor",
       "branch_confidence": "medium",
       "branch_evidence": {
@@ -969,6 +1003,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Zwembad Aquamar",
       "city": "Katwijk",
+      "city_raw": "Katwijk",
       "branch": "zwembad",
       "branch_confidence": "high",
       "branch_evidence": {
@@ -1006,6 +1041,7 @@
       "display_name_from": "project_name",
       "project_name_raw": "Zwembad De Schelp",
       "city": "Bergen op Zoom",
+      "city_raw": "Bergen op Zoom",
       "branch": "zwembad",
       "branch_confidence": "high",
       "branch_evidence": {

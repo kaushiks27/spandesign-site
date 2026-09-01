@@ -3,6 +3,14 @@
 > Superseded "Current" blocks from [`project_state.md`](project_state.md), newest first.
 > CLAUDE.md principle 15: the session that supersedes an entry moves it here in the same session.
 
+## v0.4 — S-2 shipped (01-09-2026), superseded by S-3 the same day
+
+- **Version:** v0.4 — S-2 shipped 01-09-2026. 13 content pages live in both languages, 30 published URLs, Dutch slugs byte-identical to WordPress.
+- **Phase:** S-2 done and verified by Kaushik; S-3 (references grid) next and unstarted.
+- **Git:** `main` at `d937b61`, private repo `kaushiks27/spandesign-site`.
+- **Live at the time:** https://spandesign-site.fly.dev still served the S-0 hello page.
+- **Next action at the time:** run S-3 on top of the already-tagged `projects.json`.
+
 ## v0.3 — S-1 shipped (01-09-2026), superseded by S-2 the same day
 
 - **Version:** v0.3 — S-1 shipped 01-09-2026. Design system + home page live in both languages.

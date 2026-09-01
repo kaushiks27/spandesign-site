@@ -55,3 +55,19 @@
 **Not done / honest gaps.** Still no hero video. Lighthouse ≥90 still not run, now two slices old. **Nothing has been deployed to Fly since S-0**, so the live URL still serves the hello page. The project tables name buildings but link nowhere, because detail pages are S-3.
 
 **Next step.** S-3: the references grid at `/referenties` with URL-addressable branch × product filters, project detail pages, related projects. The tagging S-3 was scoped to do is already done and verified, so S-3 inherits `projects.json` and builds on it.
+
+## 01-09-2026 — S-3 references grid 🟡 (built, awaiting Kaushik's verify)
+
+**Built.** `/referenties` + `/en/references`: all 36 projects as photo cards, branch × product filter chips with live counts, URL-synced (`?branche=zwembad&product=akoestisch`, EN `?sector=swimming-pool&product=acoustic-solutions`), static HTML with every card in it. 36 project pages at the **WordPress root URL, byte for byte** (`/zwembad-aquamar-katwijk`; EN `/en/references/<slug>`): cover, source-written text, facts card, gallery in the old page's order, three other projects. The S-2 project tables now link, "Referenties" is in the header, footer and the home proof strip's CTA. 107 pages prerendered (was 33).
+
+**Gate 3.** Three open-design variants (project `spandesign-references-s3`: editorial, immersive, architectural), Kaushik chose **B immersive**; C's per-chip counts were folded in.
+
+**Data.** `content/project-images.json` + `public/projects/` (241 photos, 51.9 MB, capped 1400px, each with source url + sha256, order from the old page). `content/project-text.json` authored from the 36 pages, humanizer pass on the set (two inferred sentences removed), 8 photo-only pages left without body. Generator fixes: two cities (a note had been stored as a city; the disputed Wenteltrap gets none under L5) and three display names (the page's own title where `client_name` made two cards identical). Michael's tag CSV regenerated.
+
+**Logic + tests.** `lib/projects.ts` pure, 10 tests on the real JSON under `node --test` (counts against the independent probe, AND filtering, related ordering, URL round trip both locales, lenient parsing). `pnpm verify` now includes `pnpm test`.
+
+**Measured.** Filter probe: 84/84 behaviour assertions pass (nl + en × 375 + 1280: counts, URL after clicks, `aria-pressed`, empty state + reset, deep link, cross-locale param). Card contrast on the photos: first run **failed** at 2.5 to 4.4:1 (percentage gradient put the fade under the text); rebuilt the gradient on lengths so every text line sits on ≥0.65 scrim, now **5.26:1 worst case** on all 36 cards at both widths, both languages. Two defects caught by screenshot (L18): gallery cells stretching to paint a grey block under a short photo, and a floating facts card on photo-only pages; both fixed and re-shot. Toggle hrefs on project pages read from the HTML: `/zwembad-aquamar-katwijk` ↔ `/en/references/zwembad-aquamar-katwijk`, no `[slug]`. hreflang correct on all three new templates. Copy lint 682 strings, 0 findings. Sweep over all 104 urls × 375 and 1280 (208 page loads): 0 contrast failures on every text node, `scrollWidth == clientWidth` everywhere with no tolerance, every `<img>` complete with non-zero `naturalWidth` after scroll.
+
+**Not done / honest gaps.** Not committed (Step 5 waits on verify). Project texts are not yet in Michael's copy sign-off doc (`build_signoff_docs.py` reads `nl.json` only). Deep link shows all 36 for one frame before the filter applies (documented trade in `ReferencesGrid.tsx`). Known issue #11 (Wenteltrap) needs Michael. Hero video, Lighthouse and the Fly deploy still carried.
+
+**Next step.** Kaushik verifies (walkthrough posted in chat), then one S-3 commit + push, tracker to ✅, then extend the sign-off generator and pull S-4.

@@ -46,6 +46,7 @@
      measures 5.26:1 on pure white and 9.90:1 on a mid tone. Any text over a
      photograph must sit on this, never on the bare image. */
   --scrim: rgb(29 29 27 / 0.65);
+  --scrim-strong: rgb(29 29 27 / 0.82); /* Foot of the photo-card gradient (S-3). */
 
   /* --- Type. One grotesk for everything; --font-sans is set by next/font. --- */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
@@ -195,6 +196,48 @@ time,
     background: var(--paper) !important;
     backdrop-filter: none !important;
     border-color: var(--ink) !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Photo cards (S-3 references grid, variant B).
+   Text sits on the bottom of a photograph over this gradient. At the text
+   line the alpha is at least the 0.65 scrim, which is the value measured to
+   pass 4.5:1 for white text over a blown-out white ceiling (design_system §1).
+   Above the text the gradient fades so the room stays visible.
+-------------------------------------------------------------------------- */
+
+.photo-scrim {
+  /* Lengths, not percentages: the text block's height varies with the name,
+     so a percentage gradient put the fade exactly where the name sat and
+     measured 2.5 to 4.4:1 (card_contrast.py, S-3). The top 6rem is the
+     fade (the card's padding-top matches it); everything below holds at
+     least the 0.65 scrim, which is 5.26:1 for white text over pure white. */
+  background: linear-gradient(
+    to top,
+    var(--scrim-strong) 0,
+    var(--scrim) 2rem,
+    var(--scrim) calc(100% - 6rem),
+    transparent 100%
+  );
+}
+
+/* A card that has just entered the grid after a filter change fades in from
+   its resting position. CSS transition, not keyframes, so a rapid second
+   filter change retargets instead of restarting (emil-design-eng). Removal is
+   instant: exit slower than enter would make the grid feel sluggish. */
+.card-enter {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out);
+}
+
+@starting-style {
+  .card-enter {
+    opacity: 0;
+    transform: translateY(0.375rem);
   }
 }
 

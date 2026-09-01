@@ -6,6 +6,10 @@
 
 ## Open
 
+- **#11 | found 01-09-2026 | low | the old `wenteltrap-utrecht` page is titled Utrecht but carries the Mars Food Europe (Veghel) text word for word | OPEN, ask Michael.** The new site publishes it with no city and the Mars text, since that is what the source says. Michael should say which building the photographs show; the fix is then a line in `build_projects.py` (`CITY_OVERRIDES`) and `project-text.json`, no code.
+
+- **#10 (updated at S-3):** `app/public/projects/` adds 241 photographs, 51.9 MB, capped at 1400px (Kaushik's pick, all photos). The repo and the Fly image are now roughly 75 MB of static assets. Same plan: measure the image before S-6; move to a CDN or volume only if it hurts.
+
 - **#10 | found 01-09-2026 | low | the repo carries 22 MB of download files in `app/public/downloads/` and the `.git` directory is 101 MB | OPEN, watch at S-6.** The 16 documents the old site serves are committed as public assets (locked default L11 applies the same logic to the 298 scraped assets). It is correct that they ship: they are the documents a specifier downloads. Two consequences to keep in view. The push after S-2 took over two minutes, and every one of those bytes goes into the Fly image, so **the deploy image is now large enough that it should be measured before the S-6 go-live**, not discovered then. If it hurts, the fix is a CDN or Fly volume for the PDFs rather than deleting them, and `content/downloads.json` already carries each file's sha256 so a move can be verified byte for byte.
 
 - **#7 | found 01-09-2026 | medium | the Postgres superuser password for `spandesign-site-db` was printed into an agent transcript on 01-09-2026 | MITIGATED, watch before go-live.** `flyctl postgres create` prints the connection string once and it was not redacted. **Rotated the same session** (`ALTER ROLE` confirmed) and the old value deleted from the scratchpad. Blast radius was small: the cluster has only a private ingress IP (`fdaa:…`), no public route, and the app authenticates as a separate attached user, not `postgres`. Re-check at S-6 that no copy of the old value survives anywhere.

@@ -1,10 +1,11 @@
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { getProofItems } from "@/lib/content";
 
 /**
  * Named buildings.
  *
- * Every row comes from `content/proof.json`, whose names and cities were read
+ * Every row comes from `content/projects.json`, whose names and cities were read
  * out of that project's own scraped page. Nothing here is typed by hand, so a
  * building that is not really a SPANdesign project cannot appear on the page.
  *
@@ -53,6 +54,14 @@ export function ProofStrip() {
             </li>
           ))}
         </ul>
+
+        {/* S-3: the strip now has somewhere to go. */}
+        <Link
+          href="/references"
+          className="press mt-10 inline-flex rounded-full bg-ink px-6 py-3 text-sm font-medium text-white transition-colors duration-[var(--dur-fast)] hover:bg-brand-deep"
+        >
+          {t("cta")}
+        </Link>
       </div>
     </section>
   );

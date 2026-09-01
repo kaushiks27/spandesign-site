@@ -1,5 +1,8 @@
 import { getPathname } from "@/i18n/navigation";
-import { routing, type AppPathname } from "@/i18n/routing";
+import { routing } from "@/i18n/routing";
+
+/** Anything `getPathname` accepts: a plain pathname, or `{ pathname, params }` for a dynamic route such as a project page. */
+type Href = Parameters<typeof getPathname>[0]["href"];
 
 /**
  * hreflang for one page, both languages.
@@ -13,7 +16,7 @@ import { routing, type AppPathname } from "@/i18n/routing";
  * S-5 makes these absolute against the real domain. Until then they are
  * root-relative, which is valid and points at the right pages.
  */
-export function localeAlternates(href: AppPathname) {
+export function localeAlternates(href: Href) {
   const languages: Record<string, string> = {};
   for (const locale of routing.locales) {
     languages[locale] = getPathname({ href, locale });

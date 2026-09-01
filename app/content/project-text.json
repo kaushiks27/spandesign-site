@@ -1,0 +1,587 @@
+{
+  "_comment": "Authored at S-3, not generated. Every entry is written from the Dutch text on the old project page named in source_url (site_text/<slug>.md), then translated. A page that carried only a title and photographs gets an empty body: no sentence here says anything its source page did not. 'materials' are the 'Folie:' lines the old page listed. Rules: SPANdesign's voice, room problem first, no em dashes, no banned words (copy_lint.py checks this file too).",
+  "_authored": "2026-09-01",
+  "items": {
+    "aart-co-tilburg": {
+      "source_url": "https://spandesign.nl/aart-co-tilburg/",
+      "nl": {
+        "body": [],
+        "materials": []
+      },
+      "en": {
+        "body": [],
+        "materials": []
+      },
+      "note": "The source page has a title and photographs only."
+    },
+    "appartement-nesselande": {
+      "source_url": "https://spandesign.nl/appartement-nesselande/",
+      "nl": {
+        "body": [
+          "De interieurarchitect had een lichtplan gemaakt, maar de bestaande lichtpunten zaten op de verkeerde plek en het waren er te weinig.",
+          "Met een spanplafond loopt het leidingwerk tegen het bouwkundige plafond, achter het doek. De lichtpunten zitten nu waar het plan ze wilde hebben."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The interior architect had drawn a lighting plan, but the existing light points were in the wrong places and there were too few of them.",
+          "With a stretch ceiling the wiring runs against the structural ceiling, behind the sheet. The light points now sit where the plan wanted them."
+        ],
+        "materials": []
+      }
+    },
+    "at-sea-dronten": {
+      "source_url": "https://spandesign.nl/at-sea-dronten/",
+      "nl": {
+        "body": [
+          "At Sea is een restaurant aan het Drontermeer, aan het Abbertstrand in Flevoland. Het is volledig vernieuwd, met professionele verlichting, open haarden en een bar met een levensgrote Nachtwacht aan de muur."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "At Sea is a restaurant on the Drontermeer, at the Abbertstrand beach in Flevoland. It has been fully renewed, with professional lighting, open fires and a bar with a life-size Night Watch on the wall."
+        ],
+        "materials": []
+      },
+      "note": "The source page describes the restaurant but not what SPANdesign installed, so the products list stays empty."
+    },
+    "biennale-brabant-2012-tilburg": {
+      "source_url": "https://spandesign.nl/biennale-brabant-2012-tilburg/",
+      "nl": {
+        "body": [
+          "De Biënnale Brabant 2012 was een belevingsexpositie in de Koepelhal, de voormalige NS-werkplaats in Tilburg, met werk van meer dan zestig kunstenaars uit de hele wereld.",
+          "Als sponsor maakte SPANdesign het entreebos: twaalf cilinders van translucent materiaal met RGB-ledverlichting. Het glaspaviljoen kreeg binnen en buiten een bekleding van wit hoogglans folie, in een speciale vorm."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "Biënnale Brabant 2012 was an immersive exhibition in the Koepelhal, the former railway workshop in Tilburg, with work by more than sixty artists from around the world.",
+          "As sponsor, SPANdesign made the entrance forest: twelve cylinders of translucent material with RGB LED lighting. The glass pavilion was clad inside and out with white high-gloss sheet, in a special shape."
+        ],
+        "materials": []
+      }
+    },
+    "biennale-brabant-2015-tilburg": {
+      "source_url": "https://spandesign.nl/biennale-brabant-2015-tilburg/",
+      "nl": {
+        "body": [
+          "De Biënnale Brabant is een belevingsexpositie van kunst en verlichting: schilderijen, beelden, fotografie en glassculpturen. Deze editie was in 2015, in Tilburg."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "Biënnale Brabant is an immersive exhibition of art and light: paintings, sculpture, photography and glass. This edition was held in 2015, in Tilburg."
+        ],
+        "materials": []
+      },
+      "note": "The source page does not say what SPANdesign installed at this edition."
+    },
+    "de-huyskamer-gilze": {
+      "source_url": "https://spandesign.nl/de-huyskamer-gilze/",
+      "nl": {
+        "body": [
+          "Een restaurant waar gasten ongedwongen eten, en dat vraagt om een goede akoestiek. Per ruimte is een ander doek gekozen."
+        ],
+        "materials": [
+          "Restaurant: hoogglans gemarmerd akoestisch",
+          "Hal: hoogglans wit",
+          "Toilet: hoogglans gemarmerd akoestisch",
+          "Vergaderruimte: mat grijs"
+        ]
+      },
+      "en": {
+        "body": [
+          "A restaurant where guests eat at ease, and that needs good acoustics. A different sheet was chosen for each room."
+        ],
+        "materials": [
+          "Restaurant: high-gloss marbled acoustic",
+          "Hall: high-gloss white",
+          "Toilet: high-gloss marbled acoustic",
+          "Meeting room: matt grey"
+        ]
+      }
+    },
+    "de-kuyper-royal-distillers-schiedam": {
+      "source_url": "https://spandesign.nl/de-kuyper-royal-distillers-schiedam/",
+      "nl": {
+        "body": [
+          "De Kuyper is een bedrijf met een lange geschiedenis, gevestigd in een rijksmonument in Schiedam. Twee nieuwe interieurelementen, de cocktailbar en de expowand, staan in contrast met het oude gebouw.",
+          "In de cocktailbar verbeelden dynamisch gekleurde lichtvlakken een deel van de Colorful World of De Kuyper."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "De Kuyper is a company with a long history, housed in a listed monument in Schiedam. Two new interior elements, the cocktail bar and the exhibition wall, stand in contrast to the old building.",
+          "In the cocktail bar, dynamically coloured light panels show part of the Colorful World of De Kuyper."
+        ],
+        "materials": []
+      }
+    },
+    "entree-spandesign-tilburg": {
+      "source_url": "https://spandesign.nl/entree-spandesign-tilburg/",
+      "nl": {
+        "body": [
+          "In de entree van ons eigen kantoor hangt een mat wit spanplafond met ledstrips. De lijnen van de ledstrips maken het plafond speels en geven de ruimte diepte."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The entrance to our own office has a matt white stretch ceiling with LED strips. The lines of the strips make the ceiling playful and give the room depth."
+        ],
+        "materials": []
+      }
+    },
+    "first-impression-tilburg": {
+      "source_url": "https://spandesign.nl/first-impression-tilburg/",
+      "nl": {
+        "body": [
+          "First Impression in Tilburg werkt met geluid, beeld en licht voor shows en evenementen."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "First Impression in Tilburg works with sound, image and light for shows and events."
+        ],
+        "materials": []
+      },
+      "note": "The source page carries First Impression's own tagline and nothing about the installation."
+    },
+    "has-hogeschool-s-hertogenbosch": {
+      "source_url": "https://spandesign.nl/has-hogeschool-s-hertogenbosch/",
+      "nl": {
+        "body": [
+          "HAS Hogeschool in Den Bosch is een hogeschool voor agro, food en groene ruimte. In de hal van de vestiging plaatste SPANdesign boven de receptie een grote verlichte kap."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "HAS Hogeschool in Den Bosch is a university of applied sciences for agriculture, food and green space. In the hall of the building, SPANdesign placed a large illuminated canopy above the reception."
+        ],
+        "materials": []
+      }
+    },
+    "heilige-adrianuskerk-esbeek": {
+      "source_url": "https://spandesign.nl/heilige-adrianuskerk-esbeek/",
+      "nl": {
+        "body": [
+          "De kerk in Esbeek kreeg een nieuwe bestemming: een basisschool, kinderopvang en peuterspeelzaal onder één dak. Een oude kerk is een lastige plek voor een goede akoestiek, en die is nodig om er prettig te werken en te spelen.",
+          "Het plafond is een mat wit akoestisch doek."
+        ],
+        "materials": [
+          "Mat wit akoestisch"
+        ]
+      },
+      "en": {
+        "body": [
+          "The church in Esbeek was given a new purpose: a primary school, childcare and a playgroup under one roof. An old church is a hard place to get good acoustics, and good acoustics are what make it a pleasant place to work and play.",
+          "The ceiling is a matt white acoustic sheet."
+        ],
+        "materials": [
+          "Matt white acoustic"
+        ]
+      }
+    },
+    "huis-roodenburch-dordrecht": {
+      "source_url": "https://spandesign.nl/huis-roodenburch-dordrecht/",
+      "nl": {
+        "body": [
+          "Huis Roodenburch is een van de oudste stenen huizen van Dordrecht: middeleeuwse wijnkelders, een voorhuis uit de achttiende eeuw, beschilderingen uit de negentiende eeuw en een art-nouveauzaal uit 1920.",
+          "In het kookgedeelte van de wijnkelder is vanwege de hygiëne een spanplafond aangebracht."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "Huis Roodenburch is one of the oldest stone houses in Dordrecht: medieval wine cellars, an eighteenth-century front house, nineteenth-century murals and an art nouveau hall from 1920.",
+          "In the kitchen area of the wine cellar a stretch ceiling was fitted for hygiene."
+        ],
+        "materials": []
+      }
+    },
+    "ijsbaan-stappegoor-tilburg": {
+      "source_url": "https://spandesign.nl/ijsbaan-stappegoor-tilburg/",
+      "nl": {
+        "body": [
+          "Het IJssportcentrum Tilburg ligt naast Recreatiebad Stappegoor en is de thuisbasis van onder meer ijshockeyclub Tilburgse Trappers. In de corridor van het recreatiegedeelte hangen lampen op verschillende hoogtes, die de hoge ruimte vullen."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The Tilburg ice sports centre sits next to the Stappegoor leisure pool and is home to, among others, the Tilburg Trappers ice hockey club. In the corridor of the leisure section, lamps hang at different heights and fill the tall space."
+        ],
+        "materials": []
+      }
+    },
+    "ijsselland-ziekenhuis-capelle-aan-den-ijssel": {
+      "source_url": "https://spandesign.nl/ijsselland-ziekenhuis-capelle-aan-den-ijssel/",
+      "nl": {
+        "body": [
+          "Een stiltekamer moet stil zijn. Voor die van het IJsselland Ziekenhuis koos de interieurarchitect een akoestisch doek, zodat de ruimte zo rustig en comfortabel mogelijk is. Een akoestisch doek haalt de nagalm grotendeels weg."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "A quiet room has to be quiet. For the one at IJsselland Hospital the interior architect chose an acoustic sheet, so the room is as calm and comfortable as possible. An acoustic sheet removes most of the reverberation."
+        ],
+        "materials": []
+      }
+    },
+    "interpolis-achmea-tilburg": {
+      "source_url": "https://spandesign.nl/interpolis-achmea-tilburg/",
+      "nl": {
+        "body": [
+          "In de ontvangsthal van het kantoor aan de Spoorlaan in Tilburg plaatste SPANdesign een translucente wand. De wand valt op in de ruimte en deelt de hal op in zijn verschillende functies."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "In the reception hall of the office on the Spoorlaan in Tilburg, SPANdesign placed a translucent wall. The wall stands out in the space and divides the hall into its different functions."
+        ],
+        "materials": []
+      }
+    },
+    "it-support-groep-tilburg": {
+      "source_url": "https://spandesign.nl/it-support-groep-tilburg/",
+      "nl": {
+        "body": [
+          "Voor de hal van het kantoorpand maakte SPANdesign een logo op maat: een hoogglans gespannen wand in de huisstijl van het bedrijf."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "For the hall of the office building, SPANdesign made a customized logo: a high-gloss stretched wall in the company's own colours."
+        ],
+        "materials": []
+      }
+    },
+    "kantoor-spandesign-tilburg": {
+      "source_url": "https://spandesign.nl/kantoor-spandesign-tilburg/",
+      "nl": {
+        "body": [
+          "In ons eigen kantoor gebruikten we twee kleuren doek, wit en antraciet, en lieten we de kleuren van het plafond doorlopen op de muren. In een andere hoek laat een gespannen doek zien wat er in vorm mogelijk is."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "In our own office we used two colours of sheet, white and anthracite, and let the ceiling colours run on down the walls. In another corner a stretched sheet shows what is possible in shape."
+        ],
+        "materials": []
+      }
+    },
+    "kookstudio-van-beckhoven-oisterwijk": {
+      "source_url": "https://spandesign.nl/kookstudio-van-beckhoven-oisterwijk/",
+      "nl": {
+        "body": [
+          "Het pand heeft een laag plafond. Een zwart hoogglans plafond maakt het optisch veel hoger.",
+          "In het kookgedeelte is het plafond wit hoogglans: dat doek kaatst het licht terug, zodat er tijdens het werk optimaal licht is. De rest van de kookstudio van patissier Robert van Beckhoven heeft een zwart hoogglans plafond."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The building has a low ceiling. A black high-gloss ceiling makes it look much higher.",
+          "In the cooking area the ceiling is white high-gloss: that sheet reflects the light, so there is optimal light while working. The rest of pastry chef Robert van Beckhoven's cooking studio has a black high-gloss ceiling."
+        ],
+        "materials": []
+      }
+    },
+    "mars-food-europe-veghel": {
+      "source_url": "https://spandesign.nl/mars-food-europe-veghel/",
+      "nl": {
+        "body": [
+          "Voor de afdeling MVO richtte Mars Food Europe in Veghel een groene ruimte in. Op een translucent doek is een print aangebracht van de onderkant van een boom waar zonlicht doorheen valt."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "For its sustainability department, Mars Food Europe in Veghel set up a green room. A translucent sheet carries a print of the underside of a tree with sunlight falling through it."
+        ],
+        "materials": []
+      }
+    },
+    "ons-koningsoord-berkel-enschot": {
+      "source_url": "https://spandesign.nl/ons-koningsoord-berkel-enschot/",
+      "nl": {
+        "body": [],
+        "materials": []
+      },
+      "en": {
+        "body": [],
+        "materials": []
+      },
+      "note": "The source page has a title and photographs only."
+    },
+    "passage-oisterwijk": {
+      "source_url": "https://spandesign.nl/passage-oisterwijk/",
+      "nl": {
+        "body": [],
+        "materials": []
+      },
+      "en": {
+        "body": [],
+        "materials": []
+      },
+      "note": "The source page has a title and photographs only."
+    },
+    "price-waterhouse-cooper": {
+      "source_url": "https://spandesign.nl/price-waterhouse-cooper/",
+      "nl": {
+        "body": [],
+        "materials": []
+      },
+      "en": {
+        "body": [],
+        "materials": []
+      },
+      "note": "The source page has a title and photographs only. No city is named."
+    },
+    "prins-heerlijk-tilburg": {
+      "source_url": "https://spandesign.nl/prins-heerlijk-tilburg/",
+      "nl": {
+        "body": [
+          "Prins Heerlijk is een lunchcafé in een van de oudste winkelstraten van Tilburg. Het valt onder de stichting Buitengewoon leren en werken, waar jongeren met leerproblemen of een beperking worden opgeleid voor werk in horeca, detailhandel en zorg."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "Prins Heerlijk is a lunch café in one of the oldest shopping streets of Tilburg. It is part of a foundation that trains young people with learning difficulties or a disability for work in hospitality, retail and care."
+        ],
+        "materials": []
+      },
+      "note": "The source page describes the café and the foundation, not the installation."
+    },
+    "receptie-endemol-amsterdam": {
+      "source_url": "https://spandesign.nl/receptie-endemol-amsterdam/",
+      "nl": {
+        "body": [
+          "De MediArena in Amsterdam is het hoofdkantoor van Endemol Shine Nederland. De ontvangstruimte is een grote, open hal.",
+          "Om de akoestiek te verbeteren en de receptie een eigen plek te geven, is gekozen voor een grote kap van gespannen doek."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The MediArena in Amsterdam is the head office of Endemol Shine Netherlands. The reception area is a large, open hall.",
+          "To improve the acoustics and give the reception a place of its own, a large canopy of stretched sheet was chosen."
+        ],
+        "materials": []
+      }
+    },
+    "rmr-inspiratieruimtes-moergestel": {
+      "source_url": "https://spandesign.nl/rmr-inspiratieruimtes-moergestel/",
+      "nl": {
+        "body": [
+          "In de RMR inspiratieruimtes in Moergestel staan keukens en interieurs op maat. De spanplafonds van SPANdesign zijn er in verschillende ruimtes te zien."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The RMR inspiration rooms in Moergestel show customized kitchens and interiors. SPANdesign's stretch ceilings can be seen there in several rooms."
+        ],
+        "materials": []
+      }
+    },
+    "scholengemeenschap-de-rooi-pannen-tilburg": {
+      "source_url": "https://spandesign.nl/scholengemeenschap-de-rooi-pannen-tilburg/",
+      "nl": {
+        "body": [
+          "De Rooi Pannen dankt zijn naam aan het klooster in Tilburg met de rode dakpannen. In de kapel zit nu een kantoor.",
+          "De gebogen plafonds zijn strak bekleed met een akoestische folie, zodat de rondingen zichtbaar blijven en de akoestiek goed is."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "De Rooi Pannen takes its name from the monastery in Tilburg with the red roof tiles. The chapel now houses an office.",
+          "The curved ceilings are tightly clad in an acoustic sheet, so the curves stay visible and the acoustics are good."
+        ],
+        "materials": []
+      }
+    },
+    "slagerij-hein-hendriks-tilburg": {
+      "source_url": "https://spandesign.nl/slagerij-hein-hendriks-tilburg/",
+      "nl": {
+        "body": [
+          "De winkel is onlangs geheel gerenoveerd. Zonder veel tijdverlies kwam er een strak plafond in."
+        ],
+        "materials": [
+          "Satine wit"
+        ]
+      },
+      "en": {
+        "body": [
+          "The shop was recently fully renovated. Without much lost time it got a clean, flat ceiling."
+        ],
+        "materials": [
+          "Satin white"
+        ]
+      }
+    },
+    "sonos-hilversum": {
+      "source_url": "https://spandesign.nl/sonos-hilversum/",
+      "nl": {
+        "body": [
+          "In de geluidskamer van het kantoor van Sonos in Hilversum is een wand voorzien van een translucent doek met ledverlichting."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "In the sound room of the Sonos office in Hilversum, a wall was fitted with a translucent sheet and LED lighting."
+        ],
+        "materials": []
+      }
+    },
+    "subtropisch-zwembad-ooghduyne-julianadorp": {
+      "source_url": "https://spandesign.nl/subtropisch-zwembad-ooghduyne-julianadorp/",
+      "nl": {
+        "body": [
+          "Subtropisch zwembad Ooghduyne in Julianadorp heeft een glijbaan van 61 meter en een stroomversnelling. Het akoestische plafond houdt het geluid in de hand en geeft de ruimte een extra dimensie."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The Ooghduyne subtropical pool in Julianadorp has a 61-metre slide and a rapids ride. The acoustic ceiling keeps the sound in check and gives the room an extra dimension."
+        ],
+        "materials": []
+      }
+    },
+    "theaters-tilburg": {
+      "source_url": "https://spandesign.nl/theaters-tilburg/",
+      "nl": {
+        "body": [
+          "De schouwburg van Tilburg is rond 1960 gebouwd door ir. Bijvoet en prof. Holt en is sinds 2015 rijksmonument. De later aangebouwde concertzaal is van Jo Coenen."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The Tilburg theatre was built around 1960 by Bijvoet and Holt and has been a listed monument since 2015. The concert hall added later is by Jo Coenen."
+        ],
+        "materials": []
+      },
+      "note": "The source page describes the building, not the installation."
+    },
+    "wenteltrap-utrecht": {
+      "source_url": "https://spandesign.nl/wenteltrap-utrecht/",
+      "nl": {
+        "body": [
+          "Voor de afdeling MVO richtte Mars Food Europe in Veghel een groene ruimte in. Op een translucent doek is een print aangebracht van de onderkant van een boom waar zonlicht doorheen valt."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "For its sustainability department, Mars Food Europe in Veghel set up a green room. A translucent sheet carries a print of the underside of a tree with sunlight falling through it."
+        ],
+        "materials": []
+      },
+      "note": "The old page is titled 'Wenteltrap Utrecht' but its text is the Mars Food Europe text, word for word. Ask Michael which building the photographs show."
+    },
+    "woonhuis-gilze": {
+      "source_url": "https://spandesign.nl/woonhuis-gilze/",
+      "nl": {
+        "body": [
+          "Dit moderne woonhuis kreeg in één dag een andere uitstraling en een veel betere akoestiek. Snel, en zonder veel overlast."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "This modern house got a different look and much better acoustics in one day. Fast, and without much disruption."
+        ],
+        "materials": []
+      }
+    },
+    "woonhuis-goirle": {
+      "source_url": "https://spandesign.nl/woonhuis-goirle/",
+      "nl": {
+        "body": [
+          "De woning had een mooi plafond, maar een slechte akoestiek. SPANdesign plaatste een akoestisch spanplafond in de woonkamer. Het plafond is nog steeds mooi en de nagalm is weg."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "The house had a nice ceiling but poor acoustics. SPANdesign fitted an acoustic stretch ceiling in the living room. The ceiling still looks good and the echo is gone."
+        ],
+        "materials": []
+      }
+    },
+    "xelion-delft": {
+      "source_url": "https://spandesign.nl/xelion-delft/",
+      "nl": {
+        "body": [
+          "Xelion in Delft richtte de ontmoetingsruimte in het bedrijfspand opnieuw in, met nieuwe techniek en een nieuwe uitstraling."
+        ],
+        "materials": []
+      },
+      "en": {
+        "body": [
+          "Xelion in Delft refitted the meeting space in its building, with new technology and a new look."
+        ],
+        "materials": []
+      },
+      "note": "The source page does not say what SPANdesign installed."
+    },
+    "zwembad-aquamar-katwijk": {
+      "source_url": "https://spandesign.nl/zwembad-aquamar-katwijk/",
+      "nl": {
+        "body": [
+          "Zwembad Aquamar heeft drie baden voor ontspanning, sport en recreatie. In het nieuwe zwembad is veel aandacht besteed aan het interieur, met typisch Katwijkse elementen.",
+          "De gespannen plafonds geven een strak uiterlijk en een goede akoestiek."
+        ],
+        "materials": [
+          "Mat wit akoestisch"
+        ]
+      },
+      "en": {
+        "body": [
+          "Aquamar has three pools for relaxation, sport and leisure. The new pool building pays a lot of attention to the interior, with typical Katwijk elements.",
+          "The stretch ceilings give a clean look and good acoustics."
+        ],
+        "materials": [
+          "Matt white acoustic"
+        ]
+      }
+    },
+    "zwembad-de-schelp-bergen-op-zoom": {
+      "source_url": "https://spandesign.nl/zwembad-de-schelp-bergen-op-zoom/",
+      "nl": {
+        "body": [
+          "Na een renovatie van maanden is De Schelp gemoderniseerd: de water- en luchtbehandeling zijn verbeterd en de sfeer van de Binnenschelde komt overal in het gebouw terug.",
+          "De plafonds zijn gebogen. Spanplafonds bleken daarvoor de passende afwerking, met een goede akoestiek."
+        ],
+        "materials": [
+          "Mat wit akoestisch"
+        ]
+      },
+      "en": {
+        "body": [
+          "After months of renovation De Schelp has been modernised: the water and air treatment were improved and the feel of the Binnenschelde lake returns throughout the building.",
+          "The ceilings are curved. Stretch ceilings turned out to be the right finish for them, with good acoustics."
+        ],
+        "materials": [
+          "Matt white acoustic"
+        ]
+      }
+    }
+  }
+}

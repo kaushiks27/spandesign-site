@@ -57,6 +57,18 @@ def main():
                 if re.search(pattern, low):
                     findings.append((name, path, label, text))
 
+    # S-3: the authored project copy lives outside messages/*.json and is held
+    # to the same rules.
+    doc = json.loads((ROOT / "app/content/project-text.json").read_text())
+    for path, text in walk(doc.get("items", {})):
+        low = text.lower()
+        for word in BANNED_WORDS:
+            if re.search(rf"\b{re.escape(word)}\b", low):
+                findings.append(("project-text", path, f"banned word: {word}", text))
+        for pattern, label in BANNED_PATTERNS:
+            if re.search(pattern, low):
+                findings.append(("project-text", path, label, text))
+
     if findings:
         print(f"COPY LINT FAILED ({len(findings)} findings)", file=sys.stderr)
         for lang, path, why, text in findings:

@@ -34,6 +34,7 @@ export function SiteHeader() {
     label: tb(`${b}.name`),
   }));
   const pageLinks: Array<{ href: AppPathname; label: string }> = [
+    { href: "/references", label: t("references") },
     { href: "/about", label: t("about") },
     { href: "/faq", label: t("faq") },
     { href: "/downloads", label: t("downloads") },
@@ -64,6 +65,11 @@ export function SiteHeader() {
             </li>
             <li>
               <DisclosureMenu label={t("branches")} links={branchLinks} />
+            </li>
+            <li>
+              <Link href="/references" className="text-sm text-ink-70 transition-colors duration-[var(--dur-fast)] hover:text-ink">
+                {t("references")}
+              </Link>
             </li>
             <li>
               <Link href="/about" className="text-sm text-ink-70 transition-colors duration-[var(--dur-fast)] hover:text-ink">

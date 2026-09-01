@@ -1,3 +1,4 @@
+import { Link } from "@/i18n/navigation";
 import type { Product, Project } from "@/lib/content";
 
 /**
@@ -66,7 +67,13 @@ export function ProjectList({
               {projects.map((project) => (
                 <tr key={project.slug} className="border-b border-ink-15 last:border-b-0">
                   <th scope="row" className="px-5 py-4 text-base font-medium text-ink">
-                    {project.display_name}
+                    {/* S-3: every row opens its project page. */}
+                    <Link
+                      href={{ pathname: "/project/[slug]", params: { slug: project.slug } }}
+                      className="text-brand-text underline-offset-4 hover:text-brand-deep hover:underline"
+                    >
+                      {project.display_name}
+                    </Link>
                   </th>
                   <td className="px-5 py-4 text-base text-ink-70">
                     {/* An em dash is a hard ban in this repo's copy rules, and a

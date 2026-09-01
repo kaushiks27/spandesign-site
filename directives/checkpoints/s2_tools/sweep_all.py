@@ -48,6 +48,13 @@ PATHS = [
     "/en/sectors/healthcare",
     "/en/about", "/en/faq", "/en/downloads", "/en/contact",
 ]
+# S-3: the grid and all 36 project pages, both languages. Slugs come from the
+# data so a new project is swept without editing this list.
+_projects = json.loads((ROOT / "app/content/projects.json").read_text())["items"]
+PATHS += ["/referenties", "/en/references"]
+PATHS += [f"/{p['slug']}" for p in _projects]
+PATHS += [f"/en/references/{p['slug']}" for p in _projects]
+
 WIDTHS = [375, 1280]
 
 SCROLL_JS = """
@@ -162,7 +169,7 @@ def main():
                 print(f"      {d['ratio']} < {d['need']}  {d['fs']}  "
                       f"{d['txt']!r}  fg={d['fg']} bg={d['bg']}  .{d['cls']}")
     else:
-        print("\ncontrast: 0 failures across every text node on all 30 urls, both widths")
+        print(f"\ncontrast: 0 failures across every text node on all {len(PATHS)} urls, both widths")
 
     if overflow_failures:
         ok = False

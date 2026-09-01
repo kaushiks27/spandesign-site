@@ -64,6 +64,19 @@ export const pathnames = {
   },
   "/branch/zorg": { nl: "/branches/zorg", en: "/sectors/healthcare" },
 
+  /**
+   * S-3. `/referenties` is the WordPress URL, byte for byte. Every project's
+   * Dutch URL is ALSO byte-identical to WordPress, which published each one at
+   * the site root (`/zwembad-aquamar-katwijk/`), so the Dutch template is a
+   * bare `/[slug]`. That is safe because next-intl matches static templates
+   * before dynamic ones (`getSortedPathnames` in the installed 4.14.1), so
+   * `/faq` still resolves to the FAQ; an unknown slug reaches the project page
+   * and 404s there. English nests under `/references/` because it has no
+   * history to keep.
+   */
+  "/references": { nl: "/referenties", en: "/references" },
+  "/project/[slug]": { nl: "/[slug]", en: "/references/[slug]" },
+
   "/about": { nl: "/over-ons", en: "/about" },
   "/faq": { nl: "/faq", en: "/faq" },
   "/downloads": { nl: "/downloads", en: "/downloads" },
@@ -79,7 +92,14 @@ export const routing = defineRouting({
 });
 
 export type Locale = (typeof routing.locales)[number];
-export type AppPathname = keyof typeof pathnames;
+/**
+ * The static pages: everything a component can link to with a bare string.
+ * The one dynamic template is excluded on purpose, because next-intl's `Link`
+ * needs `{ pathname, params }` for it and a bare "/project/[slug]" would
+ * publish a literal "[slug]" in the URL. Use `ProjectPathname` for that.
+ */
+export type AppPathname = Exclude<keyof typeof pathnames, ProjectPathname>;
+export type ProjectPathname = "/project/[slug]";
 
 /**
  * How each language names itself. These are endonyms, so they are configuration

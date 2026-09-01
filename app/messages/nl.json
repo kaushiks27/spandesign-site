@@ -542,5 +542,38 @@
     "eyebrow": "Contact",
     "heading": "Even overleggen over uw ruimte",
     "lead": "Vertel ons wat er speelt: de galm, het vocht, een plafond dat op is, of een ontwerp waar u een uitvoerder bij zoekt. Wij denken mee over het materiaal en de akoestiek."
+  },
+  "referencesPage": {
+    "metaTitle": "Referenties: spanplafonds en akoestiek in echte gebouwen | SPANdesign",
+    "metaDescription": "Zesendertig projecten van SPANdesign: zwembaden, kantoren, scholen, hotels, musea en zorggebouwen. Filter op branche en product en bekijk de foto's.",
+    "eyebrow": "Referenties",
+    "heading": "Waar ons werk hangt",
+    "lead": "Zesendertig projecten op deze site. Kies een branche en een product en zie alleen de ruimtes die op de uwe lijken.",
+    "filtersLabel": "Filter de projecten",
+    "filterBranch": "Branche",
+    "filterProduct": "Product",
+    "all": "Alle",
+    "count": "{shown} van {total} projecten",
+    "empty": "Geen project met deze combinatie op deze site. Kies een andere branche of een ander product.",
+    "reset": "Alle filters wissen",
+    "photoAlt": "{name} in {city}",
+    "photoAltNoCity": "{name}"
+  },
+  "projectPage": {
+    "metaTitle": "{name}, {city}: referentie | SPANdesign",
+    "metaTitleNoCity": "{name}: referentie | SPANdesign",
+    "metaDescription": "Referentieproject {name} in {city}. Foto's, toegepaste producten en andere projecten van SPANdesign.",
+    "metaDescriptionNoCity": "Referentieproject {name}. Foto's, toegepaste producten en andere projecten van SPANdesign.",
+    "eyebrow": "Referentie",
+    "factsHeading": "In het kort",
+    "factCity": "Plaats",
+    "factBranch": "Branche",
+    "factProducts": "Producten",
+    "factMaterials": "Doek",
+    "galleryHeading": "Foto's",
+    "photoAlt": "{name}, {city}: foto {n} van {total}",
+    "photoAltNoCity": "{name}: foto {n} van {total}",
+    "relatedHeading": "Andere projecten",
+    "allLink": "Alle referenties"
   }
 }

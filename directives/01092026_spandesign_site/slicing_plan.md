@@ -25,7 +25,7 @@ Ops automation (quotes in 24 h, invoices) is a separate track with its own Gate 
 | S-0 | New repo bootstrap + NL/EN scaffold + hello page live on Fly `ams` | ✅ | 01-09-2026, commit `20514c8`, live at https://spandesign-site.fly.dev (`/` nl, `/en` en), Fly `ams` org `aura-442`, db `spandesign-site-db` attached |
 | S-1 | Design system + home page with hero video and language toggle | ✅ | 01-09-2026, commit `bb64591`. Tokens measured from the logo, `directives/design_system.md`, home NL/EN, variant C chosen via open-design. 0 contrast failures at 375/1280 both languages. Hero video still pending (poster ships); Lighthouse not yet run |
 | S-2 | Product, branch, about, FAQ, downloads pages, copy NL → humanizer → EN | ✅ | 01-09-2026, commit `d937b61`. 13 pages x NL/EN = 30 urls, Dutch slugs byte-identical to WordPress. All 36 projects tagged in `projects.json` with per-tag evidence. 0 contrast failures and no overflow, measured on 30 urls x 375/1280. Copy doc + tag sheet ready for Michael |
-| S-3 | References grid, 36 projects tagged branch × product | ⏳ | |
+| S-3 | References grid, 36 projects tagged branch × product | 🟡 | started 01-09-2026, intent locked (4 questions, all defaults) |
 | S-4 | Quiz + lead store + email + WhatsApp/SMS alert | ⏳ | |
 | S-5 | SEO/AEO layer, redirects, Search Console, GA4 behind consent | ⏳ | |
 | S-6 | Go-live: DNS, 301s, WordPress retired, Michael approval | ⏳ | |

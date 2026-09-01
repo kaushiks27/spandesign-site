@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { useParams } from "next/navigation";
 import { getPathname, usePathname } from "@/i18n/navigation";
 import {
   LOCALE_LABELS,
@@ -30,7 +31,17 @@ import {
 export function LanguageToggle() {
   const t = useTranslations("nav");
   const pathname = usePathname();
+  const params = useParams<{ slug?: string }>();
   const active = useLocale() as Locale;
+
+  // S-3: on a project page `usePathname` returns the TEMPLATE
+  // ("/project/[slug]"), and `getPathname` needs the slug to fill it. Without
+  // this the toggle would publish a literal "[slug]" in the other language's
+  // URL. Every other page is a static template and passes through as before.
+  const href =
+    pathname === "/project/[slug]"
+      ? { pathname, params: { slug: params.slug ?? "" } }
+      : pathname;
 
   return (
     <nav aria-label={t("languageLabel")}>
@@ -40,7 +51,7 @@ export function LanguageToggle() {
           return (
             <li key={locale}>
               <a
-                href={getPathname({ href: pathname, locale })}
+                href={getPathname({ href, locale })}
                 hrefLang={locale}
                 lang={locale}
                 aria-current={isActive ? "true" : undefined}

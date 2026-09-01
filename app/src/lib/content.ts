@@ -1,6 +1,8 @@
 import branchImagesJson from "../../content/branch-images.json";
 import downloadsJson from "../../content/downloads.json";
 import pageImagesJson from "../../content/page-images.json";
+import projectImagesJson from "../../content/project-images.json";
+import projectTextJson from "../../content/project-text.json";
 import projectsJson from "../../content/projects.json";
 
 /**
@@ -18,35 +20,9 @@ import projectsJson from "../../content/projects.json";
  * the proof strip reads from here instead.
  */
 
-/** The six branches, locked default L5. Order is the display order. */
-export const BRANCHES = [
-  "zwembad",
-  "kantoor",
-  "school",
-  "hotel-horeca",
-  "museum-cultuur",
-  "zorg",
-] as const;
-
-export type Branch = (typeof BRANCHES)[number];
-
-/** The four products, locked default L5. Order is the display order. */
-export const PRODUCTS = [
-  "spanplafond",
-  "akoestisch",
-  "gespannen-wand",
-  "licht",
-] as const;
-
-export type Product = (typeof PRODUCTS)[number];
-
-export function isBranch(value: string): value is Branch {
-  return (BRANCHES as readonly string[]).includes(value);
-}
-
-export function isProduct(value: string): value is Product {
-  return (PRODUCTS as readonly string[]).includes(value);
-}
+export { BRANCHES, PRODUCTS, isBranch, isProduct } from "./taxonomy";
+export type { Branch, Product } from "./taxonomy";
+import type { Branch, Product } from "./taxonomy";
 
 /** How confident the branch tag is, given what the source page actually said. */
 export type TagConfidence = "high" | "medium" | "low" | "none";
@@ -117,10 +93,44 @@ export type DownloadItem = {
   note?: string;
 };
 
+export type ProjectPhoto = {
+  /** Path under /public. */
+  file: string;
+  width: number;
+  height: number;
+  kb: number;
+  /** The file in directives/.../assets/ this was derived from. */
+  source_asset: string;
+  /** The original upload url on the old site. */
+  source_url: string;
+  sha256_source: string;
+  /** The old project page this photograph was published on. */
+  page_url: string;
+  /** 1-based position on that page; 1 is the cover. */
+  order_on_page: number;
+};
+
+export type ProjectTextLocale = {
+  /** Short paragraphs, written from the source page. Empty when the page had only a title and photographs. */
+  body: string[];
+  /** The "Folie:" lines the old page listed, when it did. */
+  materials: string[];
+};
+
+export type ProjectText = {
+  source_url: string;
+  nl: ProjectTextLocale;
+  en: ProjectTextLocale;
+  /** What was deliberately left out and why, for the next editor. */
+  note?: string;
+};
+
 const projectsDoc = projectsJson as unknown as {
   _total: number;
   items: Project[];
 };
+const projectImages = (projectImagesJson as unknown as { images: Record<string, ProjectPhoto[]> }).images;
+const projectText = (projectTextJson as unknown as { items: Record<string, ProjectText> }).items;
 const branchImages = branchImagesJson as Record<string, BranchImage>;
 const pageImages = (pageImagesJson as unknown as { images: Record<string, PageImageRecord> }).images;
 const downloadsDoc = downloadsJson as unknown as {
@@ -131,6 +141,25 @@ const downloadsDoc = downloadsJson as unknown as {
 /** All 36 reference projects, in source order. */
 export function getProjects(): Project[] {
   return projectsDoc.items;
+}
+
+/** One project by its slug, or null. The slug is also its Dutch URL (S-3). */
+export function getProjectBySlug(slug: string): Project | null {
+  return projectsDoc.items.find((p) => p.slug === slug) ?? null;
+}
+
+/**
+ * A project's photographs in the order the old page showed them; the first is
+ * the cover. Empty rather than a placeholder when there are none, for the same
+ * reason `getBranchImage` returns null: a missing photograph should look missing.
+ */
+export function getProjectPhotos(slug: string): ProjectPhoto[] {
+  return projectImages[slug] ?? [];
+}
+
+/** The authored text for a project, or null when none was written. */
+export function getProjectText(slug: string): ProjectText | null {
+  return projectText[slug] ?? null;
 }
 
 /** How many reference projects exist in total. Read from the data, not hardcoded. */
