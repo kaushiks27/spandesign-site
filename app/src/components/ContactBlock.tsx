@@ -1,11 +1,12 @@
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 /**
  * Contact. Address, phone and email are the only hard facts on this page, and
  * all three come from `site_text/home.md` and `site_text/contact.md`.
  * No price, no lead time, no founding year (CLAUDE.md principle 6, lesson L5).
  */
-export function ContactBlock() {
+export function ContactBlock({ showCta = true }: { showCta?: boolean } = {}) {
   const t = useTranslations("contact");
 
   return (
@@ -33,12 +34,18 @@ export function ContactBlock() {
           <p className="mt-6 max-w-[var(--measure)] text-lg text-ink-70">
             {t("body")}
           </p>
-          <a
-            href="#quiz"
-            className="press mt-9 inline-flex items-center justify-center rounded-full bg-brand-text px-7 py-3.5 text-base font-medium text-white transition-colors duration-[var(--dur-fast)] hover:bg-brand-deep"
-          >
-            {t("cta")}
-          </a>
+          {/* Was `href="#quiz"`, which resolved to nothing on the eight pages
+              that are not the home page: the anchor only ever existed on `/`.
+              Now it points at the quiz's own URL, so it works from everywhere.
+              Hidden on /contact itself, where the quiz is already on screen. */}
+          {showCta && (
+            <Link
+              href="/contact"
+              className="press mt-9 inline-flex items-center justify-center rounded-full bg-brand-text px-7 py-3.5 text-base font-medium text-white transition-colors duration-[var(--dur-fast)] hover:bg-brand-deep"
+            >
+              {t("cta")}
+            </Link>
+          )}
         </div>
 
         <address className="not-italic">

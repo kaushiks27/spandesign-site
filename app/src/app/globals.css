@@ -259,3 +259,53 @@ time,
     transform: none;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Quiz steps (S-4).
+
+   apple-design §7, spatial consistency: a step entered by pressing Next comes
+   in from the right, and a step entered by pressing Back comes in from the
+   left, so the stack has a direction the visitor can feel. Enter and exit share
+   the axis they travelled on.
+
+   A CSS transition with @starting-style rather than keyframes, for the same
+   reason the S-3 cards use one: a visitor who presses Next twice quickly
+   retargets the motion instead of restarting it (emil-design-eng). The global
+   prefers-reduced-motion rule above already flattens both to a cross-fade,
+   because it neutralises transition-duration rather than the transform.
+-------------------------------------------------------------------------- */
+
+.step-enter {
+  opacity: 1;
+  transform: translateX(0);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out);
+}
+
+@starting-style {
+  .step-enter[data-dir="forward"] {
+    opacity: 0;
+    transform: translateX(1.25rem);
+  }
+  .step-enter[data-dir="back"] {
+    opacity: 0;
+    transform: translateX(-1.25rem);
+  }
+}
+
+/* The progress bar grows toward the answer, never jumps to it. */
+.progress-fill {
+  transition: width var(--dur-base) var(--ease-out);
+}
+
+/* The honeypot. Off-screen rather than display:none, because some bots skip
+   fields they can tell are hidden, and a real screen reader never reaches it:
+   the wrapper is aria-hidden and the input is removed from the tab order. */
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

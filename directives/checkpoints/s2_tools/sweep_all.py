@@ -55,6 +55,12 @@ PATHS += ["/referenties", "/en/references"]
 PATHS += [f"/{p['slug']}" for p in _projects]
 PATHS += [f"/en/references/{p['slug']}" for p in _projects]
 
+# Optional: sweep only the urls named on the command line. S-4 changed the hero
+# poster and five branch photographs, which appear on 14 of the 104 urls; running
+# the whole set to measure those is 190 page loads that answer nothing.
+if sys.argv[1:]:
+    PATHS = sys.argv[1:]
+
 WIDTHS = [375, 1280]
 
 SCROLL_JS = """

@@ -5,18 +5,23 @@ import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContactBlock } from "@/components/ContactBlock";
 import { PageHero } from "@/components/PageHero";
+import { Quiz } from "@/components/Quiz";
 import type { Locale } from "@/i18n/routing";
 import { localeAlternates } from "@/lib/metadata";
 
 /**
- * Contact. Dutch URL `/contact`, identical to the WordPress one, which the old
- * site links to from every project page.
+ * Contact, and since S-4 the home of the quiz.
  *
- * There is deliberately no form here. S-4 replaces the contact form with the
- * quiz (locked default L4), and shipping a form now would mean building
- * something whose replacement is already scheduled, and collecting leads with
- * nowhere to put them. Until then the page carries the address, the phone number
- * and the email address, which is what the old page carried too.
+ * WHY THE QUIZ LIVES HERE. `/contact` is byte-identical to the WordPress URL it
+ * replaces, and every one of the 36 old project pages links to it. It therefore
+ * carries the site's contact-page history and needs no 301. Putting the quiz on
+ * a brand-new `/offerte-aanvraag` would have started that URL's authority at
+ * zero and left this page as a dead end.
+ *
+ * The address block stays below the quiz, without its usual call-to-action: a
+ * button pointing at the page you are already on is noise. Some buyers will
+ * always rather phone than answer questions, and the number has to stay one
+ * scroll away for them.
  */
 
 export async function generateMetadata({
@@ -44,7 +49,7 @@ export default function ContactPage({
 }
 
 function ContactPageBody() {
-  const t = useTranslations("contactPage");
+  const tq = useTranslations("quizForm");
   const tn = useTranslations("nav");
 
   return (
@@ -54,8 +59,13 @@ function ContactPageBody() {
         trail={[{ href: "/", label: tn("homeShort") }]}
         current={tn("contact")}
       />
-      <PageHero eyebrow={t("eyebrow")} heading={t("heading")} lead={t("lead")} />
-      <ContactBlock />
+      <PageHero eyebrow={tq("eyebrow")} heading={tq("heading")} lead={tq("lead")} />
+      {/* `id="quiz"` keeps the old in-page anchor working for anything that
+          still points at it, including a link Michael may have sent someone. */}
+      <div id="quiz" className="scroll-mt-24">
+        <Quiz />
+      </div>
+      <ContactBlock showCta={false} />
     </>
   );
 }

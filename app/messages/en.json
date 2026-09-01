@@ -41,6 +41,93 @@
     "cta": "Start the questions",
     "note": "Takes about two minutes."
   },
+  "quizForm": {
+    "eyebrow": "Your room",
+    "heading": "Six questions about your room",
+    "lead": "No contact form. You tell us what is happening in the room and when you want to build. After that you know where you stand, and so do we.",
+    "progress": "Question {current} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Send my request",
+    "submitting": "Sending",
+    "optional": "optional",
+    "pickOne": "Choose an answer to continue.",
+    "questions": {
+      "buildingType": "What kind of building is it?",
+      "roomNeed": "What is happening in the room?",
+      "roomNeedHelp": "You can pick more than one.",
+      "roomSize": "Roughly how big is the room?",
+      "roomSizeHelp": "An estimate is enough.",
+      "stage": "How far along are you?",
+      "timeline": "When do you want it finished?",
+      "budgetKnown": "Do you know what you want to invest?",
+      "budgetKnownHelp": "We are not asking for an amount. We want to know whether it is settled.",
+      "contact": "Where can we reach you?",
+      "contactHelp": "We will call you about this room. Your details go nowhere else."
+    },
+    "options": {
+      "buildingType": {
+        "zwembad": "Swimming pool",
+        "kantoor": "Office",
+        "school": "School",
+        "hotel-horeca": "Hotel or hospitality",
+        "museum-cultuur": "Museum or culture",
+        "zorg": "Healthcare",
+        "woning": "Private home",
+        "anders": "Something else"
+      },
+      "roomNeed": {
+        "echo": "The room echoes",
+        "vocht": "It is damp or wet",
+        "uitstraling": "The look has to be better",
+        "oud-plafond": "The ceiling is old or damaged",
+        "licht": "Light has to go in or on the ceiling"
+      },
+      "roomSize": {
+        "tot-200": "Up to 200 m2",
+        "200-1000": "200 to 1000 m2",
+        "1000-plus": "More than 1000 m2",
+        "onbekend": "I do not know yet"
+      },
+      "stage": {
+        "idee": "I am looking around",
+        "budget": "The budget is being made",
+        "aanbesteding": "It is in a tender",
+        "klaar": "We are ready to build"
+      },
+      "timeline": {
+        "binnen-3-maanden": "Within 3 months",
+        "3-6-maanden": "In 3 to 6 months",
+        "6-12-maanden": "In 6 to 12 months",
+        "later": "Later than a year",
+        "onbekend": "I do not know yet"
+      },
+      "budgetKnown": {
+        "ja": "Yes, it is settled",
+        "nee": "Not yet"
+      }
+    },
+    "fields": {
+      "name": "Your name",
+      "company": "Company",
+      "email": "Email address",
+      "phone": "Phone number",
+      "note": "Anything we should know"
+    },
+    "consent": "Yes, SPANdesign may use my details to contact me about this request.",
+    "consentRequired": "We need your consent before we store your details.",
+    "success": {
+      "heading": "Thank you. Your request is with us.",
+      "body": "We will get in touch about your room as soon as we can. In a hurry? Call us on {phone}.",
+      "again": "Send another room"
+    },
+    "errors": {
+      "fields": "Please check the marked fields.",
+      "generic": "Sending failed. Try again or call us on {phone}.",
+      "rateLimited": "You just sent a request. Try again in an hour or call us on {phone}.",
+      "storage": "We could not save your request. Call us on {phone} and we will pick it up right away."
+    }
+  },
   "products": {
     "eyebrow": "Products",
     "heading": "What we make",

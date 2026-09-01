@@ -6,7 +6,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import "../globals.css";
+import "../../globals.css";
 
 /**
  * One grotesk for headings and UI (design_system.md §2). Loaded through

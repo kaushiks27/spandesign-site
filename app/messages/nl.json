@@ -41,6 +41,93 @@
     "cta": "Start de vragen",
     "note": "Duurt ongeveer twee minuten."
   },
+  "quizForm": {
+    "eyebrow": "Uw ruimte",
+    "heading": "Zes vragen over uw ruimte",
+    "lead": "Geen contactformulier. U vertelt ons wat er speelt in de ruimte en wanneer u wilt bouwen. Daarna weet u waar u aan toe bent en wij ook.",
+    "progress": "Vraag {current} van {total}",
+    "back": "Vorige",
+    "next": "Volgende",
+    "submit": "Verstuur mijn aanvraag",
+    "submitting": "Bezig met versturen",
+    "optional": "optioneel",
+    "pickOne": "Kies een antwoord om verder te gaan.",
+    "questions": {
+      "buildingType": "Om wat voor gebouw gaat het?",
+      "roomNeed": "Wat speelt er in de ruimte?",
+      "roomNeedHelp": "Meerdere antwoorden mogelijk.",
+      "roomSize": "Hoe groot is de ruimte ongeveer?",
+      "roomSizeHelp": "Een schatting is genoeg.",
+      "stage": "Hoe ver bent u?",
+      "timeline": "Wanneer wilt u dat het klaar is?",
+      "budgetKnown": "Weet u wat u wilt investeren?",
+      "budgetKnownHelp": "Wij vragen geen bedrag. Wij willen weten of het al vastligt.",
+      "contact": "Waar kunnen wij u bereiken?",
+      "contactHelp": "Wij bellen u over deze ruimte. Uw gegevens gaan nergens anders heen."
+    },
+    "options": {
+      "buildingType": {
+        "zwembad": "Zwembad",
+        "kantoor": "Kantoor",
+        "school": "School",
+        "hotel-horeca": "Hotel of horeca",
+        "museum-cultuur": "Museum of cultuur",
+        "zorg": "Zorg",
+        "woning": "Particuliere woning",
+        "anders": "Iets anders"
+      },
+      "roomNeed": {
+        "echo": "De ruimte galmt",
+        "vocht": "Het is er vochtig of nat",
+        "uitstraling": "De uitstraling moet beter",
+        "oud-plafond": "Het plafond is oud of beschadigd",
+        "licht": "Er moet licht in of aan het plafond"
+      },
+      "roomSize": {
+        "tot-200": "Tot 200 m2",
+        "200-1000": "200 tot 1000 m2",
+        "1000-plus": "Meer dan 1000 m2",
+        "onbekend": "Weet ik nog niet"
+      },
+      "stage": {
+        "idee": "Ik orienteer me",
+        "budget": "Het budget wordt gemaakt",
+        "aanbesteding": "Het zit in een aanbesteding",
+        "klaar": "Wij zijn klaar om te bouwen"
+      },
+      "timeline": {
+        "binnen-3-maanden": "Binnen 3 maanden",
+        "3-6-maanden": "Over 3 tot 6 maanden",
+        "6-12-maanden": "Over 6 tot 12 maanden",
+        "later": "Later dan een jaar",
+        "onbekend": "Weet ik nog niet"
+      },
+      "budgetKnown": {
+        "ja": "Ja, dat ligt vast",
+        "nee": "Nog niet"
+      }
+    },
+    "fields": {
+      "name": "Uw naam",
+      "company": "Bedrijf",
+      "email": "E-mailadres",
+      "phone": "Telefoonnummer",
+      "note": "Iets wat wij moeten weten"
+    },
+    "consent": "Ja, SPANdesign mag mijn gegevens gebruiken om contact met mij op te nemen over deze aanvraag.",
+    "consentRequired": "Wij hebben uw toestemming nodig voordat wij uw gegevens opslaan.",
+    "success": {
+      "heading": "Bedankt. Uw aanvraag is binnen.",
+      "body": "Wij nemen zo snel mogelijk contact met u op over uw ruimte. Heeft u haast? Bel ons op {phone}.",
+      "again": "Nog een ruimte aanmelden"
+    },
+    "errors": {
+      "fields": "Controleer de gemarkeerde velden.",
+      "generic": "Het versturen ging mis. Probeer het opnieuw of bel ons op {phone}.",
+      "rateLimited": "U heeft net al een aanvraag gestuurd. Probeer het over een uur opnieuw of bel ons op {phone}.",
+      "storage": "Wij konden uw aanvraag niet opslaan. Bel ons op {phone}, dan pakken wij het direct op."
+    }
+  },
   "products": {
     "eyebrow": "Producten",
     "heading": "Wat wij maken",

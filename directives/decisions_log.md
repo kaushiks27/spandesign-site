@@ -109,3 +109,20 @@
 - **No invented facts.** No founding year, no price, no lead time, no project Michael has not confirmed (L5).
 
 **Colour derivation (measured, not chosen).** `assets/2019/10/Span-Design-Logo-RGB-v2.png` (1750×628) is flat two-colour across 149,426 opaque pixels: `#1D1D1B` (87.3%) and `#0085CA` (12.7%, H=200.5 S=100% L=39.6%). There is no third colour in the logo. Measured contrasts: ink on white 16.88:1, logo blue on white 4.03:1.
+
+## 01-09-2026 — S-4 intent lock (quiz + lead store + alerts)
+
+**Slice.** A multi-step quiz replacing the contact form, scoring each lead hot/warm/cold with a written reason, storing it in Postgres `leads`, alerting by email, with a password-gated page where Michael sees the reason and can correct a wrong score. **Not in scope:** CRM sync (X-4), GA4/consent (S-5), hero video.
+
+| Q | Question | Answer |
+|---|---|---|
+| S4-1 | Phone alert channel, given WhatsApp Business needs Meta verification | **Twilio SMS, written behind one swappable adapter** so WhatsApp is later a config change, not a rewrite |
+| S4-2 | Where the quiz lives as a URL | **On `/contact`** (`/en/contact`), the WordPress-identical URL already linked from the header, footer, both CTAs and 36 old project pages. Inherits its Google history, needs no 301 |
+| S4-3 | Michael's score-correction surface (principle 7) | **Password-protected `/admin/leads`**: score, reason, override control; overrides logged as labeled data |
+| S4-4 | Sending domain, since spandesign.nl DNS is Michael's and belongs to S-6 | **`buloop.com`** (Kaushik, mid-session). Verified in Resend today; swap to a spandesign.nl sender at S-6 |
+| S4-5 | Twilio account is SUSPENDED (`status 4`), so no SMS can arrive at verify | **Build the adapter, ship email live, SMS flips on with one env change** when the account is back. Not stubbed logic, only a blocked vendor |
+| S4-6 | `app/.env.local` was a paste of the Dialer app's secrets | **Trim to the keys this app uses.** Dialer secrets, `OPENAI_API_KEY` and the TwiML SIDs do not belong in a client repo |
+
+**Two findings behind S4-5 and S4-6, both from probing rather than reading.** The Twilio API answers `account ACb269…5291 with status 4 is not active`; usage records are empty and **no message has ever been sent** from the account, so Kaushik's question "which app in production uses the US number" resolves to *none* — there was nothing to stop. The likely cause is recorded in the env file itself: a note that the auth token was shown in a chat screenshot. Twilio scans public sources for leaked tokens and auto-suspends. Logged as known issue #12.
+
+**Locked by Kaushik 01-09-2026.**

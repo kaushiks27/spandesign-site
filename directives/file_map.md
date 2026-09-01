@@ -99,3 +99,22 @@ Next.js 16 App Router, TypeScript, Tailwind 4, `next-intl` 4. Dutch at `/`, Engl
 Plus 13 **taste-skill** skills installed at S-1 at Kaushik's request (`taste-skill`, `taste-skill-v1`, `brandkit`, `redesign-skill`, `soft-skill`, `minimalist-skill`, `brutalist-skill`, `stitch-skill`, `image-to-code-skill`, `imagegen-frontend-web`, `imagegen-frontend-mobile`, `gpt-tasteskill`, `output-skill`). These are **additive**: L7 still names emilkowalski/skills as this repo's base and `apple-design` as the reference. Provenance in `.claude/skills/TASTE-SKILL-PROVENANCE.md`.
 
 No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets built once as `.claude/skills/<name>/SKILL.md` and indexed here.
+
+## S-4 (quiz, leads, alerts) — added 01-09-2026
+
+| File | What it is |
+|---|---|
+| `app/src/lib/quiz.ts` | The questions and the scoring. Pure, imports nothing, so `node --test` can run it (L21). Weights argued from the meeting, not chosen. |
+| `app/src/lib/quiz.test.ts` | 34 cases. Signals varied one at a time, thresholds landed on exactly, so a constant-returning bug cannot pass (L1). |
+| `app/src/lib/leads.ts` | The `leads` table, its schema, insert/list/override, and the salted IP hash. Normalises `bigserial` to a real number. |
+| `app/src/lib/db.ts` | The Postgres pool, cached on `globalThis` so dev reloads do not leak connections. No in-memory fallback, on purpose. |
+| `app/src/lib/alerts.ts` | One adapter for both alerts, built on `fetch` with no vendor SDKs. `ALERT_CHANNEL` picks sms / whatsapp / off. |
+| `app/src/lib/rate-limit.ts` | In-memory sliding window, 5 per hour. Stores no personal data, which is why it is not a table. |
+| `app/src/lib/admin-auth.ts` | The shared-password gate. HMAC in the cookie, constant-time compare, fails shut when unset. |
+| `app/src/app/api/leads/route.ts` | The only runtime write path on the site. Cheap rejections, then store, then alert, then record what each alert did. |
+| `app/src/components/Quiz.tsx` | The 7-step quiz. Real radios and checkboxes inside labels, so keyboard and screen-reader behaviour come from the platform. |
+| `app/src/app/(admin)/admin/leads/` | Michael's lead list, his score override, and the login form. Dutch only, noindex, outside the locale tree. |
+| `app/src/app/(site)/` and `app/src/app/(admin)/` | Route groups. Two root layouts need two groups; the documented Next 16 shape, and it changes no URL. |
+| `directives/checkpoints/s4_tools/quiz_probe.py` | Walks all 7 steps in both languages at 375 and 1280, measures contrast and overflow per step, submits, drives the admin override. 88 assertions. |
+| `directives/checkpoints/s4_tools/build_4k_images.py` | Builds the web-sized hero poster and branch photographs from the 4K masters and records the upscale provenance. |
+

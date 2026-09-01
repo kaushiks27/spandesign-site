@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { HERO_VIDEO } from "@/lib/hero";
 
 /**
@@ -89,12 +90,14 @@ tabIndex={-1}
         </p>
 
         <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-          <a
-            href="#quiz"
+          {/* Goes to the quiz itself rather than to the section further down
+              this page: the quiz is the job this button exists to start. */}
+          <Link
+            href="/contact"
             className="press inline-flex items-center justify-center rounded-full bg-brand-text px-7 py-3.5 text-base font-medium text-white transition-colors duration-[var(--dur-fast)] hover:bg-brand-deep"
           >
             {t("primaryCta")}
-          </a>
+          </Link>
           <a
             href="#branches"
             className="press inline-flex items-center justify-center rounded-full border border-white/45 px-7 py-3.5 text-base font-medium text-white transition-colors duration-[var(--dur-fast)] hover:bg-white/10"

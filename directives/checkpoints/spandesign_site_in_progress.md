@@ -71,3 +71,23 @@
 **Not done / honest gaps.** Project texts are not yet in Michael's copy sign-off doc (`build_signoff_docs.py` reads `nl.json` only). Deep link shows all 36 for one frame before the filter applies (documented trade in `ReferencesGrid.tsx`). Known issue #11 (Wenteltrap) needs Michael. Hero video, Lighthouse and the Fly deploy still carried.
 
 **Next step.** S-4: quiz + lead store + alerts. Step 0 intent lock first. Extend `build_signoff_docs.py` to include `project-text.json` so Michael's copy doc covers the project pages.
+
+## 01-09-2026 — S-4 quiz, lead store, alerts 🟡 (awaiting verify)
+
+**Built.** A 7-step quiz replacing the contact form on `/contact` and `/en/contact`, the WordPress-identical URL that every one of the 36 old project pages already links to, so it inherits that page's history and needs no 301. `lib/quiz.ts` holds the questions and an additive score whose weights are argued from the meeting: stage and timeline carry the most, because low intent and long timelines are what turned 60 leads into 2 sales (lines 130, 480). `lib/leads.ts` stores one row per submission with the answers, the score, the reason, and the signals behind it. `lib/alerts.ts` is one adapter for both channels. `/admin/leads` is a password-gated page where Michael reads the reason and overrides a score; the computed score is never overwritten, so a disagreement becomes labeled data instead of a lost correction.
+
+**Both alerts are live, not stubbed.** Email through Resend from `info@buloop.com`, a domain already verified on the key (spandesign.nl is not, and verifying it needs DNS only Michael can add, which is S-6). SMS through Twilio `+13313203372`, **delivered**, message `SM020070e789d3597805132f527f203aa1`. The Twilio account was suspended when the slice started and Kaushik reactivated it mid-session (known issue #12).
+
+**Two decisions worth keeping.** The quiz's single-choice steps advance themselves after a beat, because picking an answer and then pressing Next is two actions for one decision; multi-select keeps its Next, since nothing can know the visitor is finished. And the admin page is Dutch only and lives outside the `[locale]` tree, so it publishes no second URL and needs no translation nobody reads.
+
+**A real bug from earlier slices, found and fixed.** `ContactBlock` is on nine pages and its call to action pointed at `href="#quiz"`, an anchor that only ever existed on the home page. On the other eight it resolved to nothing. `QuizEntry`'s button pointed at its own section, so it did nothing at all. All three CTAs now go to the quiz's real URL.
+
+**Images.** The hero poster and five of six branch photographs were replaced with 4K upscales of the same photographs (Kaushik authorised). Each pairing was checked, not assumed: every 4K file was hashed against all 283 scraped assets and for five of six its closest match across the whole library is exactly the `source_asset` already recorded for the image it replaces. `hotel-horeca` keeps its original because no 4K version of that photograph exists, and substituting a different building to complete the set is the invented reference this project forbids. Masters stay gitignored; only web-sized derivatives ship, 137 to 322 KB each.
+
+**Measured.** `pnpm verify` exit 0, 34 unit tests. `quiz_probe.py`: **88 assertions, all passing**, walking all 7 steps in both languages at 375 and 1280, measuring contrast and overflow on every step including the filled contact step and the success state, then driving the real override button and reading the database back. **0 contrast failures** on every text node; `scrollWidth == clientWidth` everywhere, strictly. Stored scores match what the pure scorer predicts. Endpoint behaviour checked directly: honeypot and a sub-3-second submission both store nothing while returning success, no consent is a 422, and the rate limit allows exactly 5 an hour then returns 429 with a `Retry-After`. The 14 pages whose images changed re-swept: 0 contrast failures, no overflow, every image decodes.
+
+**Three of my own probe's failures were the probe, not the app** (lesson L25), and I twice judged a new photograph from a stale image cache because Next 16 keeps optimized images at `.next/dev/cache/images` (lesson L23).
+
+**Not done / honest gaps.** `MICHAEL_ALERT_NUMBER` is Kaushik's number, not Michael's. The Twilio auth token flagged as leaked is still not rotated. `flyctl postgres connect` cannot authenticate, so there is no operator route into the production database (known issue #13); S-4 used Postgres 18 in Docker locally. Still carried from earlier slices: no hero video, Lighthouse never measured, nothing deployed since S-0.
+
+**Next step.** Kaushik verifies, then commit and push, then S-5.
