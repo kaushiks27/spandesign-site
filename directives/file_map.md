@@ -14,7 +14,9 @@
 | `templates/plan_change_request_template.md` | Gate 1 planning procedure. |
 | `templates/slicing_plan_example.md` | Gate 1 output format. |
 | `project_state_part_2.md` | Superseded "Current" blocks, newest first. |
-| `checkpoints/spandesign_site_in_progress.md` | Rolling checkpoint. Current: S-0 done. |
+| `design_system.md` | **Read before any UI work.** Where every token came from: the logo pixel counts, the two-blue rule and why, the scrim arithmetic, type and motion. |
+| `checkpoints/spandesign_site_in_progress.md` | Rolling checkpoint. Current: S-1 done. |
+| `checkpoints/s1_tools/` | The measured contrast sweep, overflow probe and photo-contrast sampler. Lessons L15 and L16 require these on every user-facing slice; `README.md` there has the setup and commands. |
 | `checkpoints/workspace_setup_in_progress.md` | Bootstrap checkpoint (B-0). Superseded by the above. |
 
 ## Active feature bundle — `01092026_spandesign_site/` (120 MB)
@@ -38,17 +40,7 @@ Read in this order: `README.md` → `slicing_plan.md` → `spandesign_brief.md`.
 | `tools/download_assets.py` | Re-downloads the assets from the site text. Idempotent, no LLM | S-0 if assets need refreshing |
 | `tools/seo_research.py` | The Apify + Scrapegraph-ai run that produced the research. Needs `APIFY_KEY`, `ANTHROPIC_KEY` | reference only |
 
-## House skills
-
-| Skill | Purpose |
-|---|---|
-| _none yet_ | Per CLAUDE.md principle 14, repeatable procedures get built once as `.claude/skills/<name>/SKILL.md` and indexed here. The design skills for this repo are third-party (emilkowalski/skills), installed at S-0 under L8. |
-
-## App (Layer 3)
-
-Not scaffolded yet. Populate at S-0.
-
-## App (Layer 3) — `app/`, scaffolded at S-0
+## App (Layer 3) — `app/`
 
 Next.js 16 App Router, TypeScript, Tailwind 4, `next-intl` 4. Dutch at `/`, English at `/en/`.
 
@@ -59,7 +51,18 @@ Next.js 16 App Router, TypeScript, Tailwind 4, `next-intl` 4. Dutch at `/`, Engl
 | `src/i18n/request.ts` | Loads `messages/<locale>.json` per request. |
 | `src/proxy.ts` | Locale routing at the edge. Next 16's rename of `middleware.ts` (L10). |
 | `src/app/[locale]/layout.tsx` | Root shell. Derives `<html lang>` from the route, which is the permanent fix for known issue #3. Emits hreflang; the absolute URLs land at S-5. |
-| `src/app/[locale]/page.tsx` | S-0 hello page. **S-1 replaces this** with the real home page. |
+| `src/app/[locale]/page.tsx` | The home page. Composes the seven S-1 sections in the slicing plan's order; every one is a server component. |
+| `src/app/globals.css` | **The token layer.** Measured colour, the two-blue rule, the 0.65 scrim, type tracking/leading, spacing, motion curves, and the three accessibility preference blocks. No component may hardcode a hex. Explained in `directives/design_system.md`. |
+| `src/lib/content.ts` | Typed access to `content/*.json`. Holds `BRANCHES` and `PRODUCTS` (locked default L5) and returns `null` rather than a placeholder for a missing branch photo, so a gap is visible instead of silently shipping. |
+| `src/lib/hero.ts` | Checks on disk at build time whether `hero.webm`/`hero.mp4` exist. Dropping the Higgsfield export into `public/hero/` ships the video with no code change. Server-only. |
+| `src/components/Hero.tsx` | Poster-first hero with the conditional video and the measured scrim gradient. |
+| `src/components/SiteHeader.tsx` | Sticky translucent header. `data-translucent` is the hook that makes it solid under reduced-transparency and high contrast. |
+| `src/components/BranchTiles.tsx` | The six branch tiles on real project photography. Deliberately all normal flow with `mt-auto`: the explored variant absolutely-positioned a label that landed on the CTA, and this structure makes that impossible. |
+| `src/components/ProductTiles.tsx` · `PromiseLine.tsx` · `QuizEntry.tsx` · `ProofStrip.tsx` · `ContactBlock.tsx` | The remaining home sections. `QuizEntry` is the front door for S-4; `ProofStrip` renders only rows that exist in `proof.json`. |
+| `content/proof.json` | 15 named buildings for the proof strip. **Generated** from `site_text/*.json` where `page_type == "project"`; each row carries `source_url` and `source_file`. Superseded by `projects.json` at S-3. |
+| `content/branch-images.json` | One photograph per branch, each recording the `assets/` file and project slug it came from. |
+| `public/hero/hero-poster.jpg` | Zwembad Ooghduyne, cut from `assets/2019/07/BDF2110.jpg`. Full 3:2 frame at 206 KB; the hero crops responsively in CSS rather than the crop being baked in. |
+| `public/branches/*.jpg` · `public/brand/spandesign-logo.png` | Six branch photos (540 KB total) and the header logo. |
 | `src/components/LanguageToggle.tsx` | Header language switch. Uses plain `<a>` with `getPathname` on purpose — `next-intl`'s `<Link locale=...>` forces a locale prefix and renders Dutch as `/nl` (L11). |
 | `messages/nl.json`, `messages/en.json` | All user-facing copy. Key parity between the two is a release gate. |
 | `.env.example` | The keys, by slice. `.env.local` is gitignored; prod values are Fly secrets. |
@@ -70,3 +73,7 @@ Next.js 16 App Router, TypeScript, Tailwind 4, `next-intl` 4. Dutch at `/`, Engl
 ## House skills
 
 `.claude/skills/` holds the 10 emilkowalski skills that Gate 3 binds this repo's design to: `apple-design` (base), `animate`, `emil-design-eng`, `review-animations`, `find-animation-opportunities`, `improve-animations`, `animation-vocabulary`, `prototype`, `pick-ui-library`, `ask-sonner`.
+
+Plus 13 **taste-skill** skills installed at S-1 at Kaushik's request (`taste-skill`, `taste-skill-v1`, `brandkit`, `redesign-skill`, `soft-skill`, `minimalist-skill`, `brutalist-skill`, `stitch-skill`, `image-to-code-skill`, `imagegen-frontend-web`, `imagegen-frontend-mobile`, `gpt-tasteskill`, `output-skill`). These are **additive**: L7 still names emilkowalski/skills as this repo's base and `apple-design` as the reference. Provenance in `.claude/skills/TASTE-SKILL-PROVENANCE.md`.
+
+No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets built once as `.claude/skills/<name>/SKILL.md` and indexed here.
