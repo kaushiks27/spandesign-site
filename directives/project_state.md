@@ -4,19 +4,21 @@
 
 ## Current
 
-- **Version:** v0.1 — workspace scaffolded 01-09-2026. No app code yet.
+- **Version:** v0.2 — S-0 shipped 01-09-2026. Bilingual scaffold live.
 - **App name:** spandesign-site
-- **Phase (one line):** bundle landed and plan locked; S-0 (bootstrap) not started.
-- **Active slicing plan:** [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md) — LOCKED 01-09-2026. B-0 🟡 (awaiting Kaushik's verify), S-0 → S-6 all ⏳.
-- **Active checkpoint:** [`checkpoints/workspace_setup_in_progress.md`](checkpoints/workspace_setup_in_progress.md)
-- **Stack:** Next.js route handlers + typed `lib/` (TS) · Next.js + Tailwind + `next-intl` · Fly Postgres `ams` · deploy Fly.io `ams`, Aura org
-- **Git:** not a git repo yet. `git init` not run, no remote. Ask before adding one, and settle known issue #1 first.
-- **App server:** not scaffolded yet.
-- **Blocking installs:** emilkowalski/skills, open-design, `flyctl` — all missing, all S-0 work (L8).
+- **Phase (one line):** S-0 ✅ done; S-1 (design system + home page) is next and unstarted.
+- **Live:** https://spandesign-site.fly.dev — `/` Dutch (`lang="nl"`), `/en` English (`lang="en"`). Fly region `ams`, org `aura-442`.
+- **Active slicing plan:** [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md) — LOCKED. B-0 🟡 (still awaiting Kaushik's verify), S-0 ✅, S-1 → S-6 ⏳.
+- **Active checkpoint:** [`checkpoints/spandesign_site_in_progress.md`](checkpoints/spandesign_site_in_progress.md)
+- **Stack (as built):** Next.js 16.3.3 · React 19.2.8 · TypeScript 5.9.3 · Tailwind 4.3.3 · `next-intl` 4.14.1 · Node 24.18 · pnpm 11.9
+- **Git:** `main` at `20514c8`, pushed to **private** repo https://github.com/kaushiks27/spandesign-site (`isPrivate=true` verified). This is what closed known issue #1; making the repo public reopens it.
+- **App server:** `cd app && pnpm dev` → http://localhost:3000. Prod: `flyctl deploy --remote-only --ha=false` from `app/`.
+- **Database:** `spandesign-site-db` (unmanaged Fly Postgres, `ams`, org `aura-442`), attached to the app; `DATABASE_URL` is a deployed Fly secret. Empty — only S-4 writes to it.
+- **Tooling installed:** 10 emilkowalski skills in `.claude/skills/` · `flyctl` at `~/.fly/bin` (in `~/.zshrc`) · open-design 0.21.1 in `/Applications`, shim at `~/.local/bin/opendesign`, MCP wired in `.mcp.json` · `humanizer` · `uv` · `gh`.
 
 ## Next action
 
-Run **S-0 (bootstrap)** from the locked slicing plan: install the missing tools, scaffold Next.js + TypeScript + Tailwind + `next-intl` with NL at `/` and EN at `/en/`, deploy a hello page to Fly `ams` in the Aura org. Lock the slice at Step 0 first. Kaushik's B-0 verify (5 random assets against the live site, the research sources, the photo picks) can run in parallel.
+Run **S-1 (design system + home page)**. Start the open-design daemon (`opendesign`, then check `.mcp.json` connects) and derive colour tokens from `01092026_spandesign_site/assets/2019/10/Span-Design-Logo-RGB-v2.png` through `apple-design`; generate 3 home variants with open-design and pick one. Lock the slice at Step 0 first. Note the hero video from `hero_video_walkthrough.md` is Kaushik's to generate — the poster ships first if it is late.
 
 ## Backlog
 
@@ -29,4 +31,4 @@ Carried from the slicing plan, not re-litigated here:
 
 ## History
 
-Per-slice version history moves to `project_state_part_2.md` once this file's Current block is superseded. Slice detail also lives in `directives/checkpoints/` and the decisions log.
+Superseded "Current" blocks live in [`project_state_part_2.md`](project_state_part_2.md). Slice detail also lives in `directives/checkpoints/` and the decisions log.

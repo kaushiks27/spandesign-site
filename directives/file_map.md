@@ -13,7 +13,9 @@
 | `engineering_lessons.md` | Self-annealing anti-repeat log (how we build). |
 | `templates/plan_change_request_template.md` | Gate 1 planning procedure. |
 | `templates/slicing_plan_example.md` | Gate 1 output format. |
-| `checkpoints/workspace_setup_in_progress.md` | Rolling checkpoint for the bootstrap. |
+| `project_state_part_2.md` | Superseded "Current" blocks, newest first. |
+| `checkpoints/spandesign_site_in_progress.md` | Rolling checkpoint. Current: S-0 done. |
+| `checkpoints/workspace_setup_in_progress.md` | Bootstrap checkpoint (B-0). Superseded by the above. |
 
 ## Active feature bundle — `01092026_spandesign_site/` (120 MB)
 
@@ -45,3 +47,26 @@ Read in this order: `README.md` → `slicing_plan.md` → `spandesign_brief.md`.
 ## App (Layer 3)
 
 Not scaffolded yet. Populate at S-0.
+
+## App (Layer 3) — `app/`, scaffolded at S-0
+
+Next.js 16 App Router, TypeScript, Tailwind 4, `next-intl` 4. Dutch at `/`, English at `/en/`.
+
+| File | Purpose |
+|---|---|
+| `src/i18n/routing.ts` | The locale contract. `localePrefix: "as-needed"` keeps Dutch on `/`; `localeDetection: false` is what forbids a browser-language redirect (L15). Also holds `LOCALE_LABELS`, the language endonyms — config, not translatable copy. |
+| `src/i18n/navigation.ts` | Locale-aware `Link`, `usePathname`, `getPathname`. Components import navigation from here, never from `next/link` or `next/navigation`, or a language switch loses the current page. |
+| `src/i18n/request.ts` | Loads `messages/<locale>.json` per request. |
+| `src/proxy.ts` | Locale routing at the edge. Next 16's rename of `middleware.ts` (L10). |
+| `src/app/[locale]/layout.tsx` | Root shell. Derives `<html lang>` from the route, which is the permanent fix for known issue #3. Emits hreflang; the absolute URLs land at S-5. |
+| `src/app/[locale]/page.tsx` | S-0 hello page. **S-1 replaces this** with the real home page. |
+| `src/components/LanguageToggle.tsx` | Header language switch. Uses plain `<a>` with `getPathname` on purpose — `next-intl`'s `<Link locale=...>` forces a locale prefix and renders Dutch as `/nl` (L11). |
+| `messages/nl.json`, `messages/en.json` | All user-facing copy. Key parity between the two is a release gate. |
+| `.env.example` | The keys, by slice. `.env.local` is gitignored; prod values are Fly secrets. |
+| `Dockerfile`, `fly.toml` | Fly deploy. `output: "standalone"`, region `ams`, org `aura-442`. |
+| `pnpm-workspace.yaml` | `allowBuilds` for Next's native deps. The pnpm 10 key name is silently ignored by pnpm 11 (L9). |
+| `../.mcp.json` | open-design MCP server, pointed at the `opendesign` shim's absolute path (never `od`, which is `/usr/bin/od`). |
+
+## House skills
+
+`.claude/skills/` holds the 10 emilkowalski skills that Gate 3 binds this repo's design to: `apple-design` (base), `animate`, `emil-design-eng`, `review-animations`, `find-animation-opportunities`, `improve-animations`, `animation-vocabulary`, `prototype`, `pick-ui-library`, `ask-sonner`.

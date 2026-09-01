@@ -4,6 +4,12 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 01-09-2026 — S-0 shipped, and a speed post-mortem
+
+- **S-0 is ✅.** Commit `20514c8` on `main`, pushed to the private repo `kaushiks27/spandesign-site`. Live at https://spandesign-site.fly.dev, Fly `ams`, org `aura-442`. `spandesign-site-db` attached. `pnpm verify` green.
+- **Postgres kind: unmanaged (`fly pg`), not managed (`fly mpg`).** Decided by precedent at Kaushik's instruction ("check what company brain repo did"): every DB across the personal, `aura-442` and `unlimited_design` orgs is unmanaged, and company_brain/Hippo went further still. Hippo's pgvector workaround does not apply here — a `leads` table needs no extension. Trade accepted: Fly does not support unmanaged Postgres and we own disaster recovery. Fly's daily volume snapshots (5-day retention) are the DR story until S-4 makes the table real.
+- **Kaushik asked, mid-slice, for the execution to be at least 2x faster next slice**, excluding his own approval time. Post-mortem run against the actual call log, not from memory: ~30 of 55 tool calls produced no information. Root causes and their fixes are now a numbered **Execution Speed** section in CLAUDE.md, referenced from Gate 2, Step 0, Step 2 and the enforcement self-check, and logged as lesson L13. The concrete changes: one batched session-start read, absolute paths only, one question round per slice, run the fix an error names before theorising, never delete state to debug, verify config by behaviour, resolve installs from the registry, and a single `pnpm verify` script replacing three calls.
+
 ## 01-09-2026 — S-0 intent lock (bootstrap)
 
 **Locked slice (S-0, whole).** Install the Gate 2 tools, scaffold `app/` as Next.js + TypeScript + Tailwind + `next-intl` with NL at `/` and EN at `/en/` and a header toggle that keeps the page, get lint + tsc + build green, provision Fly Postgres and deploy a hello page to Fly `ams` in the Aura org, then `git init` and push to a private GitHub remote. NOT in this slice: design tokens, real copy, hero video, quiz, grid.
