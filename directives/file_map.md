@@ -15,7 +15,7 @@
 | `templates/slicing_plan_example.md` | Gate 1 output format. |
 | `project_state_part_2.md` | Superseded "Current" blocks, newest first. |
 | `design_system.md` | **Read before any UI work.** Where every token came from: the logo pixel counts, the two-blue rule and why, the scrim arithmetic, type and motion. |
-| `checkpoints/spandesign_site_in_progress.md` | Rolling checkpoint. Current: S-3 built, awaiting Kaushik's verify. |
+| `checkpoints/spandesign_site_in_progress.md` | Rolling checkpoint. Current: S-3 done. |
 | `checkpoints/s1_tools/` | The CDP drivers (`cdp2.py`, `cdp3.py`), the contrast sweep and photo-contrast sampler, and the `.venv` all of it needs. `README.md` has the setup. |
 | `checkpoints/s2_tools/` | **Run these on every user-facing slice.** `sweep_all.py` drives one headless Chrome over every url at 375 and 1280 and asserts contrast, overflow and image decode in one pass; `copy_lint.py` fails the slice on an em dash or a banned word; `build_projects.py`, `build_downloads.py`, `build_page_images.py` and `build_signoff_docs.py` generate every content file and both of Michael's documents from the scraped sources. |
 | `checkpoints/s3_tools/` | `build_project_images.py` (241 photos from the old pages' own order, capped 1400px, each with source url + sha256), `filter_probe.py` (clicks the chips in headless Chrome and asserts URL, count and deep link, both languages, 375 and 1280), `card_contrast.py` (samples the real pixels behind the white text on every photo card; the CSS sweep cannot see a photograph). |
