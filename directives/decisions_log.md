@@ -40,3 +40,26 @@
   2. **Gate 3 names emilkowalski/skills + open-design, not `impeccable_fe`.** Locked default L7 binds this repo's design to those. `impeccable_fe`, `superpower_planning` and `find_skills` are also not installed on this machine, so naming them would have written three broken pointers into CLAUDE.md on day one.
   3. **Operating principle 9 says SPANdesign's voice, not Kaushik's.** Locked default L3: this is a client site. The em-dash ban and the banned-buzzword list carry over unchanged; the premium-word rules from growth plan D5 are added.
 - **Next decision owed:** the S-0 intent lock. Then known issue #1 (whether Michael's revenue, margin and transcript can be committed) before this repo gets a git remote.
+
+## 01-09-2026 — S-1 intent lock (design system + home page)
+
+**Slice (locked).** Design tokens derived from the SPANdesign logo + `directives/design_system.md`, then the **full home page as the slicing plan specifies it**: hero (video slot, poster-first), one-line promise, quiz entry, 4 product tiles, 6 branch tiles, proof strip, contact block. Dutch at `/`, English at `/en`.
+
+**Prerequisite ordering.** Gate 3's open-design is broken on this machine (see known issue #8). Kaushik chose **repair open-design first**, then generate the 3 home variants through it and pick one. The repair is the session's first action; if it cannot be made to work, S-1 stops and reports rather than silently dropping the L7 exploration step.
+
+**Q&A this round (one round, per Execution Speed rule 3):**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | open-design will not run; Gate 3 calls it mandatory. Proceed how? | **Repair open-design first**, variants after. Not the in-repo fallback. |
+| 2 | Ship the full home this session, or split tokens+hero+contact? | **Full home as planned.** Flagged: the tiles point at S-2 pages that do not exist yet and the proof strip has no `projects.json` until S-3; Kaushik accepted both. |
+| 3 | Logo blue `#0085CA` is 4.03:1 on white, under the 4.5:1 rule. | **Two-step blue.** `#0085CA` for large display text, borders and non-text accents; `#0072AD` (5.24:1) for body-size links and small text on white. The logo file itself is never recoloured. |
+| 4 | No hero video exists (Higgsfield is Kaushik's job). | **Poster-first, video slot wired.** Poster is shot 1, `assets/2019/07/BDF2110.jpg` (Zwembad Ooghduyne, Julianadorp). `<video>` renders only when `hero.webm`/`hero.mp4` exist, so dropping the files in later needs no code change. |
+
+**Defaults taken without asking (override any of these and I will change them):**
+
+- **Proof strip data.** No `content/projects.json` until S-3, so S-1 writes a minimal `content/proof.json` whose every row carries the `site_text/<slug>.md` source url it came from. S-3 supersedes it; it is not a second copy of project data, it is the same data arriving early.
+- **Home copy.** Michael's own line "STRETCH YOUR IMAGINATION" is kept as the hero (traceable to `site_text/home.md`, and it is his voice, not ours). A problem-first Dutch subline is written under it per L3. All home copy still goes to Michael in the S-2 sign-off doc; nothing here is final until he reads it.
+- **No invented facts.** No founding year, no price, no lead time, no project Michael has not confirmed (L5).
+
+**Colour derivation (measured, not chosen).** `assets/2019/10/Span-Design-Logo-RGB-v2.png` (1750×628) is flat two-colour across 149,426 opaque pixels: `#1D1D1B` (87.3%) and `#0085CA` (12.7%, H=200.5 S=100% L=39.6%). There is no third colour in the logo. Measured contrasts: ink on white 16.88:1, logo blue on white 4.03:1.

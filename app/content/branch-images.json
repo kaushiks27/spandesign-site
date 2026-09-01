@@ -1,0 +1,44 @@
+{
+  "zwembad": {
+    "file": "/branches/zwembad.jpg",
+    "source_asset": "2019/12/10_BDF3389.jpg",
+    "project_slug": "zwembad-aquamar-katwijk",
+    "source_url": "https://spandesign.nl/zwembad-aquamar-katwijk/",
+    "kb": 88
+  },
+  "kantoor": {
+    "file": "/branches/kantoor.jpg",
+    "source_asset": "2019/08/PWC-CF007662.jpg",
+    "project_slug": "price-waterhouse-cooper",
+    "source_url": "https://spandesign.nl/price-waterhouse-cooper/",
+    "kb": 109
+  },
+  "school": {
+    "file": "/branches/school.jpg",
+    "source_asset": "2019/07/DSC7902lr.jpg",
+    "project_slug": "scholengemeenschap-de-rooi-pannen-tilburg",
+    "source_url": "https://spandesign.nl/scholengemeenschap-de-rooi-pannen-tilburg/",
+    "kb": 74
+  },
+  "hotel-horeca": {
+    "file": "/branches/hotel-horeca.jpg",
+    "source_asset": "2019/08/DSC_0910.jpg",
+    "project_slug": "prins-heerlijk-tilburg",
+    "source_url": "https://spandesign.nl/prins-heerlijk-tilburg/",
+    "kb": 114
+  },
+  "museum-cultuur": {
+    "file": "/branches/museum-cultuur.jpg",
+    "source_asset": "2019/08/kuyper04.jpg",
+    "project_slug": "de-kuyper-royal-distillers-schiedam",
+    "source_url": "https://spandesign.nl/de-kuyper-royal-distillers-schiedam/",
+    "kb": 79
+  },
+  "zorg": {
+    "file": "/branches/zorg.jpg",
+    "source_asset": "2019/08/DSC_0368.jpg",
+    "project_slug": "ijsselland-ziekenhuis-capelle-aan-den-ijssel",
+    "source_url": "https://spandesign.nl/ijsselland-ziekenhuis-capelle-aan-den-ijssel/",
+    "kb": 63
+  }
+}

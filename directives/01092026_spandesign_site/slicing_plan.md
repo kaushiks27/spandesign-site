@@ -23,7 +23,7 @@ Ops automation (quotes in 24 h, invoices) is a separate track with its own Gate 
 |---|---|---|---|
 | B-0 | Bundle: brief, assets, SEO/AEO research, hero walkthrough, lessons index (this repo) | 🟡 | built 01-09-2026: 298/298 assets, 17 `[read]` sources, 8 photos; awaiting Kaushik's verify |
 | S-0 | New repo bootstrap + NL/EN scaffold + hello page live on Fly `ams` | ✅ | 01-09-2026, commit `20514c8`, live at https://spandesign-site.fly.dev (`/` nl, `/en` en), Fly `ams` org `aura-442`, db `spandesign-site-db` attached |
-| S-1 | Design system + home page with hero video and language toggle | ⏳ | |
+| S-1 | Design system + home page with hero video and language toggle | 🟡 | built 01-09-2026: tokens from the logo, `design_system.md`, home page NL/EN, variant C chosen via open-design; awaiting Kaushik's verify |
 | S-2 | Product, branch, about, FAQ, downloads pages, copy NL → humanizer → EN | ⏳ | |
 | S-3 | References grid, 36 projects tagged branch × product | ⏳ | |
 | S-4 | Quiz + lead store + email + WhatsApp/SMS alert | ⏳ | |

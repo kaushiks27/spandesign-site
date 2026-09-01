@@ -1,0 +1,158 @@
+{
+  "_comment": "S-1 proof strip. PROVISIONAL: S-3 replaces this with content/projects.json covering all 36 projects. display_name is taken verbatim from the scraped page's client_name where that field exists (it carries the correct casing), otherwise from project_name with a duplicated trailing city removed. No name is hand-written. project_name_raw is kept so any edit is auditable against the source.",
+  "_generated": "2026-09-01",
+  "_source_of_truth": "directives/01092026_spandesign_site/site_text/*.json where page_type == 'project'",
+  "_total_projects_available": 36,
+  "items": [
+    {
+      "slug": "interpolis-achmea-tilburg",
+      "display_name": "Interpolis / Achmea",
+      "display_name_from": "client_name",
+      "project_name_raw": "INTERPOLIS ACHMEA, TILBURG",
+      "city": "Tilburg",
+      "branch": "kantoor",
+      "source_url": "https://spandesign.nl/interpolis-achmea-tilburg/",
+      "source_file": "site_text/interpolis-achmea-tilburg.json"
+    },
+    {
+      "slug": "mars-food-europe-veghel",
+      "display_name": "Mars Food Europe",
+      "display_name_from": "client_name",
+      "project_name_raw": "Mars Food Europe, Veghel",
+      "city": "Veghel",
+      "branch": "kantoor",
+      "source_url": "https://spandesign.nl/mars-food-europe-veghel/",
+      "source_file": "site_text/mars-food-europe-veghel.json"
+    },
+    {
+      "slug": "sonos-hilversum",
+      "display_name": "Sonos",
+      "display_name_from": "client_name",
+      "project_name_raw": "SONOS, HILVERSUM",
+      "city": "Hilversum",
+      "branch": "kantoor",
+      "source_url": "https://spandesign.nl/sonos-hilversum/",
+      "source_file": "site_text/sonos-hilversum.json"
+    },
+    {
+      "slug": "price-waterhouse-cooper",
+      "display_name": "Price Waterhouse Cooper",
+      "display_name_from": "client_name",
+      "project_name_raw": "PRICE WATERHOUSE COOPER",
+      "city": null,
+      "branch": "kantoor",
+      "source_url": "https://spandesign.nl/price-waterhouse-cooper/",
+      "source_file": "site_text/price-waterhouse-cooper.json"
+    },
+    {
+      "slug": "theaters-tilburg",
+      "display_name": "Theaters Tilburg",
+      "display_name_from": "project_name",
+      "project_name_raw": "Theaters Tilburg",
+      "city": "Tilburg",
+      "branch": "museum-cultuur",
+      "source_url": "https://spandesign.nl/theaters-tilburg/",
+      "source_file": "site_text/theaters-tilburg.json"
+    },
+    {
+      "slug": "de-kuyper-royal-distillers-schiedam",
+      "display_name": "De Kuyper Royal Distillers",
+      "display_name_from": "client_name",
+      "project_name_raw": "De Kuyper Royal Distillers, Schiedam",
+      "city": "Schiedam",
+      "branch": "museum-cultuur",
+      "source_url": "https://spandesign.nl/de-kuyper-royal-distillers-schiedam/",
+      "source_file": "site_text/de-kuyper-royal-distillers-schiedam.json"
+    },
+    {
+      "slug": "receptie-endemol-amsterdam",
+      "display_name": "Endemol Shine Nederland",
+      "display_name_from": "client_name",
+      "project_name_raw": "RECEPTIE ENDEMOL, AMSTERDAM",
+      "city": "Amsterdam",
+      "branch": "kantoor",
+      "source_url": "https://spandesign.nl/receptie-endemol-amsterdam/",
+      "source_file": "site_text/receptie-endemol-amsterdam.json"
+    },
+    {
+      "slug": "has-hogeschool-s-hertogenbosch",
+      "display_name": "HAS Hogeschool",
+      "display_name_from": "client_name",
+      "project_name_raw": "HAS Hogeschool 's Hertogenbosch",
+      "city": "'s-Hertogenbosch",
+      "branch": "school",
+      "source_url": "https://spandesign.nl/has-hogeschool-s-hertogenbosch/",
+      "source_file": "site_text/has-hogeschool-s-hertogenbosch.json"
+    },
+    {
+      "slug": "scholengemeenschap-de-rooi-pannen-tilburg",
+      "display_name": "De Rooi Pannen",
+      "display_name_from": "client_name",
+      "project_name_raw": "Scholengemeenschap De Rooi Pannen, Tilburg",
+      "city": "Tilburg",
+      "branch": "school",
+      "source_url": "https://spandesign.nl/scholengemeenschap-de-rooi-pannen-tilburg/",
+      "source_file": "site_text/scholengemeenschap-de-rooi-pannen-tilburg.json"
+    },
+    {
+      "slug": "ijsselland-ziekenhuis-capelle-aan-den-ijssel",
+      "display_name": "IJsselland Ziekenhuis",
+      "display_name_from": "client_name",
+      "project_name_raw": "IJsselland Ziekenhuis",
+      "city": "Capelle aan den IJssel",
+      "branch": "zorg",
+      "source_url": "https://spandesign.nl/ijsselland-ziekenhuis-capelle-aan-den-ijssel/",
+      "source_file": "site_text/ijsselland-ziekenhuis-capelle-aan-den-ijssel.json"
+    },
+    {
+      "slug": "subtropisch-zwembad-ooghduyne-julianadorp",
+      "display_name": "Subtropisch zwembad Ooghduyne",
+      "display_name_from": "project_name",
+      "project_name_raw": "Subtropisch zwembad Ooghduyne",
+      "city": "Julianadorp",
+      "branch": "zwembad",
+      "source_url": "https://spandesign.nl/subtropisch-zwembad-ooghduyne-julianadorp/",
+      "source_file": "site_text/subtropisch-zwembad-ooghduyne-julianadorp.json"
+    },
+    {
+      "slug": "zwembad-aquamar-katwijk",
+      "display_name": "Zwembad Aquamar",
+      "display_name_from": "project_name",
+      "project_name_raw": "Zwembad Aquamar",
+      "city": "Katwijk",
+      "branch": "zwembad",
+      "source_url": "https://spandesign.nl/zwembad-aquamar-katwijk/",
+      "source_file": "site_text/zwembad-aquamar-katwijk.json"
+    },
+    {
+      "slug": "zwembad-de-schelp-bergen-op-zoom",
+      "display_name": "Zwembad De Schelp",
+      "display_name_from": "project_name",
+      "project_name_raw": "Zwembad De Schelp",
+      "city": "Bergen op Zoom",
+      "branch": "zwembad",
+      "source_url": "https://spandesign.nl/zwembad-de-schelp-bergen-op-zoom/",
+      "source_file": "site_text/zwembad-de-schelp-bergen-op-zoom.json"
+    },
+    {
+      "slug": "xelion-delft",
+      "display_name": "Xelion",
+      "display_name_from": "client_name",
+      "project_name_raw": "XELION, DELFT",
+      "city": "Delft",
+      "branch": "kantoor",
+      "source_url": "https://spandesign.nl/xelion-delft/",
+      "source_file": "site_text/xelion-delft.json"
+    },
+    {
+      "slug": "ijsbaan-stappegoor-tilburg",
+      "display_name": "IJsbaan Stappegoor",
+      "display_name_from": "project_name",
+      "project_name_raw": "IJsbaan Stappegoor, Tilburg",
+      "city": "Tilburg",
+      "branch": "museum-cultuur",
+      "source_url": "https://spandesign.nl/ijsbaan-stappegoor-tilburg/",
+      "source_file": "site_text/ijsbaan-stappegoor-tilburg.json"
+    }
+  ]
+}

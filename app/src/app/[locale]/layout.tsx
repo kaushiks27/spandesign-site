@@ -1,10 +1,22 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { LanguageToggle } from "@/components/LanguageToggle";
+import { SiteHeader } from "@/components/SiteHeader";
 import "../globals.css";
+
+/**
+ * One grotesk for headings and UI (design_system.md §2). Loaded through
+ * next/font so it is self-hosted: no third-party request, no layout shift, and
+ * nothing to consent to before it loads.
+ */
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-inter",
+});
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -41,20 +53,38 @@ export default async function LocaleLayout({
   // Required for static rendering of a localized route.
   setRequestLocale(locale);
 
+  const t = await getTranslations({ locale, namespace: "nav" });
+
   return (
     // The `lang` attribute is derived from the route, never hardcoded. The site
     // we replace ships `<html lang="en">` on Dutch pages (known issue #3); this
     // is the line that makes that bug impossible to carry forward.
-    <html lang={locale}>
+    <html lang={locale} className={inter.variable}>
       <body className="min-h-dvh antialiased">
         <NextIntlClientProvider>
-          <header className="mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-5">
-            <span className="text-sm font-semibold tracking-tight">SPANdesign</span>
-            <LanguageToggle />
-          </header>
-          <main className="mx-auto w-full max-w-5xl px-6 pb-24">{children}</main>
+          {/* Keyboard users reach the content without tabbing the whole nav. */}
+          <a
+            href="#main"
+            className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-sm focus:text-white"
+          >
+            {t("skipToContent")}
+          </a>
+          <SiteHeader />
+          <main id="main">{children}</main>
+          <SiteFooter />
         </NextIntlClientProvider>
       </body>
     </html>
+  );
+}
+
+async function SiteFooter() {
+  const t = await getTranslations("footer");
+  return (
+    <footer className="border-t border-ink-15 bg-paper-off">
+      <div className="mx-auto w-full max-w-[var(--container)] px-6 py-10 sm:px-8">
+        <p className="text-sm text-ink-50">{t("rights")}</p>
+      </div>
+    </footer>
   );
 }

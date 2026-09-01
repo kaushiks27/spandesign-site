@@ -1,16 +1,110 @@
 {
   "meta": {
-    "title": "SPANdesign",
-    "description": "Spanplafonds, akoestische plafonds, gespannen wanden en lichtobjecten voor bedrijfsruimtes."
+    "title": "Spanplafonds en akoestiek voor grote ruimtes | SPANdesign",
+    "description": "Spanplafonds, akoestische plafonds, gespannen wanden en lichtobjecten voor zwembaden, kantoren, scholen, hotels, musea en zorggebouwen. Uit Tilburg, in heel Nederland."
   },
   "nav": {
-    "languageLabel": "Taal"
+    "languageLabel": "Taal",
+    "products": "Producten",
+    "branches": "Branches",
+    "references": "Referenties",
+    "contact": "Contact",
+    "skipToContent": "Ga naar de inhoud",
+    "home": "Naar de homepage"
   },
-  "hello": {
-    "eyebrow": "In aanbouw",
-    "heading": "SPANdesign",
-    "body": "De nieuwe site wordt gebouwd. Deze pagina laat zien dat de Nederlandse en de Engelse route allebei werken.",
-    "localeLabel": "Actieve taal",
-    "pathLabel": "Actieve pagina"
+  "hero": {
+    "eyebrow": "Spanplafonds, akoestiek en licht",
+    "heading": "Stretch your imagination",
+    "subline": "Een zwembad galmt en de damp trekt in het plafond. Wij spannen er één strak doek in dat het geluid tempert en tegen vocht kan.",
+    "primaryCta": "Vertel ons over uw ruimte",
+    "secondaryCta": "Bekijk ons werk",
+    "posterAlt": "Gevouwen wit spanplafond boven het subtropisch zwembad van Ooghduyne in Julianadorp",
+    "posterCaption": "Subtropisch zwembad Ooghduyne, Julianadorp"
+  },
+  "promise": {
+    "lead": "Wij ontwerpen, leveren en monteren plafonds, wanden en lichtobjecten voor grote publieke ruimtes in",
+    "leadAccent": "Nederland",
+    "body": "Eén partij voor het ontwerp, de akoestiek en de montage. Van eerste schets tot oplevering."
+  },
+  "quiz": {
+    "eyebrow": "Begin hier",
+    "heading": "Vertel ons over uw ruimte",
+    "body": "Geen contactformulier. Een paar korte vragen over de ruimte, wat er speelt en wanneer u wilt bouwen. Daarna weet u waar u aan toe bent en wij ook.",
+    "cta": "Start de vragen",
+    "note": "Duurt ongeveer twee minuten."
+  },
+  "products": {
+    "eyebrow": "Producten",
+    "heading": "Wat wij maken",
+    "spanplafond": {
+      "name": "Spanplafond",
+      "body": "Een op maat gemaakt doek, strak over de hele ruimte gespannen. Geen naden, geen plafondplaten die verzakken."
+    },
+    "akoestisch": {
+      "name": "Akoestische oplossingen",
+      "body": "Nagalm maakt praten en werken zwaar. Een geperforeerd doek met absorptie erachter haalt de scherpte uit het geluid."
+    },
+    "gespannen-wand": {
+      "name": "Gespannen wanden",
+      "body": "Dezelfde techniek verticaal. Bedekt een oude of onregelmatige wand en werkt mee aan de akoestiek."
+    },
+    "licht": {
+      "name": "Lichtarmaturen en objecten",
+      "body": "Licht achter het doek, of een vrij hangend object. Het plafond wordt de lichtbron."
+    },
+    "cta": "Bekijk"
+  },
+  "branches": {
+    "eyebrow": "Branches",
+    "heading": "Ruimtes waar wij vaker komen",
+    "zwembad": {
+      "name": "Zwembad",
+      "body": "Vocht, chloorlucht en galm tegelijk. Een doek dat daartegen bestand is en het geluid tempert."
+    },
+    "kantoor": {
+      "name": "Kantoor",
+      "body": "Open vloeren die rammelen en concentratie kosten. Een plafond dat het geluid onder controle brengt."
+    },
+    "school": {
+      "name": "School",
+      "body": "Volle lokalen en gangen waar niemand elkaar verstaat. Rust in het geluid, zodat lesgeven weer lukt."
+    },
+    "hotel-horeca": {
+      "name": "Hotel en horeca",
+      "body": "Zalen die indruk moeten maken zonder te schreeuwen, met licht en akoestiek in balans."
+    },
+    "museum-cultuur": {
+      "name": "Museum en cultuur",
+      "body": "Licht en akoestiek die het werk laten spreken en de techniek uit beeld houden."
+    },
+    "zorg": {
+      "name": "Zorg",
+      "body": "Rustige, goed schoon te houden plafonds die de ruimte zacht laten klinken."
+    },
+    "cta": "Bekijk"
+  },
+  "proof": {
+    "eyebrow": "Referenties",
+    "heading": "Waar ons werk hangt",
+    "body": "Een greep uit de projecten op deze site.",
+    "cta": "Bekijk alle referenties",
+    "photoCredit": "Foto uit het project"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Vertel ons wat er speelt in uw ruimte",
+    "body": "Bel, mail, of laat ons weten waar u mee bezig bent. Wij denken mee over het ontwerp en de akoestiek.",
+    "addressLabel": "Adres",
+    "phoneLabel": "Telefoon",
+    "emailLabel": "E-mail",
+    "street": "Ringbaan Oost 94",
+    "postcode": "5013 CD Tilburg",
+    "phone": "013 52 11 087",
+    "phoneHref": "tel:+31135211087",
+    "email": "info@spandesign.nl",
+    "cta": "Vertel ons over uw ruimte"
+  },
+  "footer": {
+    "rights": "SPANdesign BV, Tilburg"
   }
 }

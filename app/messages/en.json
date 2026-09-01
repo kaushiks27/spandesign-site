@@ -1,16 +1,110 @@
 {
   "meta": {
-    "title": "SPANdesign",
-    "description": "Stretch ceilings, acoustic ceilings, stretched walls and light objects for commercial rooms."
+    "title": "Stretch ceilings and acoustics for large rooms | SPANdesign",
+    "description": "Stretch ceilings, acoustic ceilings, stretched walls and light objects for pools, offices, schools, hotels, museums and care buildings. Based in Tilburg, working across the Netherlands."
   },
   "nav": {
-    "languageLabel": "Language"
+    "languageLabel": "Language",
+    "products": "Products",
+    "branches": "Sectors",
+    "references": "References",
+    "contact": "Contact",
+    "skipToContent": "Skip to content",
+    "home": "Go to the homepage"
   },
-  "hello": {
-    "eyebrow": "Under construction",
-    "heading": "SPANdesign",
-    "body": "The new site is being built. This page shows that the Dutch and the English route both work.",
-    "localeLabel": "Active language",
-    "pathLabel": "Active page"
+  "hero": {
+    "eyebrow": "Stretch ceilings, acoustics and light",
+    "heading": "Stretch your imagination",
+    "subline": "A pool echoes and the damp works its way into the ceiling. We stretch one taut sheet across it that softens the sound and handles the moisture.",
+    "primaryCta": "Tell us about your room",
+    "secondaryCta": "See our work",
+    "posterAlt": "Folded white stretch ceiling above the subtropical swimming pool at Ooghduyne in Julianadorp",
+    "posterCaption": "Ooghduyne subtropical pool, Julianadorp"
+  },
+  "promise": {
+    "lead": "We design, supply and install ceilings, walls and light objects for large public rooms across",
+    "leadAccent": "the Netherlands",
+    "body": "One company for the design, the acoustics and the installation. From first sketch to handover."
+  },
+  "quiz": {
+    "eyebrow": "Start here",
+    "heading": "Tell us about your room",
+    "body": "Not a contact form. A few short questions about the room, what is going wrong in it, and when you want to build. After that you know where you stand, and so do we.",
+    "cta": "Start the questions",
+    "note": "Takes about two minutes."
+  },
+  "products": {
+    "eyebrow": "Products",
+    "heading": "What we make",
+    "spanplafond": {
+      "name": "Stretch ceiling",
+      "body": "A made-to-measure sheet pulled taut across the whole room. No seams, no ceiling tiles working loose."
+    },
+    "akoestisch": {
+      "name": "Acoustic solutions",
+      "body": "Reverberation makes talking and working hard. A perforated sheet with absorption behind it takes the edge off the sound."
+    },
+    "gespannen-wand": {
+      "name": "Stretched walls",
+      "body": "The same technique turned vertical. It covers an old or uneven wall and works on the acoustics at the same time."
+    },
+    "licht": {
+      "name": "Light fittings and objects",
+      "body": "Light behind the sheet, or an object hung free. The ceiling becomes the light source."
+    },
+    "cta": "View"
+  },
+  "branches": {
+    "eyebrow": "Sectors",
+    "heading": "Rooms we work in most",
+    "zwembad": {
+      "name": "Swimming pool",
+      "body": "Damp, chlorine and echo at once. A sheet that stands up to it and softens the sound."
+    },
+    "kantoor": {
+      "name": "Office",
+      "body": "Open floors that rattle and cost concentration. A ceiling that brings the sound under control."
+    },
+    "school": {
+      "name": "School",
+      "body": "Full classrooms and corridors where nobody can hear each other. Calm in the sound, so teaching works again."
+    },
+    "hotel-horeca": {
+      "name": "Hotel and hospitality",
+      "body": "Rooms that need to impress without shouting, with light and acoustics in balance."
+    },
+    "museum-cultuur": {
+      "name": "Museum and culture",
+      "body": "Light and acoustics that let the work speak and keep the technology out of sight."
+    },
+    "zorg": {
+      "name": "Care",
+      "body": "Quiet ceilings that are easy to keep clean and let the room sound soft."
+    },
+    "cta": "View"
+  },
+  "proof": {
+    "eyebrow": "References",
+    "heading": "Where our work hangs",
+    "body": "A selection of the projects on this site.",
+    "cta": "See all references",
+    "photoCredit": "Photo from the project"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Tell us what is going on in your room",
+    "body": "Call, email, or let us know what you are working on. We will think along on the design and the acoustics.",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "street": "Ringbaan Oost 94",
+    "postcode": "5013 CD Tilburg",
+    "phone": "013 52 11 087",
+    "phoneHref": "tel:+31135211087",
+    "email": "info@spandesign.nl",
+    "cta": "Tell us about your room"
+  },
+  "footer": {
+    "rights": "SPANdesign BV, Tilburg"
   }
 }

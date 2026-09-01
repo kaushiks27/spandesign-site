@@ -15,3 +15,29 @@
 - **#2 | found 01-09-2026 | medium | emilkowalski/skills, open-design and `flyctl` not installed | RESOLVED 01-09-2026 (S-0).** All 10 emilkowalski skills copied verbatim from `26_ Xyvorine_Engine/.claude/skills/` into `.claude/skills/`, each verified to carry a `SKILL.md`. `flyctl` v0.4.96 installed to `~/.fly/bin` and added to `~/.zshrc`; `flyctl version` and `flyctl auth whoami` both run. open-design 0.21.1 installed from the DMG. See #6 for what the bundle got wrong about that install.
 - **#4 | found 01-09-2026 | low | `od` resolves to `/usr/bin/od`, not open-design | RESOLVED 01-09-2026 (S-0).** Sidestepped rather than fought: the shim is named `opendesign` at `~/.local/bin/opendesign`, so it cannot collide. `command -v od` still returns `/usr/bin/od` and that is now harmless. Project MCP config in `.mcp.json` points at the shim's absolute path.
 - **#5 | found 01-09-2026 | low | asset counts disagreed across the bundle's own documents | RESOLVED 01-09-2026.** README said 298 (281 jpg, 15 pdf, 2 png); `spandesign_brief.md` and the slicing plan said 293 (10 pdf). Counted instead of guessing: `manifest.json` reports `unique_refs` 298, `downloaded` 298, `failed` [] over 49 source pages, and `find assets -type f ! -name manifest.json` returns 298 (281 jpg / 15 pdf / 2 png). **298 is the true number.** Fixed the sentence in `spandesign_brief.md` line 48 with the correction noted inline. The slicing plan's B-0 goal line still says 293 and was left alone because the plan is sign-off-locked (Q16) — flag it at Kaushik's B-0 verify.
+
+## #8 — open-design was installed but had never run (RESOLVED 01-09-2026, S-1)
+
+**Symptom.** `opendesign` died instantly with `ERR_MODULE_NOT_FOUND: Cannot find package 'better-sqlite3'`. The MCP server in `.mcp.json` answered every call with `cannot reach the OpenDesign daemon at http://127.0.0.1:7456`. S-0 recorded this tool as installed and verified.
+
+**Two independent causes, both in the vendor's packaging.**
+
+1. **ABI.** `better-sqlite3`, `sharp`, `node-pty`, `hyperframes` and `blake3-wasm` are native modules compiled for **Electron's** ABI (145). The S-0 shim ran the daemon on **system node 24**, ABI 137. That combination can never work. Fix: `ELECTRON_RUN_AS_NODE=1` with the Electron binary at `/Applications/Open Design.app/Contents/MacOS/Open Design`, which is a headless node of the right ABI and needs no GUI session. (The GUI itself does not launch on this machine — `open -a` returns 0, no process, no crash report — but with this route the GUI is not needed.)
+2. **Resolution.** The installer leaves every native module *and* all ten `@open-design/*` packages in `node_modules/.ignored/`, where bare-specifier resolution cannot reach them. `node_modules/@open-design/` exists but is empty.
+
+**What was changed on this machine (reversible).**
+
+- Symlinks added in `/Applications/Open Design.app/Contents/Resources/app/node_modules/`: `better-sqlite3`, `blake3-wasm`, `fsevents`, `hyperframes`, `node-pty`, `sharp`, each pointing at its `.ignored/` original.
+- Symlinks added in `.../node_modules/@open-design/`: `agui-adapter`, `components`, `contracts`, `diagnostics`, `download`, `host`, `platform`, `plugin-runtime`, `registry-protocol`, `release`.
+- `~/.local/bin/opendesign` rewritten to use the Electron runtime. The comment block in that file explains why.
+- To undo: delete those symlinks. Nothing was copied, moved or deleted; `.ignored/` is untouched.
+
+**Proof it is fixed.** Daemon logs `[od] listening on http://127.0.0.1:7456`, `lsof` shows the LISTEN socket, `opendesign tools directions --json` returns the five built-in directions, and the MCP `list_projects` call returns `{"projects":[]}` instead of a connection error.
+
+**Note.** 0.21.1 is the latest published release, so "reinstall it" was never a fix. The daemon must be running for any Gate 3 design exploration; start it with `opendesign --no-open`.
+
+## #9 — `next dev` keeps regenerating `app/AGENTS.md` and `app/CLAUDE.md` (open, low)
+
+S-0 deleted both as a competing instruction source (lesson L10). They came back the moment `next dev` ran in S-1. The file is written by `node_modules/next/dist/server/lib/generate-agent-files.js` and says so in its own header: removing it from a diff only recreates it, and committing it keeps the tree clean.
+
+Their content does not actually conflict with this repo's rules; it restates L10 ("this is NOT the Next.js you know, read `node_modules/next/dist/docs/`"). **Decision for S-1: commit them rather than fight the generator**, and treat `CLAUDE.md` at the repo root as the single source of truth as before. Revisit only if Next starts writing guidance that contradicts ours.
