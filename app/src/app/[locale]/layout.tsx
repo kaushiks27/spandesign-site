@@ -5,6 +5,7 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
 import "../globals.css";
 
 /**
@@ -30,13 +31,14 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
 
+  // Title and description here are the DEFAULT for any page that does not set
+  // its own. Alternates are deliberately NOT set here: this block used to
+  // hardcode `{ nl: "/", en: "/en" }`, which was right for the home page and
+  // would have been wrong for all thirteen pages S-2 added. Each page builds its
+  // own from `lib/metadata.ts`.
   return {
     title: t("title"),
     description: t("description"),
-    alternates: {
-      // hreflang for both routes. Absolute URLs land in S-5 with the real domain.
-      languages: { nl: "/", en: "/en" },
-    },
   };
 }
 
@@ -75,16 +77,5 @@ export default async function LocaleLayout({
         </NextIntlClientProvider>
       </body>
     </html>
-  );
-}
-
-async function SiteFooter() {
-  const t = await getTranslations("footer");
-  return (
-    <footer className="border-t border-ink-15 bg-paper-off">
-      <div className="mx-auto w-full max-w-[var(--container)] px-6 py-10 sm:px-8">
-        <p className="text-sm text-ink-50">{t("rights")}</p>
-      </div>
-    </footer>
   );
 }

@@ -1,4 +1,5 @@
-import { setRequestLocale } from "next-intl/server";
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import type { Locale } from "@/i18n/routing";
 import { Hero } from "@/components/Hero";
@@ -8,6 +9,7 @@ import { ProductTiles } from "@/components/ProductTiles";
 import { BranchTiles } from "@/components/BranchTiles";
 import { ProofStrip } from "@/components/ProofStrip";
 import { ContactBlock } from "@/components/ContactBlock";
+import { localeAlternates } from "@/lib/metadata";
 
 /**
  * Home page (S-1).
@@ -16,6 +18,20 @@ import { ContactBlock } from "@/components/ContactBlock";
  * branches, proof, contact. Every section is a server component; nothing here
  * ships JavaScript to the browser except the language toggle.
  */
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: Locale }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+  return {
+    title: t("title"),
+    description: t("description"),
+    alternates: localeAlternates("/"),
+  };
+}
+
 export default function HomePage({
   params,
 }: {

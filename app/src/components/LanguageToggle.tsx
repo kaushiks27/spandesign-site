@@ -2,7 +2,12 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { getPathname, usePathname } from "@/i18n/navigation";
-import { LOCALE_LABELS, routing, type Locale } from "@/i18n/routing";
+import {
+  LOCALE_LABELS,
+  LOCALE_LABELS_SHORT,
+  routing,
+  type Locale,
+} from "@/i18n/routing";
 
 /**
  * Header language switch (locked default L15).
@@ -40,7 +45,7 @@ export function LanguageToggle() {
                 lang={locale}
                 aria-current={isActive ? "true" : undefined}
                 className={[
-                  "inline-block rounded-full px-3 py-1.5 text-sm font-medium transition-colors",
+                  "inline-block rounded-full px-2.5 py-1.5 text-sm font-medium transition-colors sm:px-3",
                   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current",
                   isActive
                     ? "bg-foreground text-background"
@@ -48,8 +53,21 @@ export function LanguageToggle() {
                 ].join(" ")}
               >
                 {/* Endonym, from the routing config: readable to a visitor who
-                    cannot read the language currently on screen. */}
-                {LOCALE_LABELS[locale]}
+                    cannot read the language currently on screen.
+
+                    Shown as "NL"/"EN" below `sm` and in full above it. The
+                    accessible name is the full endonym at every width, so
+                    nothing is lost to a screen reader. Measured reason: the full
+                    labels plus the mobile menu button put the header cluster at
+                    375.72px in a 375px viewport, one pixel of horizontal scroll
+                    on every page. */}
+                <span aria-hidden="true" className="sm:hidden">
+                  {LOCALE_LABELS_SHORT[locale]}
+                </span>
+                <span aria-hidden="true" className="hidden sm:inline">
+                  {LOCALE_LABELS[locale]}
+                </span>
+                <span className="sr-only">{LOCALE_LABELS[locale]}</span>
               </a>
             </li>
           );

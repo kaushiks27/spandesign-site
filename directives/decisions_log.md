@@ -4,6 +4,29 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 01-09-2026 — S-2 intent lock (content pages)
+
+**Slice (locked).** 13 content pages in Dutch and English: 4 product, 6 branch, about, FAQ, downloads. Reuses the S-1 tokens and components. NOT in this slice: the references grid and project detail pages (S-3), the quiz (S-4), JSON-LD / 301s / GA4 (S-5).
+
+**Q&A this round.**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | URL slugs, and do the English pages mirror the Dutch? | **Dutch slugs byte-identical to the WordPress URLs; English slugs translated** via `next-intl` `pathnames`. Kaushik first asked for the business consequence: the seven pages that already rank keep their exact URL and so need no 301 at all, and the English pages still carry an English keyword. Apple localizes the path prefix and keeps slugs English worldwide, but only because its slugs are proper nouns; "spanplafond" is a Dutch common noun a buyer types, so the same underlying principle (the URL matches what the reader would say) gives Dutch-on-`/`, English-on-`/en`. |
+| 2 | Branch pages are new. Which URL shape? | **`/branches/zwembad`**, English `/en/sectors/swimming-pool`. Rejected `/spanplafond-zwembad` because it welds one product to each branch when most branches buy two or three. Rejected flat `/zwembad` because three project slugs already begin `zwembad-`. |
+| 3 | 26 routes in one session, or split? | **Whole S-2 as locked.** The 13 pages share one template pair, so the marginal cost per page is copy, not code. |
+| 4 | Branch pages need project examples but `proof.json` tags only 15 of 36 and zero hotel/horeca. | **Tag all 36 now and list them.** Pulls S-3's tagging forward into S-2. Michael's confirmation sheet therefore also moves earlier. |
+
+**Consequences of Q4, accepted.** `content/projects.json` supersedes `content/proof.json` this slice rather than at S-3, so S-3 inherits a tagged set instead of building one. Every tag carries the source field it was read from and a confidence, because several pages carry only a name and a city.
+
+**Defaults taken without asking (override any and I will change them).**
+
+- **Internal routes are structured, external URLs are flat.** `next-intl` cannot translate a dynamic parameter's value, so `/branches/[branch]` would have published `/en/sectors/zwembad`. The internal route is `/branch/zwembad` and each of the 13 pages gets a literal `pathnames` entry, which is what lets the Dutch and English slugs differ. Verified against the installed `next-intl` types, not from memory: `Pathnames` is `Record<string, ...>`, so literal keys are legal.
+- **No project is filed under a branch the source does not support.** Where a page carries only a name and a city, or the building is a shop, a showroom or a private house, `branch` is null and the reason is recorded. A null is visible and fixable; a guess is not. This is L5 and principle 6.
+- **The YouTube film on the downloads page is linked, not embedded.** An embed loads Google's player and sets cookies before any consent, which L13 forbids.
+- **A `/contact` page is added** even though S-2's goal line does not name it: the header links to Contact, the WordPress `/contact/` URL must survive, and it costs one reuse of `ContactBlock`. It carries no form; S-4 replaces that with the quiz.
+- **The consumer line (L9) lives in the footer**, sitewide, pointing at the Wuijts Wooncomfort showroom in Tilburg. The `particulieren` page stays dropped.
+
 ## 01-09-2026 — S-0 shipped, and a speed post-mortem
 
 - **S-0 is ✅.** Commit `20514c8` on `main`, pushed to the private repo `kaushiks27/spandesign-site`. Live at https://spandesign-site.fly.dev, Fly `ams`, org `aura-442`. `spandesign-site-db` attached. `pnpm verify` green.

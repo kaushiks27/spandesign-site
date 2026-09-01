@@ -4,6 +4,13 @@ data/
 *.csv
 *.xls
 *.xlsx
+# One narrow exception to the blanket spreadsheet ban above. This sheet is
+# generated from the 36 PUBLIC project pages on spandesign.nl and holds no PII,
+# no revenue and no export of company data: it is the branch and product tags we
+# set, with the source field each came from, for Michael to confirm. Regenerate
+# with directives/checkpoints/s2_tools/build_signoff_docs.py. The blanket ban
+# stays in force for everything else.
+!directives/01092026_spandesign_site/project_tags_for_michael.csv
 about_me/
 
 # Secrets
