@@ -1,0 +1,35 @@
+{
+  "url": "https://spandesign.nl/over-ons/",
+  "slug": "over-ons",
+  "page_type": "about",
+  "fetched_at": "2026-09-01T04:55:04.179086+00:00",
+  "sha256_html": "ce9e6b1947e617826276df39e3eefd4cbc11719946182bc1e89a900a3f3f9fdc",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "company_story": "SPANdesign is al meer dan 20 jaar specialist in het verwezenlijken van creatieve gedachten met praktische oplossingen op het gebied van plafonds, wanden en objecten. Het bedrijf adviseert over producten als spanplafonds, gespannen wanden, ledwalls en lampen om sferen in het interieur te creëren en akoestische oplossingen te bieden. Van de ontwerpfase tot en met de projectbegeleiding biedt SPANdesign kundig advies op het gebied van materialen, afmetingen en ontwerp. Maatschappelijk verantwoord ondernemen is een belangrijk onderdeel: de onderdelen zijn 100% recyclebaar, voldoen aan de NEN-EN 14716 norm op gebied van rook en giftigheid, en door op maat aan te leveren zijn afval en transport minimaal, waardoor het verbruik van waardevolle bronnen tot 95% lager ligt dan bij conventionele bouwproducten. De spanplafonds zijn onderhoudsvrij en hoeven nooit geschilderd te worden. Adres: Ringbaan Oost 94, 5013 CD Tilburg, tel 013 52 11 087, info@spandesign.nl.",
+    "people": [
+      {
+        "name": "Coen Reijnen",
+        "role": "Adviseur over producten als spanplafonds, gespannen wanden, ledwalls en lampen"
+      },
+      {
+        "name": "Ton Schilders",
+        "role": "Adviseur over producten als spanplafonds, gespannen wanden, ledwalls en lampen"
+      }
+    ],
+    "years_experience_claim": "Al meer dan 20 jaar specialist",
+    "partners_or_suppliers": [],
+    "how_they_work": [
+      "Begeleiding van de ontwerpfase tot en met de projectbegeleiding",
+      "Kundig advies op het gebied van materialen, afmetingen en ontwerp",
+      "Advies over spanplafonds, gespannen wanden, ledwalls en lampen om sfeer te creëren en akoestische oplossingen te bieden",
+      "Meedenken met de klant om tot de beste oplossing voor ontwerp en inrichting te komen",
+      "Maatschappelijk verantwoord ondernemen: balans tussen productcreatie en verantwoordelijkheid voor milieu en sociale context",
+      "Producten worden op maat aangeleverd, waardoor afval en transport minimaal zijn",
+      "Gebruik van 100% recyclebare onderdelen die voldoen aan de NEN-EN 14716 norm (rook en giftigheid)",
+      "Levering van onderhoudsvrije spanplafonds die nooit geschilderd hoeven te worden"
+    ]
+  }
+}

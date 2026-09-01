@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/de-kuyper-royal-distillers-schiedam/",
+  "slug": "de-kuyper-royal-distillers-schiedam",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:03.762624+00:00",
+  "sha256_html": "9592920299c5045fc60fba2795f1fb13a4ef5cc785c7639fe13352ec09660849",
+  "model": "claude-opus-5",
+  "prompt_tokens": 1959,
+  "completion_tokens": 403,
+  "extracted": {
+    "project_name": "De Kuyper Royal Distillers, Schiedam",
+    "client_name": "De Kuyper Royal Distillers",
+    "city": "Schiedam",
+    "building_type": "Rijksmonument (national monument building) housing a cocktail bar and expo wall",
+    "sector": "Zakelijk / Commercieel (distilleerderij - drinks/distillery)",
+    "products_used": [
+      "Dynamisch gekleurde lichtvlakken (lichtarmaturen en objecten)"
+    ],
+    "problem_solved": "Twee hedendaagse interieurelementen, de cocktailbar en de expowand, vormen een contrast met het oude rijksmonument waarin ze huizen; een deel van de Colorful World of De Kuyper wordt verbeeld door de toepassing van dynamisch gekleurde lichtvlakken in de cocktailbar.",
+    "scope_description": "Realisatie van twee hedendaagse interieurelementen: een cocktailbar en een expowand, met dynamisch gekleurde lichtvlakken in de cocktailbar.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

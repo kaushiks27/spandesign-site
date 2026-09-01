@@ -1,0 +1,24 @@
+{
+  "url": "https://spandesign.nl/xelion-delft/",
+  "slug": "xelion-delft",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:23.689041+00:00",
+  "sha256_html": "39e9abf3710d91798a2da4183a43d38ddea54f862b703b2a3a2a07b8517d01d4",
+  "model": "claude-opus-5",
+  "prompt_tokens": 1951,
+  "completion_tokens": 224,
+  "extracted": {
+    "project_name": "XELION, DELFT",
+    "client_name": "Xelion",
+    "city": "Delft",
+    "building_type": "Bedrijfspand (ontmoetingsruimte)",
+    "sector": "Zakelijk",
+    "products_used": null,
+    "problem_solved": "De ontmoetingsruimte is voorzien van hightech middelen én uitstraling",
+    "scope_description": "In hun bedrijfspand in Delft hebben ze onlangs de ontmoetingsruimte voorzien van hightec middelen én uitstraling",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/mars-food-europe-veghel/",
+  "slug": "mars-food-europe-veghel",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:35.476806+00:00",
+  "sha256_html": "7a2577c9a9c31ab6f40ef7e1dea27025014fb79c1ff1c8f8a8653ef5b8f34a66",
+  "model": "claude-opus-5",
+  "prompt_tokens": 1759,
+  "completion_tokens": 367,
+  "extracted": {
+    "project_name": "Mars Food Europe, Veghel",
+    "client_name": "Mars Food Europe",
+    "city": "Veghel",
+    "building_type": "kantoorpand (office building)",
+    "sector": "Zakelijk / food industry (corporate office - MVO/CSR department)",
+    "products_used": [
+      "print op translucent doek (printed translucent stretch fabric)"
+    ],
+    "problem_solved": "In het kader van milieubewust produceren en duurzame bedrijfsvoering wilde Mars Food Europe een 'groene' ruimte voor de afdeling MVO; door een print van de onderkant van een boom waar 'zonlicht' doorheen straalt op een translucent doek te printen, waan je je in de natuur",
+    "scope_description": "Inrichting van een 'groene' ruimte in het kantoorpand voor de afdeling MVO met een op translucent doek geprinte afbeelding van de onderkant van een boom met doorschijnend zonlicht",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "llms.txt case study results traffic AI crawlers",
+  "url": "https://www.contentful.com/blog/llms-txt-search-visibility/",
+  "title": "Do llms.txt files actually improve AI search visibility?",
+  "position": 3,
+  "sha": "067dcf0dd6354a84",
+  "fetched_at": "2026-09-01T06:55:24.587253+00:00",
+  "status": "read",
+  "usd": 0.0649,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "llms.txt file for AI search visibility (AEO/GEO)",
+    "what_was_done": "The article is an editorial/guide that examines whether adding an llms.txt file at a site's root improves AI search visibility. It explains what llms.txt is, summarizes proponents' claims, cites Google's guidance that llms.txt is not needed for generative AI search features, includes a practitioner quote from Seer Interactive noting server log audits show LLM crawlers largely aren't fetching the file, and outlines how to run a responsible test (hypothesis, defined query set, comparison group of similar non-included pages, directional metrics such as citation frequency, AI referral traffic, and log-file evidence). No measured results are reported.",
+    "client_or_site": "",
+    "industry": "Content management / SaaS (Contentful blog; SEO/AEO topic)",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "Today, there is no widely validated evidence that `llms.txt` reliably improves AEO visibility, citation frequency, referral traffic, or inclusion in generated answers.",
+    "has_hard_numbers": false,
+    "published_date": "June 3, 2026",
+    "author_or_org": "Asia Mrozek (SEO & GEO Manager, Contentful), reviewed by Jason McGhee (Head of Product & Engineering, Palmata, Contentful) — Contentful"
+  }
+}

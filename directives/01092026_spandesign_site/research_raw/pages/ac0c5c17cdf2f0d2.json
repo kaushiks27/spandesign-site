@@ -1,0 +1,27 @@
+{
+  "query": "answer engine optimization case study results AI overviews citations increase",
+  "url": "https://greenbananaseo.com/answer-engine-optimization-case-studies/",
+  "title": "Answer Engine Optimization Case Studies",
+  "position": 2,
+  "sha": "ac0c5c17cdf2f0d2",
+  "fetched_at": "2026-09-01T06:44:17.280149+00:00",
+  "status": "read",
+  "usd": 0.1468,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Answer Engine Optimization (AEO) / Generative Engine Optimization for AI search visibility — prompt mapping, fact-dense cornerstone content, schema markup (FAQ, Article, Organization, Product, SoftwareApplication, AggregateRating), answer-formatted content (TL;DR, comparison tables, FAQs), entity/E-E-A-T authority building, technical speed fixes, and query fan-out content expansion",
+    "what_was_done": "Three anonymized client programs are described. Case Study #1 (B2B marketing agency): interviewed 20 recent prospects to document actual AI queries, identified 37 core prompts plus 120+ variations, built 8 cornerstone content pieces engineered for AI citation, added schema markup, XML sitemap optimization for AI crawlers, cut load time by 47%, and expanded query fan-out content. Case Study #2 (B2B SaaS): comprehensive schema implementation, restructured existing long-form posts into extractable formats with TL;DR summaries, comparison tables, FAQ sections and frontloaded key facts, entity optimization, 95+ PageSpeed scores, AI bot log-file tracking and weekly AI engine presence testing across 12 optimized pages. Case Study #3 (financial advisory firm): niche positioning around 6 specific buyer scenarios, 6 pillar pieces of 5,000–7,000 words with original research, expert entity/author attribution, E-E-A-T and professional schema, citation network building.",
+    "client_or_site": "Not named — anonymized as 'Case Study A/#1: B2B Marketing Agency' (25-50 employees), 'Case Study B/#2: SaaS Platform' (project management/collaboration, 150-200 employees), 'Case Study C/#3: Professional Services Firm' (40-60 employees). Published by GreenBanana SEO.",
+    "industry": "B2B Marketing & Digital Strategy; B2B SaaS (Project Management & Collaboration); Financial Advisory & Consulting (high-net-worth individuals and family offices)",
+    "metric_name": "Qualified leads / AI-sourced traffic, conversion rate, SQL rate, cost per lead and ROI (e.g., AI traffic growth, conversion lift, ROI at 90 days)",
+    "before_value": "Case 1: 23% SQL qualification rate and 68% meeting show rate from traditional search; conversion rate of traditional organic search (baseline 1X); 0% AI traffic ('Most companies: 0%'). Case 2: ~2% conversion rate, 50,000+ monthly organic visitors, 2.1 pages per session from traditional search, product absent from AI recommendations. Case 3: not stated numerically (invisible in AI-mediated research). Industry baseline conversion typical 2-5%.",
+    "after_value": "Case 1: +43% traffic from AI sources, 72% prompt visibility, 8 of 10 cornerstone pages cited, +83% conversion lift, 25X higher conversion rate, 67% SQL rate, 92% meeting show rate, 3.2X higher deal size, $340,000 new pipeline, 340% ROI. Case 2: 10% of total organic traffic from AI engines (2,847 monthly visitors), 27% of AI visitors became SQLs, 30% longer sessions, 5.2 pages/session, 52% faster to qualified opportunity, $1.2M closed-won in 120 days, 287% ROI, -54% CPA, Google traffic grew 12%. Case 3: cited in 84% of relevant AI responses, first-mentioned in 67%, only firm named in 3 of 6 scenarios, +58% qualified inquiries, +95% conversion improvement, $4.8M new AUM, 415% ROI, -48% cost per lead.",
+    "percent_change": "300% average increase in qualified leads across all three companies; +43% / 10% of organic / +58% AI traffic growth; +83% / +95% conversion lift; 25X higher conversion rate; 50-60% reduction in customer acquisition cost; 287-415% ROI",
+    "timeframe": "90 days for Case Studies #1 and #2; 120 days for Case Study #3 (longer due to compliance review); results summarized as '90-120 day timeline'",
+    "evidence_quote": "Companies implementing AEO strategies see 300% increases in qualified leads within 90 days ... +43% increase in monthly traffic from AI sources (ChatGPT, Claude, Perplexity) ... +83% lift in monthly conversions from AI-sourced traffic ... $340,000 in new pipeline attributed to AI referrals in 90 days ... 27% of AI-sourced visitors became Sales-Qualified Leads ... $1.2M in closed-won revenue attributed to AI sources in first 120 days ... 415% ROI in first 120 days",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "Kevin C. Roy, GreenBanana SEO",
+    "audit_note": "Numbers are presented as measured client results, but all three clients are anonymized, no methodology, data source, screenshots or dates are provided, and the page is a service-marketing/lead-generation page ending in an audit CTA. Baseline 'before' figures are only partially given (mainly for Cases 1 and 2), so the reported percent changes are largely unverifiable as independently measured results."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "hreflang international SEO case study organic traffic increase",
+  "url": "https://thesearchinitiative.com/case-studies/saas-international-seo",
+  "title": "SaaS International SEO Case Study",
+  "position": 8,
+  "sha": "6aabe8ed324e74db",
+  "fetched_at": "2026-09-01T06:42:05.813626+00:00",
+  "status": "read",
+  "usd": 0.0542,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "International/technical SEO + content + link building (crawl budget management, index bloat removal via noindex, XML sitemap creation, hreflang implementation, topical-relevance blog content, outreach link building)",
+    "what_was_done": "Audited a US-based B2B SaaS site targeting international markets (US, Europe, Asia - France, Japan, South Korea, China). Fixed index bloat by noindexing thousands of low-quality/legacy pages out of over 30,000 crawlable URLs (also referencing Google's URL Removal Tool), created a missing XML sitemap from scratch, corrected incorrect hreflang attribute implementation for localized versions, built topical relevance with supporting blog content targeting long-tail keywords (keyword research with Google 'People Also Asked' and Ahrefs Keywords Explorer, drafts via Surfer Content Editor) plus internal linking, and ran an outreach link building campaign using Ahrefs' Link Intersect tool to build keyword-rich and URL-branded anchor text links to the homepage and service pages.",
+    "client_or_site": "Unnamed US-based SaaS (software as a service) B2B cloud software provider",
+    "industry": "SaaS / B2B cloud software",
+    "metric_name": "Organic traffic; Users; Keywords ranking in top 10 of Google",
+    "before_value": "259 keywords ranking in the top 10 (organic traffic and users before values not stated in absolute numbers)",
+    "after_value": "357 keywords ranking in the top 10 (organic traffic and users after values not stated in absolute numbers)",
+    "percent_change": "Organic traffic +96% year-on-year; Users +31%; Top 10 keywords +37.8%",
+    "timeframe": "Just over six months (results compared year-on-year / 'a year later')",
+    "evidence_quote": "In just over six months, here's what we achieved: The organic traffic grew by 96% when compared year-on-year. Users increased by 31%. Keywords ranking in the top 10 positions of Google increased from 259 to 357 a year later – an increase of 37.8%.",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "The Search Initiative (a trading name of Bazooka Search Limited)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "generative engine optimization case study ChatGPT Perplexity referral traffic increase",
+  "url": "https://www.erlin.ai/blog/generative-engine-optimization-trends",
+  "title": "Generative Engine Optimization Trends for 2026",
+  "position": 9,
+  "sha": "32d38b25347151b1",
+  "fetched_at": "2026-09-01T06:51:22.276294+00:00",
+  "status": "read",
+  "usd": 0.0995,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Generative Engine Optimization (GEO) — structured data implementation (comparison tables, llm.txt, FAQ schema), third-party source building (Reddit, G2, Wikipedia, YouTube), content freshness/refresh cadence, multi-platform monitoring",
+    "what_was_done": "A vendor trend/thought-leadership article, not a single-client engagement. Erlin reports aggregate benchmark data from tracking 500+ brands across ChatGPT, Perplexity, Gemini and Claude, plus 'controlled testing' of structured-data elements, and cites third-party research (Ahrefs, BrightEdge, Seer Interactive, McKinsey, Conductor, Superlines, Stacker, Growth Memo, Brandi AI, Digital Bloom). Reported lifts include comparison tables +34% coverage in 14 days, llm.txt +32% in 14 days, FAQ schema +28% in 21 days; source diversity moving coverage from 18% (one source type) to 78% (five or more); brands missing all five structured elements at 23–35% prompt coverage vs 60–80% with all five; monitored vs unmonitored AI-error detection time; and AI traffic converting ~3x better than organic across Erlin's client base.",
+    "client_or_site": "No individual client named — aggregate of 500+ brands tracked by Erlin.AI and 'Erlin's client base'",
+    "industry": "Mixed / multi-industry (error-rate figures broken out for e-commerce 18%, SaaS 12%, financial services 11.3%)",
+    "metric_name": "Time to discover AI errors (unmonitored vs monitored brands); also AI coverage lift from structured data, prompt coverage %, AI-referral conversion rate",
+    "before_value": "67 days average to discover AI errors (unmonitored brands); 23–35% prompt coverage with all five structured elements missing; 18% average AI coverage with only one source type; 1.76% organic search conversion rate",
+    "after_value": "14 days to detect AI errors (monitored brands); 60–80% prompt coverage with all five structured elements; 78% average AI coverage with five or more source types; 15.9% conversion rate from ChatGPT LLM visitors",
+    "percent_change": "79% faster error detection; +34% coverage lift (comparison tables), +32% (llm.txt), +28% (FAQ schema); ~23% higher AI coverage for monthly content updates; up to 325% more AI citations from distributed content; AI traffic converts 3x better than traditional organic",
+    "timeframe": "14 days for comparison tables and llm.txt (range 11–17 days), 21 days for FAQ schema (range 18–24 days); monitoring detection within 14 days vs 67 days; data reported for 2026",
+    "evidence_quote": "Unmonitored brands take 67 days on average to discover AI errors. Monitored brands detect them in 14 days, 79% faster. (Erlin data, 2026)",
+    "has_hard_numbers": true,
+    "published_date": "May 15, 2026",
+    "author_or_org": "Pragadeesh Natarajan — Erlin.AI"
+  }
+}

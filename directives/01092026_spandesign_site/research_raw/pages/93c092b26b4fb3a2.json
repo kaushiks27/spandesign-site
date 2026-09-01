@@ -1,0 +1,26 @@
+{
+  "query": "Google Business Profile local SEO case study leads increase contractor",
+  "url": "https://www.searchlogistics.com/case-studies/local-service-lead-growth/",
+  "title": "Local Services SEO Case Study: 50% Increase In New ...",
+  "position": 4,
+  "sha": "93c092b26b4fb3a2",
+  "fetched_at": "2026-09-01T06:48:35.784356+00:00",
+  "status": "read",
+  "usd": 0.1977,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Local SEO: service page content overhaul (user-first content), Google Business Profile optimisation, and brand mention link building to grow domain authority",
+    "what_was_done": "Search Logistics overhauled the client's service pages so they were structured for users rather than written like blog posts (engaging headline and subheadline, clear service description addressing pain points, benefits vs competitors, customer reviews/testimonials carousel, high-quality imagery and video, FAQ section, relevant internal links and a closing CTA/form). They optimised the client's Google Business Profile (completing every section - business name, category, 750-character description, address, service areas, contact info, website, social profiles, opening hours - ensuring NAP consistency, uploading high quality profile/cover/interior/exterior/product/team photos and short videos, adding keywords to the business description and review responses, encouraging and responding to customer reviews, and adding Questions & Answers). They also ran a brand mention link building strategy, finding unlinked brand mentions via Google Alerts and Ahrefs Content Explorer ('Highlight unlinked' + 'One page per domain' filter) and running outreach using tactics such as offering an expert quote, requesting inclusion on resource pages, offering a custom infographic, and suggesting content repurposing.",
+    "client_or_site": "Unnamed client - a local fitness service provider based in the United States, optimising for a single state",
+    "industry": "Local fitness services (health/fitness service provider)",
+    "metric_name": "New client leads / enquiries (GA4 key events) and monthly organic traffic (engaged sessions/users)",
+    "before_value": "453 enquiries (key events) per month; 6.5k monthly organic users",
+    "after_value": "681 enquiries (key events) per month; 7.9k monthly organic users",
+    "percent_change": "+50.33% new client inquiries (key events); +21.33% monthly engaged sessions/organic traffic",
+    "timeframe": "Year-on-year comparison",
+    "evidence_quote": "Comparing year-on-year, the client's monthly organic traffic increased by 21.33%, from 6.5k to 7.9k monthly users. The engagement also increased with the number of key events increasing from 453 to 681 enquiries per month.",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "Search Logistics (searchlogistics.com)"
+  }
+}

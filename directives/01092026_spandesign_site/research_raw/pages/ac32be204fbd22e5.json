@@ -1,0 +1,26 @@
+{
+  "query": "schema markup structured data case study organic traffic increase percent",
+  "url": "https://www.digitas.com/hk/en/perspectives/what-structured-data-and-how-does-it-improve-seo",
+  "title": "What is Structured Data and How Does It Improve SEO?",
+  "position": 4,
+  "sha": "ac32be204fbd22e5",
+  "fetched_at": "2026-09-01T06:56:57.128711+00:00",
+  "status": "read",
+  "usd": 0.0289,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Structured data / schema markup implementation (JSON-LD, Microdata, RDFa) for rich snippets",
+    "what_was_done": "This is an educational blog article explaining what structured data (schema markup) is, why it matters for SEO, the benefits of rich snippets, how to add schema markup using JSON-LD/Microdata/RDFa, and how to monitor performance with tools like Google Search Console and Bing Webmaster Tools. No actual implementation on a specific client site is described or measured.",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "Structured data (schema markup) helps search engines display rich snippets (ratings, FAQs, events) in results, boosting visibility and clicks. Use JSON-LD markup on key content (products, articles, business info) and validate via Google Search Console.",
+    "has_hard_numbers": false,
+    "published_date": "May 2, 2025",
+    "author_or_org": "Henry Dalziel, SEO Director, Digitas (Hong Kong), A Publicis Groupe Company"
+  }
+}

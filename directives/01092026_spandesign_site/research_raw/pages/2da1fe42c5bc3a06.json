@@ -1,0 +1,26 @@
+{
+  "query": "topical authority content clusters case study organic traffic results",
+  "url": "https://www.oncrawl.com/technical-seo/importance-topical-authority-semantic-seo/",
+  "title": "Importance of Topical Authority: A Semantic SEO Case Study",
+  "position": 8,
+  "sha": "2da1fe42c5bc3a06",
+  "fetched_at": "2026-09-01T06:43:40.613053+00:00",
+  "status": "read",
+  "usd": 0.1142,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Semantic SEO / Topical Authority (topical maps, contextual vectors, heading vectors, entity connections, internal linking with natural anchor texts, information gain over keyword volume)",
+    "what_was_done": "The author built topical authority through semantic SEO on four second-language-education websites, deliberately excluding pagespeed optimization, technical SEO, branding, on-page SEO, quality page layout/design and a healthy server. Work included creating a topical map before publishing, limiting internal links to at most 15 per page placed contextually in main content (no header/footer menus), controlling anchor text usage (never more than 3 times per page, avoiding first paragraph/first word), determining contextual vectors and content counts, creating topical hierarchy, adjusting heading vectors, connecting related entities, generating questions/answers for search intents, targeting information gaps rather than keyword gaps, ignoring keyword volume/difficulty, and training authors in NLP concepts for 'Featured Snippet Oriented Content Marketing'. Oncrawl was used for crawl analysis (Inrank, word count, n-grams, response time, duplication reports).",
+    "client_or_site": "Interingilizce.com (primary), GetWordly.com, a third undisclosed site targeting Azerbaijan, and a fourth undisclosed site targeting Arabic countries; client organization KonuşarakÖğren",
+    "industry": "Second language education / English learning (online education)",
+    "metric_name": "Monthly organic traffic (organic clicks from Google Search Console)",
+    "before_value": "10,000 monthly organic clicks (Interingilizce.com, May 2020); 0 for GetWordly.com; 10,000 monthly for the third (Azerbaijan) site",
+    "after_value": "200,000+ monthly organic clicks (Interingilizce.com, November 2020); 330,000 monthly organic clicks and 11,000 clicks/day for GetWordly.com; 70,000 monthly for the third site",
+    "percent_change": "1100% increase (Interingilizce.com); 600% (third project); 400% (fourth project)",
+    "timeframe": "5 months / 145 days for Interingilizce.com (May 2020 to November 2020); 6 months for GetWordly.com",
+    "evidence_quote": "I will explain how I used these techniques to grow monthly organic traffic from 10,000 to 200,000+ on Interingilizce.com in just 5 months. ... I have increased the Org. Traffic by 1100% in 145 days. From 10,000 to 200,000 clicks.",
+    "has_hard_numbers": true,
+    "published_date": "Feb 11, 2021",
+    "author_or_org": "Koray Tuğberk GÜBÜR, published on Oncrawl"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "url": "https://spandesign.nl/theaters-tilburg/",
+  "slug": "theaters-tilburg",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:55.356930+00:00",
+  "sha256_html": "2a9257f7d9dd562c5176da1644beb0c3f760e1ff60a4bc9f18d701bdd9d18295",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Theaters Tilburg",
+    "client_name": null,
+    "city": "Tilburg",
+    "building_type": "Schouwburg / theater (met concertzaal)",
+    "sector": null,
+    "products_used": null,
+    "problem_solved": null,
+    "scope_description": null,
+    "size_or_m2": null,
+    "year_or_date": "Gebouwd rond 1960; in 2015 aangewezen als rijksmonument",
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Ir. Bijvoet",
+      "Prof. Holt",
+      "Jo Coenen"
+    ]
+  }
+}

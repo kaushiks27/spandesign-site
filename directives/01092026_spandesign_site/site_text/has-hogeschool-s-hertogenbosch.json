@@ -1,0 +1,28 @@
+{
+  "url": "https://spandesign.nl/has-hogeschool-s-hertogenbosch/",
+  "slug": "has-hogeschool-s-hertogenbosch",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:17.493243+00:00",
+  "sha256_html": "60067c73550df9be8dd837cafb06f807a9455589881dcef6f4bdc7b6813de3b2",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "HAS Hogeschool 's Hertogenbosch",
+    "client_name": "HAS Hogeschool",
+    "city": "'s-Hertogenbosch (Den Bosch)",
+    "building_type": "Hogeschool (school/onderwijsgebouw)",
+    "sector": "Onderwijs (agro, food en groene ruimte)",
+    "products_used": [
+      "Verlichte 'kap' (lichtarmatuur/object)"
+    ],
+    "problem_solved": null,
+    "scope_description": "In de hal van de vestiging in Den Bosch heeft Spandesign boven de receptie een enorme verlichte 'kap' geplaatst.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Spandesign"
+    ]
+  }
+}

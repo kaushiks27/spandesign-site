@@ -1,0 +1,43 @@
+# Company data + PII — NEVER commit (CLAUDE.md principle 8)
+data/
+!data/.gitkeep
+*.csv
+*.xls
+*.xlsx
+about_me/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# Local agent scratch
+.claude/settings.local.json

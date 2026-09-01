@@ -1,0 +1,24 @@
+{
+  "url": "https://spandesign.nl/aart-co-tilburg/",
+  "slug": "aart-co-tilburg",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:16.578916+00:00",
+  "sha256_html": "6aa88ceb50d0506c8907c410711582954b171d9e7fac406b28d1b2f27e6ca96e",
+  "model": "claude-opus-5",
+  "prompt_tokens": 1828,
+  "completion_tokens": 128,
+  "extracted": {
+    "project_name": "AARTS & CO, TILBURG",
+    "client_name": "Aarts & Co",
+    "city": "Tilburg",
+    "building_type": null,
+    "sector": null,
+    "products_used": null,
+    "problem_solved": null,
+    "scope_description": null,
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

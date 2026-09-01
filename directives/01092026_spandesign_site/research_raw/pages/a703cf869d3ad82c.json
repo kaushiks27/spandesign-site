@@ -1,0 +1,26 @@
+{
+  "query": "B2B website redesign SEO case study organic leads increase percent",
+  "url": "https://www.uncommonlogic.com/case-studies/seo-beyond-rankings-revenue/",
+  "title": "Increasing Revenue through SEO - Case Study",
+  "position": 3,
+  "sha": "a703cf869d3ad82c",
+  "fetched_at": "2026-09-01T06:52:27.337489+00:00",
+  "status": "read",
+  "usd": 0.0844,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "SEO (technical SEO audit, meta content optimization, local/listing optimization, analytics tracking, website relaunch with UX/architecture changes, keyword strategy, landing page-to-intent mapping)",
+    "what_was_done": "Conducted a 133-point SEO audit of the site's code, architecture, content, UX, offsite presence and keywords; Phase 1 'fast fixes' optimized meta titles/descriptions with keywords, value proposition and CTAs, reduced navigational friction, implemented end-to-end analytics tracking, and optimized local listings/Facebook business page and Google+ local pages; Phase 2 relaunched the website (compressed CSS by 83% and images by 53%, cut total asset size 77% and page load by 9.4 seconds, fixed broken links on 127 pages, added responsive/mobile-friendly design with PageSpeed score of at least 66, restructured navigation, renamed categories to CTAs, moved blog from subdomain to folder); Phase 3 ongoing keyword research/refinement and mapping page URLs to searcher queries, plus training/documentation for the in-house team.",
+    "client_or_site": "Unnamed allied health / medical college (anonymous client)",
+    "industry": "Allied health / nursing education (medical college)",
+    "metric_name": "Organic conversion rate (monthly average); also organic lead volume, keywords ranked position 50 or higher, organic click-through rate, organic traffic, total lead volume",
+    "before_value": "Organic conversion rate 2.1% monthly average (form completion rate from organic traffic 1.97% at start); quarterly organic leads 155; 967 keywords ranked position 50 or higher; organic keyword CTR 3.36%; lead volume 263 (quarter before new site)",
+    "after_value": "Organic conversion rate 5.6% monthly average in final three months; quarterly organic leads 772; 4,262 keywords ranked position 50 or higher (1,364 top-10 keywords); organic keyword CTR 4.90%; lead volume 541 one quarter after relaunch",
+    "percent_change": "Organic CTR +37.5% in three months; pages ranking at position 50 or higher +7.3% and impressions +39.5%; total lead volume +223% YoY; organic lead volume +233% YoY; overall conversion rate +93% YoY (non-organic +79%, organic +164%); quarterly organic traffic +66%; organic leads grew almost 5x; keywords visible on first 5 pages +56.7%, top-10 keywords +18.7%; organic visits to targeted pages +7%",
+    "timeframe": "18-month engagement (initial 1-year contract plus 6 months); results measured over six quarters; meta content results in three months",
+    "evidence_quote": "In our 18-month engagement with the client, we saw these results: Quarterly organic traffic volume increased by 66%; The quarterly volume of organic-generated leads increased from 155 to 772, growing by almost 5 times; When the new site was launched in Q3 of Year 1, lead volume more than doubled in just one quarter, going from 263 to 541; The organic conversion rate went from a monthly average of 2.1% in the six months prior to our engagement to a monthly average of 5.6% in the final three months of our engagement",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "(un)Common Logic"
+  }
+}

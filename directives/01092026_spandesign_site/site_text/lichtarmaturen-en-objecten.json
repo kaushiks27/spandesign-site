@@ -1,0 +1,40 @@
+{
+  "url": "https://spandesign.nl/lichtarmaturen-en-objecten/",
+  "slug": "lichtarmaturen-en-objecten",
+  "page_type": "product",
+  "fetched_at": "2026-09-01T04:54:55.381993+00:00",
+  "sha256_html": "00095ba9cb20ad2650f6227b94d36e5bdee93645db6e9e723b26832f2cb2e0b9",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "product_name": "Lichtarmaturen & objecten",
+    "what_it_is": "Lichtarmaturen en objecten gerealiseerd met polymeerfolie dat flexibel en elastisch is en als gespannen oplossing kan worden toegepast voor creatieve en bijzondere vormen",
+    "benefits": [
+      "Flexibel en elastisch polymeerfolie",
+      "Toepasbaar als gespannen oplossing voor creatieve en bijzondere vormen",
+      "Het aantal vormen is onbeperkt",
+      "In veel kleuren verkrijgbaar",
+      "Keuze uit hoogglans, mat en suède afwerking",
+      "Folies kunnen transparant of lichtdoorlatend aangeleverd worden",
+      "Allerlei creatieve oplossingen mogelijk met bedrukkingen of belichting"
+    ],
+    "technical_claims": [
+      "Het polymeerfolie is flexibel en elastisch",
+      "Het aantal vormen is onbeperkt",
+      "Verkrijgbaar in veel kleuren",
+      "Afwerking in hoogglans, mat of suède",
+      "Folies kunnen transparant of lichtdoorlatend aangeleverd worden"
+    ],
+    "use_cases_or_rooms": [
+      "Lichtarmaturen",
+      "Objecten",
+      "Ontwerp en inrichting"
+    ],
+    "sectors_named": [
+      "Particulieren",
+      "Zakelijk (bedrijfsruimtes)"
+    ],
+    "certifications": "NA"
+  }
+}

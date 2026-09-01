@@ -1,0 +1,27 @@
+{
+  "query": "FAQ schema rich results case study click-through rate increase",
+  "url": "https://developers.google.com/search/updates",
+  "title": "Latest Google Search Documentation Updates",
+  "position": 3,
+  "sha": "758f52008b4fea50",
+  "fetched_at": "2026-09-01T06:53:45.441196+00:00",
+  "status": "read",
+  "usd": 0.3573,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "",
+    "what_was_done": "This page is the Google Search Central 'Latest documentation updates' changelog. It lists dated entries describing additions, clarifications, and removals to Google's SEO documentation (structured data types, crawlers, spam policies, AI/generative search guidance, etc.). It does not report a measured SEO/AEO experiment or result of its own. It only links to separately published case studies (for example, changelog entries mentioning that MX Player 'boosted organic traffic 3x by maximizing video discoverability on Google', that 'Saramin increased organic Search traffic 2x by investing in SEO', a Vidio video-on-demand case study, a Vimeo video SEO case study, a Wix Google APIs case study, and a 'large images in Discover improve CTR' case study) without presenting the underlying data, methodology, before/after figures, or timeframes on this page.",
+    "technique_note": "",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "Added a new case study about how MX Player boosted organic traffic 3x by maximizing video discoverability on Google.",
+    "has_hard_numbers": false,
+    "published_date": "Last updated 2026-08-31 UTC",
+    "author_or_org": "Google Search Central (Google Developers Documentation)"
+  }
+}

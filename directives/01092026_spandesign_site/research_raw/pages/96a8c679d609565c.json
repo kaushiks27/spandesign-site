@@ -1,0 +1,26 @@
+{
+  "query": "llms.txt case study results traffic AI crawlers",
+  "url": "https://netkodo.com/case-studies/llmstxt",
+  "title": "Implementing llms.txt to Secure AI Search Presence in 2026",
+  "position": 7,
+  "sha": "96a8c679d609565c",
+  "fetched_at": "2026-09-01T06:56:08.421664+00:00",
+  "status": "read",
+  "usd": 0.0484,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "llms.txt implementation for Generative Engine Optimization (GEO) / AI search visibility",
+    "what_was_done": "Netkodo built a custom llms.txt file for the Shopify store Scout & Nimble instead of using a standard plugin. The file is statically generated once every 24 hours (zero server load during bot crawling) and pulls data directly from the production database rather than PIM/ERP systems. Rather than listing thousands of individual product links (which would overload LLM context windows), it provides a clean Markdown hierarchy containing the full category tree, product hubs (e.g. /products), and an extensive FAQ covering shipping costs and logistics, White Glove Delivery specifics, brand authenticity proof, and technical fabric/material specifications. The solution reused a modified version of Netkodo's proprietary script used for sitemap.xml and robots.txt. Effectiveness was verified by submitting the file URL directly to ChatGPT, Claude, and Perplexity to confirm the models used the supplied facts instead of improvising.",
+    "client_or_site": "Scout & Nimble",
+    "industry": "E-commerce / premium interior design (furniture and home decor retail)",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "The implementation's effectiveness was verified by entering the file URL into ChatGPT, Claude, and Perplexity. Fact-based responses: Models immediately incorporated data from the llms.txt file and answered detailed questions based on the FAQ rather than improvising.",
+    "has_hard_numbers": false,
+    "published_date": "",
+    "author_or_org": "Netkodo"
+  }
+}

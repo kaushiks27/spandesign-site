@@ -1,0 +1,24 @@
+{
+  "url": "https://spandesign.nl/ons-koningsoord-berkel-enschot/",
+  "slug": "ons-koningsoord-berkel-enschot",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:07.105248+00:00",
+  "sha256_html": "7b4078c0e954dc73603de90f188d31215cc1636f28ced0ad18668fc2c2ccaec4",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Ons Koningsoord",
+    "client_name": null,
+    "city": "Berkel Enschot",
+    "building_type": null,
+    "sector": null,
+    "products_used": null,
+    "problem_solved": null,
+    "scope_description": null,
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "query": "answer engine optimization case study results AI overviews citations increase",
+  "url": "https://www.acquia.com/blog/aeo-content-strategy-how-structure-pages-ai-citation",
+  "title": "AEO Content Strategy: How to Structure Pages for AI Citation",
+  "position": 3,
+  "sha": "2b229996fd425f25",
+  "fetched_at": "2026-09-01T06:44:46.055005+00:00",
+  "status": "read",
+  "usd": 0.1471,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "AEO (Answer Engine Optimization) content structuring — direct-answer H2s, FAQ blocks, schema markup (FAQ/Article/HowTo), consistent canonical product naming, author bylines/E-E-A-T, converting PDFs to indexed web pages, and off-site signals (G2/TrustRadius reviews, community presence, earned media)",
+    "what_was_done": "This is an educational/thought-leadership blog post explaining how to structure pages for AI citation. It contains no real documented client engagement. It does include a hypothetical 'before/after' illustration of a case study snippet in which a global B2B software company allegedly 'Restructured top-traffic product and solution pages using AEO formatting: direct-answer H2s, FAQ blocks, consistent product naming across all properties' with zero new content created — but this is presented as an example of extractable writing style, not a verified customer result.",
+    "client_or_site": "None named; illustrative examples only ('A global B2B software company', 'XYZ Industrial')",
+    "industry": "B2B software (in the illustrative example); article is industry-agnostic",
+    "metric_name": "AI citation share (share of AI-generated answers for target queries) — stated only within an illustrative example",
+    "before_value": "14% (fewer than 15% of AI-generated answers)",
+    "after_value": "38%",
+    "percent_change": "+24 percentage points (roughly 171% relative increase) — as stated in the illustrative example",
+    "timeframe": "within 90 days (illustrative example)",
+    "evidence_quote": "**Challenge:** A global B2B software company was producing 40+ pieces of content per month but appearing in fewer than 15% of AI-generated answers for their target queries, despite ranking on page one of Google for most of them. ... **Result:** AI citation share increased from 14% to 38% within 90 days. Zero new content was created; only structural changes to existing pages.",
+    "has_hard_numbers": true,
+    "published_date": "Published: June 15, 2026; Last Updated: July 28, 2026",
+    "author_or_org": "Nate Holmes, Sr. Manager, Product Marketing, Acquia",
+    "auditor_note": "Before/after figures (14% → 38% in 90 days) literally appear on the page, but they are presented inside a 'Before/After' writing-style demonstration of how to format a case study snippet, not as a verified, attributed client result. Treat as illustrative, not a real measured case study."
+  }
+}

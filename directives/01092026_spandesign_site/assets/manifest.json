@@ -1,0 +1,3404 @@
+{
+  "generated_at": "2026-09-01T06:41:39.052477+00:00",
+  "source_pages": 49,
+  "unique_refs": 298,
+  "downloaded": 298,
+  "failed": [],
+  "files": [
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/AD-SpanD-Biennale-470x315-102015-C.pdf",
+      "local_path": "2019/07/AD-SpanD-Biennale-470x315-102015-C.pdf",
+      "sha256": "2cc9bd8ca277553a53d6aebf3d16f1c98d07ca16bc05d57dfc16509f27536cde",
+      "bytes": 3404508,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:36:37.261570+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/Ad-SpanDesign-spread-420x297-102017-C-1.pdf",
+      "local_path": "2019/07/Ad-SpanDesign-spread-420x297-102017-C-1.pdf",
+      "sha256": "09be093d8108830a3cb283fcf2e916a837f6c6cf1cb92801cbb849092cebaa58",
+      "bytes": 4094817,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:36:38.942912+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/BDF2110.jpg",
+      "local_path": "2019/07/BDF2110.jpg",
+      "sha256": "ee92d5d20a32e4250549684698569b12007e348c57953d754697541646c8ed98",
+      "bytes": 242526,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:39.955744+00:00",
+      "referenced_by": [
+        "subtropisch-zwembad-ooghduyne-julianadorp"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/BDF2129.jpg",
+      "local_path": "2019/07/BDF2129.jpg",
+      "sha256": "1b514e089f22aeeb5c01b89079fa7434f4a81e84859c74ff8b04c29fc2c66998",
+      "bytes": 435486,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:41.009538+00:00",
+      "referenced_by": [
+        "subtropisch-zwembad-ooghduyne-julianadorp"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/BDF2212.jpg",
+      "local_path": "2019/07/BDF2212.jpg",
+      "sha256": "91898794d9b09370333a8b634368b75b6850835bdb758d6e3dd3da7171e7cfe4",
+      "bytes": 292137,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:42.029264+00:00",
+      "referenced_by": [
+        "subtropisch-zwembad-ooghduyne-julianadorp"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/BDF2253.jpg",
+      "local_path": "2019/07/BDF2253.jpg",
+      "sha256": "3187d8c10eb78c1c68d39c8fc694ad1ee5e77bc7d34821295368a6ac4c51e3be",
+      "bytes": 220969,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:43.197992+00:00",
+      "referenced_by": [
+        "subtropisch-zwembad-ooghduyne-julianadorp"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/BDF2256.jpg",
+      "local_path": "2019/07/BDF2256.jpg",
+      "sha256": "d65e2d9d6d92ff56e6f4db808ffc2a11ca14109b9fbaa981105831ba777709df",
+      "bytes": 297763,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:44.312545+00:00",
+      "referenced_by": [
+        "contact",
+        "spanplafond",
+        "subtropisch-zwembad-ooghduyne-julianadorp"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/BDF2271.jpg",
+      "local_path": "2019/07/BDF2271.jpg",
+      "sha256": "c60959587e465978cbb12dce165c2ca44fa7ea727b76ddd54bdf9fb2ca96a534",
+      "bytes": 100150,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:45.290634+00:00",
+      "referenced_by": [
+        "subtropisch-zwembad-ooghduyne-julianadorp"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/BDF2313.jpg",
+      "local_path": "2019/07/BDF2313.jpg",
+      "sha256": "b6c41997aca10eac23e0d074afe07764ca4bfab25012a7d66dace19dc7b325b5",
+      "bytes": 104266,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:46.208165+00:00",
+      "referenced_by": [
+        "subtropisch-zwembad-ooghduyne-julianadorp"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DPS-colour-card-hoogglans.jpg",
+      "local_path": "2019/07/DPS-colour-card-hoogglans.jpg",
+      "sha256": "0ea3761e53b955e2f1a65419db17cef8a0535abc68e6e817996779c7a0f4f264",
+      "bytes": 883464,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:47.421431+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DPS-colour-card-zijdeglans.jpg",
+      "local_path": "2019/07/DPS-colour-card-zijdeglans.jpg",
+      "sha256": "98f717a31ff25e32ba7118d4c0f917495d77edafe2d6e65addce28b60c7bf276",
+      "bytes": 409659,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:48.557720+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DSC7902lr-700x450.jpg",
+      "local_path": "2019/07/DSC7902lr-700x450.jpg",
+      "sha256": "111ff4f853ca57e80b2f314234a877bf75e47e221e50ac3d1494816a0fc4495a",
+      "bytes": 38333,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:49.355138+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DSC7902lr.jpg",
+      "local_path": "2019/07/DSC7902lr.jpg",
+      "sha256": "38bb549e7c529b5a83b04c482c2c8d7ae0bb2b5bd14a1c7810a3f13160af0d08",
+      "bytes": 199260,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:50.388892+00:00",
+      "referenced_by": [
+        "scholengemeenschap-de-rooi-pannen-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DSC7906lr.jpg",
+      "local_path": "2019/07/DSC7906lr.jpg",
+      "sha256": "af2ac5db3c93242608cce24dd91c07c434b3f6943b7c30412a2f432417219658",
+      "bytes": 210124,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:51.537113+00:00",
+      "referenced_by": [
+        "scholengemeenschap-de-rooi-pannen-tilburg",
+        "spanplafond-voor-bedrijfsruimtes"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DSC7926lr.jpg",
+      "local_path": "2019/07/DSC7926lr.jpg",
+      "sha256": "0af20c6429c9f12b9cd19339b974ee5213da1848b9d03f2a5ad0f41715ad66f4",
+      "bytes": 118371,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:52.431103+00:00",
+      "referenced_by": [
+        "scholengemeenschap-de-rooi-pannen-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DSC7946lr.jpg",
+      "local_path": "2019/07/DSC7946lr.jpg",
+      "sha256": "58c084e55e02f6d208b9171f473be5589e61df80360804cf8a32bdde34b285d2",
+      "bytes": 216228,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:53.543225+00:00",
+      "referenced_by": [
+        "scholengemeenschap-de-rooi-pannen-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DSC7970lr.jpg",
+      "local_path": "2019/07/DSC7970lr.jpg",
+      "sha256": "359e7bb4efbc7162abfee3ed754c413a88d40df2280ed1b3904d3b7c0e70393c",
+      "bytes": 107214,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:54.532229+00:00",
+      "referenced_by": [
+        "scholengemeenschap-de-rooi-pannen-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/DSC7975lr.jpg",
+      "local_path": "2019/07/DSC7975lr.jpg",
+      "sha256": "12261bfd0d06ce4572f1377d7d18ac6b1debbd8f9fa9a4675ebef5b95d103b95",
+      "bytes": 173446,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:55.442231+00:00",
+      "referenced_by": [
+        "scholengemeenschap-de-rooi-pannen-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/De-Rooi-Pannen-Tilburg.jpg",
+      "local_path": "2019/07/De-Rooi-Pannen-Tilburg.jpg",
+      "sha256": "36274edbc0c56707144a18e7b074cbec0adac1c9954362f86607a2db80bb93c3",
+      "bytes": 114286,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:56.360346+00:00",
+      "referenced_by": [
+        "akoestische-oplossingen",
+        "scholengemeenschap-de-rooi-pannen-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/SPANdesign-referenties.pdf",
+      "local_path": "2019/07/SPANdesign-referenties.pdf",
+      "sha256": "3252102577436bdda3996814f19f62e3697d551d7706b75d978b0fe33b540878",
+      "bytes": 1568083,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:36:57.685936+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/XELION.jpg",
+      "local_path": "2019/07/XELION.jpg",
+      "sha256": "8648dd316672bd5b9d637f582c1b65fc49407d6b419472760cea53add8765281",
+      "bytes": 371136,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:36:58.726365+00:00",
+      "referenced_by": [
+        "home",
+        "spanplafond-voor-bedrijfsruimtes"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/logo-zwartkopie-1.png",
+      "local_path": "2019/07/logo-zwartkopie-1.png",
+      "sha256": "1747f6d521d625519fce297e80332d93d5f25ef3051107106299f2c3d9390e90",
+      "bytes": 14241,
+      "content_type": "image/png",
+      "fetched_at": "2026-09-01T06:36:59.531706+00:00",
+      "referenced_by": [
+        "aart-co-tilburg",
+        "akoestische-oplossingen",
+        "appartement-nesselande",
+        "at-sea-dronten",
+        "biennale-brabant-2012-tilburg",
+        "biennale-brabant-2015-tilburg",
+        "contact",
+        "de-huyskamer-gilze",
+        "de-kuyper-royal-distillers-schiedam",
+        "downloads",
+        "entree-spandesign-tilburg",
+        "faq",
+        "first-impression-tilburg",
+        "gespannen-wanden",
+        "has-hogeschool-s-hertogenbosch",
+        "heilige-adrianuskerk-esbeek",
+        "home",
+        "huis-roodenburch-dordrecht",
+        "ijsbaan-stappegoor-tilburg",
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel",
+        "interpolis-achmea-tilburg",
+        "it-support-groep-tilburg",
+        "kantoor-spandesign-tilburg",
+        "kookstudio-van-beckhoven-oisterwijk",
+        "lichtarmaturen-en-objecten",
+        "mars-food-europe-veghel",
+        "ons-koningsoord-berkel-enschot",
+        "over-ons",
+        "particulieren",
+        "passage-oisterwijk",
+        "price-waterhouse-cooper",
+        "prins-heerlijk-tilburg",
+        "producten",
+        "receptie-endemol-amsterdam",
+        "referenties",
+        "rmr-inspiratieruimtes-moergestel",
+        "scholengemeenschap-de-rooi-pannen-tilburg",
+        "slagerij-hein-hendriks-tilburg",
+        "sonos-hilversum",
+        "spanplafond",
+        "spanplafond-voor-bedrijfsruimtes",
+        "subtropisch-zwembad-ooghduyne-julianadorp",
+        "theaters-tilburg",
+        "wenteltrap-utrecht",
+        "woonhuis-gilze",
+        "woonhuis-goirle",
+        "xelion-delft",
+        "zwembad-aquamar-katwijk",
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/vierkant-700x450.jpg",
+      "local_path": "2019/07/vierkant-700x450.jpg",
+      "sha256": "3edfb358835cf87f48c213c670ad7f2c4901c7cee72a0cf8195ac62cd91a47b8",
+      "bytes": 49286,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:00.364044+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/woonkamer-hoogglans-700x450.jpg",
+      "local_path": "2019/07/woonkamer-hoogglans-700x450.jpg",
+      "sha256": "1af2b9450f24b83edbef843aa70f1f70bfb3c8c3db6b70add0dab4a08c408a8a",
+      "bytes": 54876,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:01.133397+00:00",
+      "referenced_by": [
+        "particulieren",
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/07/woonkamer2.jpg",
+      "local_path": "2019/07/woonkamer2.jpg",
+      "sha256": "b420fcdc41d579279a8265401a2c3242a2ee348522a2f5e62b33d9ff776816bd",
+      "bytes": 123179,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:02.051928+00:00",
+      "referenced_by": [
+        "particulieren",
+        "producten"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/1_BDF7454-700x450.jpg",
+      "local_path": "2019/08/1_BDF7454-700x450.jpg",
+      "sha256": "b01ddb9d65be285c4259489339b2f0f7a1a0195ebb739f27df9528af725ebbbe",
+      "bytes": 69868,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:02.918112+00:00",
+      "referenced_by": [
+        "particulieren",
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/1_BDF7454.jpg",
+      "local_path": "2019/08/1_BDF7454.jpg",
+      "sha256": "20ea7bb9dc341426f177fe72b57f564f7080c908fb2c1b9a48f6ccea891aa6a8",
+      "bytes": 331112,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:04.014104+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/2_BDF7460.jpg",
+      "local_path": "2019/08/2_BDF7460.jpg",
+      "sha256": "55cd75c961329617613fb2a9677454c159ee769b4bdf51d453e246d665fc1862",
+      "bytes": 365136,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:05.165798+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/3_BDF7465.jpg",
+      "local_path": "2019/08/3_BDF7465.jpg",
+      "sha256": "e0bf181676113499ae86d397025ff3dacf84b8befe04017c9d55592e68cb36fc",
+      "bytes": 280101,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:06.237544+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/4_BDF7505.jpg",
+      "local_path": "2019/08/4_BDF7505.jpg",
+      "sha256": "209cfbfdc6add956419f104b32da58583da8cb6245fe2f6737107d38a84a75c6",
+      "bytes": 244168,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:07.420740+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/5-MB-P63-SpanDesign-v5_regio-business.pdf",
+      "local_path": "2019/08/5-MB-P63-SpanDesign-v5_regio-business.pdf",
+      "sha256": "e37f243a6cc72de9826c684e18851f09c9522439a71f49a57bba42ef2dc93154",
+      "bytes": 256948,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:37:08.529112+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/5_BDF7503.jpg",
+      "local_path": "2019/08/5_BDF7503.jpg",
+      "sha256": "121474e085436fd6c3b1ce56ef7f4080bb14ee43bded5a73c4606b5d309692b8",
+      "bytes": 122084,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:09.397412+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/6_BDF7499.jpg",
+      "local_path": "2019/08/6_BDF7499.jpg",
+      "sha256": "dea59f956c44ce54131622e4d6631230f6378c1c9576880d527958754d91f24f",
+      "bytes": 154540,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:10.350463+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/7_BDF7500.jpg",
+      "local_path": "2019/08/7_BDF7500.jpg",
+      "sha256": "49bd31fc2dabb636ff46434cb0e8c3c71f026c4256bde94afe33298b01406af5",
+      "bytes": 169125,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:11.275827+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/8_BDF7477.jpg",
+      "local_path": "2019/08/8_BDF7477.jpg",
+      "sha256": "7229e96ba995e82a25675dbbb805163c7613683c97af8bbc30653270cf824b84",
+      "bytes": 152741,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:12.246723+00:00",
+      "referenced_by": [
+        "woonhuis-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Algemene-voorwaarden-SPANdesign.pdf",
+      "local_path": "2019/08/Algemene-voorwaarden-SPANdesign.pdf",
+      "sha256": "5d34f2b3ca8e210bd609d78bedf9f018c025a7bda79584add0c9c77c3b562aef",
+      "bytes": 615833,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:37:13.538465+00:00",
+      "referenced_by": [
+        "contact"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2322.jpg",
+      "local_path": "2019/08/BDF2322.jpg",
+      "sha256": "d097adc7c078ebd4505d29e88ecc63e605ffb248a143ca7999900f65eac9593c",
+      "bytes": 385990,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:14.588493+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2323.jpg",
+      "local_path": "2019/08/BDF2323.jpg",
+      "sha256": "96d8001177da2d6a4ee93ac11c4ecbe63c32caf92f1768543d9ce7134936ca68",
+      "bytes": 380516,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:15.594540+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2328.jpg",
+      "local_path": "2019/08/BDF2328.jpg",
+      "sha256": "3ece5b85ae860b02b74f63a5dde8e493c6c7d3d965d419cf994052116b7fc81b",
+      "bytes": 353989,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:16.884062+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2335-700x450.jpg",
+      "local_path": "2019/08/BDF2335-700x450.jpg",
+      "sha256": "1b84710aa4c1bbe5ae2b6b9b5c9bf75e2912de115f3d5bd179897a5febcfe628",
+      "bytes": 81392,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:17.947525+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2335.jpg",
+      "local_path": "2019/08/BDF2335.jpg",
+      "sha256": "e62ae9a7e81fc26cd03cf5cce3f9a4a4c4306ed42391eab23aa3f8a045b054f1",
+      "bytes": 397873,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:19.118078+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2343.jpg",
+      "local_path": "2019/08/BDF2343.jpg",
+      "sha256": "11b4c340a54393142e027fda531ebbea45bc7232118d1a14105c09d498f78dc8",
+      "bytes": 276582,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:20.186971+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2345.jpg",
+      "local_path": "2019/08/BDF2345.jpg",
+      "sha256": "e8d2f8f712698b066566611b62cc0cfe317c3028505ab1ae6a2d6889eda8cd6d",
+      "bytes": 397182,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:21.239599+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2363.jpg",
+      "local_path": "2019/08/BDF2363.jpg",
+      "sha256": "03dd64de6627cc356db4edb7146ff4486953feb583f3dcc0953a97aa0aa221f3",
+      "bytes": 272731,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:22.276582+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2366.jpg",
+      "local_path": "2019/08/BDF2366.jpg",
+      "sha256": "c1b4f0f72ef3d65b3c2b23506258afd76d824a490d77b88175c43d9ab8842976",
+      "bytes": 414660,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:23.285220+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2373.jpg",
+      "local_path": "2019/08/BDF2373.jpg",
+      "sha256": "b26e0b7be67f8fb296c31e52b4c4504286f7e7eaf6790cc48291b15f7365deff",
+      "bytes": 228467,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:24.408118+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2379.jpg",
+      "local_path": "2019/08/BDF2379.jpg",
+      "sha256": "508bbaa59009cd3c5aa46b14b376cca8b1afcc2820b403cfc9015fb963874d93",
+      "bytes": 265873,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:25.554304+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2382-700x450.jpg",
+      "local_path": "2019/08/BDF2382-700x450.jpg",
+      "sha256": "a7af75cc532a2f70e8f36552140f42a985256d7b9e728bdb0d376d84ae0ab66f",
+      "bytes": 56122,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:26.366018+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2382.jpg",
+      "local_path": "2019/08/BDF2382.jpg",
+      "sha256": "54727103b7fad7aa910572cf92b120ece7683f5178ff382f8db52b599a10eff1",
+      "bytes": 296299,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:27.412834+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2383.jpg",
+      "local_path": "2019/08/BDF2383.jpg",
+      "sha256": "883042876aa4267d03c833ced155bba6443fcafe9d7ccbe58b43516552337297",
+      "bytes": 289656,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:28.432391+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2385.jpg",
+      "local_path": "2019/08/BDF2385.jpg",
+      "sha256": "633a50fa1f9250ef618548b7736b53f3b7b93fce2a7552de8bbe9f9f35a6b054",
+      "bytes": 287334,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:29.585919+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2389.jpg",
+      "local_path": "2019/08/BDF2389.jpg",
+      "sha256": "eb390e1b4c3016d894acf90246fa046868a6fec14f865d62198ba882636d7cfe",
+      "bytes": 387800,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:30.688101+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2396.jpg",
+      "local_path": "2019/08/BDF2396.jpg",
+      "sha256": "7d57e674430b2a039f6ec32b47b0e936603d32a18a004037ab19bf911910e43e",
+      "bytes": 274863,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:31.807426+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2402.jpg",
+      "local_path": "2019/08/BDF2402.jpg",
+      "sha256": "153bdf7a7f970d64794acfeebc57ffcad437810b86e90f9e8c4fd7528d16a1af",
+      "bytes": 466445,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:33.086889+00:00",
+      "referenced_by": [
+        "huis-roodenburch-dordrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2411.jpg",
+      "local_path": "2019/08/BDF2411.jpg",
+      "sha256": "b8abfb2d77d6adfddb19dc32c6b93ce991248c2143bc956d457b074fc373bb87",
+      "bytes": 356907,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:34.170046+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2422.jpg",
+      "local_path": "2019/08/BDF2422.jpg",
+      "sha256": "fe73f908f8b266a4a265c64ffce1fa5831c091aea99f048d1a6998c3f73e8504",
+      "bytes": 283201,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:35.227074+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2423-700x450.jpg",
+      "local_path": "2019/08/BDF2423-700x450.jpg",
+      "sha256": "36359916829b70c373c099904fd3825c5ca079656ce281a04edbcfd3b2a2a6de",
+      "bytes": 66881,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:35.974709+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2423.jpg",
+      "local_path": "2019/08/BDF2423.jpg",
+      "sha256": "d48e2e12c3778955fe248e582aa9423a80154d15b968c8921999088528ffaa23",
+      "bytes": 343323,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:37.012577+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2425.jpg",
+      "local_path": "2019/08/BDF2425.jpg",
+      "sha256": "84ef177e57ead5b97540112632fd6fd6ffc15c902d310071f9a09addce326da9",
+      "bytes": 328225,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:38.070262+00:00",
+      "referenced_by": [
+        "first-impression-tilburg",
+        "spanplafond-voor-bedrijfsruimtes"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2427.jpg",
+      "local_path": "2019/08/BDF2427.jpg",
+      "sha256": "5e205a94f0e57eca803c507da6308891cbb208bf01edcab588ecb6e0a48bc744",
+      "bytes": 324515,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:39.180480+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2428.jpg",
+      "local_path": "2019/08/BDF2428.jpg",
+      "sha256": "cbe710b35f2fcfcf986b2fead21fb56e4cc940c7f3611d623da367114c6c0c21",
+      "bytes": 324943,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:40.230234+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2430.jpg",
+      "local_path": "2019/08/BDF2430.jpg",
+      "sha256": "b9fc41e6002dd615cb3b28b02ca02e0c350a41be99706110be0e5b276b6bc6ba",
+      "bytes": 323208,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:41.228786+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2431.jpg",
+      "local_path": "2019/08/BDF2431.jpg",
+      "sha256": "60cdb58d4b22aedbc202b412d4376e0ce78b26be5b66a9be19d68045172e0782",
+      "bytes": 324077,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:42.260770+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2433.jpg",
+      "local_path": "2019/08/BDF2433.jpg",
+      "sha256": "7bfa98b3a435ef8a906a0dc96dd5d46b3bc31fc1185d78c82367f0b9d8c305df",
+      "bytes": 473805,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:43.467422+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2457.jpg",
+      "local_path": "2019/08/BDF2457.jpg",
+      "sha256": "00f74a3b2586ccc1ba36271345fe6d9913f1a95fe87788e9c4097339266de6d6",
+      "bytes": 491466,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:44.641911+00:00",
+      "referenced_by": [
+        "first-impression-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2466-700x450.jpg",
+      "local_path": "2019/08/BDF2466-700x450.jpg",
+      "sha256": "c86771b719050cfc7fe0ca79b077cac9495881560fd39671dbeb3cf64a726b80",
+      "bytes": 62091,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:45.357796+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2466.jpg",
+      "local_path": "2019/08/BDF2466.jpg",
+      "sha256": "4f365e122896bbc9d45319ca10230380d8af710b3517378e5c8cdc4ef87f2768",
+      "bytes": 279303,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:46.514070+00:00",
+      "referenced_by": [
+        "theaters-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2469.jpg",
+      "local_path": "2019/08/BDF2469.jpg",
+      "sha256": "7670f33f2d27d1cfb9bab965d42e31d45a70d129fb13649bf6da7a76754cd515",
+      "bytes": 253624,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:47.581746+00:00",
+      "referenced_by": [
+        "theaters-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2470.jpg",
+      "local_path": "2019/08/BDF2470.jpg",
+      "sha256": "21fa755168f9c13ae39210d9506f3b44fd12f8fc9741f5004ca88f00a23295c1",
+      "bytes": 331789,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:48.729669+00:00",
+      "referenced_by": [
+        "theaters-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2472.jpg",
+      "local_path": "2019/08/BDF2472.jpg",
+      "sha256": "ba4f28696d2ca28273b7e95c103811eaa71a3a8d0bf07ed95c96b13be969d758",
+      "bytes": 194241,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:49.617609+00:00",
+      "referenced_by": [
+        "theaters-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2477.jpg",
+      "local_path": "2019/08/BDF2477.jpg",
+      "sha256": "0ca7759bb30824324e13f80afc73806b1a9b3622895ccf96bb5b0d9844578c01",
+      "bytes": 217514,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:50.617952+00:00",
+      "referenced_by": [
+        "theaters-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2484.jpg",
+      "local_path": "2019/08/BDF2484.jpg",
+      "sha256": "4d0f6d4606e63a18def767c69f5d16cd8eb5d784fb8335947c21a8c3bd76529f",
+      "bytes": 348820,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:51.750009+00:00",
+      "referenced_by": [
+        "ijsbaan-stappegoor-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2500.jpg",
+      "local_path": "2019/08/BDF2500.jpg",
+      "sha256": "ffae53b5d5cbe8da57889981c5e1ae1882ff5e434ba8a153a8f8fdc6c6107dca",
+      "bytes": 349872,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:52.779644+00:00",
+      "referenced_by": [
+        "ijsbaan-stappegoor-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2502-700x450.jpg",
+      "local_path": "2019/08/BDF2502-700x450.jpg",
+      "sha256": "5d9ff336329dc8fbb5a69e60231ea976c64ea199681507550f209679fb10b4ab",
+      "bytes": 79437,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:53.753068+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2502.jpg",
+      "local_path": "2019/08/BDF2502.jpg",
+      "sha256": "3492a5d138d28a172ee56d656064497d348b07da3f56c2021b02bb9ae83986df",
+      "bytes": 450518,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:54.921615+00:00",
+      "referenced_by": [
+        "ijsbaan-stappegoor-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2505.jpg",
+      "local_path": "2019/08/BDF2505.jpg",
+      "sha256": "725922c1056f4247bdfe888a85a6c73cd1d894e8822c67420c4d8960b000e448",
+      "bytes": 532027,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:56.127549+00:00",
+      "referenced_by": [
+        "ijsbaan-stappegoor-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF2508.jpg",
+      "local_path": "2019/08/BDF2508.jpg",
+      "sha256": "e9bca1d7367679f9568f2d8f44357a7b5c99f28af69bbc2f9dada39f7e375c5e",
+      "bytes": 151200,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:57.128000+00:00",
+      "referenced_by": [
+        "ijsbaan-stappegoor-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6051.jpg",
+      "local_path": "2019/08/BDF6051.jpg",
+      "sha256": "f529f20617738ed66f8f735bdd1569eab0f81fc386b00e2184e0abab07041325",
+      "bytes": 219258,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:58.179012+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6073.jpg",
+      "local_path": "2019/08/BDF6073.jpg",
+      "sha256": "643a49ffacd20b973086c9d3b827261852d6068a325510e5e47d6b5a8c64541d",
+      "bytes": 239881,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:37:59.305251+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6080.jpg",
+      "local_path": "2019/08/BDF6080.jpg",
+      "sha256": "3eb688e3628a6fff86edb165d5cdb89daa467c9d566131e0cf755d538c55e3f5",
+      "bytes": 113527,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:00.204373+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6129.jpg",
+      "local_path": "2019/08/BDF6129.jpg",
+      "sha256": "ea8d45bd061325ed7b613dc76cd8c13f13480c82df6673528d6893594928ee41",
+      "bytes": 243995,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:01.362478+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6131.jpg",
+      "local_path": "2019/08/BDF6131.jpg",
+      "sha256": "48426f4a34ae338643fb29f314660396619d019b8ab561c0ecc1a59c22a62d41",
+      "bytes": 300537,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:02.540433+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6141-700x450.jpg",
+      "local_path": "2019/08/BDF6141-700x450.jpg",
+      "sha256": "a1373aaa0d3d5663092492cb6ca9b7aaf901b5a7ca90337de18def62885b4a34",
+      "bytes": 84821,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:03.433632+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6141.jpg",
+      "local_path": "2019/08/BDF6141.jpg",
+      "sha256": "a3aacb3d6a2d4e2ddb3b97962d4aed25bcde284445f617bd8b0099c381d20184",
+      "bytes": 343616,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:04.481172+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6153.jpg",
+      "local_path": "2019/08/BDF6153.jpg",
+      "sha256": "640edfcac29c2f4e5cf95431e134ef373239367d469414b51ebf6815123fbde5",
+      "bytes": 288966,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:05.639752+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6159.jpg",
+      "local_path": "2019/08/BDF6159.jpg",
+      "sha256": "410fa7b9063d8b346e3ee21094d9a1e7e9354ce33882144f24f88132461e75e4",
+      "bytes": 223237,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:06.693045+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6160.jpg",
+      "local_path": "2019/08/BDF6160.jpg",
+      "sha256": "170d31625098559dcb56baa8b52e0da2286a58b715db61639362c8ef48329845",
+      "bytes": 262792,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:07.748425+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6165.jpg",
+      "local_path": "2019/08/BDF6165.jpg",
+      "sha256": "592c52911da527b69a81dc91afb1129b5dd2b9713e22165f7f68d8fc06afff4a",
+      "bytes": 278091,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:08.799728+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6167.jpg",
+      "local_path": "2019/08/BDF6167.jpg",
+      "sha256": "77e5186e60306c160b3176cb82f24fe8c81845a3d684b935dedc51cbc75ed1f2",
+      "bytes": 216430,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:09.857455+00:00",
+      "referenced_by": [
+        "ons-koningsoord-berkel-enschot"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6202.jpg",
+      "local_path": "2019/08/BDF6202.jpg",
+      "sha256": "41c985781ef76d811157ca0e1c41c137e558d260e35b6000ea7bbb3dd50ca7ba",
+      "bytes": 278360,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:10.904711+00:00",
+      "referenced_by": [
+        "aart-co-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6208.jpg",
+      "local_path": "2019/08/BDF6208.jpg",
+      "sha256": "10eec74f3195bac87331c33c27f7b328dda7a8b606c2cae90668dc1c8382a472",
+      "bytes": 297064,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:12.035394+00:00",
+      "referenced_by": [
+        "aart-co-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6216-700x450.jpg",
+      "local_path": "2019/08/BDF6216-700x450.jpg",
+      "sha256": "3916330358f739567e8a1b433a3de5052e6f02e3a89de200c5274c2601067523",
+      "bytes": 66233,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:12.842916+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6216.jpg",
+      "local_path": "2019/08/BDF6216.jpg",
+      "sha256": "e6f8d0a6a1b08178839a2fc148681be59c2d1f8a129e6c6014c7bd3294a34095",
+      "bytes": 264443,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:13.961272+00:00",
+      "referenced_by": [
+        "aart-co-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6223.jpg",
+      "local_path": "2019/08/BDF6223.jpg",
+      "sha256": "44228f7fd264b9c3756a6dfd778c7a9de854ab204a794176d6b035a7285b1124",
+      "bytes": 269100,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:15.130597+00:00",
+      "referenced_by": [
+        "aart-co-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6225.jpg",
+      "local_path": "2019/08/BDF6225.jpg",
+      "sha256": "677f726641bc3ea7c06de5cdab20a1ffdb3adee9666a48916bb894add1101a04",
+      "bytes": 308577,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:16.264588+00:00",
+      "referenced_by": [
+        "aart-co-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6228.jpg",
+      "local_path": "2019/08/BDF6228.jpg",
+      "sha256": "64f0edf4405f18b84169efa8eaf48f68d1acad07caead6125da64c69298c5a11",
+      "bytes": 340547,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:17.455113+00:00",
+      "referenced_by": [
+        "aart-co-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6238.jpg",
+      "local_path": "2019/08/BDF6238.jpg",
+      "sha256": "ac5b076c583fc7eebf6764de27fe99aa9b7442f0b3b7f05b937aa0032e14cd7d",
+      "bytes": 181512,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:18.389606+00:00",
+      "referenced_by": [
+        "aart-co-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6261-700x450.jpg",
+      "local_path": "2019/08/BDF6261-700x450.jpg",
+      "sha256": "1afc64ff021a12843c9123df7d010c713b733da2447c0b30ab3ebb9e1a50d0bb",
+      "bytes": 69008,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:19.159541+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6261.jpg",
+      "local_path": "2019/08/BDF6261.jpg",
+      "sha256": "1845f969880a6c56a6c83aab91844aa17f67591afea3a8583f26bbd5a52be96f",
+      "bytes": 415908,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:20.312084+00:00",
+      "referenced_by": [
+        "it-support-groep-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6263.jpg",
+      "local_path": "2019/08/BDF6263.jpg",
+      "sha256": "5e9980c0202906c7c29fc8c19b4271aed84420f9f6cf672d311364e4d7c05836",
+      "bytes": 130233,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:21.178977+00:00",
+      "referenced_by": [
+        "gespannen-wanden",
+        "it-support-groep-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6267.jpg",
+      "local_path": "2019/08/BDF6267.jpg",
+      "sha256": "800d4f2d3b296cc15dfb0761556e383a7f0208cbefd916a0e137fd7b980682ef",
+      "bytes": 161671,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:22.165341+00:00",
+      "referenced_by": [
+        "it-support-groep-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6273.jpg",
+      "local_path": "2019/08/BDF6273.jpg",
+      "sha256": "a38455e555ec61990db71d75bc376416df368ae17cf397480919c26c702dec0b",
+      "bytes": 194615,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:23.067742+00:00",
+      "referenced_by": [
+        "it-support-groep-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6278.jpg",
+      "local_path": "2019/08/BDF6278.jpg",
+      "sha256": "f731ab884bab7fe6c39b66c2afeb33c1da0b00de09c17d84d0612c8588c9aad7",
+      "bytes": 384704,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:24.196301+00:00",
+      "referenced_by": [
+        "it-support-groep-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6280.jpg",
+      "local_path": "2019/08/BDF6280.jpg",
+      "sha256": "0f712905b3f82e49af2d9e1b49664670f9160f95d6f5970ca880df3ff65334d3",
+      "bytes": 166209,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:25.075693+00:00",
+      "referenced_by": [
+        "it-support-groep-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6286.jpg",
+      "local_path": "2019/08/BDF6286.jpg",
+      "sha256": "a4f9d00c05e3b4e41d049f854fc2473ee861b5be4586f3bab253ebb778afc67e",
+      "bytes": 174344,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:26.074105+00:00",
+      "referenced_by": [
+        "it-support-groep-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6393-700x450.jpg",
+      "local_path": "2019/08/BDF6393-700x450.jpg",
+      "sha256": "0c315b64bc5fdde936ba593eba5965fc6168b1b4a1b8ac8c11fb58bb4e13f6e3",
+      "bytes": 69037,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:26.867895+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6393.jpg",
+      "local_path": "2019/08/BDF6393.jpg",
+      "sha256": "397bfd0af1287730bf8a27d53d1b3114fb7529f171483908f6f460228e950f62",
+      "bytes": 143307,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:27.770691+00:00",
+      "referenced_by": [
+        "entree-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6395-1.jpg",
+      "local_path": "2019/08/BDF6395-1.jpg",
+      "sha256": "8584cbcb7fb637e62348e926f1c32eefee19e9ca7ee63ea9198099aaacbe0ae7",
+      "bytes": 97924,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:28.635920+00:00",
+      "referenced_by": [
+        "entree-spandesign-tilburg",
+        "spanplafond-voor-bedrijfsruimtes"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6395.jpg",
+      "local_path": "2019/08/BDF6395.jpg",
+      "sha256": "17292049254d474377f4165f0c33359eccd4c5cbb937b21dac57ca37f0e0d937",
+      "bytes": 394820,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:29.804965+00:00",
+      "referenced_by": [
+        "entree-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6396.jpg",
+      "local_path": "2019/08/BDF6396.jpg",
+      "sha256": "84b5f46b3642fe93f83258a98f3d260bb29a2922064139d11bfaac2a9167e8b1",
+      "bytes": 406013,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:30.970640+00:00",
+      "referenced_by": [
+        "kantoor-spandesign-tilburg",
+        "spanplafond"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6401.jpg",
+      "local_path": "2019/08/BDF6401.jpg",
+      "sha256": "6c5ed0df63f8b0d11ffba92d458d22db34edc16dd9dbe76edecba6640af931e2",
+      "bytes": 448995,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:31.983222+00:00",
+      "referenced_by": [
+        "entree-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6405.jpg",
+      "local_path": "2019/08/BDF6405.jpg",
+      "sha256": "79aa212e603e3b282dff9eeba0d29d57238f194e27b3d771910c137f196ed268",
+      "bytes": 128374,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:32.903226+00:00",
+      "referenced_by": [
+        "entree-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6408.jpg",
+      "local_path": "2019/08/BDF6408.jpg",
+      "sha256": "9f26be03df41125ddf28c66e6c05cf92f3757b03957e154ae433873ea701b668",
+      "bytes": 155565,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:33.901144+00:00",
+      "referenced_by": [
+        "kantoor-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6413.jpg",
+      "local_path": "2019/08/BDF6413.jpg",
+      "sha256": "211d489e06a8eac05ffe512e9fabb0673dc7be84b14a71296f218046de71976e",
+      "bytes": 467957,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:35.178153+00:00",
+      "referenced_by": [
+        "kantoor-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6416.jpg",
+      "local_path": "2019/08/BDF6416.jpg",
+      "sha256": "a1bfaf28f67649f7cba07cd7efc58b49b15642d04e515ad3fb9377c5a9f03210",
+      "bytes": 345381,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:36.198618+00:00",
+      "referenced_by": [
+        "kantoor-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6425-700x450.jpg",
+      "local_path": "2019/08/BDF6425-700x450.jpg",
+      "sha256": "125ad090a1337ae94c5e36d59d01c770fddf60839c30783af937e5c28b711fd3",
+      "bytes": 52559,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:37.002433+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6425.jpg",
+      "local_path": "2019/08/BDF6425.jpg",
+      "sha256": "f4058608801df0a885e0c3e55e178550b4a61c2fde0ffe25697bc4ec7801252a",
+      "bytes": 132829,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:38.009340+00:00",
+      "referenced_by": [
+        "home",
+        "kantoor-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6432.jpg",
+      "local_path": "2019/08/BDF6432.jpg",
+      "sha256": "1e961eac42785360dbd1168f73329ec1de9ca4c8661e658f70b22a0d1bb63ca4",
+      "bytes": 356093,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:39.028656+00:00",
+      "referenced_by": [
+        "kantoor-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF6441.jpg",
+      "local_path": "2019/08/BDF6441.jpg",
+      "sha256": "15398f96e61829c8b9c3b8bb236430b95fe1a4554fc9e46ca18d3edc7ac222b5",
+      "bytes": 349827,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:40.104728+00:00",
+      "referenced_by": [
+        "kantoor-spandesign-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7510.jpg",
+      "local_path": "2019/08/BDF7510.jpg",
+      "sha256": "d130b0d523753d3179bf0c7be215034ee422e59bb7f782fd65457e23890f3a6d",
+      "bytes": 329990,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:41.145288+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7517-700x450.jpg",
+      "local_path": "2019/08/BDF7517-700x450.jpg",
+      "sha256": "38157368d0c80522b976d81735b213441b7976ead6003836f589905148012fb6",
+      "bytes": 50468,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:41.953817+00:00",
+      "referenced_by": [
+        "particulieren",
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7517.jpg",
+      "local_path": "2019/08/BDF7517.jpg",
+      "sha256": "1e03c3f66dabe941545a039282f90a69c8e5f3b8ec479b3d0bfadacd11846565",
+      "bytes": 201945,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:43.112961+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7530.jpg",
+      "local_path": "2019/08/BDF7530.jpg",
+      "sha256": "491df87f9476abf632f3dcd2902baa314eb3eac4f37d54165b8f1dcb083006a6",
+      "bytes": 265400,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:44.271426+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7536.jpg",
+      "local_path": "2019/08/BDF7536.jpg",
+      "sha256": "edae8f8c0baaa6042570e4ae98bdcb3e4758f08ae962e0b2ed13a7e10613db3c",
+      "bytes": 270929,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:45.403924+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7550.jpg",
+      "local_path": "2019/08/BDF7550.jpg",
+      "sha256": "fab92dff1f52812130f4c3fa9bb5daea92ee5d81747c098a978e57d4948b2308",
+      "bytes": 323327,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:46.415345+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7553.jpg",
+      "local_path": "2019/08/BDF7553.jpg",
+      "sha256": "060edd6524e03e3dc382c8f18b3c018bbb9d7121855ba90227df15004e3fb1d0",
+      "bytes": 282273,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:47.583793+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7555.jpg",
+      "local_path": "2019/08/BDF7555.jpg",
+      "sha256": "15eb9f657354c9731c243339f3e53b941e7858821d0d743f1c5c0220ea797967",
+      "bytes": 189151,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:48.470082+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/BDF7559.jpg",
+      "local_path": "2019/08/BDF7559.jpg",
+      "sha256": "8f987b14794b8b2907f44c13804c44a6166d81a7c38d550cff93ee1e662bb546",
+      "bytes": 144149,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:49.394633+00:00",
+      "referenced_by": [
+        "woonhuis-goirle"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Broers-interieurprojecten-Neven-Fotografie-0027-WEB.jpg",
+      "local_path": "2019/08/Broers-interieurprojecten-Neven-Fotografie-0027-WEB.jpg",
+      "sha256": "ac5e1de63395f3a0da2d95b7387f1149fca17f7497db0c3d95e4373fb0f49913",
+      "bytes": 247426,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:50.504482+00:00",
+      "referenced_by": [
+        "mars-food-europe-veghel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0007-2.jpg",
+      "local_path": "2019/08/DSC_0007-2.jpg",
+      "sha256": "deced17e2f9e3dfd6233fc69c3d79297eb75a4cf54ee018dcb6053f59f92689c",
+      "bytes": 70081,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:51.411444+00:00",
+      "referenced_by": [
+        "wenteltrap-utrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0013-2-700x450.jpg",
+      "local_path": "2019/08/DSC_0013-2-700x450.jpg",
+      "sha256": "8b699c8bd819dcd1b9fc90de4d680b0848e0bb7d60afa27a3f6b39b339a8447b",
+      "bytes": 39315,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:52.203691+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0013-2.jpg",
+      "local_path": "2019/08/DSC_0013-2.jpg",
+      "sha256": "8eac1b2453bb51bf323f0a5ad039eda273f3450ce39cdc75447a0915da579c84",
+      "bytes": 100713,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:53.071946+00:00",
+      "referenced_by": [
+        "wenteltrap-utrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0021-3.jpg",
+      "local_path": "2019/08/DSC_0021-3.jpg",
+      "sha256": "83abe17c3f60b6f7c4f70aac65ad08d685f3bef4afef89bf04baaa083ebdfca0",
+      "bytes": 361857,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:54.110990+00:00",
+      "referenced_by": [
+        "wenteltrap-utrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0026-3.jpg",
+      "local_path": "2019/08/DSC_0026-3.jpg",
+      "sha256": "ddaf1271471dac51921979425d23caa4d04fffe74fe02ea6be2b64803d232cdf",
+      "bytes": 94607,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:55.073780+00:00",
+      "referenced_by": [
+        "wenteltrap-utrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0026-3_4kant_72dpi.jpg",
+      "local_path": "2019/08/DSC_0026-3_4kant_72dpi.jpg",
+      "sha256": "fae95296775442a166d51e0cfbd6ba57679572ecc4b4fe5e9214fbd0728216f9",
+      "bytes": 377398,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:56.125412+00:00",
+      "referenced_by": [
+        "spanplafond-voor-bedrijfsruimtes",
+        "wenteltrap-utrecht"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0358.jpg",
+      "local_path": "2019/08/DSC_0358.jpg",
+      "sha256": "8aed7f7d251377e2fd57bfa2b1e8acfc14ef497f29a58256aefe93619b60db80",
+      "bytes": 156590,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:57.035063+00:00",
+      "referenced_by": [
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0363.jpg",
+      "local_path": "2019/08/DSC_0363.jpg",
+      "sha256": "4491a3d285257cbcda5f6b6edfa4005a2fbcc807b6a4fd7965f57bb4e3db0761",
+      "bytes": 140874,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:57.929446+00:00",
+      "referenced_by": [
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0368-700x450.jpg",
+      "local_path": "2019/08/DSC_0368-700x450.jpg",
+      "sha256": "ee485da43f9f9e280da4f226ecbb9dd739343f22a71d833a8b697c2755a36e51",
+      "bytes": 34312,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:58.704642+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0368.jpg",
+      "local_path": "2019/08/DSC_0368.jpg",
+      "sha256": "f8ac6aa8a3b7ef022cc5abdbae2b2c457ad5ed4d740a3e636bfec1d6166ca993",
+      "bytes": 128129,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:38:59.564688+00:00",
+      "referenced_by": [
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0370.jpg",
+      "local_path": "2019/08/DSC_0370.jpg",
+      "sha256": "ae490cdb06f820baa30b417fa69038d74489162bb9148173b10fb0e067e103a0",
+      "bytes": 120330,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:00.437931+00:00",
+      "referenced_by": [
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0371.jpg",
+      "local_path": "2019/08/DSC_0371.jpg",
+      "sha256": "494e02718299bfd097b89001a6dd68bf59189c4dfb1d7ae931a721b65db60313",
+      "bytes": 125289,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:01.330575+00:00",
+      "referenced_by": [
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0375.jpg",
+      "local_path": "2019/08/DSC_0375.jpg",
+      "sha256": "cd6d534700fdc74dd81cf0dafa7a01195f406d5a71dc86642f8b1edced9c427a",
+      "bytes": 67552,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:02.147464+00:00",
+      "referenced_by": [
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0898.jpg",
+      "local_path": "2019/08/DSC_0898.jpg",
+      "sha256": "bbc7874a3c5972d9f000d0b87840ac4a84039847365c4117b5fb1a24ec1f3d9b",
+      "bytes": 182926,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:03.197820+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0902.jpg",
+      "local_path": "2019/08/DSC_0902.jpg",
+      "sha256": "d74f8ca118ae1210b5cf846a5c1e3ee92a47ee3ff063c173ecc47ae67f6ea639",
+      "bytes": 196480,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:04.100345+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0903.jpg",
+      "local_path": "2019/08/DSC_0903.jpg",
+      "sha256": "97aaa4edfcd522fb510b37ea3a0416b46b185868dd0a51d3f01d97dde59988d2",
+      "bytes": 174583,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:04.987869+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0907.jpg",
+      "local_path": "2019/08/DSC_0907.jpg",
+      "sha256": "bf7531479291273e4cc9e5a809f7bf2da057be0d19013375451c221e5737c51a",
+      "bytes": 156092,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:05.956600+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0908.jpg",
+      "local_path": "2019/08/DSC_0908.jpg",
+      "sha256": "6c4cd706ce5c589a55c9b27b31df552c196ac685341e48109f2a049ffc592f2f",
+      "bytes": 206436,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:07.098582+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0909.jpg",
+      "local_path": "2019/08/DSC_0909.jpg",
+      "sha256": "f325d6f636fa0911cd4cbe6111805243e30b20ae6e9ed5fea37028bff780adc9",
+      "bytes": 197981,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:08.124326+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0910-700x450.jpg",
+      "local_path": "2019/08/DSC_0910-700x450.jpg",
+      "sha256": "6347919e4a93190f6e56f2e18118aa49e389cce87f0ab815b73d13ef7d17d913",
+      "bytes": 67989,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:08.955850+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0910.jpg",
+      "local_path": "2019/08/DSC_0910.jpg",
+      "sha256": "1444f2451e6283b10bedd7984a462093b4f9d38a6cf09a3866200a8af8af3da5",
+      "bytes": 233447,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:09.979394+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0912.jpg",
+      "local_path": "2019/08/DSC_0912.jpg",
+      "sha256": "a05da53ce87fe793e86f72c2b16b32b499bd50cfe52e8665b2440bdbcd8c7584",
+      "bytes": 218590,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:11.108984+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_0915.jpg",
+      "local_path": "2019/08/DSC_0915.jpg",
+      "sha256": "a786ba715d844cf6b26e762529ee8ef3fe761cdb40e5dd294cd8260edfd1f381",
+      "bytes": 231939,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:12.301488+00:00",
+      "referenced_by": [
+        "prins-heerlijk-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_1280_1.jpg",
+      "local_path": "2019/08/DSC_1280_1.jpg",
+      "sha256": "7eea92527554569c4eb6a06d44e9c8531249b62bd1b717e90e0101e67da60e64",
+      "bytes": 202024,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:13.308751+00:00",
+      "referenced_by": [
+        "passage-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_1323-700x450.jpg",
+      "local_path": "2019/08/DSC_1323-700x450.jpg",
+      "sha256": "f90834a8c6753b0b5b8587386007c6949fb41f1f9858ab39f99a9576ef36ce99",
+      "bytes": 59661,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:14.126741+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_1323.jpg",
+      "local_path": "2019/08/DSC_1323.jpg",
+      "sha256": "6ae0bd3bf07c0e5025abf2f96034fe2a8be97603f705dc5c44e6f133c3dd8379",
+      "bytes": 197870,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:15.106452+00:00",
+      "referenced_by": [
+        "passage-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/DSC_1337.jpg",
+      "local_path": "2019/08/DSC_1337.jpg",
+      "sha256": "1bfddc49910a271b07d010c4e2a10d8ce0cf8c0b984b0e28048ad0018aa4cb49",
+      "bytes": 288653,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:16.154280+00:00",
+      "referenced_by": [
+        "passage-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Endemol-1.jpg",
+      "local_path": "2019/08/Endemol-1.jpg",
+      "sha256": "e7cbdda623f1a73766f0054f9bffa1c01479c2b723695e67324e325bb92ab2d7",
+      "bytes": 363519,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:17.224465+00:00",
+      "referenced_by": [
+        "receptie-endemol-amsterdam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Endemol-2.jpg",
+      "local_path": "2019/08/Endemol-2.jpg",
+      "sha256": "aa2b7da87b92f30812f851497d3b04bb2f7165948d6aa20e2a7cdf13e2a7b23f",
+      "bytes": 477049,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:18.521620+00:00",
+      "referenced_by": [
+        "receptie-endemol-amsterdam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Endemol-3.jpg",
+      "local_path": "2019/08/Endemol-3.jpg",
+      "sha256": "fff9b8fce7854374d9ddf471db804f0368b612057d6e2300d318a506f176a524",
+      "bytes": 376323,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:19.641990+00:00",
+      "referenced_by": [
+        "receptie-endemol-amsterdam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Endemol-4.jpg",
+      "local_path": "2019/08/Endemol-4.jpg",
+      "sha256": "4c4a3a725b2aa0606236774733444ad4c8a1d300a21297d1cdbb9716bbc2be72",
+      "bytes": 312860,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:20.736767+00:00",
+      "referenced_by": [
+        "receptie-endemol-amsterdam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Endemol-5.jpg",
+      "local_path": "2019/08/Endemol-5.jpg",
+      "sha256": "89d26305340fa6f7c9e3976bccd5384c40fbcfffa9f30d24accdfd4da5a859dd",
+      "bytes": 336566,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:21.813705+00:00",
+      "referenced_by": [
+        "lichtarmaturen-en-objecten",
+        "receptie-endemol-amsterdam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Endemol-6-700x450.jpg",
+      "local_path": "2019/08/Endemol-6-700x450.jpg",
+      "sha256": "b8883c48c02aa929cfc0990c3f0c839747fcdb0c5c61dff111ed9eef645e80d3",
+      "bytes": 94257,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:22.775727+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Endemol-6.jpg",
+      "local_path": "2019/08/Endemol-6.jpg",
+      "sha256": "b6f4c88b107262927de9cc2c0e9674dfe73c81bd38e2df5012697c007bf97978",
+      "bytes": 319538,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:23.833723+00:00",
+      "referenced_by": [
+        "receptie-endemol-amsterdam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4038-HDR-LOGO_72dpi-.jpg",
+      "local_path": "2019/08/H0A4038-HDR-LOGO_72dpi-.jpg",
+      "sha256": "0ea2c104ddf688ddca09213610053158f503989e6116ff4c094b5051c7532976",
+      "bytes": 193376,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:24.758148+00:00",
+      "referenced_by": [
+        "at-sea-dronten",
+        "spanplafond-voor-bedrijfsruimtes"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4049-HDR-LOGO_72dpi--700x450.jpg",
+      "local_path": "2019/08/H0A4049-HDR-LOGO_72dpi--700x450.jpg",
+      "sha256": "38c6026192dfd9b3bef7c79ca49976fc7c1f61fcf9433ac27fa675db7ef75af9",
+      "bytes": 103740,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:25.791440+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4049-HDR-LOGO_72dpi-.jpg",
+      "local_path": "2019/08/H0A4049-HDR-LOGO_72dpi-.jpg",
+      "sha256": "d5a9e49d51500bb012698dd7fc3f57796ba0050cd482d1dd48e9e27bf8b73ae5",
+      "bytes": 175548,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:26.758187+00:00",
+      "referenced_by": [
+        "at-sea-dronten"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4073-HDR-LOGO_72dpi.jpg",
+      "local_path": "2019/08/H0A4073-HDR-LOGO_72dpi.jpg",
+      "sha256": "9de7a8771705ceb2dd26126f7e7d3b2bfa3ae8134144ee432178a93836a6a8ca",
+      "bytes": 212228,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:27.838189+00:00",
+      "referenced_by": [
+        "at-sea-dronten"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4088-HDR-LOGO_72dpi.jpg",
+      "local_path": "2019/08/H0A4088-HDR-LOGO_72dpi.jpg",
+      "sha256": "b6b08dff7cf50175c62a96e5412456470c3a7f00994dc7b331c41bc632ddc55c",
+      "bytes": 175739,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:28.747880+00:00",
+      "referenced_by": [
+        "at-sea-dronten"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4093-HDR-bewerkt-LOGO_72dpi.jpg",
+      "local_path": "2019/08/H0A4093-HDR-bewerkt-LOGO_72dpi.jpg",
+      "sha256": "ba34d65668a53be93b2b88e482e854931357e876dc6f39ed573d561aed1f190e",
+      "bytes": 226596,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:29.761672+00:00",
+      "referenced_by": [
+        "at-sea-dronten"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4093-HDR-bewerkt-LOGO_72dpi_4kant.jpg",
+      "local_path": "2019/08/H0A4093-HDR-bewerkt-LOGO_72dpi_4kant.jpg",
+      "sha256": "3fe87ea0a80967f2191f7cb18457d93b9cd88800fad3e938f6abc82db68d5de0",
+      "bytes": 179410,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:30.664057+00:00",
+      "referenced_by": [
+        "at-sea-dronten"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/H0A4108-HDR-bewerkt-LOGO_72dpi.jpg",
+      "local_path": "2019/08/H0A4108-HDR-bewerkt-LOGO_72dpi.jpg",
+      "sha256": "90d20a6625971f6875cc16874bb4af5f2efdf983694636d11ce0809355384eb6",
+      "bytes": 245047,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:31.787266+00:00",
+      "referenced_by": [
+        "at-sea-dronten"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/HAS-1.jpg",
+      "local_path": "2019/08/HAS-1.jpg",
+      "sha256": "fcbc3c7eafcc452e8ae6494d784c1c5ad12eb7be2cbb05d632cedbcbad01f602",
+      "bytes": 70633,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:32.658473+00:00",
+      "referenced_by": [
+        "has-hogeschool-s-hertogenbosch"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/HAS-2.jpg",
+      "local_path": "2019/08/HAS-2.jpg",
+      "sha256": "2820abfcc0fd907a0dc5315d1a85d71d97a56a44f05495eba56d158f72e863bf",
+      "bytes": 77377,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:33.560809+00:00",
+      "referenced_by": [
+        "has-hogeschool-s-hertogenbosch"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/HAS-3-640x450.jpg",
+      "local_path": "2019/08/HAS-3-640x450.jpg",
+      "sha256": "cad58ee4203c4416c374e7b5cb2934b5460c70375741b44e0f97d1f14892d66e",
+      "bytes": 42740,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:34.376048+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/HAS-3.jpg",
+      "local_path": "2019/08/HAS-3.jpg",
+      "sha256": "0934f4da0ad878b056f9962bd52459d02d42ed3942d794a34e08dceffc76658f",
+      "bytes": 88729,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:35.294534+00:00",
+      "referenced_by": [
+        "has-hogeschool-s-hertogenbosch"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/HAS-4-e1565009381422.jpg",
+      "local_path": "2019/08/HAS-4-e1565009381422.jpg",
+      "sha256": "213f0aa528fdc769816259c35681a8912d71837222718a4b28472e0e05bad77a",
+      "bytes": 37626,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:36.040433+00:00",
+      "referenced_by": [
+        "has-hogeschool-s-hertogenbosch"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/HAS-5.jpg",
+      "local_path": "2019/08/HAS-5.jpg",
+      "sha256": "0114a36aa9e99d2c9077c41ebd172c0963097c222c36a221d91b3d3b330aa69b",
+      "bytes": 100809,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:36.923295+00:00",
+      "referenced_by": [
+        "has-hogeschool-s-hertogenbosch"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/J4A1776_77_78_79_80-bewerkt.jpg",
+      "local_path": "2019/08/J4A1776_77_78_79_80-bewerkt.jpg",
+      "sha256": "dc62fa59e7f3ce0275eba5e8788ffe91285892902511297c6b2b19e10fb1e51d",
+      "bytes": 282868,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:37.970605+00:00",
+      "referenced_by": [
+        "rmr-inspiratieruimtes-moergestel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/J4A1801_2_3_4_5-bewerkt.jpg",
+      "local_path": "2019/08/J4A1801_2_3_4_5-bewerkt.jpg",
+      "sha256": "1b48371985d62b600bb95975c179f33d304d13467fea67f9e20e70e5359ff074",
+      "bytes": 275179,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:38.990829+00:00",
+      "referenced_by": [
+        "over-ons",
+        "rmr-inspiratieruimtes-moergestel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/J4A1811_2_3_4_5.jpg",
+      "local_path": "2019/08/J4A1811_2_3_4_5.jpg",
+      "sha256": "1938b8361e4df416da33b1a27348daf21dc21c974813f0f49aa4331a7d3e0a76",
+      "bytes": 252514,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:40.025899+00:00",
+      "referenced_by": [
+        "rmr-inspiratieruimtes-moergestel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/J4A1816_17_18_19_20.jpg",
+      "local_path": "2019/08/J4A1816_17_18_19_20.jpg",
+      "sha256": "f1ec64b5174c58d341d04aff0f6031cd0b3185da6042e44eca21093b3c61f27e",
+      "bytes": 191127,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:40.990832+00:00",
+      "referenced_by": [
+        "rmr-inspiratieruimtes-moergestel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/J4A1871_2_3_4_5.jpg",
+      "local_path": "2019/08/J4A1871_2_3_4_5.jpg",
+      "sha256": "7d3cd39fd8d820658a758c7e1b24f728c3587029b807fe8a257eea504d921788",
+      "bytes": 149756,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:41.858066+00:00",
+      "referenced_by": [
+        "rmr-inspiratieruimtes-moergestel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3049-3-700x450.jpg",
+      "local_path": "2019/08/MG_3049-3-700x450.jpg",
+      "sha256": "641f9ee4feaea2eb3cb516c71fd4b25253cba869dfecb86218e482e504af42ae",
+      "bytes": 59984,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:42.644195+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3049-3_4kant72dpi.jpg",
+      "local_path": "2019/08/MG_3049-3_4kant72dpi.jpg",
+      "sha256": "848c1c720d0beff4026a9ff45c6bd4744107b3b712f97984892cfc82508c38b7",
+      "bytes": 361365,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:43.751851+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk",
+        "spanplafond"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3062.jpg",
+      "local_path": "2019/08/MG_3062.jpg",
+      "sha256": "d17ebe1cf18a8f9b96cf1ef5ba5e78cce2691ea8bfa79b2745ca1d0075dfe6db",
+      "bytes": 164003,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:44.680051+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3092-2.jpg",
+      "local_path": "2019/08/MG_3092-2.jpg",
+      "sha256": "c566d5937f3786d51c55df2816497445484d4ee1d5aa5f77ba13d0a6819288d5",
+      "bytes": 140974,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:45.642252+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3095.jpg",
+      "local_path": "2019/08/MG_3095.jpg",
+      "sha256": "2645e805be2a13ae40315a0bbc4d55f6b69348676781fb728ca9a66aaa070fb5",
+      "bytes": 129378,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:46.551796+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3102.jpg",
+      "local_path": "2019/08/MG_3102.jpg",
+      "sha256": "6735e783997e76670d06e902daa1932414d875ac7d2109e2e1325f972127542f",
+      "bytes": 123345,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:47.461181+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3103.jpg",
+      "local_path": "2019/08/MG_3103.jpg",
+      "sha256": "7f4063885fca7bf3e021aa12901106bfc5cac320ac588c35aeaea59f2a9c640c",
+      "bytes": 102942,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:48.350471+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3110.jpg",
+      "local_path": "2019/08/MG_3110.jpg",
+      "sha256": "109e03ffaf84a61bf5ceb9b9446b92a2ea9db1b13337e8a6d6804dbd260bd5e1",
+      "bytes": 121484,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:49.213304+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/MG_3111.jpg",
+      "local_path": "2019/08/MG_3111.jpg",
+      "sha256": "22d9ae5fc82f2224d1bfe85771814d2512a98e8a1dd23004ac9e54d8df1b2b3b",
+      "bytes": 133942,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:50.170743+00:00",
+      "referenced_by": [
+        "kookstudio-van-beckhoven-oisterwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Mars-Food-Europe-0018-WEB-700x450.jpg",
+      "local_path": "2019/08/Mars-Food-Europe-0018-WEB-700x450.jpg",
+      "sha256": "1f75b22e1e1ce32454e0c7dcc6dee2d0819227778d2b6a46625aca0c5eb215f7",
+      "bytes": 68581,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:51.007907+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Mars-Food-Europe-0018-WEB.jpg",
+      "local_path": "2019/08/Mars-Food-Europe-0018-WEB.jpg",
+      "sha256": "7f0209ad7076919611ce04982c4853e59fe7e15a387cf79df2c2deeed6511325",
+      "bytes": 370358,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:52.194835+00:00",
+      "referenced_by": [
+        "mars-food-europe-veghel"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/PWC-CF007662.jpg",
+      "local_path": "2019/08/PWC-CF007662.jpg",
+      "sha256": "79c9d396ba77dffa607aa692767702e7a00d30b7bc77a01602dc3cbd0404e594",
+      "bytes": 220421,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:53.310340+00:00",
+      "referenced_by": [
+        "price-waterhouse-cooper"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/PWC-CF007668.jpg",
+      "local_path": "2019/08/PWC-CF007668.jpg",
+      "sha256": "a74f872451394374c2fe10c8726c91e10887b7a1f8c716c986d8aefb52d3241d",
+      "bytes": 224492,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:54.412504+00:00",
+      "referenced_by": [
+        "price-waterhouse-cooper"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/PWC-CF007682.jpg",
+      "local_path": "2019/08/PWC-CF007682.jpg",
+      "sha256": "f1b2281ca2c00f2e20a49416f16d9f024cefbfc443f5f5f395a0313014cefc33",
+      "bytes": 206171,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:55.574385+00:00",
+      "referenced_by": [
+        "price-waterhouse-cooper"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/PWC-CF007707p.jpg",
+      "local_path": "2019/08/PWC-CF007707p.jpg",
+      "sha256": "8fee3b5ac58b21c76ad7d3d6df56f1e9e1bf5aaa1233f6001b421e99fb99eb81",
+      "bytes": 183846,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:56.539068+00:00",
+      "referenced_by": [
+        "price-waterhouse-cooper"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/PWC-CF007724-700x450.jpg",
+      "local_path": "2019/08/PWC-CF007724-700x450.jpg",
+      "sha256": "acdbf64059a2a31b70d4c407f22a8cdef8f5f3387373d3bac2af42dfc8a26b80",
+      "bytes": 47246,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:57.391337+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/PWC-CF007724.jpg",
+      "local_path": "2019/08/PWC-CF007724.jpg",
+      "sha256": "6b48f83e8be142779157b9d6a4dc5e3622ee8485b687549e62ea0be04ecd74f8",
+      "bytes": 165192,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:58.342800+00:00",
+      "referenced_by": [
+        "price-waterhouse-cooper"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-14.44.39-700x450.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-14.44.39-700x450.jpg",
+      "sha256": "8d1879f9038c052b23ead28894faabfca925a785ea5cafc4612fdcacd16167b5",
+      "bytes": 37728,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:39:59.101498+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-14.44.39.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-14.44.39.jpg",
+      "sha256": "70bc6be76e86b16aa940d6da60bfac702dd127dd683549dc7bdb00809dd70f28",
+      "bytes": 249868,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:00.116551+00:00",
+      "referenced_by": [
+        "interpolis-achmea-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-14.44.47.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-14.44.47.jpg",
+      "sha256": "4cc082ccf61e1094b39ed646c7a2c02a684633af3fd8569e921b4e3d29a74835",
+      "bytes": 165104,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:01.097793+00:00",
+      "referenced_by": [
+        "interpolis-achmea-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-14.44.56.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-14.44.56.jpg",
+      "sha256": "f0ea544daaee1e0a905badc170d7621be478dd50e21be16f41e85899a1e9f007",
+      "bytes": 137542,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:02.010199+00:00",
+      "referenced_by": [
+        "interpolis-achmea-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.16.51.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.16.51.jpg",
+      "sha256": "b7bba18ec4bb3f762263a9524e1fd6a98a97fe90325e493dc033c9feed3c292e",
+      "bytes": 277852,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:03.086642+00:00",
+      "referenced_by": [
+        "appartement-nesselande"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.16.59-700x450.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.16.59-700x450.jpg",
+      "sha256": "6d78738959b7e21a6e2dc6225d178f53988881bc6ff836058c9ce78b3a4ed352",
+      "bytes": 48553,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:03.851168+00:00",
+      "referenced_by": [
+        "particulieren",
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.16.59.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.16.59.jpg",
+      "sha256": "18310278a40ffac35e05d52bd05e354a8bfedf33d3a5f96f8d8052417c8945c7",
+      "bytes": 386617,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:04.911032+00:00",
+      "referenced_by": [
+        "appartement-nesselande"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.17.05.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.17.05.jpg",
+      "sha256": "adb8654408a970ff708549d9c2c2074156e69dfff59adaa58ea5d95ec593cca0",
+      "bytes": 336945,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:06.014024+00:00",
+      "referenced_by": [
+        "appartement-nesselande"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.17.11.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.17.11.jpg",
+      "sha256": "006ebdb62dc68ebed716deb2028b0e3ae5302d2479fe486617d0ed6ad3f85b7c",
+      "bytes": 322318,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:07.079875+00:00",
+      "referenced_by": [
+        "appartement-nesselande"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.04.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.04.jpg",
+      "sha256": "a60609f720f45da0d806b5190a987f2445bd46d72415abdcbc9c2f5cacf3537f",
+      "bytes": 157921,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:07.986235+00:00",
+      "referenced_by": [
+        "biennale-brabant-2012-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.10.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.10.jpg",
+      "sha256": "0280f7c4aee7aea5ac3be8e1b2fcf99ce6da1c44efac7b8e3ec34eb41ea38be2",
+      "bytes": 66596,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:08.789932+00:00",
+      "referenced_by": [
+        "biennale-brabant-2012-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.17-700x450.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.17-700x450.jpg",
+      "sha256": "1b596dd6a1c0289deb904d59987bfcd60569ed5c7d0fcae653708cd0ed0c174a",
+      "bytes": 69984,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:09.788094+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.17.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.17.jpg",
+      "sha256": "d51f1b4d96898a32b1d5d5b7c1ca29e587e3440f5168718fadbd5253149ff1f9",
+      "bytes": 144399,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:10.778452+00:00",
+      "referenced_by": [
+        "biennale-brabant-2012-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.32.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.32.jpg",
+      "sha256": "64bf45c4c75825428eba3e778d7d61c7b20b08aa4fd89fa75fe35b614257cbd4",
+      "bytes": 183052,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:11.687039+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.38-700x450.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.38-700x450.jpg",
+      "sha256": "d645960a561b7ec7645b0d0efd956d01c6ee776bc8dd8ae4038b4e9c81721196",
+      "bytes": 54564,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:12.449275+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.38.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.38.jpg",
+      "sha256": "6b4916033a09c4a6676d0ab6c6fccc7aec22e5489692f0d4f0b85ec2f3cda935",
+      "bytes": 115603,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:13.313633+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.44.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.44.jpg",
+      "sha256": "6c561f8d3ba081e6cee8c515291c3b57317370e75313b13ab46064797b03d21f",
+      "bytes": 156506,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:14.213494+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.45.51.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.45.51.jpg",
+      "sha256": "3cf192e531b84b5369fea0d343325cba169c4b4064d2159761eb8b35b84a416f",
+      "bytes": 132143,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:15.170685+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.46.00.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.46.00.jpg",
+      "sha256": "a54b8690ac8d5ead981b6b14f0d06e7e731fd30a9667d772ca7135b42bd42ffe",
+      "bytes": 198925,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:16.292643+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.46.08.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.46.08.jpg",
+      "sha256": "e4eaa7e47a2310b7cc30801d7e47369107a2469529c4ec2306520e08455bbd53",
+      "bytes": 200878,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:17.320618+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.46.16.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.46.16.jpg",
+      "sha256": "bd30bbc4d7ef5bc25db2166144ba28656f93e10ba9748de6fbc3e8c0416fb5d5",
+      "bytes": 392209,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:18.395970+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.46.24.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.46.24.jpg",
+      "sha256": "57d74e958b65900c428a12ca950f0e65378a215d0155307e61114812cdcb9860",
+      "bytes": 439280,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:19.501071+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.46.31.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.46.31.jpg",
+      "sha256": "7f2a89470e83696d43cc1f89dbb937a0980ffe5a026435fcf77cfd280e9a3bb6",
+      "bytes": 167004,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:20.381290+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.46.38.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.46.38.jpg",
+      "sha256": "99f3e08e67351032b878bfb2ad3eeb3d20387a29e2df11b333f70d6f238f3f04",
+      "bytes": 121826,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:21.396663+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/Schermafbeelding-2019-08-05-om-15.46.45.jpg",
+      "local_path": "2019/08/Schermafbeelding-2019-08-05-om-15.46.45.jpg",
+      "sha256": "ecc246cac4ec941a6134ddf76ec32d9b64466fd87d5f56fc8f7ebdbe929c9894",
+      "bytes": 345465,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:22.439287+00:00",
+      "referenced_by": [
+        "biennale-brabant-2015-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/header_xelion_2.jpg",
+      "local_path": "2019/08/header_xelion_2.jpg",
+      "sha256": "f708e9c076961d72642ae8141c610f683c0c6f72d05b4743cb37463a60d79607",
+      "bytes": 328814,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:23.640766+00:00",
+      "referenced_by": [
+        "xelion-delft"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper04.jpg",
+      "local_path": "2019/08/kuyper04.jpg",
+      "sha256": "b8685151222999e45cc0a1dd83fe88c7abc9af06cb68fc5c60fd2babea8812b1",
+      "bytes": 107994,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:24.625451+00:00",
+      "referenced_by": [
+        "de-kuyper-royal-distillers-schiedam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper19.jpg",
+      "local_path": "2019/08/kuyper19.jpg",
+      "sha256": "089d0edb011c5771e8d44c48c6f865468cacc521557dd8f98a9827c92f92da9c",
+      "bytes": 109053,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:25.512517+00:00",
+      "referenced_by": [
+        "de-kuyper-royal-distillers-schiedam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper27.jpg",
+      "local_path": "2019/08/kuyper27.jpg",
+      "sha256": "58d0fecbca82abf885091fa3f80721a32bf3d747efe5e5cbc6b23f32adbe1be4",
+      "bytes": 127602,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:26.502673+00:00",
+      "referenced_by": [
+        "de-kuyper-royal-distillers-schiedam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper29.jpg",
+      "local_path": "2019/08/kuyper29.jpg",
+      "sha256": "dc6773354148799f5fd173d7dfd21e52290aba370264d2e3740d5786179d89d4",
+      "bytes": 110276,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:27.498925+00:00",
+      "referenced_by": [
+        "de-kuyper-royal-distillers-schiedam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper54.jpg",
+      "local_path": "2019/08/kuyper54.jpg",
+      "sha256": "72806be954e9b66c654b7ae411e3be7471979b39574328515020d10fe017ba45",
+      "bytes": 93039,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:28.485889+00:00",
+      "referenced_by": [
+        "de-kuyper-royal-distillers-schiedam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper54_72-4kant.jpg",
+      "local_path": "2019/08/kuyper54_72-4kant.jpg",
+      "sha256": "10208e93c6abb4315ab7fcc9af2ccd2e22c4258425c4170da759bbca96ba4295",
+      "bytes": 339083,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:29.569476+00:00",
+      "referenced_by": [
+        "de-kuyper-royal-distillers-schiedam",
+        "over-ons",
+        "spanplafond-voor-bedrijfsruimtes"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper55-700x450.jpg",
+      "local_path": "2019/08/kuyper55-700x450.jpg",
+      "sha256": "f81fed7cf18b33f9872b8e8a5ff7ddcdebc82f3bbf4499306e221813ab91b800",
+      "bytes": 81469,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:30.585421+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/kuyper55.jpg",
+      "local_path": "2019/08/kuyper55.jpg",
+      "sha256": "97fd9fab6aeb7926a7ed9579d7790c78a128a99e658044316a09cd0ababe1d93",
+      "bytes": 150178,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:31.536772+00:00",
+      "referenced_by": [
+        "de-kuyper-royal-distillers-schiedam"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/sonos-10lr.jpg",
+      "local_path": "2019/08/sonos-10lr.jpg",
+      "sha256": "0a5c27903565a8855417760097646e4fcb466688515a2a45a3e92886c3ce8d77",
+      "bytes": 136011,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:32.443419+00:00",
+      "referenced_by": [
+        "sonos-hilversum"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/sonos-7lr.jpg",
+      "local_path": "2019/08/sonos-7lr.jpg",
+      "sha256": "0d6afb2f69f48f63a5ce5fdbd217a20ea0b340c9363ae44c4a131532f7d981c5",
+      "bytes": 113988,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:33.340035+00:00",
+      "referenced_by": [
+        "sonos-hilversum"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/sonos-8lr-700x450.jpg",
+      "local_path": "2019/08/sonos-8lr-700x450.jpg",
+      "sha256": "9d30dbc79c2ced2987bd07e22e20b634fead915ad54b336314bc67f1db44a08b",
+      "bytes": 69638,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:34.190755+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/sonos-8lr.jpg",
+      "local_path": "2019/08/sonos-8lr.jpg",
+      "sha256": "fad514e0c2d4016c62227fe2ce0e44e08745a138c20802a8ccf4692eb9eb645d",
+      "bytes": 218938,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:35.376845+00:00",
+      "referenced_by": [
+        "sonos-hilversum"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/08/sonos-9lr.jpg",
+      "local_path": "2019/08/sonos-9lr.jpg",
+      "sha256": "53da4e2a587fbbb0a2727e4e5d2fc733c19417f10e86a518956468ea15652b10",
+      "bytes": 130487,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:36.265108+00:00",
+      "referenced_by": [
+        "sonos-hilversum"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/10/Span-Design-Logo-RGB-v2.png",
+      "local_path": "2019/10/Span-Design-Logo-RGB-v2.png",
+      "sha256": "0b773c42f90ac990ee5bca2e84bb1f8cdd0db4c106c601109e902719956f80f6",
+      "bytes": 73154,
+      "content_type": "image/png",
+      "fetched_at": "2026-09-01T06:40:37.231014+00:00",
+      "referenced_by": [
+        "aart-co-tilburg",
+        "akoestische-oplossingen",
+        "appartement-nesselande",
+        "at-sea-dronten",
+        "biennale-brabant-2012-tilburg",
+        "biennale-brabant-2015-tilburg",
+        "contact",
+        "de-huyskamer-gilze",
+        "de-kuyper-royal-distillers-schiedam",
+        "downloads",
+        "entree-spandesign-tilburg",
+        "faq",
+        "first-impression-tilburg",
+        "gespannen-wanden",
+        "has-hogeschool-s-hertogenbosch",
+        "heilige-adrianuskerk-esbeek",
+        "home",
+        "huis-roodenburch-dordrecht",
+        "ijsbaan-stappegoor-tilburg",
+        "ijsselland-ziekenhuis-capelle-aan-den-ijssel",
+        "interpolis-achmea-tilburg",
+        "it-support-groep-tilburg",
+        "kantoor-spandesign-tilburg",
+        "kookstudio-van-beckhoven-oisterwijk",
+        "lichtarmaturen-en-objecten",
+        "mars-food-europe-veghel",
+        "ons-koningsoord-berkel-enschot",
+        "over-ons",
+        "particulieren",
+        "passage-oisterwijk",
+        "prins-heerlijk-tilburg",
+        "producten",
+        "receptie-endemol-amsterdam",
+        "referenties",
+        "rmr-inspiratieruimtes-moergestel",
+        "scholengemeenschap-de-rooi-pannen-tilburg",
+        "slagerij-hein-hendriks-tilburg",
+        "sonos-hilversum",
+        "spanplafond",
+        "spanplafond-voor-bedrijfsruimtes",
+        "subtropisch-zwembad-ooghduyne-julianadorp",
+        "theaters-tilburg",
+        "wenteltrap-utrecht",
+        "woonhuis-gilze",
+        "woonhuis-goirle",
+        "xelion-delft",
+        "zwembad-aquamar-katwijk",
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/10_BDF3389.jpg",
+      "local_path": "2019/12/10_BDF3389.jpg",
+      "sha256": "9f5ddc7fd867548dcfb90c7e6d30d3d74e65004478295925ee8a94e73703afd1",
+      "bytes": 122785,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:38.118833+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/11_BDF3394-700x450.jpg",
+      "local_path": "2019/12/11_BDF3394-700x450.jpg",
+      "sha256": "34d561fca59f0fd074e77b1d2bbdc768ed6992fc7d9481f8dc92061c6949056e",
+      "bytes": 50229,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:38.878970+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/11_BDF3394.jpg",
+      "local_path": "2019/12/11_BDF3394.jpg",
+      "sha256": "198dcc99d396f9c020a0d70c80e4684028ffdb67ea2d806a585c9f912abf9052",
+      "bytes": 161803,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:39.766751+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/12_BDF3406.jpg",
+      "local_path": "2019/12/12_BDF3406.jpg",
+      "sha256": "670c63afb7d7f163ffa2221160bbd0a0017624e3691f812e9bbee8c927eeccae",
+      "bytes": 116237,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:40.641176+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/13_BDF3407.jpg",
+      "local_path": "2019/12/13_BDF3407.jpg",
+      "sha256": "e5cb0341df077a8c9deb18137fb88cf2f51581b14c2af980f8cd92ac60912089",
+      "bytes": 89097,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:41.514796+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/14_BDF3409.jpg",
+      "local_path": "2019/12/14_BDF3409.jpg",
+      "sha256": "b1fcc85938a133d9d14d033020fb206720ced8cd6e43519bf178bb8f3c293e19",
+      "bytes": 83599,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:42.470430+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/1_BDF3358.jpg",
+      "local_path": "2019/12/1_BDF3358.jpg",
+      "sha256": "a87e263d8e36c95ab72caa808366525d04e926ad20d661bb92006a4cff80eee2",
+      "bytes": 156259,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:43.459248+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/1_BDF3468-700x450.jpg",
+      "local_path": "2019/12/1_BDF3468-700x450.jpg",
+      "sha256": "05e109a25309165055732ab1b7351dd2d8d6725d33694ab98541e3a172f0092d",
+      "bytes": 61897,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:44.201392+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/1_BDF3468.jpg",
+      "local_path": "2019/12/1_BDF3468.jpg",
+      "sha256": "4607bb69c6a6bccff3f69002589fa1b0ec2b06a88a41762395614a9264885baa",
+      "bytes": 203103,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:45.267144+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/1_BDF3587.jpg",
+      "local_path": "2019/12/1_BDF3587.jpg",
+      "sha256": "9a387c5661b42d9177b9ded6d95a00853992c52b5cdaad34cd6d91ba1d0c6bbb",
+      "bytes": 262506,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:46.382243+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/1_BDF3661.jpg",
+      "local_path": "2019/12/1_BDF3661.jpg",
+      "sha256": "8bab9a701482068ae0ad079bfc516f8323e49c9b3c5a7ea55eb4c9195a682688",
+      "bytes": 283050,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:47.464044+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/2_BDF3356.jpg",
+      "local_path": "2019/12/2_BDF3356.jpg",
+      "sha256": "9fadf2df45125fa70e801d764e55a486b8a9f09f3efa3a9883886dc24de78f8e",
+      "bytes": 165893,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:48.391928+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/2_BDF3474.jpg",
+      "local_path": "2019/12/2_BDF3474.jpg",
+      "sha256": "450c59cd970a936ec7606b02d16750ab4a1215d870ca280d23c414171e02cc63",
+      "bytes": 244267,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:49.477756+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/2_BDF3549-700x450.jpg",
+      "local_path": "2019/12/2_BDF3549-700x450.jpg",
+      "sha256": "d1f6e3f1594c66ad551ed822fab8b7dc9ca62ee8949c97af111ec52bb4ef942d",
+      "bytes": 74610,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:50.352838+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/2_BDF3549.jpg",
+      "local_path": "2019/12/2_BDF3549.jpg",
+      "sha256": "f5c33b348e891aaf53a41c736ace7ce324fb86a8d11138d79c77806ef4b553c4",
+      "bytes": 255612,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:51.369368+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/2_BDF3705.jpg",
+      "local_path": "2019/12/2_BDF3705.jpg",
+      "sha256": "8705ab294be9a45f12351b7a4f7f6ecf9c335baaa717df43900889622757f706",
+      "bytes": 299131,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:52.402849+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/3_BDF3363.jpg",
+      "local_path": "2019/12/3_BDF3363.jpg",
+      "sha256": "8b37c2c21ade0da7e389a671ec9771df28b9b3dcb9fba8c84d17c7d5d5b902b8",
+      "bytes": 123852,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:53.564394+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/3_BDF3463.jpg",
+      "local_path": "2019/12/3_BDF3463.jpg",
+      "sha256": "516afb853dc7ed0fd7f3fd6d7dae439b5466d62e92c8f09f16a54f6f0474e036",
+      "bytes": 174302,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:54.534308+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/3_BDF3576.jpg",
+      "local_path": "2019/12/3_BDF3576.jpg",
+      "sha256": "e7852a856ce7b0a182d36e9e95f3ecd8290de7ae9597f8e1f6e2b5999bcf15b8",
+      "bytes": 270400,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:55.605501+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/3_BDF3708.jpg",
+      "local_path": "2019/12/3_BDF3708.jpg",
+      "sha256": "9a45d5f07a6cb695d6cb371da90a0b718156fcb3ab17ce642293c0423280d805",
+      "bytes": 296275,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:56.676274+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/4_BDF3418.jpg",
+      "local_path": "2019/12/4_BDF3418.jpg",
+      "sha256": "70517ed94b8ca5ba32bba05cf4854075e13103273e5a88c7d149fc1f3cee0162",
+      "bytes": 193025,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:57.563815+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/4_BDF3511.jpg",
+      "local_path": "2019/12/4_BDF3511.jpg",
+      "sha256": "02638aab8762f9fb16beba356917ee0f952b80835bc77e1b6b59c681da8b235f",
+      "bytes": 171113,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:58.571451+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/4_BDF3565.jpg",
+      "local_path": "2019/12/4_BDF3565.jpg",
+      "sha256": "3836de9d75e691645b9cd3d4cdd05c4a49580d6a7bc07861f87bf10a770b28cf",
+      "bytes": 224178,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:40:59.686311+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/4_BDF3670.jpg",
+      "local_path": "2019/12/4_BDF3670.jpg",
+      "sha256": "a934cd5cb2bee4dff8ac684a0255c8914bd493e3afe2fb5b09e07bfb5549aed4",
+      "bytes": 274047,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:00.830790+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/5_BDF3414.jpg",
+      "local_path": "2019/12/5_BDF3414.jpg",
+      "sha256": "68bdd7edb9216fc39eea96010aca626cd0b89cb0298252ef51e11d6687014aa5",
+      "bytes": 155740,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:01.701773+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/5_BDF3488.jpg",
+      "local_path": "2019/12/5_BDF3488.jpg",
+      "sha256": "9d26fd179bd15927c32ebcc0d5874df71ded66f2b691f3e2d41a53ea0bf1a822",
+      "bytes": 210155,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:02.739260+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/5_BDF3569.jpg",
+      "local_path": "2019/12/5_BDF3569.jpg",
+      "sha256": "a6df718385b5ac9c6f24f1dca8b045eeae0b5e369f3abed39825fe5550999608",
+      "bytes": 82682,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:03.603696+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/5_BDF3677-700x450.jpg",
+      "local_path": "2019/12/5_BDF3677-700x450.jpg",
+      "sha256": "79667719c25dc69f9cd9b7f630458e1bb9b583bfa7be9a5d13776c2af71de17e",
+      "bytes": 83796,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:04.524212+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/5_BDF3677.jpg",
+      "local_path": "2019/12/5_BDF3677.jpg",
+      "sha256": "50381a8e2ab23e80d4441e039cd9a4195602750fdc723ebd0368b105dd6e9df8",
+      "bytes": 270361,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:05.601738+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/6_BDF3328.jpg",
+      "local_path": "2019/12/6_BDF3328.jpg",
+      "sha256": "1677046c51d9e740a2e7a865f0d29e4c5d971653e58bbf1cf85adfae506ddef2",
+      "bytes": 116808,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:06.566371+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/6_BDF3480.jpg",
+      "local_path": "2019/12/6_BDF3480.jpg",
+      "sha256": "d6604bb28f4ba5bb7a733b352d8b45d8b4d620bfca335cc5928155651df1c049",
+      "bytes": 160138,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:07.477779+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/6_BDF3605.jpg",
+      "local_path": "2019/12/6_BDF3605.jpg",
+      "sha256": "26e3824066a4c4c1a202ea3540cc4f6f286e75a973271ceed8df570634bf7a6c",
+      "bytes": 163297,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:08.396897+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/6_BDF3702.jpg",
+      "local_path": "2019/12/6_BDF3702.jpg",
+      "sha256": "54fa73f693e6a3e7cb21e26d9470b1c46a1fe94d78ad57728aca1d7d3b205b3d",
+      "bytes": 278461,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:09.564793+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/7_BDF3343.jpg",
+      "local_path": "2019/12/7_BDF3343.jpg",
+      "sha256": "9f7165e0a422c9eac2643963d972de7e1cd9be5a098bc87485941199d8ce3ece",
+      "bytes": 111263,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:10.437372+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/7_BDF3526.jpg",
+      "local_path": "2019/12/7_BDF3526.jpg",
+      "sha256": "338c07b0605cccda667f495dfcdb073e573059221ee9472308b871c3925d48f1",
+      "bytes": 155628,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:11.341688+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/7_BDF3609.jpg",
+      "local_path": "2019/12/7_BDF3609.jpg",
+      "sha256": "3759d57c4b13c363490e3b37d45c63ef7c0b89ff7cc57d2883229eb958b33db9",
+      "bytes": 115822,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:12.305276+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/7_BDF3696.jpg",
+      "local_path": "2019/12/7_BDF3696.jpg",
+      "sha256": "5612e81c8c984db2970efddf1a48ebb17f9deb4347985b0ed07f56addc30dfd1",
+      "bytes": 206035,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:13.405358+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/8_BDF3346.jpg",
+      "local_path": "2019/12/8_BDF3346.jpg",
+      "sha256": "7c104df6df210f285f70b7a55f0f857fbcef73947e22703289382595252192d8",
+      "bytes": 102244,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:14.260970+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/8_BDF3531.jpg",
+      "local_path": "2019/12/8_BDF3531.jpg",
+      "sha256": "6c0475b60e68c34898329c14d8134506a055df0fc50a2a12236adb46591ca0da",
+      "bytes": 127829,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:15.148001+00:00",
+      "referenced_by": [
+        "zwembad-de-schelp-bergen-op-zoom"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/8_BDF3614.jpg",
+      "local_path": "2019/12/8_BDF3614.jpg",
+      "sha256": "05652a5b25a7aa13fa480dda8b38d43c49f9690ab5a76d871f4d17de5cf501fe",
+      "bytes": 70003,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:16.087145+00:00",
+      "referenced_by": [
+        "de-huyskamer-gilze"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/8_BDF3698.jpg",
+      "local_path": "2019/12/8_BDF3698.jpg",
+      "sha256": "da5273e1e1f39df5281d919fb3eafe7561095d195a7bb5709255602a97182636",
+      "bytes": 139238,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:16.971108+00:00",
+      "referenced_by": [
+        "heilige-adrianuskerk-esbeek"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/9_BDF3382.jpg",
+      "local_path": "2019/12/9_BDF3382.jpg",
+      "sha256": "a18de36ff4ed68ea69305a6c26a2b434bf424b5691b91065c3aa22691f7f822d",
+      "bytes": 133299,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:17.898701+00:00",
+      "referenced_by": [
+        "zwembad-aquamar-katwijk"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/BDF3632.jpg",
+      "local_path": "2019/12/BDF3632.jpg",
+      "sha256": "a8a74f0cfbf8e40dea8f94efc6aedf65c27e158f5d3e47faebc0518bfdfb522c",
+      "bytes": 247893,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:18.928924+00:00",
+      "referenced_by": [
+        "slagerij-hein-hendriks-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/BDF3633.jpg",
+      "local_path": "2019/12/BDF3633.jpg",
+      "sha256": "b01a9e5638c62e3d16f5293fc6f996c94b84a32ae348725d94a0420d2b1d1dfd",
+      "bytes": 277802,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:20.287845+00:00",
+      "referenced_by": [
+        "slagerij-hein-hendriks-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/BDF3637.jpg",
+      "local_path": "2019/12/BDF3637.jpg",
+      "sha256": "058b36ab895a6c8190fe6f02efc4fe88d89ccbdcc6acdb5fa1d85a4309e8fad0",
+      "bytes": 274006,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:21.348788+00:00",
+      "referenced_by": [
+        "slagerij-hein-hendriks-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/BDF3639.jpg",
+      "local_path": "2019/12/BDF3639.jpg",
+      "sha256": "b7879b158b577ea7a47e6be6a4eb73001aa2c4f357d0b971d3d3c737c9da6b06",
+      "bytes": 285455,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:22.356839+00:00",
+      "referenced_by": [
+        "slagerij-hein-hendriks-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/BDF3643-700x450.jpg",
+      "local_path": "2019/12/BDF3643-700x450.jpg",
+      "sha256": "78d5b0be408f58e619d660b138213fc93b79d0a4ed09711b7def1cf0591fd492",
+      "bytes": 78286,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:23.325719+00:00",
+      "referenced_by": [
+        "referenties"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/BDF3643.jpg",
+      "local_path": "2019/12/BDF3643.jpg",
+      "sha256": "9e21482df71510a6cf12b62b56217436246b647bbb9b58288d901150efd32a1d",
+      "bytes": 275174,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:24.383964+00:00",
+      "referenced_by": [
+        "slagerij-hein-hendriks-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2019/12/BDF3645.jpg",
+      "local_path": "2019/12/BDF3645.jpg",
+      "sha256": "96ab0f219ab8cba464cc1710b20cf440948878156d676ef204178d70ba08f32a",
+      "bytes": 245685,
+      "content_type": "image/jpeg",
+      "fetched_at": "2026-09-01T06:41:25.512736+00:00",
+      "referenced_by": [
+        "slagerij-hein-hendriks-tilburg"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/Detectoren-opbouw.pdf",
+      "local_path": "2020/01/Detectoren-opbouw.pdf",
+      "sha256": "5febeab3c7dead612b3f0fa4a47cd9f74b0dfa6d0587899837549bf26a1a519a",
+      "bytes": 2154210,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:27.006963+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-01-plafond-en-wand.pdf",
+      "local_path": "2020/01/LU-01-plafond-en-wand.pdf",
+      "sha256": "cd472fc7eb433eb5faba016968091dcf6d212259b6398daf22c4cab75cef8835",
+      "bytes": 798426,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:28.232069+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-01-plafond.pdf",
+      "local_path": "2020/01/LU-01-plafond.pdf",
+      "sha256": "3ec8d7e2fe1e9b7733446d40d590d44083b7df30b6fbbb5593e21465eb56e371",
+      "bytes": 806106,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:29.530172+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-041-plafond-en-wand.pdf",
+      "local_path": "2020/01/LU-041-plafond-en-wand.pdf",
+      "sha256": "1fd011f351e734f989b4eff2cded7cc3151a5adcb14365e68f4f3f7d24caeae6",
+      "bytes": 819077,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:30.741192+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-9045-elementen.pdf",
+      "local_path": "2020/01/LU-9045-elementen.pdf",
+      "sha256": "fd52e7bd139d95724de7a31f3f12ad5577ab1a8e73b8c31c785a9deb5ef96f32",
+      "bytes": 697738,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:32.098627+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/SLU-11.pdf",
+      "local_path": "2020/01/SLU-11.pdf",
+      "sha256": "66f9bacd12d27f23026fbebf5e0effe3ab4d83ae69213e85e833e40d162911b6",
+      "bytes": 1214924,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:33.599231+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/SPANdesign_referenties_2.pdf",
+      "local_path": "2020/01/SPANdesign_referenties_2.pdf",
+      "sha256": "4ba13ce7d19e7c7db20a0d8437ec685054a62b63da76aaf6a3d803cbb99089ad",
+      "bytes": 3953146,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:35.402113+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/Spinkler-inbouw.pdf",
+      "local_path": "2020/01/Spinkler-inbouw.pdf",
+      "sha256": "f8ae2a7bb9370529bf6e8256f1a0da0082fa8d6cf4f0392138808d2a33fa85da",
+      "bytes": 779917,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:36.569529+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2020/01/Verlichtingsarmatuur-inbouw.pdf",
+      "local_path": "2020/01/Verlichtingsarmatuur-inbouw.pdf",
+      "sha256": "c1baa9fa8da144d55f2aad7aed257a94ae9bf07e443c79e6c3b8b20ff635f373",
+      "bytes": 1134794,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:37.896442+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    },
+    {
+      "source_url": "https://spandesign.nl/wp-content/uploads/2026/08/AlgemeneverkoopenleveringsvoorwaardenSpanDesignBVaugustus2026.pdf",
+      "local_path": "2026/08/AlgemeneverkoopenleveringsvoorwaardenSpanDesignBVaugustus2026.pdf",
+      "sha256": "6866140c31aa8edb5dd4231cdaa4d573e51ed0e460df245cd9c28cf274dd6acd",
+      "bytes": 225181,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-09-01T06:41:38.897438+00:00",
+      "referenced_by": [
+        "downloads"
+      ]
+    }
+  ]
+}

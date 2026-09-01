@@ -1,0 +1,26 @@
+{
+  "query": "schema markup structured data case study organic traffic increase percent",
+  "url": "https://www.senuto.com/en/blog/schema-data-structure/",
+  "title": "Schema.org - structured data that Google likes",
+  "position": 1,
+  "sha": "acf4524559d21f5a",
+  "fetched_at": "2026-09-01T06:56:27.260398+00:00",
+  "status": "read",
+  "usd": 0.0679,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Schema.org structured data implementation (Recipe markup in JSON-LD, plus a secondary FAQPage markup test) to earn rich snippets and improve CTR",
+    "what_was_done": "The author implemented Recipe structured data on nearly 50 recipe subpages of her own cooking blog and manually submitted each URL for indexing, so enhanced snippets (with images) appeared in SERPs almost overnight; she then compared Search Console CTR data for the six months after implementation with the six months before. In a second, shorter mini-test she implemented FAQ structured data on the training subpage of the foxstrategy.co.uk/foxstrategy.pl agency website just before midnight and measured the CTR change overnight after the FAQ rich result began displaying.",
+    "client_or_site": "The author's own cooking blog (unnamed) for the Recipe test; foxstrategy.co.uk / foxstrategy.pl (Fox Strategy agency site) for the FAQ test; podrez.co.uk mentioned for Person tag image in mobile results",
+    "industry": "Food/culinary blogging (Recipe test); SEO/digital marketing agency (FAQ test)",
+    "metric_name": "CTR (click-through rate in Google search results)",
+    "before_value": "6.9% average CTR (six months before Recipe implementation)",
+    "after_value": "9.6% average CTR (six months after Recipe implementation)",
+    "percent_change": "Stated as 'an increase of 3 percentage points'; individual subpages with comparable average position saw CTR increases of up to 25 percentage points, with the largest drop recorded being 5 percentage points; in the FAQ test 'the CTR dropped by almost half' overnight",
+    "timeframe": "Tests run at the end of 2019 and the beginning of 2020; Recipe comparison covered six months after implementation vs. six months before implementation. The FAQ test was an overnight/very short comparison period.",
+    "evidence_quote": "In the long term, for all pages for which Recipe structured data was implemented, the average CTR increased from 6.9% to 9.6%, an increase of 3 percentage points.",
+    "has_hard_numbers": true,
+    "published_date": "September 16, 2021",
+    "author_or_org": "Ewelina Podrez-Siama, published on the Senuto blog (Senuto sp. z o.o.)"
+  }
+}

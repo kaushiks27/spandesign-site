@@ -1,0 +1,27 @@
+{
+  "query": "FAQ schema rich results case study click-through rate increase",
+  "url": "https://studiohawk.com.au/blog/faq-schema/",
+  "title": "Structured Data for FAQs: Using FAQ Schema for SEO",
+  "position": 8,
+  "sha": "ab5370e292bcc78f",
+  "fetched_at": "2026-09-01T06:54:59.079227+00:00",
+  "status": "read",
+  "usd": 0.1294,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "FAQ schema / structured data (FAQPage markup via JSON-LD or Microdata)",
+    "what_was_done": "Educational how-to article explaining what FAQ structured data is, Google's FAQPage guidelines, a 4-step process to create schema (JSON-LD or Microdata, optionally generated with ChatGPT), test it with Schema.org's Schema Markup Validator or Google's Rich Results Test, add it manually or via a plugin such as Schema Pro, then request indexing in Google Search Console. It also covers best practices, FAQ vs Q&A vs HowTo schema, and why FAQ markup still helps AI and voice search visibility. No client implementation with measured before/after results is reported.",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "It can raise click-through rates by up to 87% and is used by most top-ranking pages, yet few sites take advantage of it. (cited to a third-party Search Engine Journal study, not a StudioHawk measured result)",
+    "has_hard_numbers": false,
+    "published_date": "November 9, 2025",
+    "author_or_org": "Lawrence Hitches, StudioHawk",
+    "notes": "Percentages on the page are third-party industry statistics (up to 87% CTR uplift from a Search Engine Journal study; 72.6% of websites use some schema; 0.3% use FAQ schema) rather than a measured result from a campaign. A sidebar promotional widget lists unattributed client success figures (86% increase in leads, 58% increase in organic users, 155% increase in pages ranking) but these are not tied to this article's technique and include no before/after baseline or timeframe."
+  }
+}

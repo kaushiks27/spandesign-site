@@ -1,0 +1,27 @@
+{
+  "query": "answer engine optimization case study results AI overviews citations increase",
+  "url": "https://www.searchbloom.com/answer-engine-optimization/",
+  "title": "Answer Engine Optimization (AEO) Services",
+  "position": 4,
+  "sha": "7d7fd20a6a705ee7",
+  "fetched_at": "2026-09-01T06:45:07.120405+00:00",
+  "status": "read",
+  "usd": 0.1078,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Answer Engine Optimization (AEO) via Searchbloom's MERIT framework — Mentions, Evidence, Relevance, Inclusion, Transformation — including entity/Knowledge Graph optimization, AI crawler access, structured data, answer-first content, prompt/citation tracking with Peec AI and Ahrefs Brand Radar, and digital PR/earned mentions",
+    "what_was_done": "Nothing specific was executed and measured on a named client. This is a services/sales landing page describing Searchbloom's AEO offering and citing third-party and self-reported industry statistics (Pew, Ahrefs, SparkToro/Similarweb, arXiv GEO research, a 75,000-brand study, and Searchbloom's own Knowledge Graph entity measurement). No documented before/after engagement, no client baseline, and no dated results for an individual site are reported.",
+    "client_or_site": "",
+    "industry": "Digital marketing / SEO agency services (page is Searchbloom's own AEO service page); testimonials reference home remodeling, skincare, furniture, seed company clients but with no measured AEO data",
+    "metric_name": "Only generalized/industry metrics appear, e.g. click-through rate to a traditional result when a Google AI summary is shown; likelihood of LLM citation for brands with a Knowledge Graph entity; visibility lift in AI answers from adding citations/statistics/quotations",
+    "before_value": "15% (share of visits where users click a traditional result when no AI summary appears — Pew Research Center, 2025)",
+    "after_value": "8% (share of visits where users click a traditional result when an AI summary is shown — Pew Research Center, 2025)",
+    "percent_change": "AI Overviews reduce clicks to the top-ranking page by 58% (Ahrefs); brands with a Knowledge Graph entity are 'over 17,023% more likely to be cited by large language models' (Searchbloom's own measurement, unverified and undated); adding citations, statistics and direct quotations raised source visibility in AI answers 'by up to 40%'; unlinked brand mentions predict AI visibility about 3x more strongly than backlinks (75,000-brand study); more than two thirds of Google searches ended without a click in the first four months of 2026",
+    "timeframe": "Statistics dated 2025 and 'the first four months of 2026'; no campaign duration given. Page states AEO 'often shows movement... within weeks' and durable citation share is 'measured in months'",
+    "evidence_quote": "When Google shows an AI summary, people click a traditional result in about 8% of visits, down from 15% when no summary appears (Pew Research Center, 2025), and Ahrefs found AI Overviews reduce clicks to the top ranking page by 58%. ... Searchbloom's own measurement shows that brands with a Knowledge Graph entity are over 17,023% more likely to be cited by large language models than brands without one.",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "Searchbloom, LLC (Searchbloom®), South Jordan, UT",
+    "audit_note": "Not a case study: the hard numbers on the page are third-party research figures and one self-reported aggregate claim used as marketing proof, not a measured before/after result for a specific client site. Related quantified claims are unverifiable here (98% partner retention rate, 4.9/5 from 101 reviews, 5.0/5 from 86 reviews, Google Premier Partner top 3%), and a testimonial says leads were 'quadrupled' with no baseline, metric definition, or timeframe."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/woonhuis-goirle/",
+  "slug": "woonhuis-goirle",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:50.467087+00:00",
+  "sha256_html": "75d14ed6b6b3e0dd90e10111be7e99c0365e092be9b544258b75967b406c5e77",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "WOONHUIS, GOIRLE",
+    "client_name": null,
+    "city": "Goirle",
+    "building_type": "Woonhuis (woning)",
+    "sector": "Particulier",
+    "products_used": [
+      "Akoestisch spanplafond"
+    ],
+    "problem_solved": "De woning had een mooi plafond, maar een slechte akoestiek; door het aanbrengen van een akoestisch spanplafond is de akoestiek van de woonkamer verbeterd en is er geen nagalm meer.",
+    "scope_description": "SPANdesign heeft in de woonkamer een akoestisch spanplafond bevestigd om de akoestiek te verbeteren, met behoud van een mooi plafond.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

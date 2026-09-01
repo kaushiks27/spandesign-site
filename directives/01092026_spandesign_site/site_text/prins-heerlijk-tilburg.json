@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/prins-heerlijk-tilburg/",
+  "slug": "prins-heerlijk-tilburg",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:01.214034+00:00",
+  "sha256_html": "93afa375e2608469c075883b2cbdaa7a7d3adcb99645d2ceebdc297411bef7b5",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Prins Heerlijk, Tilburg",
+    "client_name": "Prins Heerlijk Lunchcafé (stichting Buitengewoon leren en werken – Prins Heerlijk)",
+    "city": "Tilburg",
+    "building_type": "Lunchcafé",
+    "sector": "Horeca",
+    "products_used": null,
+    "problem_solved": null,
+    "scope_description": null,
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Stichting Buitengewoon leren en werken – Prins Heerlijk"
+    ]
+  }
+}

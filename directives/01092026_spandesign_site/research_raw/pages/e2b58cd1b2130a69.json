@@ -1,0 +1,26 @@
+{
+  "query": "schema markup structured data case study organic traffic increase percent",
+  "url": "https://contentgecko.io/blog/structured-schema-markup/",
+  "title": "Implementing schema markup and structured data for SEO",
+  "position": 5,
+  "sha": "e2b58cd1b2130a69",
+  "fetched_at": "2026-09-01T06:57:04.387927+00:00",
+  "status": "read",
+  "usd": 0.0447,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Schema markup / structured data implementation (JSON-LD, microdata, RDFa) including Product, FAQ, Event and Review schema",
+    "what_was_done": "This is an educational blog post, not a first-party case study. It explains how to implement schema markup (JSON-LD, microdata, RDFa), recommends focusing on high-impact schemas (Product/Service, FAQ, Event), using Google's Structured Data Markup Helper, validating with Google's Rich Results Test, and keeping markup aligned with page content. It cites third-party statistics from an external source (singlegrain.com) about outcomes achieved by an unnamed outdoor gear retailer, an unnamed event organizer, and sites using review schema — no measurement performed by the author.",
+    "client_or_site": "",
+    "industry": "Outdoor gear retail (unnamed retailer) and events (unnamed event organizer) mentioned in cited third-party examples",
+    "metric_name": "Organic traffic; click-through rate (CTR); ticket sales",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "35% increase in organic traffic (outdoor gear retailer, Product Schema); 35% increase in ticket sales (event organizer, Event Schema); up to 25% higher CTR (review schema); 40% higher CTR for pages with schema markup",
+    "timeframe": "",
+    "evidence_quote": "An outdoor gear retailer saw a 35% increase in organic traffic after implementing Product Schema. This boost was attributed to improved visibility and click-through rates in product-related searches.",
+    "has_hard_numbers": true,
+    "published_date": "January 20, 2026",
+    "author_or_org": "Risto Rehemägi, Co-Founder, ContentGecko"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "topical authority content clusters case study organic traffic results",
+  "url": "https://www.spicymargarita.co/archive/topical-authority-seo",
+  "title": "What is Topical Authority in SEO & 5 Case Studies",
+  "position": 1,
+  "sha": "70fbf0585edb4e42",
+  "fetched_at": "2026-09-01T06:42:24.430336+00:00",
+  "status": "read",
+  "usd": 0.0702,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Topical authority building via topic clusters (mapping/clustering all keywords in a niche, hub-and-spoke pillar + cluster pages, avoiding keyword cannibalization, internal linking to hub pages, full-funnel content beyond BOFU keywords)",
+    "what_was_done": "An explainer/guide on topical authority that also summarizes measured results from several sites: Respona carefully selected topics/keywords and built topic clusters with about 100 blog posts; Monday.com organized content into industry sub-niches with hubs (e.g., project management hub); RetroDodo built topic clusters (e.g., 'retro handhelds', 31,000+ 'pokemon' keywords) despite a weak backlink profile; Typeform created survey-template pages for hundreds of use cases plus TOFU topic clusters; Living Cozy covered 8,200 'sofa' keywords across 73 pages with 'sofa' in the URL.",
+    "client_or_site": "Respona (also Monday.com, RetroDodo, Typeform, Living Cozy, Investopedia, Hotjar cited as examples)",
+    "industry": "SEO software / link building outreach (Respona); other examples: SaaS project management, retro gaming media, survey software, e-commerce furniture",
+    "metric_name": "Monthly organic visitors",
+    "before_value": "0",
+    "after_value": "100,000 monthly visitors",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "With about 100 blog posts created, Respona went from 0 to 100,000 monthly visitors; its pages rank in positions 1-3 for most of its organic keywords.",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "Ben Goodey — Spicy Margarita (spicymargarita.co / thefxck.com)"
+  }
+}

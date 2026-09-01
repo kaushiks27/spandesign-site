@@ -1,0 +1,27 @@
+{
+  "url": "https://spandesign.nl/zwembad-aquamar-katwijk/",
+  "slug": "zwembad-aquamar-katwijk",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:24.081645+00:00",
+  "sha256_html": "eed5b66b61a79f0f6506e49d1ba687d7ca05266b2ac7f956131663078fef0fac",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Zwembad Aquamar",
+    "client_name": null,
+    "city": "Katwijk",
+    "building_type": "Zwembad",
+    "sector": "Zakelijk / sport en recreatie",
+    "products_used": [
+      "Gespannen plafonds (spanplafond)",
+      "Folie: Mat wit akoestisch"
+    ],
+    "problem_solved": "Zorgen voor een mooi strak uiterlijk met een goede akoestiek in het nieuwe zwembad",
+    "scope_description": "Gespannen plafonds in het nieuwe zwembad Aquamar, dat drie baden heeft met faciliteiten voor ontspanning, sport en recreatie; er is veel aandacht voor het interieur waarin typische Katwijkse elementen terugkomen.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "url": "https://spandesign.nl/downloads/",
+  "slug": "downloads",
+  "page_type": "downloads",
+  "fetched_at": "2026-09-01T04:55:20.332809+00:00",
+  "sha256_html": "f9612332cfa267c8921fe19cbd7c8abbead89fa832ac359782f13dbd874e741c",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "downloads": [
+      {
+        "title": "Referentieboekje 1 Spandesign",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2019/07/SPANdesign-referenties.pdf"
+      },
+      {
+        "title": "Referentieboekje 2 Spandesign",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/SPANdesign_referenties_2.pdf"
+      },
+      {
+        "title": "Algemene voorwaarden augustus 2026",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2026/08/AlgemeneverkoopenleveringsvoorwaardenSpanDesignBVaugustus2026.pdf"
+      },
+      {
+        "title": "Kleurenkaart zijdeglansfolie",
+        "file_type": "jpg",
+        "url": "//spandesign.nl/wp-content/uploads/2019/07/DPS-colour-card-zijdeglans.jpg"
+      },
+      {
+        "title": "Kleurenkaart hoogglansfolie",
+        "file_type": "jpg",
+        "url": "//spandesign.nl/wp-content/uploads/2019/07/DPS-colour-card-hoogglans.jpg"
+      },
+      {
+        "title": "Verlichtingsarmatuur inbouw",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/Verlichtingsarmatuur-inbouw.pdf"
+      },
+      {
+        "title": "Spinkler inbouw",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/Spinkler-inbouw.pdf"
+      },
+      {
+        "title": "SLU 11",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/SLU-11.pdf"
+      },
+      {
+        "title": "LU 9045 elementen",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-9045-elementen.pdf"
+      },
+      {
+        "title": "LU 41 plafond en wand",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-041-plafond-en-wand.pdf"
+      },
+      {
+        "title": "LU 01 plafond",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-01-plafond.pdf"
+      },
+      {
+        "title": "LU 01 plafond en wand",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/LU-01-plafond-en-wand.pdf"
+      },
+      {
+        "title": "Detectoren opbouw",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2020/01/Detectoren-opbouw.pdf"
+      },
+      {
+        "title": "Biënnale Brabant 2015, Tilburg",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2019/07/AD-SpanD-Biennale-470x315-102015-C.pdf"
+      },
+      {
+        "title": "Biënnale Brabant 2017, Tilburg",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2019/07/Ad-SpanDesign-spread-420x297-102017-C-1.pdf"
+      },
+      {
+        "title": "Regio Business 2016",
+        "file_type": "pdf",
+        "url": "https://spandesign.nl/wp-content/uploads/2019/08/5-MB-P63-SpanDesign-v5_regio-business.pdf"
+      },
+      {
+        "title": "Plaatsen plafond",
+        "file_type": "video (YouTube)",
+        "url": "https://www.youtube.com/watch?v=1EDEURPvIN0"
+      }
+    ]
+  }
+}

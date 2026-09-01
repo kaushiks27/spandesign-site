@@ -1,0 +1,26 @@
+{
+  "query": "generative engine optimization case study ChatGPT Perplexity referral traffic increase",
+  "url": "https://gofishdigital.com/blog/generative-engine-optimization-geo-case-study-driving-leads/",
+  "title": "Generative Engine Optimization (GEO) Case Study: 3X'ing ...",
+  "position": 2,
+  "sha": "2bbf4f9c5baf8f46",
+  "fetched_at": "2026-09-01T06:49:29.251119+00:00",
+  "status": "read",
+  "usd": 0.0789,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Generative Engine Optimization (GEO) / answer engine optimization — prompt mapping, benchmarking, fact-dense cornerstone content, and query fan-out page expansion",
+    "what_was_done": "Go Fish Digital ran GEO on its own site over ~3 months (under 90 days) using four levers: (1) Prompt Mapping — identifying core, adjacent and deep-research prompts used by buyers evaluating GEO agencies; (2) Benchmarking — baselining AI referral traffic with GA4 regex filters (chatgpt.com|gpt|copilot), log-file analysis of ChatGPT/Perplexity crawlers, third-party tools like Profound, and proprietary tools; (3) producing 5–8 cornerstone assets engineered for information gain, fact-density, statistical grounding, external authority confirmation, semantic coverage, schema markup/tables and machine interpretability; (4) building query fan-out pages on adjacent topics (SEO vs GEO, GEO strategies, what is GEO, SEO vs GEO agencies). They noted they skipped reputation-management and authority-building steps because of existing reputation, domain authority and external signals.",
+    "client_or_site": "Go Fish Digital (self / own agency site — 'using ourselves as the first client to dog-food most of our own defined strategies')",
+    "industry": "Digital marketing / SEO & GEO agency services",
+    "metric_name": "Monthly AI-driven referral traffic (ChatGPT and other AI referral sources); monthly conversions from AI referrals; conversion rate of AI-driven leads vs. traditional search",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "+43% growth in monthly AI-driven traffic; +83.33% lift in monthly conversions from AI referrals; 25X higher conversion rate from AI-driven leads vs. traditional search",
+    "timeframe": "Approximately three months (described as 'in less than 90-days')",
+    "evidence_quote": "The results were substantial: +43% growth in monthly AI-driven traffic from ChatGPT and other referral sources. +83.33% lift in monthly conversions from those same AI referrals. A 25X higher conversion rate from AI-driven leads compared to traditional search.",
+    "has_hard_numbers": true,
+    "published_date": "September 24, 2025",
+    "author_or_org": "Patrick Algrim, Go Fish Digital"
+  }
+}

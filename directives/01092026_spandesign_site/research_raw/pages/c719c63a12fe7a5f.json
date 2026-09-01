@@ -1,0 +1,26 @@
+{
+  "query": "answer engine optimization case study results AI overviews citations increase",
+  "url": "https://www.amsive.com/insights/seo/answer-engine-optimization-aeo-evolving-your-seo-strategy-in-the-age-of-ai-search/",
+  "title": "Answer Engine Optimization (AEO): Your Complete Guide ...",
+  "position": 8,
+  "sha": "c719c63a12fe7a5f",
+  "fetched_at": "2026-09-01T06:45:45.144902+00:00",
+  "status": "read",
+  "usd": 0.1972,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Answer Engine Optimization (AEO) / AI search visibility optimization and LLM traffic tracking",
+    "what_was_done": "This is a long-form educational guide on AEO rather than a single client case study. It does, however, report Amsive first-party research and internal data: Amsive analyzed 700,000 keywords across 10 websites in five industries (finance, education, SaaS, healthcare, pets), focusing on 10,000 keywords that triggered AI Overviews and already ranked organically, to compare click-through rates before and after AI Overviews appeared. It also cites internal client data comparing LLM-sourced traffic conversion rates with organic search conversion rates, plus Profound platform visibility share-of-voice data by industry.",
+    "client_or_site": "Unnamed Amsive clients — an unnamed insurance site and an unnamed eCommerce site; plus 10 unnamed websites in the keyword study",
+    "industry": "Insurance; eCommerce; also finance, education, SaaS, healthcare, and pets in the CTR study",
+    "metric_name": "Conversion rate (LLM/AI search traffic vs. organic search traffic); average organic click-through rate for keywords triggering AI Overviews",
+    "before_value": "1.19% organic search conversion rate (insurance site); 3.7% organic search conversion rate (eCommerce site)",
+    "after_value": "3.76% LLM conversion rate (insurance site); 5.53% LLM conversion rate (eCommerce site)",
+    "percent_change": "-15.49% average click-through rate decline for keywords triggering AI Overviews; -19.98% for non-branded keywords",
+    "timeframe": "AI Overviews CTR study based on branded and non-branded query data from April 2025; Profound AI visibility data from June 2025; no timeframe stated for the conversion rate comparisons",
+    "evidence_quote": "An insurance site saw a 3.76% LLM conversion rate when compared with its 1.19% organic search conversion rate. And an eCommerce site saw a 5.53% conversion rate when compared to its 3.7% organic search conversion rate.",
+    "has_hard_numbers": true,
+    "published_date": "Aug 26, 2026",
+    "author_or_org": "Lauren Welles Medley, Vice President, Organic Search, Amsive — with contributions from Lily Ray (VP, SEO and AI Search) and Romain Damery (Senior Director, Technical SEO)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "url": "https://spandesign.nl/particulieren/",
+  "slug": "particulieren",
+  "page_type": "segment",
+  "fetched_at": "2026-09-01T04:54:55.696744+00:00",
+  "sha256_html": "560851253e04ec15f2c1c142cb2472a377f9deff17fc5d86c6e623900c1ae396",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "audience": "Particulieren – mensen die thuis (woonhuis/appartement) een spanplafond willen; daarnaast wordt zakelijk (bedrijfsruimtes) in het menu genoemd",
+    "pains_named": [
+      "Geen mooi strak plafond",
+      "Slechte akoestiek in de ruimte",
+      "Overlast en lange plaatsingsduur bij verbouwing",
+      "Spots kunnen niet op elke gewenste plek geïnstalleerd worden",
+      "Hanglampen hangen niet op de juiste plek boven de tafel"
+    ],
+    "benefits": [
+      "Mooi strak plafond",
+      "Akoestische voordelen",
+      "Snel te plaatsen",
+      "Zonder veel overlast te plaatsen",
+      "Spots op elke gewenste plek te installeren",
+      "Hanglampen altijd op de juiste plek boven de tafel",
+      "Plafond of wand in het echt te zien in de showroom bij Wuijts Wooncomfort (woonboulevard AaBe-fabriek, Tilburg)"
+    ],
+    "sectors_or_room_types": [
+      "Woonruimte",
+      "Woonhuis, Goirle",
+      "RMR® | inspiratieruimtes, Moergestel",
+      "Woonhuis, Gilze",
+      "Appartement, Nesselande",
+      "Bedrijfsruimtes (zakelijk)"
+    ],
+    "process_steps": [
+      "NA"
+    ],
+    "cta_text": "BENIEUWD NAAR DE MOGELIJKHEDEN? Wij denken graag met je mee! – CONTACT (ook: 'Bekijk hieronder een aantal voorbeelden van plafonds ‘thuis’.')"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "SPANdesign",
+    "description": "Spanplafonds, akoestische plafonds, gespannen wanden en lichtobjecten voor bedrijfsruimtes."
+  },
+  "nav": {
+    "languageLabel": "Taal"
+  },
+  "hello": {
+    "eyebrow": "In aanbouw",
+    "heading": "SPANdesign",
+    "body": "De nieuwe site wordt gebouwd. Deze pagina laat zien dat de Nederlandse en de Engelse route allebei werken.",
+    "localeLabel": "Actieve taal",
+    "pathLabel": "Actieve pagina"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/first-impression-tilburg/",
+  "slug": "first-impression-tilburg",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:28.612546+00:00",
+  "sha256_html": "108291ff624172623cb4c0a0822b9c48f19d6ac0234de053149737a13dd18482",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "First Impression, Tilburg",
+    "client_name": "First Impression",
+    "city": "Tilburg",
+    "building_type": null,
+    "sector": "Audiovisuele toepassingen en multifunctionele oplossingen (audiovisueel/AV)",
+    "products_used": [],
+    "problem_solved": null,
+    "scope_description": null,
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Spandesign"
+    ]
+  }
+}

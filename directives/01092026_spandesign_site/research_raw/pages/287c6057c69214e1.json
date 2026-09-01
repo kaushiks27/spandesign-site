@@ -1,0 +1,26 @@
+{
+  "query": "schema markup structured data case study organic traffic increase percent",
+  "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+  "title": "Introduction to structured data markup in Google Search",
+  "position": 6,
+  "sha": "287c6057c69214e1",
+  "fetched_at": "2026-09-01T06:57:17.720746+00:00",
+  "status": "read",
+  "usd": 0.1131,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Structured data markup (JSON-LD, Microdata, RDFa) for rich results in Google Search",
+    "what_was_done": "Sites added structured data markup to their pages to become eligible for rich results in Google Search; the page cites summarized outcomes: Rotten Tomatoes added structured data to 100,000 unique pages; The Food Network converted 80% of their pages to enable search features; Rakuten implemented structured data (including AMP pages with search features); Nestlé implemented markup so pages show as rich results. The page also describes a before/after measurement method using Search Console.",
+    "client_or_site": "Rotten Tomatoes; The Food Network; Rakuten; Nestlé",
+    "industry": "Media/entertainment (movie reviews), food/recipes, ecommerce, consumer goods (food & beverage)",
+    "metric_name": "Click-through rate; visits; time on page; interaction rate",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "Rotten Tomatoes: 25% higher click-through rate; The Food Network: 35% increase in visits; Rakuten: 1.5x more time on page and 3.6x higher interaction rate on AMP pages with search features; Nestlé: 82% higher click-through rate",
+    "timeframe": "",
+    "evidence_quote": "Rotten Tomatoes added structured data to 100,000 unique pages and measured a 25% higher click-through rate for pages enhanced with structured data, compared to pages without structured data. The Food Network has converted 80% of their pages to enable search features, and has seen a 35% increase in visits. Rakuten has found that users spend 1.5x more time on pages that implemented structured data than on non-structured data pages, and have a 3.6x higher interaction rate on AMP pages with search features vs non-feature AMP pages. Nestlé has measured pages that show as rich results in search have an 82% higher click through rate than non-rich result pages.",
+    "has_hard_numbers": true,
+    "published_date": "Last updated 2025-12-10 UTC",
+    "author_or_org": "Google Search Central (Google Search Central Documentation)"
+  }
+}

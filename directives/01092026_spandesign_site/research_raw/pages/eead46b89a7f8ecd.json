@@ -1,0 +1,26 @@
+{
+  "query": "generative engine optimization case study ChatGPT Perplexity referral traffic increase",
+  "url": "https://www.mersel.ai/generative-engine-optimization",
+  "title": "Generative Engine Optimization (GEO) for B2B",
+  "position": 4,
+  "sha": "eead46b89a7f8ecd",
+  "fetched_at": "2026-09-01T06:50:05.194225+00:00",
+  "status": "read",
+  "usd": 0.1485,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Generative Engine Optimization (GEO) - citation-first capability pages, expert-byline content and Answer Object restructuring, certification/JSON-LD schema deployment, plus an AI-native infrastructure layer (llms.txt, entity definitions) delivered via the Cite content engine",
+    "what_was_done": "Mersel AI ran managed GEO engagements for three B2B clients in Q1 2026: for Solo Gallery it deployed citation-first capability pages and 100+ buyer-intent pages; for an anonymous AS9100D contract manufacturer it deployed capability pages plus certification schema; for an anonymous specialist consulting firm it added expert-byline content and answer-object restructuring. Results were attributed via GA4 source data and a 'How did you hear about us?' RFQ form field, and Share of Voice was measured across ChatGPT, Gemini and Perplexity.",
+    "client_or_site": "Solo Gallery (B2B furniture distribution); Anonymous OEM contract manufacturer (AS9100D); Anonymous B2B specialist consulting firm",
+    "industry": "B2B - furniture distribution, contract manufacturing, specialist consulting",
+    "metric_name": "AI Share of Voice in 'best [vertical] consultant' queries (consulting firm); qualified AI-attributed inbound RFQs per month (OEM); qualified inbound leads per month (Solo Gallery)",
+    "before_value": "12% AI Share of Voice (consulting firm); 0 inbound RFQs from any digital channel, cold outbound only (OEM)",
+    "after_value": "38% AI Share of Voice (consulting firm); 7 qualified inbound RFQs/month at $50K+ AOV (OEM); 15+ qualified inbound leads/month with first inbound deal within 6 weeks (Solo Gallery)",
+    "percent_change": "",
+    "timeframe": "8 weeks (consulting firm, Q1 2026); 90 days / by month 3 (OEM, Q1 2026); 6 weeks (Solo Gallery, Q1 2026)",
+    "evidence_quote": "Mersel AI — B2B client engagement data: Solo Gallery (B2B furniture distribution, 15+ qualified inbound leads/month within 6 weeks), Anonymous OEM contract manufacturer (0 to 7 AI-attributed RFQs/month at $50K+ AOV within 90 days), Anonymous B2B specialist consulting firm (AI Share of Voice 12% to 38% in 8 weeks), Q1 2026.",
+    "has_hard_numbers": true,
+    "published_date": "Updated May 4, 2026",
+    "author_or_org": "Joseph Wu, Founder & CEO, Mersel AI, Inc."
+  }
+}

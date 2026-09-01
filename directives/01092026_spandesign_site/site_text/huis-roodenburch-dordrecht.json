@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/huis-roodenburch-dordrecht/",
+  "slug": "huis-roodenburch-dordrecht",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:37.546765+00:00",
+  "sha256_html": "d1ab9c6fa56da470cea18bace6fdb47acb824cdae91d40695485dbbbfefc13f3",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Huis Roodenburch",
+    "client_name": null,
+    "city": "Dordrecht",
+    "building_type": "Monumentaal pand (een van de oudste stenen huizen van Dordrecht) met middeleeuwse wijnkelders, 18e-eeuws voorhuis, 19e-eeuwse beschilderingen en een art-nouveau zaal uit 1920",
+    "sector": null,
+    "products_used": [
+      "Spanplafond"
+    ],
+    "problem_solved": "Hygiëne in het kookgedeelte van de wijnkelder; daarvoor is een spanplafond aangebracht",
+    "scope_description": "In het kookgedeelte van de wijnkelder is, in verband met de hygiëne, een spanplafond aangebracht.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

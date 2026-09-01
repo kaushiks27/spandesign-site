@@ -1,0 +1,26 @@
+{
+  "query": "topical authority content clusters case study organic traffic results",
+  "url": "https://www.rkseo.xyz/topical-authority-google-core-updates-case-study/",
+  "title": "Topical Authority & Google Core Updates: Case Study - RK SEO",
+  "position": 4,
+  "sha": "5d1d26d08cc7e240",
+  "fetched_at": "2026-09-01T06:43:17.942644+00:00",
+  "status": "read",
+  "usd": 0.0323,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Topical authority building via topic clusters / content silos (semantic SEO), with internal linking based on reverse content silos",
+    "what_was_done": "With a struggling service line on a neglected website, the author shifted all writing resources to the site and, from Dec 15 2023 to June 31 2024, published or refreshed 81 pieces of content across 5 distinct topics. Content clusters were built using the author's Topic Cluster Creation Process: gather seed/sub-topic keywords, scrape the first Google result for each keyword, group results by URL, manually organize keywords into article groupings, and create silos. Clusters were tackled one at a time, fully published, then internally linked using a modified version of High Voltage SEO's reverse content silos (sometimes with a third, lower tier). The project also tested the hypothesis that Google re-evaluates topical authority during core algorithm updates (March 2024 core update).",
+    "client_or_site": "Unnamed client/employer website — one service line of a company (site not named)",
+    "industry": "",
+    "metric_name": "Organic lead generation; clicks; total ranking keywords; page 1 (top 10) ranking keywords",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "+73% organic lead generation; +112% clicks; +175% total ranking keywords; +121% page 1 (top 10) ranking keywords",
+    "timeframe": "Dec 15, 2023 – June 31 2024 (roughly mid-December 2023 to June 2024)",
+    "evidence_quote": "**+73% Organic Lead Generation** * **+112% Increase in Clicks** * **+175% increase in total ranking keywords** * **+121% Page 1 (top 10) ranking keywords**",
+    "has_hard_numbers": true,
+    "published_date": "Jul 26, 2024",
+    "author_or_org": "Riley Krutza (RK SEO)"
+  }
+}

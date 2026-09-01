@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/heilige-adrianuskerk-esbeek/",
+  "slug": "heilige-adrianuskerk-esbeek",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:27.788536+00:00",
+  "sha256_html": "4ee944a486b858cc6859f4b8f3303160519b120faa9ff3d4c1ce5d5329ed2047",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Heilige Adrianus Kerk",
+    "client_name": null,
+    "city": "Esbeek",
+    "building_type": "Kerk met nieuwe bestemming: complex met basisschool, kinderopvang en peuterspeelzaal",
+    "sector": "Onderwijs/kinderopvang (herbestemming religieus gebouw)",
+    "products_used": [
+      "Folie: mat wit akoestisch"
+    ],
+    "problem_solved": "Het creëren van een optimale leefomgeving in de oude kerk; een goede akoestiek is van groot belang voor een fijne, productieve werk-/speelplek",
+    "scope_description": "Toepassing van mat wit akoestisch folie (spanplafond/akoestische oplossing) in de herbestemde kerk waarin een basisschool, kinderopvang en peuterspeelzaal zijn gevestigd",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

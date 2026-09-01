@@ -1,0 +1,30 @@
+{
+  "url": "https://spandesign.nl/biennale-brabant-2012-tilburg/",
+  "slug": "biennale-brabant-2012-tilburg",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:54.221496+00:00",
+  "sha256_html": "fb07e24ddf7a2d618854902b6f5bf0299dc9e13b8c837b5e9e047bb8fc11b07d",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Biënnale Brabant 2012, Tilburg",
+    "client_name": null,
+    "city": "Tilburg",
+    "building_type": "Voormalige NS werkplaats 'koepelhal' (expositieruimte/hal met glaspaviljoen)",
+    "sector": "Kunst en cultuur / expositie (sponsorproject)",
+    "products_used": [
+      "Cilinders van translucent materiaal met RGB LED verlichting ('entreebos')",
+      "Wit hoogglans folie (bekleding binnen- en buitenzijde glaspaviljoen)"
+    ],
+    "problem_solved": "Vormgeven van een vernieuwende en mystieke belevings-expositie: het creëren van een 'entreebos' en het in een speciale vorm bekleden van het glaspaviljoen",
+    "scope_description": "Als sponsor heeft SPANdesign het 'entreebos' vormgegeven door een twaalftal cilinders van translucent materiaal voorzien van RGB LED verlichting te plaatsen. Daarnaast is het glaspaviljoen door SPANdesign zowel binnen als buiten bekleed met wit hoogglans folie, in een speciale vorm.",
+    "size_or_m2": null,
+    "year_or_date": "2012",
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Meer dan 60 kunstenaars uit de hele wereld",
+      "SPANdesign (sponsor/uitvoerder)"
+    ]
+  }
+}

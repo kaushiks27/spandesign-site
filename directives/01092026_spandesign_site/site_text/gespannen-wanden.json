@@ -1,0 +1,40 @@
+{
+  "url": "https://spandesign.nl/gespannen-wanden/",
+  "slug": "gespannen-wanden",
+  "page_type": "product",
+  "fetched_at": "2026-09-01T04:54:55.108530+00:00",
+  "sha256_html": "296bbc2c860d6983d93f16eccd72d718b8b66a91331a0c31250f17d1de454e15",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "product_name": "Gespannen wanden",
+    "what_it_is": "Gespannen wanden bestaan, net als spanplafonds, uit een op maat gemaakte kunststof folie met een harpoensysteem dat in een aluminium of kunststof profiel gespannen wordt.",
+    "benefits": [
+      "Achterliggende installaties blijven bereikbaar",
+      "De folie is in vele kleuren te verkrijgen",
+      "Verkrijgbaar in hoogglans, mat en suède afwerking en in transparante, lichtdoorlatende folies",
+      "Allerlei creatieve oplossingen mogelijk, met of zonder bedrukkingen en/of verlichting",
+      "Vele vormen zijn mogelijk, zelfs complete stands kunnen verwezenlijkt worden",
+      "Alle folies zijn ook met perforatie leverbaar",
+      "De gassen die bij brand vrijkomen zijn niet toxisch"
+    ],
+    "technical_claims": [
+      "De geperforeerde renolit folies bereiken hoge akoestische waardes",
+      "Deze producten zijn door TNO Brandklasse 1 getest",
+      "De gassen die bij brand vrijkomen zijn niet toxisch",
+      "Op maat gemaakte kunststof folie met harpoensysteem gespannen in aluminium of kunststof profiel"
+    ],
+    "use_cases_or_rooms": [
+      "Complete stands",
+      "Ontwerp en inrichting"
+    ],
+    "sectors_named": [
+      "Particulieren",
+      "Zakelijk (bedrijfsruimtes)"
+    ],
+    "certifications": [
+      "TNO Brandklasse 1 getest"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "query": "FAQ schema rich results case study click-through rate increase",
+  "url": "https://digitalcoolie.com/blog/google-removed-faq-rich-results/",
+  "title": "Google Removed FAQ Rich Results-SEO Impact & What to ...",
+  "position": 5,
+  "sha": "f74313c43f642633",
+  "fetched_at": "2026-09-01T06:54:05.984709+00:00",
+  "status": "read",
+  "usd": 0.0464,
+  "extracted": "{\"is_case_study\": false, \"technique\": \"FAQ schema / structured data; post-removal strategy shift toward EEAT, AEO, GEO, voice search, featured snippets and topical authority\", \"what_was_done\": \"No measured project or test was performed. The page is an informational blog article explaining why Google removed FAQ rich results from most search results, the general SEO impact (reduced SERP real estate, lower CTR), whether FAQ schema still works, and recommended next steps for SEOs (EEAT optimization, AI/generative search optimization, voice search, Google Discover, How-To schema, featured snippets, topical clusters).\", \"client_or_site\": \"\", \"industry\": \"Digital marketing / SEO agency\", \"metric_name\": \"\", \"before_value\": \"\", \"after_value\": \"\", \"percent_change\": \"\", \"timeframe\": \"\", \"evidence_quote\": \"Many websites reported: Reduced CTR, Lower engagement, Traffic drops\", \"has_hard_numbers\": false, \"published_date\": \"May 15, 2026\", \"author_or_org\": \"digitalcoolie (Digital Coolie)\"}"
+}

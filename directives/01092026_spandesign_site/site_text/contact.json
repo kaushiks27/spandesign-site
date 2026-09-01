@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/contact/",
+  "slug": "contact",
+  "page_type": "contact",
+  "fetched_at": "2026-09-01T04:55:18.395200+00:00",
+  "sha256_html": "a2a5d2fadbcd5e1f14b8914ee07fe6049e7bc53752b073d71ef74bb96d30a5b0",
+  "model": "claude-opus-5",
+  "prompt_tokens": 1771,
+  "completion_tokens": 185,
+  "extracted": {
+    "company_legal_name": "SPANdesign BV",
+    "address": "Ringbaan Oost 94, 5013 CD Tilburg",
+    "phone": "013 52 11 087",
+    "email": "info@spandesign.nl",
+    "kvk": "KvK Tilburg 59469455",
+    "btw": "NL 8535.06.619 B01",
+    "opening_hours": "NA",
+    "form_fields": [
+      "Naam* (First Last)",
+      "Bedrijfsnaam",
+      "Telefoon*",
+      "E-mailadres*",
+      "Bericht*"
+    ]
+  }
+}

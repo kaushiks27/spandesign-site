@@ -1,0 +1,52 @@
+{
+  "url": "https://spandesign.nl/spanplafond/",
+  "slug": "spanplafond",
+  "page_type": "product",
+  "fetched_at": "2026-09-01T04:54:42.608352+00:00",
+  "sha256_html": "7f300999aae70b0fb0c735d0bb8a1216c064ff6fc8fedaf0e6890c3d255cee93",
+  "model": "claude-opus-5",
+  "prompt_tokens": 2343,
+  "completion_tokens": 910,
+  "extracted": {
+    "product_name": "Spanplafond",
+    "what_it_is": "Een spanplafond bestaat uit een op maat gemaakte kunststof folie met een harpoensysteem dat in een aluminium of kunststof profiel gespannen wordt. Het geheel is demontabel waardoor achterliggende installaties bereikbaar blijven. De folie is in vele kleuren te verkrijgen, in hoogglans, mat en suède afwerking, maar ook in transparante, lichtdoorlatende folies, met of zonder bedrukkingen en/of verlichting; ook 3D vormen zijn mogelijk.",
+    "benefits": [
+      "Verbeteren de akoestiek in de ruimte",
+      "Zijn flexibel en elastisch",
+      "Bieden tal van creatieve (3D) oplossingen",
+      "Zijn tot ca. 50 m2 uit één doek te maken",
+      "Hebben brandklasse B1 volgens EN 14716 (B-s2-D0)",
+      "Demontabel waardoor achterliggende installaties bereikbaar blijven",
+      "Verkrijgbaar in vele kleuren en afwerkingen (hoogglans, mat, suède)",
+      "Mogelijkheden met bedrukkingen en/of verlichting"
+    ],
+    "technical_claims": [
+      "Elk doek heeft dezelfde kwaliteit en sterkte",
+      "De translucente en akoestische doeken hebben een andere opbouw, waardoor de functie van het doek verandert: doorschijnend dan wel dempend",
+      "Bij het bioproef doek is de samenstelling van het doek anders waardoor bacteriën er geen grip op hebben",
+      "Alle folies zijn met verschillende perforaties leverbaar",
+      "De geperforeerde renolit folies bereiken hoge akoestische waardes",
+      "Al onze producten zijn door TNO Brandklasse 1 getest",
+      "De gassen die bij brand vrijkomen zijn niet toxisch",
+      "Brandklasse B1 volgens EN 14716 (B-s2-D0)",
+      "Tot ca. 50 m2 uit één doek te maken"
+    ],
+    "use_cases_or_rooms": [
+      "Gezondheidszorg (bioproef doek)",
+      "Particulieren",
+      "Zakelijk / bedrijfsruimtes",
+      "Akoestische oplossingen",
+      "Gespannen wanden",
+      "Lichtarmaturen en objecten"
+    ],
+    "sectors_named": [
+      "Gezondheidszorg",
+      "Particulieren",
+      "Zakelijk / bedrijfsruimtes"
+    ],
+    "certifications": [
+      "TNO Brandklasse 1 getest",
+      "Brandklasse B1 volgens EN 14716 (B-s2-D0)"
+    ]
+  }
+}

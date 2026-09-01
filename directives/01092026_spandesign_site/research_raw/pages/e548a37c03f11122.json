@@ -1,0 +1,26 @@
+{
+  "query": "Core Web Vitals improvement case study conversion rate increase",
+  "url": "https://tryansly.com/blog/seo-case-study-core-web-vitals",
+  "title": "Core Web Vitals Case Studies: Revenue Lifts, Ranking Gains ...",
+  "position": 6,
+  "sha": "e548a37c03f11122",
+  "fetched_at": "2026-09-01T06:47:54.087980+00:00",
+  "status": "read",
+  "usd": 0.0584,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Core Web Vitals optimisation (LCP, CLS, INP) for technical SEO and conversion — image compression/WebP conversion, lazy-loading, deferring non-critical JavaScript, reducing server response times, eliminating render-blocking resources, and reserving explicit space for dynamic elements to remove layout shift",
+    "what_was_done": "The article compiles three documented Core Web Vitals case studies (sourced from Google web.dev): (1) Vodafone Italy reduced server response times and eliminated render-blocking resources that delayed the hero image, improving LCP; (2) Redbus fixed severe Cumulative Layout Shift by reserving explicit space for dynamic elements and eliminating ad slots that shifted content on load, and reduced Time to Interactive; (3) Nykaa compressed and converted hero images to WebP, lazy-loaded below-the-fold images and deferred non-critical JavaScript to improve LCP for slow mobile connections in Tier-2/3 cities. It also cites Swappie and Renault results, and gives a 6-step DIY method (PageSpeed Insights, fix LCP, eliminate layout shift, verify with Search Console field data, test on throttled mobile, recheck after 4–6 weeks).",
+    "client_or_site": "Vodafone Italy; Redbus; Nykaa; also cited: Swappie, Renault",
+    "industry": "Telecommunications (Vodafone Italy); online bus ticketing/travel (Redbus); beauty e-commerce (Nykaa); refurbished phone retail (Swappie); automotive (Renault)",
+    "metric_name": "LCP improvement and resulting sales lift (Vodafone); Cumulative Layout Shift score and mobile conversion rate (Redbus); LCP improvement and organic traffic from Tier-2/3 cities (Nykaa); mobile revenue (Swappie); bounce rate and conversions per 1-second LCP improvement (Renault)",
+    "before_value": "Redbus CLS score: 1.65 (vs Google's 'good' threshold of 0.1)",
+    "after_value": "Redbus CLS score: near zero / 0",
+    "percent_change": "Vodafone Italy: +31% LCP improvement → +8% sales; Redbus: 80–100% increase in mobile conversion rates globally; Nykaa: +40% LCP improvement → +28% organic traffic from Tier-2/3 cities; Swappie: +42% mobile revenue; Renault: every 1-second LCP improvement reduced bounce rates by 14% and increased conversions by 13%",
+    "timeframe": "Nykaa's 28% organic traffic increase occurred 'within the quarter'; the article notes CrUX data refreshes on a rolling 28-day basis and improvements typically begin influencing rankings within 4–8 weeks of deployment",
+    "evidence_quote": "The result: a 31% improvement in LCP scores across their key pages, leading to 8% more sales from those same pages.",
+    "has_hard_numbers": true,
+    "published_date": "April 11, 2026",
+    "author_or_org": "ansly Team (Ansly DGOS / tryansly); case study data sourced from Google web.dev 'The Business Impact of Core Web Vitals'"
+  }
+}

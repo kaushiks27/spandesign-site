@@ -1,0 +1,26 @@
+{
+  "query": "answer engine optimization case study results AI overviews citations increase",
+  "url": "https://www.bigeyeagency.com/insights/answer-engine-optimization-the-complete-guide-to-getting-your-brand-cited-by-ai-in-2026",
+  "title": "Answer Engine Optimization Guide 2026: Get Cited by AI",
+  "position": 5,
+  "sha": "cb07e241076a84af",
+  "fetched_at": "2026-09-01T06:45:32.744895+00:00",
+  "status": "read",
+  "usd": 0.0973,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Answer Engine Optimization (AEO/GEO) — structuring content for citation by AI platforms (answer-first sections, question-based headings, schema markup, entity consistency, third-party mentions, original data, content refresh cycles)",
+    "what_was_done": "No implementation on a specific site is described. The page is an educational/explainer guide by an agency covering what AEO is, how it differs from SEO, how AI engines choose citations, how to structure content, measurement metrics, common mistakes, and a 7-step getting-started framework. It cites third-party industry statistics (OpenAI, Gartner, McKinsey, Semrush, Conductor, Adobe Digital Insights) rather than reporting the agency's own measured client results.",
+    "client_or_site": "",
+    "industry": "Marketing/advertising agency content aimed at consumer brands, CPG, and DTC businesses",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "AEO typically takes a few weeks to a few months to show measurable impact; consistent citation patterns usually require three to six months (general guidance, not a measured result)",
+    "evidence_quote": "AEO typically takes a few weeks to a few months to show measurable impact, with faster results for brands that already have strong SEO foundations. Consistent citation patterns and meaningful AI visibility usually require three to six months of sustained effort.",
+    "has_hard_numbers": false,
+    "published_date": "Feb 10, 2026",
+    "author_or_org": "Bigeye (BigEye advertising agency)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "query": "Core Web Vitals improvement case study conversion rate increase",
+  "url": "https://www.workshopdigital.com/blog/how-to-use-pagespeed-insights-to-improve-core-web-vitals/",
+  "title": "How to Use PageSpeed Insights to Improve Core Web Vitals",
+  "position": 9,
+  "sha": "b417dfc6390adc10",
+  "fetched_at": "2026-09-01T06:48:19.832371+00:00",
+  "status": "read",
+  "usd": 0.0073,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "",
+    "what_was_done": "",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "",
+    "has_hard_numbers": false,
+    "published_date": "",
+    "author_or_org": "",
+    "note": "NA - The scraped content contains only a JavaScript/cookie verification message ('Enable JavaScript and cookies to continue') and no actual page content, so no SEO/AEO case study information could be extracted."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "generative engine optimization case study ChatGPT Perplexity referral traffic increase",
+  "url": "https://digitalagencynetwork.com/generative-engine-optimization-case-studies-real-examples-proven-strategies/",
+  "title": "Generative Engine Optimization (GEO) Case Studies",
+  "position": 5,
+  "sha": "c83c73598a962ccd",
+  "fetched_at": "2026-09-01T06:50:25.986042+00:00",
+  "status": "read",
+  "usd": 0.2368,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Generative Engine Optimization (GEO) / AEO — LLM-optimized content, entity reinforcement, trust-signal engineering, answer-first structuring, structured data and citation distribution",
+    "what_was_done": "The article is a roundup of multiple documented GEO implementations. CreativeWeb moved Farringdons from a traditional SEO approach to a GEO-led strategy built for AI search visibility, focusing on LLM-optimized content and enhanced entity reinforcement to be recognized and prioritized by AI systems. GA Agency integrated GEO into its existing SEO workflow: strengthening E-E-A-T signals with evidence-based insights and service-specific case studies on each service page, expanding optimization to Google AI Overviews, Bing Copilot, Gemini, ChatGPT and Perplexity, and monitoring how content surfaced in AI answers. SEO Brand structured content for AI retrieval for an auto insurance brand, a design and print brand, and a medical waste company. HubSpot's decade of definitional, entity-first content (e.g., 'What is Inbound Marketing?') made it citable in AI Overviews. Crowd launched R&D Labs, an internal innovation hub testing AI tools, automation, ML models and data pipelines. The post also extracts a 5-phase framework (entity foundation, answer architecture audit, trust signal build, citation distribution, measure + iterate) and lists common mistakes.",
+    "client_or_site": "Farringdons (client of CreativeWeb); GA Agency; SEO Brand clients — an auto insurance brand, a design and print brand, a medical waste company; HubSpot; Crowd R&D Labs",
+    "industry": "Multiple — digital marketing/agency, retail/wholesale supplies (Farringdons), auto insurance, design and print, medical waste, B2B SaaS/marketing software (HubSpot)",
+    "metric_name": "LLM and AI-driven search traffic; AI mentions; Google AI Overview mentions; monthly ChatGPT citations; citation position in Google AI Overviews; number of queries appearing in AI Overviews; AI citation visibility uplift",
+    "before_value": "",
+    "after_value": "140% increase in LLM and AI-driven search traffic and 62% rise in AI mentions (CreativeWeb/Farringdons); 447% increase in Google AI Overview mentions (auto insurance brand, SEO Brand); 1,500+ monthly citations inside ChatGPT (design and print brand); #1 citation spot in Google AI Overviews (medical waste company); appearance in AI Overviews for over 3,000 marketing-related queries in the U.S. (HubSpot, per Semrush); AI citation visibility improved by up to 40% (Princeton/Georgia Tech/IIT Delhi GEO study); content with explicit author credentials and review processes 2.3x more likely to appear in AI Overviews",
+    "percent_change": "+140% LLM/AI-driven search traffic; +62% AI mentions; +447% Google AI Overview mentions; up to +40% AI citation visibility (research study); 2.3x likelihood of AI Overview appearance with author credentials",
+    "timeframe": "'Within a short period' for the CreativeWeb/Farringdons results; 'within just six months' for the 447% AI Overview mentions increase; SEO Brand ChatGPT citations reported as monthly; framework phases described over weeks 1–8 and ongoing",
+    "evidence_quote": "Within a short period, the brand achieved a 140% increase in LLM and AI-driven search traffic, alongside a 62% rise in AI mentions.",
+    "has_hard_numbers": true,
+    "published_date": "13 April 2026",
+    "author_or_org": "Cansu Ekren — Digital Agency Network (DAN)"
+  }
+}

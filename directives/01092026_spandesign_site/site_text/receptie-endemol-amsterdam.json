@@ -1,0 +1,29 @@
+{
+  "url": "https://spandesign.nl/receptie-endemol-amsterdam/",
+  "slug": "receptie-endemol-amsterdam",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:31.780104+00:00",
+  "sha256_html": "0bd99e3df22dff51819caac7d1cd63008bd1872ba3d00be9a8cf49b333c1ded8",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "RECEPTIE ENDEMOL, AMSTERDAM",
+    "client_name": "Endemol Shine Nederland",
+    "city": "Amsterdam",
+    "building_type": "Hoofdkwartier met studiocomplex (MediArena), ontvangstruimte/receptie in een ruime open hal",
+    "sector": "Zakelijk / media (televisieproductie)",
+    "products_used": [
+      "Grote kap van gespannen materiaal (akoestische oplossing / gespannen doek)"
+    ],
+    "problem_solved": "De ontvangstruimte lag in een geheel open, ruime hal; om de akoestiek te verbeteren en de receptie 'een eigen plek' te geven is gekozen voor een grote kap van gespannen materiaal.",
+    "scope_description": "Realisatie van een grote kap van gespannen materiaal boven de receptie/ontvangstruimte in de open hal van de MediArena, ter verbetering van de akoestiek en om de receptie een eigen plek te geven.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "MediArena",
+      "Spandesign"
+    ]
+  }
+}

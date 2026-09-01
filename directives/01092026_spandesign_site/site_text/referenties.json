@@ -1,0 +1,230 @@
+{
+  "url": "https://spandesign.nl/referenties/",
+  "slug": "referenties",
+  "page_type": "references",
+  "fetched_at": "2026-09-01T04:55:06.761460+00:00",
+  "sha256_html": "a4ff73ca7e0604b96ff03a1c8b62fbda3c14b17eb1afa31db7e3ea640e807113",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "projects": [
+      {
+        "name": "Heilige Adrianuskerk",
+        "city": "Esbeek",
+        "category": "Speciale toepassingen",
+        "url": "https://spandesign.nl/heilige-adrianuskerk-esbeek/"
+      },
+      {
+        "name": "Zwembad Aquamar",
+        "city": "Katwijk",
+        "category": "Zwembaden",
+        "url": "https://spandesign.nl/zwembad-aquamar-katwijk/"
+      },
+      {
+        "name": "De Huyskamer",
+        "city": "Gilze",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/de-huyskamer-gilze/"
+      },
+      {
+        "name": "First Impression",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/first-impression-tilburg/"
+      },
+      {
+        "name": "Receptie Endemol",
+        "city": "Amsterdam",
+        "category": "Speciale toepassingen",
+        "url": "https://spandesign.nl/receptie-endemol-amsterdam/"
+      },
+      {
+        "name": "Woonhuis",
+        "city": "Gilze",
+        "category": "Woonruimte",
+        "url": "https://spandesign.nl/woonhuis-gilze/"
+      },
+      {
+        "name": "Biënnale Brabant 2015",
+        "city": "Tilburg",
+        "category": "Events",
+        "url": "https://spandesign.nl/biennale-brabant-2015-tilburg/"
+      },
+      {
+        "name": "Ijsbaan Stappegoor",
+        "city": "Tilburg",
+        "category": "Wanden & verlichting",
+        "url": "https://spandesign.nl/ijsbaan-stappegoor-tilburg/"
+      },
+      {
+        "name": "IT Support groep",
+        "city": "Tilburg",
+        "category": "Speciale toepassingen",
+        "url": "https://spandesign.nl/it-support-groep-tilburg/"
+      },
+      {
+        "name": "Aarts & Co",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte, Wanden & verlichting",
+        "url": "https://spandesign.nl/aart-co-tilburg/"
+      },
+      {
+        "name": "IJsselland Ziekenhuis",
+        "city": "Capelle aan den IJssel",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/ijsselland-ziekenhuis-capelle-aan-den-ijssel/"
+      },
+      {
+        "name": "Ons Koningsoord",
+        "city": "Berkel Enschot",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/ons-koningsoord-berkel-enschot/"
+      },
+      {
+        "name": "Zwembad De Schelp",
+        "city": "Bergen op Zoom",
+        "category": "Zwembaden",
+        "url": "https://spandesign.nl/zwembad-de-schelp-bergen-op-zoom/"
+      },
+      {
+        "name": "At Sea",
+        "city": "Dronten",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/at-sea-dronten/"
+      },
+      {
+        "name": "Mars Food Europe",
+        "city": "Veghel",
+        "category": "Speciale toepassingen",
+        "url": "https://spandesign.nl/mars-food-europe-veghel/"
+      },
+      {
+        "name": "Scholengemeenschap De Rooi Pannen",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/scholengemeenschap-de-rooi-pannen-tilburg/"
+      },
+      {
+        "name": "Prins Heerlijk",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/prins-heerlijk-tilburg/"
+      },
+      {
+        "name": "Wenteltrap",
+        "city": "Utrecht",
+        "category": "Speciale toepassingen",
+        "url": "https://spandesign.nl/wenteltrap-utrecht/"
+      },
+      {
+        "name": "Xelion",
+        "city": "Delft",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/xelion-delft/"
+      },
+      {
+        "name": "Slagerij Hein Hendriks",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/slagerij-hein-hendriks-tilburg/"
+      },
+      {
+        "name": "Passage",
+        "city": "Oisterwijk",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/passage-oisterwijk/"
+      },
+      {
+        "name": "Kantoor Spandesign",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/kantoor-spandesign-tilburg/"
+      },
+      {
+        "name": "Interpolis / Achmea",
+        "city": "Tilburg",
+        "category": "Wanden & verlichting",
+        "url": "https://spandesign.nl/interpolis-achmea-tilburg/"
+      },
+      {
+        "name": "Price Waterhouse Cooper",
+        "city": "NA",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/price-waterhouse-cooper/"
+      },
+      {
+        "name": "De Kuyper Royal Distillers",
+        "city": "Schiedam",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/de-kuyper-royal-distillers-schiedam/"
+      },
+      {
+        "name": "Biënnale Brabant 2012",
+        "city": "Tilburg",
+        "category": "Events",
+        "url": "https://spandesign.nl/biennale-brabant-2012-tilburg/"
+      },
+      {
+        "name": "Woonhuis",
+        "city": "Goirle",
+        "category": "Woonruimte",
+        "url": "https://spandesign.nl/woonhuis-goirle/"
+      },
+      {
+        "name": "Huis Roodenburch",
+        "city": "Dordrecht",
+        "category": "Speciale toepassingen",
+        "url": "https://spandesign.nl/huis-roodenburch-dordrecht/"
+      },
+      {
+        "name": "Subtropisch zwembad Ooghduyne",
+        "city": "Julianadorp",
+        "category": "Zwembaden",
+        "url": "https://spandesign.nl/subtropisch-zwembad-ooghduyne-julianadorp/"
+      },
+      {
+        "name": "Entree SPANdesign",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/entree-spandesign-tilburg/"
+      },
+      {
+        "name": "Theaters Tilburg",
+        "city": "Tilburg",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/theaters-tilburg/"
+      },
+      {
+        "name": "Sonos",
+        "city": "Hilversum",
+        "category": "Wanden & verlichting",
+        "url": "https://spandesign.nl/sonos-hilversum/"
+      },
+      {
+        "name": "HAS Hogeschool",
+        "city": "'s-Hertogenbosch",
+        "category": "Speciale toepassingen",
+        "url": "https://spandesign.nl/has-hogeschool-s-hertogenbosch/"
+      },
+      {
+        "name": "Appartement",
+        "city": "Nesselande",
+        "category": "Woonruimte",
+        "url": "https://spandesign.nl/appartement-nesselande/"
+      },
+      {
+        "name": "Kookstudio Van Beckhoven",
+        "city": "Oisterwijk",
+        "category": "Bedrijfsruimte",
+        "url": "https://spandesign.nl/kookstudio-van-beckhoven-oisterwijk/"
+      },
+      {
+        "name": "RMR® | inspiratieruimtes",
+        "city": "Moergestel",
+        "category": "Woonruimte",
+        "url": "https://spandesign.nl/rmr-inspiratieruimtes-moergestel/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "Core Web Vitals improvement case study conversion rate increase",
+  "url": "https://web.dev/case-studies/rakuten",
+  "title": "How Rakuten 24's investment in Core Web Vitals ...",
+  "position": 5,
+  "sha": "64773ec963735d71",
+  "fetched_at": "2026-09-01T06:47:36.784445+00:00",
+  "status": "read",
+  "usd": 0.0658,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Core Web Vitals / web performance optimization (technical performance SEO): field measurement with the web-vitals JS library, JavaScript and image optimization, CLS fixes, monitoring dashboard, and an A/B test of an optimized landing page",
+    "what_was_done": "Rakuten 24 measured real-user Core Web Vitals in the field using the web-vitals JavaScript library and sent data to an in-house analytics tool, audited pages with PageSpeed Insights, and optimized JavaScript and resources (eliminating render-blocking resources, code splitting with dynamic import(), lazy loading below-the-fold HTML, async scripts, resource hints like dns-prefetch/preconnect/preload, removing unused code, minifying/compressing, using a CDN, Service Worker caching with Workbox), optimized images (lazy loading, image CDN, correct sizing/formats such as WebP and SVG), and optimized CLS with CSS aspect-ratio and min-height. They built a performance monitoring dashboard, analyzed correlations between Core Web Vitals and business metrics, and ran a one-month 50/50 A/B test of a Core Web Vitals-optimized landing page (version A) against the original page (version B) with no other functional or visual differences.",
+    "client_or_site": "Rakuten 24 (https://24.rakuten.co.jp/), an online store provided by Rakuten Group, Inc.",
+    "industry": "E-commerce / online retail of daily necessities (healthcare, beverages, pet supplies, baby products)",
+    "metric_name": "Revenue per visitor (also conversion rate, average order value, average time spent, exit rate, CLS, FID, FCP, TTFB)",
+    "before_value": "Unoptimized original landing page (version B) — baseline, no absolute figures given",
+    "after_value": "Core Web Vitals-optimized landing page (version A) — no absolute figures given, only relative improvements",
+    "percent_change": "+53.37% revenue per visitor; +33.13% conversion rate; +15.20% average order value; +9.99% average time spent; -35.12% exit rate; CLS improved 92.72%; FID improved 7.95%; FCP improved 8.45%; TTFB improved 18.03%; field analysis: good LCP linked to up to +61.13% conversion rate, +26.09% revenue per visitor, +11.26% average order value; good FID up to +55.88% conversion rate",
+    "timeframe": "A/B test ran for one month (continuous measuring and monitoring ongoing)",
+    "evidence_quote": "Comparing the optimized version A to the unoptimized version B, Rakuten 24 found that version A brings about: 53.37% increase in revenue per visitor. 33.13% increase in conversion rate. 15.20% increase in average order value. 9.99% increase in average time spent. 35.12% reduction in exit rate.",
+    "has_hard_numbers": true,
+    "published_date": "Last updated 2022-08-24 UTC",
+    "author_or_org": "Hayoung Lee, Linh Duong, Ryunosuke Akiba, Shogo Kashiwase — published on web.dev (Google Chrome team)"
+  }
+}

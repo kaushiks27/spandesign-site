@@ -1,0 +1,28 @@
+{
+  "url": "https://spandesign.nl/rmr-inspiratieruimtes-moergestel/",
+  "slug": "rmr-inspiratieruimtes-moergestel",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:29.852428+00:00",
+  "sha256_html": "ae166650f1cc4f85cfa6426468194ded7031027cb0fa4798c93f5155d1f3695a",
+  "model": "claude-opus-5",
+  "prompt_tokens": 1961,
+  "completion_tokens": 347,
+  "extracted": {
+    "project_name": "RMR® | Inspiratieruimtes",
+    "client_name": "RMR®",
+    "city": "Moergestel",
+    "building_type": "Inspiratieruimtes / interieur showroom",
+    "sector": null,
+    "products_used": [
+      "Spanplafonds"
+    ],
+    "problem_solved": "Bezoekers de mogelijkheid bieden zich uitgebreid te oriënteren op het ideale interieur, passend bij hun persoonlijke smaak en stijl; de spanplafonds van SPANdesign zijn er in verschillende ruimtes te zien.",
+    "scope_description": "Spanplafonds van SPANdesign toegepast in verschillende ruimtes van de unieke RMR® | interieur ruimtes, die gevuld zijn met de nieuwste maatwerktechnieken op het gebied van hoogwaardige keukens en interieurs.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "SPANdesign"
+    ]
+  }
+}

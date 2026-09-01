@@ -1,0 +1,54 @@
+{
+  "url": "https://spandesign.nl/faq/",
+  "slug": "faq",
+  "page_type": "faq",
+  "fetched_at": "2026-09-01T04:55:05.257130+00:00",
+  "sha256_html": "e0eeaa918da9d3b5994218caffc2fb2c5b69719d31c2c73bbfbe62f1fa847802",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "questions": [
+      {
+        "q": "Wat zijn de designmogelijkheden?",
+        "a_short": "Talloze toepassingen in allerlei stijlen; onbeperkt aantal vormen (horizontaal, verticaal, rond, schuin en 3D), uitgebreide keuze in kleur en motief, en veel uitvoeringsvariaties met een representatief uiterlijk."
+      },
+      {
+        "q": "Wat betekent modulair?",
+        "a_short": "De spanoplossingen zijn onbeperkt demontabel en herplaatsbaar, combineerbaar met verlichting, klimaatbeheersing en sprinklerinstallaties, flexibel en scherfvrij, met minimale inbouwdiepte en op maat gemaakt per ruimte."
+      },
+      {
+        "q": "Akoestische mogelijkheden",
+        "a_short": "De akoestische plafonds bestaan uit een Microsorber perforatie die werkt als speciale geluidsabsorptie, waardoor geluidsreflecties en echo's worden geëlimineerd; een onzichtbare akoestische oplossing gecombineerd met onbeperkt design."
+      },
+      {
+        "q": "Is een combinatie met verlichting mogelijk?",
+        "a_short": "Ja. Verlichtingsarmaturen kunnen worden geïntegreerd; lichtdoorlatende plafonds geven diffuus licht met circa 76% lichttransmissie en zijn geschikt voor TL-armaturen, LED-modules en projectie."
+      },
+      {
+        "q": "Weerstand",
+        "a_short": "De plafonds kunnen in natte en vochtige omgevingen geplaatst worden; de folie zorgt voor dampafsluiting en een decoratieve, onderhoudsvrije afwerking in vochtige ruimtes."
+      },
+      {
+        "q": "Zijn jullie spanproducten milieuvriendelijk?",
+        "a_short": "Ja. Alle producten zijn 100% recyclebaar en hebben een lange levensduur."
+      },
+      {
+        "q": "Zijn jullie spanproducten veilig?",
+        "a_short": "Ja. Niet giftig, vrij van zware metalen, niet ontvlambaar (brandklasse B-s2-d0) en hypoallergeen."
+      },
+      {
+        "q": "Is het gemakkelijk te onderhouden?",
+        "a_short": "Ja. Montage en demontage is eenvoudig, de spanplafonds zijn makkelijk te reinigen en antistatisch, dus stofvrij."
+      },
+      {
+        "q": "Thermische Isolatie",
+        "a_short": "Het spanplafond vormt samen met het bovenliggende plafond een luchtlaag die warmte goed vasthoudt en kan met thermische isolatie gecombineerd worden."
+      },
+      {
+        "q": "Stabiliteit",
+        "a_short": "Ideaal voor het overspannen van grotere oppervlaktes zonder extra belasting op de bestaande constructie; het elastische lichte materiaal keert na vervorming terug in oorspronkelijke staat."
+      }
+    ]
+  }
+}

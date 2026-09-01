@@ -1,0 +1,28 @@
+{
+  "url": "https://spandesign.nl/ijsselland-ziekenhuis-capelle-aan-den-ijssel/",
+  "slug": "ijsselland-ziekenhuis-capelle-aan-den-ijssel",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:04.355525+00:00",
+  "sha256_html": "043f94f52d2d710516a8a93862b75d0e5943ea305e4a0977252bf39f5b567c91",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "IJsselland Ziekenhuis",
+    "client_name": "IJsselland Ziekenhuis",
+    "city": "Capelle aan den IJssel",
+    "building_type": "Ziekenhuis (hospital) - stiltekamer (silence room)",
+    "sector": "Healthcare / Zorg",
+    "products_used": [
+      "Akoestisch doek (akoestische oplossingen)"
+    ],
+    "problem_solved": "De nagalm in de stiltekamer werd enorm gereduceerd door het gebruik van een akoestisch doek, waardoor de ambiance zo comfortabel en rustig mogelijk werd gemaakt.",
+    "scope_description": "Toepassing van een akoestisch doek in de stiltekamer van het ziekenhuis, gekozen door de interieurarchitect.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Interieurarchitect (niet bij naam genoemd)"
+    ]
+  }
+}

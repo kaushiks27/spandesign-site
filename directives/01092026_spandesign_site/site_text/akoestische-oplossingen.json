@@ -1,0 +1,40 @@
+{
+  "url": "https://spandesign.nl/akoestische-oplossingen/",
+  "slug": "akoestische-oplossingen",
+  "page_type": "product",
+  "fetched_at": "2026-09-01T04:54:42.697131+00:00",
+  "sha256_html": "b117a2695e18194071469c4aeef90337ef4af821c12cc0821d38dd660f9a118f",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "product_name": "Akoestische oplossingen van Spandesign (akoestische plafonds en wanden / akoestisch folie, spanplafond, gespannen wand of gespannen element)",
+    "what_it_is": "Akoestische plafonds en wanden die 'zacht' zijn en onder andere bestaan uit een folie met perforatie, dat zorgt voor een speciale geluidsabsorptie",
+    "benefits": [
+      "Zorgt voor een speciale geluidsabsorptie",
+      "Elimineert geluidsreflecties die communicatie en concentratie kunnen beïnvloeden",
+      "Geluidsgolven worden aanzienlijk minder gereflecteerd",
+      "De nagalm, of echo, is beduidend minder",
+      "Biedt onzichtbaar akoestisch comfort in combinatie met onbeperkt design"
+    ],
+    "technical_claims": [
+      "Zodra geluidsgolven op het akoestische folie van Spandesign vallen ontstaat er een fysische reactie: de geluidsenergie wordt aan de perforatieranden van het folie door wrijving omgezet in warmte",
+      "Voor een nog betere geluidsabsorberende werking kan het folie dubbel geplaatst worden",
+      "De akoestiek in een ruimte is afhankelijk van de mate van absorptie en terugkaatsing (reflectie) van geluid door plafonds, wanden of voorwerpen in de ruimte; de grootte van de ruimte speelt hierin ook een rol",
+      "Geluid wordt geabsorbeerd door een ruwe of zachte plafond- of wandafwerking en teruggekaatst door een gladde of harde afwerking"
+    ],
+    "use_cases_or_rooms": [
+      "Plafond (spanplafond)",
+      "Wand (gespannen wand)",
+      "Lichtelement",
+      "Projectiewand",
+      "Gespannen element",
+      "Bedrijfsruimtes"
+    ],
+    "sectors_named": [
+      "Particulieren",
+      "Zakelijk"
+    ],
+    "certifications": "NA"
+  }
+}

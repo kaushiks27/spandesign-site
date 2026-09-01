@@ -1,0 +1,46 @@
+{
+  "url": "https://spandesign.nl/producten/",
+  "slug": "producten",
+  "page_type": "product",
+  "fetched_at": "2026-09-01T04:54:42.629760+00:00",
+  "sha256_html": "f3f06ad58bd1e9621e3a24864f6f1055301d7964bc29ab8776d56d440e8c0f15",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "product_name": "Spandesign productgroepen (spanplafonds, gespannen wanden en objecten)",
+    "what_it_is": "Een systeem waarbij plafonds, wanden en objecten in diverse vormen gespannen worden met folie (doek) en profielen; de folie is leverbaar in de uitvoeringen mat, hoogglans, akoestisch, translucent, metallic, bedrukt en bioproef",
+    "benefits": [
+      "Elk doek heeft dezelfde kwaliteit en sterkte",
+      "Kleine verschillen maken dat het doek er anders uitziet",
+      "Doorschijnend én dempend bij translucente en akoestische doeken",
+      "Bij het bioproef doek hebben bacteriën geen grip op het doek",
+      "Afhankelijk van de functie of het esthetische aspect kan gekozen worden voor een van deze uitvoeringen",
+      "De mogelijkheden zijn oneindig",
+      "Plafonds, wanden en objecten kunnen in diverse vormen gespannen worden",
+      "Mogelijkheid om een eigen design te uploaden",
+      "Wij denken graag met u mee om tot de beste oplossing voor uw ontwerp en inrichting te komen"
+    ],
+    "technical_claims": [
+      "De folie is in diverse uitvoeringen leverbaar: mat – hoogglans – akoestisch – translucent – metallic – bedrukt – bioproef",
+      "Elk doek heeft dezelfde kwaliteit en sterkte",
+      "De translucente en akoestische doeken hebben een andere opbouw, waardoor de functie van het doek verandert; doorschijnend én dempend",
+      "Bij het bioproef doek is de samenstelling van het doek anders waardoor bacteriën er geen grip op hebben"
+    ],
+    "use_cases_or_rooms": [
+      "Voor iedere ruimte andere opties",
+      "Spanplafond",
+      "Akoestische oplossingen",
+      "Gespannen wanden",
+      "Lichtarmaturen en objecten",
+      "Bedrijfsruimtes",
+      "Gezondheidszorg"
+    ],
+    "sectors_named": [
+      "Gezondheidszorg",
+      "Particulieren",
+      "Zakelijk (bedrijfsruimtes)"
+    ],
+    "certifications": "NA"
+  }
+}

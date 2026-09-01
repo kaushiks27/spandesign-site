@@ -1,0 +1,26 @@
+{
+  "query": "Core Web Vitals improvement case study conversion rate increase",
+  "url": "https://nitropack.io/blog/improve-conversion-rates-cwv/",
+  "title": "The Role of Core Web Vitals In Improving Conversion Rates",
+  "position": 4,
+  "sha": "958c5aab7d2d2330",
+  "fetched_at": "2026-09-01T06:47:20.232523+00:00",
+  "status": "read",
+  "usd": 0.1061,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Core Web Vitals / page speed optimization for conversion rate optimization (CRO) — eliminating render-blocking resources, JavaScript and image optimization, INP/LCP/CLS improvements, plus A/B testing of optimized vs. original pages",
+    "what_was_done": "The article (a NitroPack blog post explaining CRO and Core Web Vitals) summarizes several third-party case studies of real measured results: (1) Rakuten 24 optimized LCP, FID and CLS by eliminating render-blocking resources, optimizing JavaScript and images and implementing performance monitoring, then ran an A/B test sending 50% of traffic to a Core Web Vitals-optimized landing page (version A) and 50% to the original (version B); (2) redBus optimized INP by categorizing interaction latency, reducing JavaScript blocking, optimizing API calls, debouncing scroll handlers, using requestAnimationFrame and minimizing re-renders; (3) Carpe addressed render-blocking resources, lazy loading issues, server response times and theme improvements to improve LCP and CLS; (4) Sunday Citizen optimized rendering performance, moved render-blocking resources to a CDN, updated third-party apps, converted CSS background images to standard images and stabilized layout elements. Note: these are cited external case studies (web.dev, Shopify performance blog), not NitroPack's own measured results; the page itself is an educational/marketing article.",
+    "client_or_site": "Rakuten 24; redBus; Carpe; Sunday Citizen (cited third-party case studies)",
+    "industry": "Ecommerce / online retail and online travel booking",
+    "metric_name": "Conversion rate (also revenue per visitor, average order value, average time spent, exit rate, sales, traffic, revenue, bounce rate, LCP, CLS)",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "Rakuten 24: +33.13% conversion rate, +53.37% revenue per visitor, +15.20% average order value, +9.99% average time spent, -35.12% exit rate; redBus: +7% sales; Carpe: 52% faster LCP, 41% CLS improvement, +5% conversion rate, +10% traffic, +15% revenue; Sunday Citizen: 25% LCP improvement, 61% CLS improvement, -4% bounce rate, +6% conversion rate",
+    "timeframe": "",
+    "evidence_quote": "Rakuten 24 saw that the optimized version A brings: 53.37% increase in revenue per visitor, 33.13% increase in conversion rate, 15.20% increase in average order value, 9.99% increase in average time spent, 35.12% reduction in exit rate",
+    "has_hard_numbers": true,
+    "published_date": "June 25, 2024",
+    "author_or_org": "Niko Kaleev, NitroPack"
+  }
+}

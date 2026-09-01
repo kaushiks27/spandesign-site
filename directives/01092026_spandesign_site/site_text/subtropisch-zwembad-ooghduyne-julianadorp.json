@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/subtropisch-zwembad-ooghduyne-julianadorp/",
+  "slug": "subtropisch-zwembad-ooghduyne-julianadorp",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:11.957295+00:00",
+  "sha256_html": "6bdbaea125e91dea457c028c31c120351fd62866119444196014cd43ca3e8c3e",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Subtropisch zwembad Ooghduyne",
+    "client_name": null,
+    "city": "Julianadorp",
+    "building_type": "Subtropisch zwembad",
+    "sector": "Zakelijk / recreatie (zwembad)",
+    "products_used": [
+      "Akoestisch plafond (akoestische oplossingen)"
+    ],
+    "problem_solved": "Het akoestische plafond zorgt voor een goede akoestiek en geeft daarnaast een extra dimensie aan de ruimte",
+    "scope_description": "Plaatsing van een akoestisch plafond in het subtropisch zwembad Ooghduyne, waar zich onder meer een 61 meter lange glijbaan en een stroomversnelling bevinden",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": []
+  }
+}

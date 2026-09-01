@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "SPANdesign",
+    "description": "Stretch ceilings, acoustic ceilings, stretched walls and light objects for commercial rooms."
+  },
+  "nav": {
+    "languageLabel": "Language"
+  },
+  "hello": {
+    "eyebrow": "Under construction",
+    "heading": "SPANdesign",
+    "body": "The new site is being built. This page shows that the Dutch and the English route both work.",
+    "localeLabel": "Active language",
+    "pathLabel": "Active page"
+  }
+}

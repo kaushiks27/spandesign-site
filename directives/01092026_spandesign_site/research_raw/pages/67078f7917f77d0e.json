@@ -1,0 +1,26 @@
+{
+  "query": "hreflang international SEO case study organic traffic increase",
+  "url": "https://linkpanda.com/international-seo/",
+  "title": "International SEO Strategies: A Practical Guide & Case Study",
+  "position": 3,
+  "sha": "67078f7917f77d0e",
+  "fetched_at": "2026-09-01T06:41:20.249836+00:00",
+  "status": "read",
+  "usd": 0.0965,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "International/multilingual SEO (content translation into 5 additional languages, subdirectory URL structure, hreflang tags, canonical tags, language navigation, multilingual XML sitemaps, local/country-specific backlinking, and manual optimization of translated pages)",
+    "what_was_done": "The team took a B2B SaaS website (an online form builder, leadgenapp.io) and expanded it internationally by translating all ~600 existing pages into 5 additional languages (Spanish, German, French, Portuguese, Russian) using translation plugins such as GTranslate/Weglot/Lokalise, growing the site from 600 pages to more than 30,000 pages (about 32,000 indexed within ~3-4 months, aided by the Rank Math Instant Indexing plugin). They chose a subdirectory URL structure (/fr, /es, /de), implemented bi-directional hreflang tags with an x-default tag in the head section, added a language selector to the header and footer, set self-referential canonical tags (via Yoast SEO), created and submitted new locale sitemaps to Google Search Console, shifted link building toward country-specific/local ccTLD backlinks, and manually edited high-impact translated pages. Keyword research was done with Ahrefs Keyword Explorer plus Google Translate to map languages to target countries.",
+    "client_or_site": "A B2B SaaS website - an international online form builder software (referenced as LeadGen App / leadgenapp.io, the author's own SaaS)",
+    "industry": "B2B SaaS / marketing software (lead generation, online form builder)",
+    "metric_name": "Monthly website visitors (mostly organic search traffic)",
+    "before_value": "~3,500 monthly visitors (April 2022)",
+    "after_value": "13,700 monthly visitors (September 2022)",
+    "percent_change": "+290%",
+    "timeframe": "5 months / 150 days (April 2022 to September 2022); indexing of ~32,000 pages took about 3-4 months, with Search Console screenshot from November 2022, 7 months after campaign launch",
+    "evidence_quote": "Back in April last year, our website received about 3,500 monthly visitors (most of which is organic search engine traffic). Using the international SEO strategies explained in detail below, we took it to new heights of 13,700 visitors (+290%) in 5 short months.",
+    "has_hard_numbers": true,
+    "published_date": "Last Updated 21 Mar 2026",
+    "author_or_org": "Christopher Lier, Co-Founder of LinkPanda (Sentosa Limited)"
+  }
+}

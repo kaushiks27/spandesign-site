@@ -1,0 +1,27 @@
+{
+  "url": "https://spandesign.nl/kantoor-spandesign-tilburg/",
+  "slug": "kantoor-spandesign-tilburg",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:57.680304+00:00",
+  "sha256_html": "248e2c0ba8f6aa4020e8eb0ac2ae3ca97f04773af1b858deee07b186ccc9c919",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Kantoor SPANdesign, Tilburg",
+    "client_name": "SPANdesign",
+    "city": "Tilburg",
+    "building_type": "Kantoor",
+    "sector": "Zakelijk",
+    "products_used": [
+      "Spanplafond",
+      "Gespannen wanden"
+    ],
+    "problem_solved": null,
+    "scope_description": "In het kantoor van SPANdesign is gebruik gemaakt van 2 verschillende kleuren doek, wit en antraciet. De kleuren van het plafond zijn doorgetrokken op de muren. In een andere hoek is een van de andere mogelijkheden van een gespannen doek toegepast: vrijheid in vorm.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

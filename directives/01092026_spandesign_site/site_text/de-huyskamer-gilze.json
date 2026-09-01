@@ -1,0 +1,29 @@
+{
+  "url": "https://spandesign.nl/de-huyskamer-gilze/",
+  "slug": "de-huyskamer-gilze",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:23.291156+00:00",
+  "sha256_html": "c2559ce4077e994fbaf1e68da3e803a3fabc5d6b039dcb0a5ff1d0b1b77990f1",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "De Huyskamer | Gilze",
+    "client_name": "De Huyskamer van Gilze",
+    "city": "Gilze",
+    "building_type": "Restaurant",
+    "sector": "Horeca / zakelijk",
+    "products_used": [
+      "Folie restaurant: hoogglans gemarmerd akoestisch",
+      "Hal: hoogglans wit",
+      "Toilet: hoogglans gemarmerd akoestisch",
+      "Vergaderruimte: mat grijs"
+    ],
+    "problem_solved": "Creëren van een sfeervolle omgeving met een perfecte akoestiek, zodat gasten zich thuis voelen en ongedwongen en gezellig kunnen genieten",
+    "scope_description": "Spanplafonds/folies toegepast in het restaurant (hoogglans gemarmerd akoestisch), de hal (hoogglans wit), het toilet (hoogglans gemarmerd akoestisch) en de vergaderruimte (mat grijs)",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "FAQ schema rich results case study click-through rate increase",
+  "url": "https://llmrefs.com/blog/how-to-improve-click-through-rate",
+  "title": "How to Improve Click Through Rate in the Age of AI",
+  "position": 6,
+  "sha": "d33cb9dbe24d0dd2",
+  "fetched_at": "2026-09-01T06:54:13.391428+00:00",
+  "status": "read",
+  "usd": 0.0797,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "CTR optimization / Generative Engine Optimization (GEO) — SERP snippet optimization, structured data (FAQ schema), question-based headings, topical authority hubs, ad extensions and A/B testing",
+    "what_was_done": "This is a general how-to/educational guide, not a case study. It explains tactics for improving click-through rate in AI-driven search: writing compelling title tags and meta descriptions, adding schema markup for rich results, structuring content with concise definitions and question-based headings so AI answer engines cite it, building hub-and-spoke topical authority, using LLMs.txt for AI crawlers, maximizing Google Ads extensions, and running controlled A/B tests. It cites third-party statistics (e.g., a 300,000-search analysis, HubSpot headline study, Semrush AI traffic study) rather than reporting its own measured client results.",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "Organic click-through rate (CTR) when AI Overviews are present (third-party cited statistic, not the author's own test)",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "34.5% CTR decline for organic links when an AI summary is present; other studies cited show 61% plunge in organic CTR and 68% crash for paid ads; citations reported to boost clicks 35% for organic and 91% for paid; headlines with brackets saw nearly 40% more clicks (HubSpot)",
+    "timeframe": "",
+    "evidence_quote": "One analysis of 300,000 Google searches found a staggering 34.5% CTR decline for organic links when an AI summary was present.",
+    "has_hard_numbers": false,
+    "published_date": "Last updated January 6, 2026",
+    "author_or_org": "LLMrefs Team / LLMrefs"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://spandesign.nl/spanplafond-voor-bedrijfsruimtes/",
+  "slug": "spanplafond-voor-bedrijfsruimtes",
+  "page_type": "segment",
+  "fetched_at": "2026-09-01T04:54:58.591256+00:00",
+  "sha256_html": "6d11629ffced3ae91b31a0376f435784680455ddf2ca4d4c02313a9f6596a4c7",
+  "model": "claude-opus-5",
+  "prompt_tokens": 4176,
+  "completion_tokens": 1226,
+  "extracted": {
+    "audience": "Zakelijke klanten met een bedrijfsruimte (kantoren, showrooms, zorginstellingen, restaurants, scholen en andere (bedrijfs)ruimtes), zowel voor nieuwbouw- als renovatieprojecten",
+    "pains_named": [
+      "Galm in de bedrijfsruimte",
+      "Lastig elkaar te verstaan wanneer er veel gesproken wordt",
+      "Geluidsreflecties en echo's",
+      "Belemmerde communicatie en concentratie",
+      "Bacteriën en schimmels / hygiëne in de gezondheidszorg",
+      "Zichtbare naden bij grotere oppervlaktes",
+      "Werkzaamheden achter het plafond kunnen uitvoeren zonder nieuw plafond te moeten plaatsen"
+    ],
+    "benefits": [
+      "Verbeterde akoestiek: absorbeert en dempt hinderlijke geluiden, folie kan dubbel geplaatst worden voor extra geluiddempende werking",
+      "Snelle en vakkundige plaatsing door eigen specialisten; in enkele dagen afgewerkt",
+      "Tot ca. 50m2 uit één doek, voor een strakke, naadloze afwerking (bij groter oppervlak haast onzichtbare naad)",
+      "100% recyclebare folies; nieuwe folies bestaan voor 20 tot 30% uit gerecyclede doeken",
+      "Demontabel: werkzaamheden achter het doek altijd mogelijk",
+      "Voldoet aan strenge regels en eisen voor gezondheid en brandveiligheid (brandnormering)",
+      "Verkrijgbaar in veel kleuren en afwerkingen: hoogglans tot mat, met of zonder bedrukking, volledig of licht transparant",
+      "Diverse vormen en designs: horizontale, verticale, ronde, schuine of 3D spanplafonds",
+      "Verlichting te integreren; lichtdoorlatende plafonds voor sfeervol licht",
+      "Verlaagd plafond met LED: sfeervolle, moderne uitstraling en energiebesparend",
+      "Vochtwerend en antibacterieel: bestand tegen bacteriën en schimmels, veilige gezonde omgeving, gemakkelijk te onderhouden",
+      "Onderhoudsvriendelijk en strak",
+      "Totaalzorg: advies op maat, eigen levering en plaatsing, persoonlijk contact"
+    ],
+    "sectors_or_room_types": [
+      "Kantoren",
+      "Showrooms",
+      "Zorginstellingen / gezondheidszorg",
+      "Restaurants",
+      "Scholen",
+      "Andere (bedrijfs)ruimtes",
+      "Nieuwbouwprojecten",
+      "Renovatieprojecten",
+      "Vergaderruimtes",
+      "Zakelijke ruimtes"
+    ],
+    "process_steps": [
+      "Advies op maat, want iedere ruimte is anders",
+      "We bespreken je wensen en eisen",
+      "Daarna maken we een prijsopgave",
+      "Na akkoord gaan we direct aan de slag",
+      "We leveren en plaatsen alles zelf en nemen de volledige zorg uit handen",
+      "We houden je op de hoogte van de ontwikkelingen en je kunt je vragen aan ons stellen"
+    ],
+    "cta_text": "CONTACT / 'Benieuwd wat de mogelijkheden zijn? Neem gerust contact op!' en 'BENIEUWD NAAR WAT WE KUNNEN DOEN - Wij denken graag met u mee om tot de beste oplossing voor uw ontwerp en inrichting te komen.'"
+  }
+}

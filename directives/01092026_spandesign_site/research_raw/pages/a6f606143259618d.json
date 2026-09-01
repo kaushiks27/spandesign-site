@@ -1,0 +1,27 @@
+{
+  "query": "B2B website redesign SEO case study organic leads increase percent",
+  "url": "https://breakloo.com/b2b-seo-case-study/?srsltid=AfmBOorUQE_o1dVc4SzJH2rteHNzr4wa32bhDUFc9FjUHN2BdzvTn_Wy",
+  "title": "B2B SEO Case Study",
+  "position": 2,
+  "sha": "a6f606143259618d",
+  "fetched_at": "2026-09-01T06:52:06.065915+00:00",
+  "status": "read",
+  "usd": 0.0952,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "B2B SEO: intent-based keyword research and clustering, on-page optimization (meta tags, internal linking, schema, page speed, mobile), long-form authoritative content/whitepapers, link building and digital PR, technical SEO fixes (broken links, duplicate meta tags, canonical tags, site architecture, lazy loading, faster hosting), competitor analysis, CRO and UX improvements",
+    "what_was_done": "An anonymous B2B company ran a full SEO program: mapped long-tail, intent-based keywords to awareness/consideration/decision stages; rewrote meta titles, descriptions, H1s and URLs; expanded content and improved internal linking; improved page speed, image optimization, mobile-friendliness and added schema markup; audited the site with Screaming Frog and SEMrush to fix broken links, duplicate meta tags and slow load times, applied canonical tags and flattened site architecture to three clicks; published 1,500+ word research-backed blogs, whitepapers and eBooks; ran outreach, guest posting, press releases and digital PR for contextual backlinks; integrated CRO (clear CTAs, simplified forms, A/B testing, gated content, testimonials) and UX redesign; tracked KPIs in Google Analytics and Search Console",
+    "client_or_site": "",
+    "industry": "B2B (example keywords reference enterprise cloud solutions for manufacturing); unnamed",
+    "metric_name": "Organic traffic growth (also organic inquiries, keyword rankings, lead-to-client conversion rate, bounce rate, average session duration, revenue from organic search, ROI)",
+    "before_value": "Low rankings, minimal organic traffic and weak engagement; several service-related keywords on page three; high bounce rate",
+    "after_value": "Organic traffic more than doubled; organic inquiries doubled; several service terms moved to the top five results; ROI of 300%",
+    "percent_change": "Organic traffic +120% (over six months) and more than doubled in nine months; lead-to-client conversion rate +35% within four months; bounce rate -25%; average session duration +40%; revenue from organic search +60% over six months; ROI 300%",
+    "timeframe": "Six months for traffic/lead/revenue gains, four months for conversion rate improvement, nine months overall for traffic doubling and 300% ROI",
+    "evidence_quote": "Over a six-month period, organic traffic grew by more than 120%, and the number of inquiries from organic sources doubled. Keyword rankings also improved significantly, with several service-related terms moving from page three to the top five results.",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "Breakloo (part of Breakloo Holdings Limited, BHL)",
+    "audit_note": "The page presents itself as a case study and gives explicit percentage improvements, but the client is unnamed, no absolute before/after figures, screenshots or dated reporting are provided, and there is no mention of AEO/AI search results, so the claims are not independently verifiable."
+  }
+}

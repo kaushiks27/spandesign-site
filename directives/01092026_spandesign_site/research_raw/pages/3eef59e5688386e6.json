@@ -1,0 +1,26 @@
+{
+  "query": "FAQ schema rich results case study click-through rate increase",
+  "url": "https://honchosearch.com/blogs/news/google-is-removing-faq-rich-results-from-search?srsltid=AfmBOorzNs2zCzbOlvp9QGZjvQvnrmYBdRqpMtk1P67VhsGEVOnHfppW",
+  "title": "Google Removes FAQ Rich Results From Search - Honcho",
+  "position": 4,
+  "sha": "3eef59e5688386e6",
+  "fetched_at": "2026-09-01T06:53:59.649519+00:00",
+  "status": "read",
+  "usd": 0.0534,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "",
+    "what_was_done": "",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "",
+    "has_hard_numbers": false,
+    "published_date": "May 11, 2026",
+    "author_or_org": "Sebastian Hellum, Honchō (Honcho Ltd)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "hreflang international SEO case study organic traffic increase",
+  "url": "https://www.goinflow.com/blog/international-seo-case-study/",
+  "title": "International SEO Case Study: 41% Increase in Subscriptions",
+  "position": 1,
+  "sha": "a771e3b87dde43f2",
+  "fetched_at": "2026-09-01T06:40:39.883204+00:00",
+  "status": "read",
+  "usd": 0.0785,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "International SEO (language-specific subfolders, hreflang tags, migration error fixes, content expansion, season-specific pages with pagination)",
+    "what_was_done": "Inflow developed a custom international SEO strategy for Gaia's Spanish, French, and German content in five steps: (1) created language-specific subfolders (/es/series, /de/series, /fr/series) instead of the prior drop-down language selector and parameter URLs, (2) implemented hreflang tags to signal page language and equivalents, (3) resolved site migration errors from the WebApp-to-WordPress move, including recommending per-language XML sitemaps and fixing outstanding redirects, (4) expanded on-page content by moving existing episode descriptions onto the new series pages and removing links to the original source, and (5) added season-specific paginated URLs after keyword research showed users searched for specific seasons. Changes launched May 26, 2022.",
+    "client_or_site": "Gaia (gaia.com)",
+    "industry": "Premium streaming/subscription video content (conscious-expanding films, original shows, yoga and meditation; 'alternative health' space)",
+    "metric_name": "Organic subscriptions (international, non-U.S.); also organic users, organic clicks, organic impressions, ranking keywords",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "41% increase in organic subscriptions and 3.3% increase in users (all non-U.S. organic traffic). By market — Spain: subscriptions +333.3%, users +73.2%, clicks +84.5%, impressions +88.6%, ranking keywords +58.5%; Mexico: subscriptions +12.5%, users +6.5%, clicks +8.4%, impressions +114.5%, ranking keywords +24%; France: subscriptions +1,080%, users +301%, clicks +328.2%, impressions +152.5%, ranking keywords +65%; Germany: subscriptions +110%, users +51%, clicks +45.5%, impressions +69.5%, ranking keywords +56.3%",
+    "timeframe": "Comparison of two three-month periods pre- and post-update; SEO changes launched May 26, 2022; chart data referenced as International Content Users, February–August 2022",
+    "evidence_quote": "In comparing two three-month periods and looking at all organic traffic that didn't include the U.S. (pre- and post-updates), we saw a 41% increase in organic subscriptions and a 3.3% increase in users.",
+    "has_hard_numbers": true,
+    "published_date": "January 18, 2023",
+    "author_or_org": "Lindsay Haskell, Inflow (eCommerce Marketing Agency)"
+  }
+}

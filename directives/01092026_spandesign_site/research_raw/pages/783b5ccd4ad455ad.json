@@ -1,0 +1,26 @@
+{
+  "query": "generative engine optimization case study ChatGPT Perplexity referral traffic increase",
+  "url": "https://www.optimizegeo.ai/docs/case-studies",
+  "title": "GEO Case Studies: How Brands Are Winning in AI Search ...",
+  "position": 3,
+  "sha": "783b5ccd4ad455ad",
+  "fetched_at": "2026-09-01T06:49:46.619410+00:00",
+  "status": "read",
+  "usd": 0.0615,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Generative Engine Optimization (GEO) / AI search optimization — prompt intelligence and Visibility Score tracking, AI Discoverability Site Audit, schema and FAQPage markup, llms.txt deployment, crawl access fixes, answer-first extractable content, entity/authority building (third-party citations, YouTube transcript optimization, community presence), and continuous weekly visibility monitoring",
+    "what_was_done": "OptimizeGEO ran three engagements: (1) For BIG, a global business intelligence and advisory firm, used prompt intelligence and Visibility Score tracking to identify which LLMs (ChatGPT, Perplexity, Claude, Gemini) mentioned the brand and where it was absent, then used Site Audit and content tools to fix GEO fundamentals. (2) For Zamp (fintech), ran an AI Discoverability Site Audit that found broken crawlers, canonical issues and AI-readiness gaps, then performed a technical infrastructure overhaul with schema implementation, llms.txt deployment, crawl access corrections and a structured original content strategy. (3) For a global beauty/haircare brand, ran a Prompt-Level AI Visibility Analysis across high-intent haircare queries tracking mention frequency, consistency and positioning, then applied cross-platform content consistency, YouTube transcript optimization for Gemini, quarterly freshness refresh cadence, expanded presence on platforms AI pulls opinions from, problem-solution content and product-trial marketplace discoverability.",
+    "client_or_site": "BIG (global business intelligence and advisory firm); Zamp (fintech platform); an unnamed global beauty and haircare brand — all clients of OptimizeGEO",
+    "industry": "B2B business intelligence/advisory; fintech/financial services; consumer beauty and haircare",
+    "metric_name": "AI search Visibility Score; AI-referred traffic; revenue from AI program; AI discoverability score; site audit score; total AI brand mentions",
+    "before_value": "BIG Visibility Score: 25%; Zamp AI discoverability: near-zero; Beauty brand total brand mentions: 86",
+    "after_value": "BIG Visibility Score: 75% (3x); Zamp discoverability score improved 22% with site audit score up more than 49%; Beauty brand brand mentions: 282+ at peak",
+    "percent_change": "BIG: 3x (200% increase) AI search visibility, +151% AI-referred traffic, 2x revenue from the 2025 BIG Innovation Awards program vs 2024 average, 58% of AI-referred customers were new; Zamp: +22% discoverability score, +49%+ site audit score; Beauty brand: 3.3x (~228% increase) AI mentions",
+    "timeframe": "Zamp: 4 weeks; Global beauty brand: 60 days; BIG: climbed steadily week over week over a longer, unspecified period",
+    "evidence_quote": "\"AI search visibility tripled. AI-referred traffic grew 151%. The 2025 BIG Innovation Awards program alone generated 2x the revenue of the 2024 average, and 58% of those AI-referred customers were completely new to the business\"; \"In four weeks, Zamp's discoverability score improved 22%, with the site audit score specifically up more than 49%\"; \"Total brand mentions climbed from 86 to 282+ at peak, a 3.3x increase, in 60 days\"; \"A spreadsheet cannot tell you that your Visibility Score moved from 25% to 75%, or that 282 brand mentions replaced 86\"",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "OptimizeGEO"
+  }
+}

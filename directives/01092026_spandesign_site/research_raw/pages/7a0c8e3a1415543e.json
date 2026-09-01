@@ -1,0 +1,26 @@
+{
+  "query": "hreflang international SEO case study organic traffic increase",
+  "url": "https://tenstrat.com/seo-hreflang-fixes-case-study/",
+  "title": "SEO: Hreflang Fixes Case Study",
+  "position": 6,
+  "sha": "7a0c8e3a1415543e",
+  "fetched_at": "2026-09-01T06:41:55.428326+00:00",
+  "status": "read",
+  "usd": 0.0327,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Hreflang tag audit and fixes for international/multilingual SEO",
+    "what_was_done": "Analyzed the top 100 most visited pages on the client's site and reviewed their hreflang tag implementations on Product Listing Pages (PLPs), where manual authoring had caused incorrect reciprocal hreflang tags, duplicated alternate URLs, and missing tags. Provided detailed recommendations to correct and update the hreflang tags; the client's development team applied the recommended updates at scale so all PLPs had accurate, consistent hreflang tags pointing to correct alternate versions. Ongoing regular audits are now conducted to proactively address new issues.",
+    "client_or_site": "Ecommerce Website in the Toys Industry (unnamed client)",
+    "industry": "Ecommerce / Toys",
+    "metric_name": "SEO Clicks (Post vs. Pre) and SEO Click-Through Rate (CTR Post vs. Pre)",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "SEO Clicks increased by 28%; SEO CTR increased by 12%",
+    "timeframe": "Post vs. Pre implementation comparison (no specific dates given)",
+    "evidence_quote": "After implementing the hreflang changes, our client's SEO performance improved significantly: SEO Clicks (Post vs. Pre): Increased by 28% — SEO Click-Through Rate (CTR Post vs. Pre): Increased by 12%",
+    "has_hard_numbers": true,
+    "published_date": "",
+    "author_or_org": "TenStrat (TenStrat Performance Marketing)"
+  }
+}

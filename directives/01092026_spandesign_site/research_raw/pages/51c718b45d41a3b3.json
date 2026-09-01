@@ -1,0 +1,27 @@
+{
+  "query": "Core Web Vitals improvement case study conversion rate increase",
+  "url": "https://scandiweb.com/blog/case-study-all-green-core-web-vitals-boost-mobile-conversions/",
+  "title": "Case Study: All-Green Core Web Vitals and 92.31% Boost ...",
+  "position": 2,
+  "sha": "51c718b45d41a3b3",
+  "fetched_at": "2026-09-01T06:46:38.807104+00:00",
+  "status": "read",
+  "usd": 0.0624,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Core Web Vitals / technical performance optimization (technical SEO) combined with a mobile-focused frontend redesign and Magento 1.9 platform migration",
+    "what_was_done": "scandiweb tested baseline performance scores across Home, Product Listing, Product Detail and Blog pages, then optimized specific page elements (images, fonts, JavaScript, CSS, placeholders, script execution), reassessed Core Web Vitals after each fix, kept effective changes and reverted ineffective ones, and repeated this iterative cycle. In parallel they moved to a new hosting solution, completely redesigned the frontend with a focus on mobile UX, migrated from Magento 1.9 without downtime, integrated social commerce and loyalty features, and built a scalable multi-store/multilingual, B2B-capable backend for market expansion.",
+    "client_or_site": "Slow Cosmetique",
+    "industry": "eCommerce – sustainable skincare and cosmetics",
+    "metric_name": "Mobile conversion rate (plus all-green Core Web Vitals / site performance metrics)",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "approximately 92.31% increase in mobile conversion rates (described as a threefold increase in mobile conversion rates compared to desktop)",
+    "timeframe": "",
+    "evidence_quote": "Focusing heavily on the mobile experience led to a threefold increase in mobile conversion rates compared to desktop. Notably, mobile conversion rates experienced a significant increase of approximately 92.31%, thereby significantly enhancing the customer experience on mobile devices.",
+    "has_hard_numbers": true,
+    "published_date": "Feb 14, 2024",
+    "author_or_org": "Glebs Vrevsky (Executive Board), scandiweb",
+    "notes": "The page reports an explicit measured percentage uplift, but no absolute before/after values, no timeframe, and no SEO ranking/traffic or AEO/AI-search metrics are quantified — Core Web Vitals improvements are only described qualitatively as 'all-green' and as helping maintain organic traffic ahead of Google Mobile-Only indexing."
+  }
+}

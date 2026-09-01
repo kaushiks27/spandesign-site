@@ -1,0 +1,24 @@
+{
+  "url": "https://spandesign.nl/passage-oisterwijk/",
+  "slug": "passage-oisterwijk",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:11.525638+00:00",
+  "sha256_html": "eafe9a7be42e1075f6b35cb6250f4c569f1dc21a84283c6825eb12c26892d51a",
+  "model": "claude-opus-5",
+  "prompt_tokens": 1679,
+  "completion_tokens": 113,
+  "extracted": {
+    "project_name": "Passage",
+    "client_name": null,
+    "city": "Oisterwijk",
+    "building_type": null,
+    "sector": null,
+    "products_used": null,
+    "problem_solved": null,
+    "scope_description": null,
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

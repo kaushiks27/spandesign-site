@@ -1,0 +1,26 @@
+{
+  "query": "llms.txt case study results traffic AI crawlers",
+  "url": "https://seranking.com/blog/llms-txt/",
+  "title": "LLMs.txt: Why Brands Rely On It and Why It Doesn't Work",
+  "position": 6,
+  "sha": "4a94a0f93c9f368d",
+  "fetched_at": "2026-09-01T06:55:52.913519+00:00",
+  "status": "read",
+  "usd": 0.0684,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "LLMs.txt file implementation (proposed 'AI robots.txt' / AI sitemap) tested for impact on AI visibility and LLM citations",
+    "what_was_done": "SE Ranking ran a large-scale industry study rather than a client engagement: they analyzed nearly 300,000 domains, recording presence/absence of an LLMs.txt file, traffic levels (low, mid, high), and domain-level citation frequency in AI model outputs. They combined Spearman correlation, XGBoost regression, and SHAP analysis to test whether LLMs.txt correlates with or predicts AI citation frequency. Findings: only 10.13% of domains had an LLMs.txt file; adoption was similar across traffic tiers (9.88% for 0–100 visits, 10.54% for 1,001–5,000 visits, 8.27% for 100,001+ visits); removing the LLMs.txt variable actually improved the XGBoost model's accuracy, indicating no measurable effect on citations.",
+    "client_or_site": "",
+    "industry": "SEO / AI search (study across ~300,000 domains, no single client or vertical)",
+    "metric_name": "LLMs.txt adoption rate across domains; AI citation frequency (domain-level citations in LLM responses)",
+    "before_value": "",
+    "after_value": "10.13% of ~300,000 domains had an LLMs.txt file (adoption by traffic tier: 9.88% low, 10.54% mid, 8.27% high); no measurable change in AI citation frequency attributable to LLMs.txt",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "Out of the nearly 300,000 domains we analyzed, only 10.13% had an LLMs.txt file in place. ... Surprisingly, when we removed the LLMs.txt factor, the model's predictions actually improved. ... having an LLMs.txt file didn't make a domain more likely to be cited by AI models.",
+    "has_hard_numbers": false,
+    "published_date": "Nov 07, 2025",
+    "author_or_org": "Yulia Deda (reviewed by Svitlana Tomko), SE Ranking"
+  }
+}

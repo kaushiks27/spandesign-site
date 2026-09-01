@@ -1,0 +1,26 @@
+{
+  "query": "schema markup structured data case study organic traffic increase percent",
+  "url": "https://www.searchpilot.com/resources/case-studies/testing-schema-markup",
+  "title": "Testing the Impact of Schema Markup for SEO",
+  "position": 2,
+  "sha": "6d589a0f7490f2b1",
+  "fetched_at": "2026-09-01T06:56:43.230274+00:00",
+  "status": "read",
+  "usd": 0.0676,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Schema markup / structured data SEO A/B testing (controlled split tests on schema changes, e.g. Microdata to JSON-LD, FAQ schema additions, dateModified schema)",
+    "what_was_done": "SearchPilot ran controlled SEO split tests (control vs variant pages, with forecast-based statistical analysis and confidence intervals) on schema markup changes for customer sites. The article summarises three tests: (1) converting existing Microdata schema (breadcrumb, review, offer) to JSON-LD on a customer's site; (2) an e-commerce customer adding an additional question to their FAQ content and updating their FAQ markup, expecting improved organic CTR and brand-query rankings; (3) a customer adding a dateModified attribute to structured data on store landing pages to strengthen freshness signals. The page also runs an #SPQuiz poll on LinkedIn/X about whether practitioners test schema changes, and lists 10 ways to test schema markup.",
+    "client_or_site": "Unnamed SearchPilot customers (an e-commerce customer for the FAQ markup test; a customer with physical store landing pages for the dateModified test)",
+    "industry": "Ecommerce / retail (multi-location retail with physical store pages)",
+    "metric_name": "Organic traffic (capturing rankings and/or click-through rate changes)",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "+9% (FAQ markup test); no detectable impact (Microdata to JSON-LD test); inconclusive (dateModified schema test)",
+    "timeframe": "",
+    "evidence_quote": "This test did produce a significantly positive impact, with a 9% uplift in organic traffic.",
+    "has_hard_numbers": true,
+    "published_date": "June 27, 2024",
+    "author_or_org": "SearchPilot team (SearchPilot)"
+  }
+}

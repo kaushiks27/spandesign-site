@@ -1,0 +1,26 @@
+{
+  "url": "https://spandesign.nl/sonos-hilversum/",
+  "slug": "sonos-hilversum",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:44.410068+00:00",
+  "sha256_html": "6864425ebe96a79158b4e20d3d126d2497e4241ff34040e6c1ab309fb7cb21a6",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "SONOS, HILVERSUM",
+    "client_name": "Sonos",
+    "city": "Hilversum",
+    "building_type": "Kantoor (geluidskamer)",
+    "sector": "Zakelijk / kantoor",
+    "products_used": [
+      "Translucent doek (gespannen wand) met LED-verlichting"
+    ],
+    "problem_solved": null,
+    "scope_description": "In de geluidskamer van het kantoor in Hilversum is een wand voorzien van een translucent doek met LED-verlichting.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": null
+  }
+}

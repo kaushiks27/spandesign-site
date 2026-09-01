@@ -1,0 +1,15 @@
+packages:
+  - "."
+
+# Build scripts allowed to run on install. All three are Next.js's own native
+# deps: @swc/core is the compiler, @parcel/watcher is the dev-server file
+# watcher, unrs-resolver is the eslint module resolver. Without this, pnpm 11
+# exits 1 on every install and blocks `pnpm exec`.
+#
+# The key is `allowBuilds` in pnpm 11. `onlyBuiltDependencies` (the pnpm 10
+# name) is silently ignored here: pnpm reads it back via `pnpm config get` but
+# still refuses the builds, so it looks applied when it is not.
+allowBuilds:
+  "@swc/core": true
+  "@parcel/watcher": true
+  unrs-resolver: true

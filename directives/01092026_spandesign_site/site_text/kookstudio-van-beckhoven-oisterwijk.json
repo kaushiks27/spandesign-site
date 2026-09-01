@@ -1,0 +1,29 @@
+{
+  "url": "https://spandesign.nl/kookstudio-van-beckhoven-oisterwijk/",
+  "slug": "kookstudio-van-beckhoven-oisterwijk",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:56:03.823155+00:00",
+  "sha256_html": "4e6c22bdec9134d819ab067aa8b02deee64a358aa1d0ef99b7ba9171b4cea864",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Kookstudio van Beckhoven, Oisterwijk",
+    "client_name": "Robert van Beckhoven",
+    "city": "Oisterwijk",
+    "building_type": "Kookstudio",
+    "sector": "Zakelijk / horeca (kookstudio)",
+    "products_used": [
+      "Zwart hoogglans spanplafond",
+      "Wit hoogglans spanplafond"
+    ],
+    "problem_solved": "Het lage plafond van het pand oogt door het zwarte hoogglans plafond optisch veel hoger; in het kookgedeelte reflecteert het witte hoogglans doek het licht waardoor er een optimaal gebruik van het licht is tijdens de werkzaamheden.",
+    "scope_description": "In het kookgedeelte van de kookstudio is een wit hoogglans plafond geplaatst; de rest van de ruimte is voorzien van een zwart hoogglans plafond.",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Spandesign"
+    ]
+  }
+}

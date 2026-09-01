@@ -1,0 +1,1492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Castloop · Canvas E2E mockup · gated rows</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root { color-scheme: dark; }
+  html, body { background: #09090b; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+  .canvas-bg {
+    background-image: radial-gradient(rgba(244,244,245,0.06) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .ring-orange  { box-shadow: 0 0 0 1px rgba(251,146,60,0.55), 0 8px 28px rgba(0,0,0,0.55); }
+  .ring-cyan    { box-shadow: 0 0 0 1px rgba(8,145,178,0.55),  0 8px 28px rgba(0,0,0,0.55); }
+  .ring-emerald { box-shadow: 0 0 0 1px rgba(16,185,129,0.55), 0 8px 28px rgba(0,0,0,0.55); }
+  .ring-zinc    { box-shadow: 0 0 0 1px rgba(63,63,70,0.9),    0 8px 28px rgba(0,0,0,0.45); }
+
+  @keyframes shimmer {
+    0%   { background-position: -200% 0; }
+    100% { background-position:  200% 0; }
+  }
+  .shimmer {
+    background: linear-gradient(90deg,
+      rgba(39,39,42,1) 0%,
+      rgba(63,63,70,1) 50%,
+      rgba(39,39,42,1) 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.6s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin { animation: spin 1s linear infinite; }
+
+  /* CSS-driven resolution timer — fires animationend after duration. */
+  @keyframes genWindow {
+    from { opacity: 1; }
+    to   { opacity: 0.999; }
+  }
+  .gen-window-1200 { animation: genWindow 1.2s linear forwards; }
+  .gen-window-1500 { animation: genWindow 1.5s linear forwards; }
+  @keyframes pulseRing {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(251,146,60,0.45); }
+    50%      { box-shadow: 0 0 0 6px rgba(251,146,60,0.0); }
+  }
+  .pulse-ring { animation: pulseRing 1.6s ease-out infinite; }
+
+  .kicker { font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; }
+  .cell-9x16 { aspect-ratio: 9/16; }
+
+  .stub-frame {
+    background-image:
+      linear-gradient(135deg, rgba(251,146,60,0.22), rgba(8,145,178,0.18)),
+      radial-gradient(circle at 30% 30%, rgba(244,244,245,0.18), transparent 60%),
+      radial-gradient(circle at 70% 70%, rgba(244,244,245,0.10), transparent 60%);
+    background-color: #27272a;
+  }
+  .stub-frame-b {
+    background-image:
+      linear-gradient(135deg, rgba(244,114,182,0.20), rgba(251,191,36,0.15)),
+      radial-gradient(circle at 50% 30%, rgba(244,244,245,0.18), transparent 60%);
+    background-color: #27272a;
+  }
+
+  .drop-hot { outline: 2px dashed #fb923c; outline-offset: 2px; background: rgba(251,146,60,0.08); }
+
+  /* Downward chevron arrow */
+  .arrow-col { display: flex; flex-direction: column; align-items: center; height: 56px; }
+  .arrow-line {
+    width: 2px; flex: 1;
+    background: linear-gradient(to bottom, rgba(251,146,60,0.0), rgba(251,146,60,0.85));
+  }
+  .arrow-head {
+    width: 0; height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 9px solid #fb923c;
+    margin-top: -1px;
+    filter: drop-shadow(0 1px 0 rgba(0,0,0,0.4));
+  }
+  .arrow-col-muted .arrow-line {
+    background: linear-gradient(to bottom, rgba(113,113,122,0.0), rgba(113,113,122,0.55));
+  }
+  .arrow-col-muted .arrow-head { border-top-color: #71717a; opacity: 0.7; }
+  .lane-empty { visibility: hidden; }
+
+  .modal-backdrop { background: rgba(0,0,0,0.78); backdrop-filter: blur(2px); }
+
+  [draggable="true"] { cursor: grab; }
+  [draggable="true"]:active { cursor: grabbing; }
+
+  .gate-btn-active {
+    background: linear-gradient(180deg, #fb923c, #ea580c);
+    color: #09090b;
+    box-shadow: 0 4px 14px rgba(251,146,60,0.35);
+  }
+  .gate-btn-locked {
+    background: #27272a;
+    color: #71717a;
+    cursor: not-allowed;
+  }
+  .progress-pill {
+    background: rgba(0,0,0,0.35);
+    border-radius: 9999px;
+    padding: 2px 8px;
+    font-size: 10px;
+    margin-left: 8px;
+  }
+</style>
+</head>
+<body class="text-zinc-200 antialiased">
+
+<!-- ================== TOP BAR ================== -->
+<div class="sticky top-0 z-30 flex items-center justify-between border-b border-zinc-800 bg-zinc-950/95 px-5 py-3">
+  <div class="flex items-center gap-3">
+    <div class="flex h-7 w-7 items-center justify-center rounded bg-orange-500 font-bold text-zinc-950">C</div>
+    <div>
+      <div class="text-sm font-semibold text-zinc-100">Being Pious — Day in the life</div>
+      <div class="text-[11px] text-zinc-500">Production · 2 cast · 2 scenes · 4 shots · screenplay locked</div>
+    </div>
+  </div>
+  <div class="flex items-center gap-2">
+    <button class="rounded border border-zinc-700 px-3 py-1.5 text-[11px] text-zinc-300 hover:border-zinc-500">Save</button>
+    <button id="masterBtn" disabled class="rounded bg-zinc-800 px-4 py-1.5 text-[12px] font-semibold text-zinc-500" title="Make Final Video unlocks when every shot has a confirmed video.">
+      ▶ Make Final Video <span id="masterCount" class="progress-pill">0/4 ready</span>
+    </button>
+  </div>
+</div>
+
+
+<div class="canvas-bg w-full p-8">
+<div class="mx-auto flex w-[1180px] flex-col">
+
+  <!-- ============================================================ -->
+  <!-- PRODUCTION HEADER NODE                                        -->
+  <!-- (header · scenes · shots · POLISH gate footer)                -->
+  <!-- ============================================================ -->
+  <section class="rounded-xl bg-zinc-900 ring-zinc">
+    <!-- header bar -->
+    <div class="flex items-center justify-between bg-zinc-800/70 px-4 py-2">
+      <div class="kicker text-orange-300">⋮⋮ Production header · consolidated</div>
+      <div class="text-[10px] text-zinc-500">production · cast · screenplay · scenes · shots</div>
+    </div>
+
+    <!-- 3-col header -->
+    <div class="grid grid-cols-3 divide-x divide-zinc-800 text-[12px]">
+      <div class="p-3">
+        <div class="kicker mb-0.5 text-zinc-500">Production</div>
+        <div class="font-semibold text-zinc-100">Being Pious</div>
+        <div class="text-[10px] text-zinc-500">Day-in-the-Life · 9:16 · Instagram</div>
+      </div>
+      <div class="p-3">
+        <div class="kicker mb-0.5 text-zinc-500">Cast · 2</div>
+        <div class="flex items-center gap-3">
+          <div class="flex items-center gap-1">
+            <div class="h-5 w-5 rounded-full bg-gradient-to-br from-amber-300 to-rose-400 ring-1 ring-orange-400/60"></div>
+            <span class="text-[11px] text-zinc-200">Adi</span>
+          </div>
+          <div class="flex items-center gap-1">
+            <div class="h-5 w-5 rounded-full bg-gradient-to-br from-teal-300 to-violet-400 ring-1 ring-zinc-700"></div>
+            <span class="text-[11px] text-zinc-200">Bulooper1</span>
+          </div>
+        </div>
+      </div>
+      <div class="p-3">
+        <div class="kicker mb-0.5 text-zinc-500">Screenplay · LOCKED</div>
+        <div class="text-zinc-300">2 scenes · 4 shots · ~32s</div>
+        <div class="mt-0.5 flex gap-1">
+          <span class="rounded bg-emerald-500/15 px-1 py-0.5 text-[9px] text-emerald-300">share 60/40 ✓</span>
+          <a class="text-[10px] text-orange-300 hover:underline" href="#">Edit ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============== SCENES ============== -->
+    <div class="border-t border-zinc-800 px-4 pt-3 pb-2">
+      <div class="kicker mb-2 flex items-center justify-between text-zinc-400">
+        <span>Scenes · drag any approved cell down onto a shot tile</span>
+        <span class="text-[10px] text-zinc-600">cells non-destructive · history kept</span>
+      </div>
+      <div class="grid grid-cols-4 gap-3">
+
+        <!-- Scene 1 × Adi · approved -->
+        <div class="rounded-lg bg-zinc-950 ring-emerald">
+          <div class="flex items-center justify-between px-2 py-1.5">
+            <div>
+              <div class="text-[10px] font-semibold text-zinc-100">Scene 1 · Pre-dawn</div>
+              <div class="text-[9px] text-zinc-500">Adi</div>
+            </div>
+            <button class="rounded border border-zinc-700 bg-zinc-900 px-1.5 py-0.5 text-[9px] text-zinc-300 hover:border-zinc-500">History · 2</button>
+          </div>
+          <div class="grid grid-cols-3 gap-0.5 p-1" data-scene="s1-adi"></div>
+          <div class="px-2 pb-2">
+            <button class="w-full rounded bg-emerald-600/80 px-2 py-1 text-[10px] font-semibold text-white">✓ Approved</button>
+          </div>
+        </div>
+
+        <!-- Scene 1 × Bulooper1 · approved -->
+        <div class="rounded-lg bg-zinc-950 ring-emerald">
+          <div class="flex items-center justify-between px-2 py-1.5">
+            <div>
+              <div class="text-[10px] font-semibold text-zinc-100">Scene 1 · Pre-dawn</div>
+              <div class="text-[9px] text-zinc-500">Bulooper1</div>
+            </div>
+            <button class="rounded border border-zinc-700 bg-zinc-900 px-1.5 py-0.5 text-[9px] text-zinc-300 hover:border-zinc-500">History · 1</button>
+          </div>
+          <div class="grid grid-cols-3 gap-0.5 p-1" data-scene="s1-bul"></div>
+          <div class="px-2 pb-2">
+            <button class="w-full rounded bg-emerald-600/80 px-2 py-1 text-[10px] font-semibold text-white">✓ Approved</button>
+          </div>
+        </div>
+
+        <!-- Scene 2 × Adi · approved -->
+        <div class="rounded-lg bg-zinc-950 ring-emerald">
+          <div class="flex items-center justify-between px-2 py-1.5">
+            <div>
+              <div class="text-[10px] font-semibold text-zinc-100">Scene 2 · Riverbank</div>
+              <div class="text-[9px] text-zinc-500">Adi</div>
+            </div>
+            <button class="rounded border border-zinc-700 bg-zinc-900 px-1.5 py-0.5 text-[9px] text-zinc-300 hover:border-zinc-500">History · 1</button>
+          </div>
+          <div class="grid grid-cols-3 gap-0.5 p-1" data-scene="s2-adi"></div>
+          <div class="px-2 pb-2">
+            <button class="w-full rounded bg-emerald-600/80 px-2 py-1 text-[10px] font-semibold text-white">✓ Approved</button>
+          </div>
+        </div>
+
+        <!-- Scene 2 × Bulooper1 · GENERATING -->
+        <div class="rounded-lg bg-zinc-950 ring-zinc">
+          <div class="flex items-center justify-between px-2 py-1.5">
+            <div>
+              <div class="text-[10px] font-semibold text-zinc-100">Scene 2 · Riverbank</div>
+              <div class="text-[9px] text-zinc-500">Bulooper1</div>
+            </div>
+            <span class="flex items-center gap-1 rounded bg-zinc-800 px-1.5 py-0.5 text-[9px] uppercase text-orange-300">
+              <span class="spin h-2 w-2 rounded-full border border-orange-400 border-t-transparent"></span>
+              generating
+            </span>
+          </div>
+          <div class="grid grid-cols-3 gap-0.5 p-1">
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+            <div class="cell-9x16 shimmer rounded-sm"></div>
+          </div>
+          <div class="px-2 pb-2 text-center text-[9px] text-zinc-500">
+            Closing the panel is safe — the job keeps running.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============== SHOTS ============== -->
+    <div class="border-t border-zinc-800 px-4 pt-3 pb-2">
+      <div class="kicker mb-2 flex items-center justify-between text-zinc-400">
+        <span>Shots · screenplay-ordered · drop a cell onto each tile</span>
+        <span class="text-[10px] text-zinc-600">order is immutable · cells can be swapped any time</span>
+      </div>
+      <div id="shotsRow" class="grid grid-cols-4 gap-3"></div>
+    </div>
+
+    <!-- ============== POLISH GATE FOOTER ============== -->
+    <div class="border-t border-zinc-800 bg-zinc-950/60 px-4 py-3">
+      <div class="flex items-center gap-3">
+        <div class="flex-1">
+          <div class="text-[12px] font-semibold text-zinc-100">Stage 1 · Polish</div>
+          <div class="text-[10px] text-zinc-500">Locks photoreal face + scene fidelity. Spawns one polish lane per bound shot.</div>
+        </div>
+        <button id="polishGate" disabled class="gate-btn-locked rounded-lg px-5 py-2 text-[12px] font-semibold">
+          Polish all shots ↓ <span id="polishGateCount" class="progress-pill">0/4 bound</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- arrows production → polish row (4 cols) -->
+  <div id="arrowsShotPolish" class="grid grid-cols-4 gap-3 mt-1"></div>
+
+
+  <!-- ============================================================ -->
+  <!-- POLISH ROW CONTAINER (hidden until gate clicked)              -->
+  <!-- ============================================================ -->
+  <section id="polishContainer" class="hidden mt-2 rounded-xl bg-zinc-900 ring-zinc">
+    <div class="flex items-center justify-between bg-zinc-800/70 px-4 py-2">
+      <div class="kicker text-orange-300">⋮⋮ Polish lanes · 1 per shot · 2 variants each</div>
+      <div class="text-[10px] text-zinc-500">non-destructive · swap pick any time</div>
+    </div>
+
+    <div class="px-4 py-3">
+      <div id="polishRow" class="grid grid-cols-4 gap-3"></div>
+    </div>
+
+    <!-- ============== VIDEO GATE FOOTER ============== -->
+    <div class="border-t border-zinc-800 bg-zinc-950/60 px-4 py-3">
+      <div class="flex items-center gap-3">
+        <div class="flex-1">
+          <div class="text-[12px] font-semibold text-zinc-100">Stage 2 · Generate Video</div>
+          <div class="text-[10px] text-zinc-500">TTS + Kling img2video + advanced lipsync. One video lane per polish.</div>
+        </div>
+        <button id="videoGate" disabled class="gate-btn-locked rounded-lg px-5 py-2 text-[12px] font-semibold">
+          Generate Video for all shots ↓ <span id="videoGateCount" class="progress-pill">0/4 polished</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- arrows polish → video (4 cols) -->
+  <div id="arrowsPolishVideo" class="grid grid-cols-4 gap-3 mt-1"></div>
+
+
+  <!-- ============================================================ -->
+  <!-- VIDEO ROW CONTAINER                                           -->
+  <!-- ============================================================ -->
+  <section id="videoContainer" class="hidden mt-2 rounded-xl bg-zinc-900 ring-zinc">
+    <div class="flex items-center justify-between bg-zinc-800/70 px-4 py-2">
+      <div class="kicker text-orange-300">⋮⋮ Video lanes · 1 per polish · TTS + img2video + lipsync</div>
+      <div class="text-[10px] text-zinc-500">closing the panel never aborts — server is source of truth</div>
+    </div>
+    <div class="px-4 py-3">
+      <div id="videoRow" class="grid grid-cols-4 gap-3"></div>
+    </div>
+    <div class="border-t border-zinc-800 bg-zinc-950/60 px-4 py-3 text-center text-[11px] text-zinc-500">
+      When all 4 videos confirm, the top-right <span class="font-semibold text-orange-300">▶ Make Final Video</span> button unlocks.
+    </div>
+  </section>
+
+  <!-- collapse arrow → bgm/assembly -->
+  <div id="collapseArrow" class="lane-empty mt-2 flex justify-center">
+    <div class="arrow-col" style="width:80px">
+      <div class="arrow-line"></div><div class="arrow-head"></div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================ -->
+  <!-- BGM ROW                                                       -->
+  <!-- ============================================================ -->
+  <section id="bgmRow" class="hidden"><div id="bgmContent"></div></section>
+
+  <div id="arrowBgmAssembly" class="hidden mt-2 flex justify-center">
+    <div class="arrow-col" style="width:80px">
+      <div class="arrow-line"></div><div class="arrow-head"></div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================ -->
+  <!-- ASSEMBLY ROW                                                  -->
+  <!-- ============================================================ -->
+  <section id="assemblyRow" class="hidden mt-2"><div id="assemblyContent"></div></section>
+
+
+  <!-- ============================================================ -->
+  <!-- LEGEND                                                        -->
+  <!-- ============================================================ -->
+  <section class="mt-10 rounded-xl border border-zinc-800 bg-zinc-950/70 p-4">
+    <div class="kicker mb-2 text-zinc-400">Legend · gated stage flow · non-destructive throughout</div>
+    <ol class="grid grid-cols-2 gap-3 text-[11px] text-zinc-300 md:grid-cols-3">
+      <li class="rounded border border-zinc-800 bg-zinc-900/40 p-2">
+        <div class="font-semibold text-orange-300">1 · Bind cells → shots</div>
+        <div class="text-zinc-500">Drag any approved cell to a shot tile. Click any cell to preview full-size.</div>
+      </li>
+      <li class="rounded border border-zinc-800 bg-zinc-900/40 p-2">
+        <div class="font-semibold text-orange-300">2 · Polish gate (4/4 bound)</div>
+        <div class="text-zinc-500">Spawns 4 polish lanes (idle). Click "Polish this shot" per card → 2 variants → pick → confirmed.</div>
+      </li>
+      <li class="rounded border border-zinc-800 bg-zinc-900/40 p-2">
+        <div class="font-semibold text-orange-300">3 · Video gate (4/4 polished)</div>
+        <div class="text-zinc-500">Spawns 4 video lanes (idle) with full knob panels. Per-card "Generate Video" button.</div>
+      </li>
+      <li class="rounded border border-zinc-800 bg-zinc-900/40 p-2">
+        <div class="font-semibold text-orange-300">4 · Master button (4/4 video)</div>
+        <div class="text-zinc-500">Opens BGM lane (idle, full knob panel). Generate → Confirm → unlocks Assembly.</div>
+      </li>
+      <li class="rounded border border-zinc-800 bg-zinc-900/40 p-2">
+        <div class="font-semibold text-orange-300">5 · Assembly + Final MP4</div>
+        <div class="text-zinc-500">6-knob panel → Generate → Select → Confirm. Re-render = new artifact, prior preserved.</div>
+      </li>
+      <li class="rounded border border-emerald-500/30 bg-emerald-500/5 p-2">
+        <div class="font-semibold text-emerald-300">∞ · Non-destructive</div>
+        <div class="text-zinc-400">Every paid asset (cell, polish pick, video take, BGM, final MP4) supports Archive + Restore. Nothing is ever deleted. Click any thumbnail to preview.</div>
+      </li>
+    </ol>
+  </section>
+
+</div>
+</div>
+
+
+<!-- ============================================================ -->
+<!-- ASSET PREVIEW MODAL — generic popup for any asset           -->
+<!-- ============================================================ -->
+<div id="assetPreviewModal" class="hidden fixed inset-0 z-50 modal-backdrop p-12" onclick="if(event.target===this) app.closePreview()">
+  <div class="relative mx-auto flex max-w-[760px] flex-col gap-3" onclick="event.stopPropagation()">
+    <div class="flex items-center justify-between text-zinc-300">
+      <div>
+        <div id="apmKicker" class="kicker text-teal-400">Asset preview</div>
+        <div id="apmTitle" class="font-mono text-[11px] text-zinc-300">—</div>
+      </div>
+      <button onclick="app.closePreview()" class="rounded bg-zinc-800 px-3 py-1 text-xs text-zinc-200 hover:bg-zinc-700">Close · Esc</button>
+    </div>
+    <div id="apmBody" class="flex items-center justify-center"></div>
+    <div id="apmMeta" class="flex flex-wrap items-center justify-center gap-3 text-[11px] text-zinc-400"></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- FINAL MP4 MODAL                                              -->
+<!-- ============================================================ -->
+<div id="finalModal" class="hidden fixed inset-0 z-40 modal-backdrop p-12">
+  <div class="relative mx-auto flex max-w-[420px] flex-col gap-3">
+    <div class="flex items-center justify-between text-zinc-300">
+      <div>
+        <div class="kicker text-teal-400">Video playback · final master</div>
+        <div class="font-mono text-[10px] text-zinc-500">artifact 9b3c4… · 32.0s</div>
+      </div>
+      <button id="finalClose" class="rounded bg-zinc-800 px-3 py-1 text-xs text-zinc-200 hover:bg-zinc-700">Close</button>
+    </div>
+    <div class="overflow-hidden rounded-lg ring-1 ring-white/10">
+      <div class="stub-frame flex aspect-[9/16] w-full items-center justify-center">
+        <div class="flex flex-col items-center gap-2">
+          <div class="rounded-full bg-white/95 px-6 py-3 text-base font-semibold text-zinc-900">▶ Play 9:16</div>
+          <div class="text-[11px] text-zinc-200">1080×1920 · h.264+aac · 30fps</div>
+        </div>
+      </div>
+    </div>
+    <div class="flex items-center justify-center gap-3 text-[11px] text-zinc-400">
+      <span>Captions: on</span><span>·</span><span>BGM: balanced</span><span>·</span><span>$0.64</span>
+    </div>
+    <div class="flex justify-center gap-2">
+      <button class="rounded bg-orange-500 px-4 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-orange-400">⤓ Download MP4</button>
+      <button class="rounded border border-zinc-700 px-4 py-1.5 text-xs text-zinc-300 hover:border-zinc-500">Copy link</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================== JS — clean rewrite v4 ================== -->
+<script>
+(() => {
+  const BUILD = "v7-2026-04-25-non-destructive";
+  console.log("[mockup]", BUILD);
+
+  // visible build stamp (bottom-left) — confirms latest code is loaded
+  const stamp = document.createElement("div");
+  stamp.style.cssText = "position:fixed;bottom:8px;left:8px;font:10px ui-monospace,Menlo,monospace;color:#a1a1aa;background:#18181b;padding:3px 8px;border-radius:6px;z-index:60;border:1px solid #3f3f46";
+  stamp.textContent = BUILD;
+  window.addEventListener("load", () => document.body.appendChild(stamp));
+
+  const SHOT_LABELS = [
+    { id: 1, framing: "medium",   sec: 7,  cast: "Adi" },
+    { id: 2, framing: "OTS",      sec: 8,  cast: "Adi" },
+    { id: 3, framing: "wide",     sec: 10, cast: "Bulooper1" },
+    { id: 4, framing: "close-up", sec: 7,  cast: "Adi" },
+  ];
+
+  // ============== STATE ==============
+  // Per-shot phase machine.
+  //   polishPhase: 'idle' → 'gen' → 'select' → 'confirmed'
+  //   videoPhase:  'idle' → 'gen' → 'confirmed'
+  const state = {
+    shots: {},
+    polishGateClicked: false,
+    videoGateClicked: false,
+    masterClicked: false,
+    bgmPhase: "idle",     // idle | gen | confirmed
+    bgmActive: null,      // {id, prompt, durationS}
+    bgmHistory: [],       // [{id, prompt, durationS}]
+    assemblyPhase: "idle",// idle | gen | confirmed
+    assemblyActive: null, // {id, knobs, durationS, costUsd}
+    assemblyHistory: [],
+  };
+  let _idCounter = 0;
+  const newId = (prefix) => `${prefix}-${++_idCounter}`;
+
+  for (const m of SHOT_LABELS) {
+    state.shots[m.id] = {
+      bound: false, sceneId: null, ordinal: null, cls: null,
+      polishPhase: "idle", polishPick: null,
+      polishHistory: [],   // [{id, pick, archived}] non-destructive
+      videoPhase: "idle",  // idle | gen | confirmed
+      videoActive: null,   // {id, knobs}
+      videoHistory: [],    // [{id, knobs, archived}]
+    };
+  }
+  window.appState = state;
+
+  const $ = (s) => document.querySelector(s);
+  const make = (tag, cls, html) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (html != null) e.innerHTML = html;
+    return e;
+  };
+
+  const counts = () => ({
+    bound:    Object.values(state.shots).filter(s => s.bound).length,
+    polished: Object.values(state.shots).filter(s => s.polishPhase === "confirmed").length,
+    videoOK:  Object.values(state.shots).filter(s => s.videoPhase === "confirmed").length,
+  });
+
+  // ============== APP API (called via inline onclick) ==============
+  const app = {
+    bindCell(shotId, payload) {
+      const s = state.shots[shotId]; if (!s) return;
+      s.bound = true; s.sceneId = payload.scene; s.ordinal = payload.ordinal; s.cls = payload.cls;
+      console.log("[bind]", shotId, payload); renderAll();
+    },
+    unbindCell(shotId) {
+      state.shots[shotId] = {
+        bound: false, sceneId: null, ordinal: null, cls: null,
+        polishPhase: "idle", polishPick: null,
+        videoPhase: "idle",
+      };
+      console.log("[unbind]", shotId); renderAll();
+    },
+    polishGate() {
+      if (counts().bound < 4 || state.polishGateClicked) return;
+      state.polishGateClicked = true;
+      $("#polishContainer").classList.remove("hidden");
+      console.log("[polishGate] opened"); renderAll();
+      setTimeout(() => $("#polishContainer").scrollIntoView({ behavior: "smooth", block: "center" }), 60);
+    },
+    startPolish(shotId) {
+      const s = state.shots[shotId]; if (!s || s.polishPhase !== "idle") return;
+      s.polishPhase = "gen";
+      console.log("[polish] start", shotId); renderAll();
+    },
+    finishPolishGen(shotId) {
+      const s = state.shots[shotId]; if (!s || s.polishPhase !== "gen") return;
+      s.polishPhase = "select";
+      console.log("[polish] gen→select", shotId); renderAll();
+    },
+    pickPolish(shotId, v) {
+      const s = state.shots[shotId]; if (!s) return;
+      s.polishPick = v; s.polishPhase = "confirmed";
+      console.log("[polish] PICK", shotId, "v"+(v+1), "→ confirmed | counts:", counts());
+      renderAll();
+    },
+    swapPolish(shotId) {
+      const s = state.shots[shotId]; if (!s || s.polishPhase !== "confirmed") return;
+      s.polishPhase = "select"; s.polishPick = null;
+      console.log("[polish] swap", shotId); renderAll();
+    },
+    archivePolish(shotId) {
+      // Move current confirmed pick to history (non-destructive). Lane returns to idle for new fire.
+      const s = state.shots[shotId]; if (!s || s.polishPhase !== "confirmed") return;
+      s.polishHistory.push({ id: newId("pol"), pick: s.polishPick });
+      s.polishPick = null; s.polishPhase = "idle";
+      console.log("[polish] archive", shotId, "history:", s.polishHistory.length); renderAll();
+    },
+    restorePolish(shotId, histId) {
+      const s = state.shots[shotId]; if (!s) return;
+      const idx = s.polishHistory.findIndex(h => h.id === histId);
+      if (idx < 0) return;
+      // archive current if confirmed
+      if (s.polishPhase === "confirmed") s.polishHistory.push({ id: newId("pol"), pick: s.polishPick });
+      const picked = s.polishHistory.splice(idx, 1)[0];
+      s.polishPick = picked.pick; s.polishPhase = "confirmed";
+      console.log("[polish] restore", shotId, histId); renderAll();
+    },
+    videoGate() {
+      if (counts().polished < 4 || state.videoGateClicked) return;
+      state.videoGateClicked = true;
+      $("#videoContainer").classList.remove("hidden");
+      // Spawn lanes only — DO NOT auto-fire generation. Per-card Generate button.
+      console.log("[videoGate] opened (lanes idle — click Generate Video per card)"); renderAll();
+      setTimeout(() => $("#videoContainer").scrollIntoView({ behavior: "smooth", block: "center" }), 60);
+    },
+    startVideo(shotId) {
+      const s = state.shots[shotId]; if (!s || s.videoPhase !== "idle") return;
+      s.videoPhase = "gen";
+      console.log("[video] start", shotId); renderAll();
+    },
+    finishVideoGen(shotId) {
+      const s = state.shots[shotId]; if (!s || s.videoPhase !== "gen") return;
+      s.videoPhase = "confirmed";
+      s.videoActive = { id: newId("vid"), label: `take ${s.videoHistory.length + 1}` };
+      console.log("[video] gen→confirmed", shotId, "counts:", counts()); renderAll();
+    },
+    regenVideo(shotId) {
+      const s = state.shots[shotId]; if (!s) return;
+      // Archive current take (non-destructive) before re-firing.
+      if (s.videoActive) s.videoHistory.push(s.videoActive);
+      s.videoActive = null;
+      s.videoPhase = "gen";
+      console.log("[video] regen (archived prior take)", shotId); renderAll();
+    },
+    archiveVideo(shotId) {
+      const s = state.shots[shotId]; if (!s || s.videoPhase !== "confirmed") return;
+      if (s.videoActive) s.videoHistory.push(s.videoActive);
+      s.videoActive = null;
+      s.videoPhase = "idle";
+      console.log("[video] archive", shotId, "history:", s.videoHistory.length); renderAll();
+    },
+    restoreVideo(shotId, takeId) {
+      const s = state.shots[shotId]; if (!s) return;
+      const idx = s.videoHistory.findIndex(h => h.id === takeId);
+      if (idx < 0) return;
+      if (s.videoPhase === "confirmed" && s.videoActive) s.videoHistory.push(s.videoActive);
+      const picked = s.videoHistory.splice(idx, 1)[0];
+      s.videoActive = picked; s.videoPhase = "confirmed";
+      console.log("[video] restore", shotId, takeId); renderAll();
+    },
+    // ===== BGM =====
+    startBgm() {
+      if (state.bgmPhase !== "idle") return;
+      state.bgmPhase = "gen";
+      console.log("[bgm] start"); renderAll();
+    },
+    finishBgmGen() {
+      if (state.bgmPhase !== "gen") return;
+      state.bgmPhase = "confirmed";
+      state.bgmActive = { id: newId("bgm"), label: `take ${state.bgmHistory.length + 1}`, durationS: 32.0 };
+      console.log("[bgm] gen→confirmed"); renderAll();
+    },
+    regenBgm() {
+      if (state.bgmActive) state.bgmHistory.push(state.bgmActive);
+      state.bgmActive = null;
+      state.bgmPhase = "gen";
+      console.log("[bgm] regen (archived prior)"); renderAll();
+    },
+    archiveBgm() {
+      if (state.bgmPhase !== "confirmed") return;
+      if (state.bgmActive) state.bgmHistory.push(state.bgmActive);
+      state.bgmActive = null;
+      state.bgmPhase = "idle";
+      console.log("[bgm] archive"); renderAll();
+    },
+    restoreBgm(takeId) {
+      const idx = state.bgmHistory.findIndex(h => h.id === takeId);
+      if (idx < 0) return;
+      if (state.bgmPhase === "confirmed" && state.bgmActive) state.bgmHistory.push(state.bgmActive);
+      const picked = state.bgmHistory.splice(idx, 1)[0];
+      state.bgmActive = picked; state.bgmPhase = "confirmed";
+      console.log("[bgm] restore", takeId); renderAll();
+    },
+    // ===== ASSEMBLY =====
+    startAssembly() {
+      if (state.assemblyPhase !== "idle") return;
+      state.assemblyPhase = "gen";
+      console.log("[assembly] start"); renderAll();
+    },
+    finishAssemblyGen() {
+      if (state.assemblyPhase !== "gen") return;
+      state.assemblyPhase = "confirmed";
+      state.assemblyActive = { id: newId("asm"), label: `render ${state.assemblyHistory.length + 1}`, durationS: 32.0, costUsd: 0.64 };
+      console.log("[assembly] gen→confirmed"); renderAll();
+    },
+    regenAssembly() {
+      if (state.assemblyActive) state.assemblyHistory.push(state.assemblyActive);
+      state.assemblyActive = null;
+      state.assemblyPhase = "gen";
+      console.log("[assembly] regen (archived prior)"); renderAll();
+    },
+    archiveAssembly() {
+      if (state.assemblyPhase !== "confirmed") return;
+      if (state.assemblyActive) state.assemblyHistory.push(state.assemblyActive);
+      state.assemblyActive = null;
+      state.assemblyPhase = "idle";
+      console.log("[assembly] archive"); renderAll();
+    },
+    restoreAssembly(renderId) {
+      const idx = state.assemblyHistory.findIndex(h => h.id === renderId);
+      if (idx < 0) return;
+      if (state.assemblyPhase === "confirmed" && state.assemblyActive) state.assemblyHistory.push(state.assemblyActive);
+      const picked = state.assemblyHistory.splice(idx, 1)[0];
+      state.assemblyActive = picked; state.assemblyPhase = "confirmed";
+      console.log("[assembly] restore", renderId); renderAll();
+    },
+    masterClick() {
+      if (counts().videoOK < 4 || state.masterClicked) return;
+      state.masterClicked = true;
+      $("#bgmRow").classList.remove("hidden");
+      $("#collapseArrow").classList.remove("lane-empty");
+      console.log("[master] opened bgm"); renderAll();
+      setTimeout(() => $("#bgmRow").scrollIntoView({ behavior: "smooth", block: "center" }), 60);
+    },
+    confirmBgm() {
+      // Locks BGM as canonical → unlocks Assembly. Stays in confirmed phase; replace via Archive.
+      $("#assemblyRow").classList.remove("hidden");
+      $("#arrowBgmAssembly").classList.remove("hidden");
+      console.log("[bgm] confirmed → assembly opened"); renderAll();
+      setTimeout(() => $("#assemblyRow").scrollIntoView({ behavior: "smooth", block: "center" }), 60);
+    },
+    confirmAssembly() { $("#finalModal").classList.remove("hidden"); console.log("[assembly] confirmed → final modal"); },
+    closeFinal() { $("#finalModal").classList.add("hidden"); },
+    // ===== Asset preview (generic) =====
+    openPreview(kind, payload = {}) {
+      const modal = $("#assetPreviewModal");
+      const kicker = $("#apmKicker");
+      const title  = $("#apmTitle");
+      const body   = $("#apmBody");
+      const meta   = $("#apmMeta");
+      const cls    = payload.cls || "stub-frame";
+      const filterStyle = payload.pick === 1 ? "filter: hue-rotate(15deg) brightness(1.05)" : "";
+      let kickerText, titleText, bodyHtml, metaHtml;
+      if (kind === "cell") {
+        kickerText = "Scene cell · 9:16 master tile";
+        titleText  = `${payload.scene || ""} · cell #${payload.ordinal || "?"}`;
+        bodyHtml = `<div class="overflow-hidden rounded-xl ring-1 ring-white/10"><div class="${cls}" style="aspect-ratio:9/16;width:min(380px,80vw)"></div></div>`;
+        metaHtml = `<span>scene ${payload.scene || ""}</span><span>·</span><span>cell ${payload.ordinal || "?"}</span><span>·</span><span>9-up sheet · ultra-photoreal pass 2</span>`;
+      } else if (kind === "polish") {
+        kickerText = "Polish · final locked";
+        titleText  = `Shot ${payload.shotId} · v${(payload.pick ?? 0) + 1}`;
+        bodyHtml = `<div class="overflow-hidden rounded-xl ring-2 ring-orange-400"><div class="${cls}" style="${filterStyle};aspect-ratio:9/16;width:min(380px,80vw)"></div></div>`;
+        metaHtml = `<span>cell #${payload.ordinal || "?"}</span><span>·</span><span>v${(payload.pick ?? 0) + 1} locked</span><span>·</span><span>L-W0-03 / L-W0-05 bound</span>`;
+      } else if (kind === "video") {
+        kickerText = "Video · take";
+        titleText  = `Shot ${payload.shotId} · ${payload.label || ""} · ${payload.sec}.0s`;
+        bodyHtml = `
+          <div class="relative overflow-hidden rounded-xl ring-2 ring-orange-400">
+            <div class="${cls} flex items-center justify-center" style="aspect-ratio:9/16;width:min(380px,80vw)">
+              <div class="rounded-full bg-white/95 px-6 py-3 text-base font-semibold text-zinc-900">▶ Play 9:16</div>
+            </div>
+          </div>`;
+        metaHtml = `<span>${payload.framing}</span><span>·</span><span>${payload.cast}</span><span>·</span><span>TTS + Kling img2video + advanced lipsync</span>`;
+      } else if (kind === "bgm") {
+        kickerText = "BGM · ElevenLabs Music";
+        titleText  = `${payload.label || ""} · 32.0s · loop=false`;
+        bodyHtml = `
+          <div class="rounded-xl border border-zinc-800 bg-zinc-950 p-6" style="width:min(680px,90vw)">
+            <div class="flex h-24 items-end gap-[3px]">
+              ${[30,55,42,80,68,36,90,50,62,74,30,46,70,88,40,55,68,50,42,60,35,48,80,90,55,30,65,78,42,58,42,60,35,48,80,90,55,30].map(h => `<div class="flex-1 bg-cyan-400/70" style="height:${h}%"></div>`).join("")}
+            </div>
+            <div class="mt-3 flex items-center justify-between text-xs text-zinc-400">
+              <span>▶ 0:00 / 0:32</span>
+              <span>cinematic · ambient · 92bpm · loop=false</span>
+            </div>
+          </div>`;
+        metaHtml = `<span>artifact ${payload.id || ""}</span><span>·</span><span>provider: elevenlabs_music_v1</span>`;
+      } else if (kind === "finalVideo") {
+        kickerText = "Final master · MP4";
+        titleText  = `${payload.label || ""} · 32.0s`;
+        bodyHtml = `
+          <div class="overflow-hidden rounded-xl ring-1 ring-white/10">
+            <div class="stub-frame flex items-center justify-center" style="aspect-ratio:9/16;width:min(420px,80vw)">
+              <div class="flex flex-col items-center gap-2">
+                <div class="rounded-full bg-white/95 px-6 py-3 text-base font-semibold text-zinc-900">▶ Play 9:16</div>
+                <div class="text-[11px] text-zinc-200">1080×1920 · h.264+aac · 30fps</div>
+              </div>
+            </div>
+          </div>`;
+        metaHtml = `
+          <span>captions: on</span><span>·</span><span>BGM: balanced</span><span>·</span><span>$0.64</span>
+          <button class="ml-2 rounded bg-orange-500 px-3 py-1 text-xs font-semibold text-zinc-950 hover:bg-orange-400">⤓ Download MP4</button>`;
+      } else {
+        kickerText = "Asset preview";
+        titleText  = "—";
+        bodyHtml = `<div class="text-zinc-500">Unknown asset type: ${kind}</div>`;
+        metaHtml = "";
+      }
+      kicker.textContent = kickerText;
+      title.textContent  = titleText;
+      body.innerHTML  = bodyHtml;
+      meta.innerHTML  = metaHtml;
+      modal.classList.remove("hidden");
+      console.log("[preview] open", kind, payload);
+    },
+    closePreview() {
+      $("#assetPreviewModal").classList.add("hidden");
+      $("#finalModal").classList.add("hidden");
+    },
+    dump() { console.log("[DUMP]", JSON.parse(JSON.stringify(state)), "counts:", counts()); },
+  };
+  window.app = app;
+
+  // ============== INIT (scene cells, BGM waveform) ==============
+  const sceneFills = { "s1-adi": "stub-frame", "s1-bul": "stub-frame-b", "s2-adi": "stub-frame" };
+  for (const [sceneId, cls] of Object.entries(sceneFills)) {
+    const grid = document.querySelector(`[data-scene="${sceneId}"]`);
+    for (let i = 1; i <= 9; i++) {
+      const cell = document.createElement("div");
+      cell.className = `cell-9x16 ${cls} rounded-sm cursor-pointer`;
+      cell.draggable = true;
+      cell.title = "Drag to a shot tile · click to preview";
+      cell.addEventListener("dragstart", (e) => {
+        e.dataTransfer.setData("application/x-castloop-cell", JSON.stringify({ scene: sceneId, ordinal: i, cls }));
+        e.dataTransfer.effectAllowed = "copy";
+      });
+      cell.addEventListener("click", (e) => {
+        e.stopPropagation();
+        app.openPreview("cell", { scene: sceneId, ordinal: i, cls });
+      });
+      grid.appendChild(cell);
+    }
+  }
+  // (BGM waveform now rendered inside renderBgm — no static seed needed)
+
+  // ============== RENDER ==============
+  function renderShots() {
+    const row = $("#shotsRow"); row.innerHTML = "";
+    for (const meta of SHOT_LABELS) {
+      const s = state.shots[meta.id];
+      const col = make("div", "rounded-lg bg-zinc-950 ring-zinc overflow-hidden");
+      col.appendChild(make("div", "flex items-center justify-between bg-zinc-800/50 px-2 py-1.5",
+        `<div class="kicker text-orange-300">⋮⋮ Shot ${meta.id}</div>
+         <span class="text-[9px] text-zinc-500">${meta.framing} · ${meta.sec}s · ${meta.cast}</span>`));
+      const pad = make("div", "p-2");
+      const tile = make("div", "relative mx-auto w-[170px]");
+      const inner = document.createElement("div");
+      inner.className = "cell-9x16 relative overflow-hidden rounded";
+      if (s.bound) {
+        inner.classList.add(s.cls);
+        inner.style.boxShadow = "0 0 0 1px rgba(251,146,60,0.55)";
+        inner.innerHTML = `
+          <div class="absolute bottom-0 inset-x-0 bg-black/70 px-1 py-0.5 text-[8px] text-orange-300">${s.sceneId} · cell #${s.ordinal}</div>
+          <button onclick="app.unbindCell(${meta.id})" class="absolute right-0.5 top-0.5 rounded bg-zinc-900/85 px-1 text-[9px] text-zinc-200 hover:bg-rose-700">×</button>`;
+      } else {
+        inner.classList.add("border-2","border-dashed","border-zinc-700","bg-zinc-950","flex","items-center","justify-center","text-center","text-[10px]","text-zinc-500");
+        inner.innerHTML = "Drop a cell<br/>here";
+      }
+      inner.addEventListener("dragover", (e) => {
+        if (Array.from(e.dataTransfer.types).includes("application/x-castloop-cell")) {
+          e.preventDefault(); inner.classList.add("drop-hot");
+        }
+      });
+      inner.addEventListener("dragleave", () => inner.classList.remove("drop-hot"));
+      inner.addEventListener("drop", (e) => {
+        e.preventDefault(); inner.classList.remove("drop-hot");
+        const raw = e.dataTransfer.getData("application/x-castloop-cell");
+        if (!raw) return;
+        app.bindCell(meta.id, JSON.parse(raw));
+      });
+      tile.appendChild(inner); pad.appendChild(tile); col.appendChild(pad);
+      col.appendChild(make("div", `px-2 pb-2 text-center text-[10px] ${s.bound ? "text-emerald-400" : "text-zinc-600"}`,
+        s.bound ? "✓ bound" : "awaiting cell"));
+      row.appendChild(col);
+    }
+  }
+
+  function renderArrowsShotPolish() {
+    const row = $("#arrowsShotPolish"); row.innerHTML = "";
+    for (const meta of SHOT_LABELS) {
+      const s = state.shots[meta.id];
+      const active = state.polishGateClicked && s.bound;
+      const col = make("div", "arrow-col" + (active ? "" : " arrow-col-muted"));
+      if (!state.polishGateClicked) col.classList.add("lane-empty");
+      col.innerHTML = `<div class="arrow-line"></div><div class="arrow-head"></div>`;
+      row.appendChild(col);
+    }
+  }
+
+  function renderPolish() {
+    const row = $("#polishRow"); row.innerHTML = "";
+    for (const meta of SHOT_LABELS) {
+      const s = state.shots[meta.id];
+      const col = make("div", "");
+      if (!state.polishGateClicked || !s.bound) {
+        col.innerHTML = `<div class="rounded-lg border border-dashed border-zinc-800 bg-zinc-950/40 p-4 text-center text-[10px] text-zinc-600">${state.polishGateClicked ? "no cell bound" : "polish lane idle"}</div>`;
+        row.appendChild(col); continue;
+      }
+      const card = make("div", "rounded-lg bg-zinc-950 ring-orange overflow-hidden");
+      card.appendChild(make("div", "flex items-center justify-between bg-zinc-800/60 px-2 py-1.5",
+        `<div class="kicker text-orange-300">⋮⋮ Polish · Shot ${meta.id}</div>
+         <span class="text-[9px] text-zinc-500">cell #${s.ordinal} · phase=${s.polishPhase}</span>`));
+      let body;
+      if (s.polishPhase === "idle") {
+        body = make("div", "p-3");
+        body.innerHTML = `
+          <div class="relative overflow-hidden rounded border border-zinc-800">
+            <div class="cell-9x16 ${s.cls} w-full"></div>
+            <div class="absolute inset-x-0 bottom-0 bg-black/70 px-1.5 py-0.5 text-[9px] text-zinc-300">${s.sceneId} · cell #${s.ordinal}</div>
+          </div>
+          <button onclick="app.startPolish(${meta.id})" class="mt-2 w-full rounded bg-orange-500 px-2 py-1.5 text-[11px] font-semibold text-zinc-950 hover:bg-orange-400">Polish this shot ↻</button>
+          <div class="mt-1 text-center text-[9px] text-zinc-500">2 variants · ultra-photoreal · ~1.2s sim</div>`;
+      } else if (s.polishPhase === "gen") {
+        body = make("div", "p-3 gen-window-1200");
+        body.innerHTML = `
+          <div class="kicker mb-2 text-orange-300">3 · Generate · 2 variants</div>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="cell-9x16 shimmer rounded"></div>
+            <div class="cell-9x16 shimmer rounded"></div>
+          </div>
+          <div class="mt-2 text-center text-[9px] text-zinc-500">Closing is safe — job keeps running.</div>`;
+        body.addEventListener("animationend", () => app.finishPolishGen(meta.id), { once: true });
+      } else if (s.polishPhase === "select") {
+        body = make("div", "p-3");
+        body.innerHTML = `
+          <div class="kicker mb-2 text-orange-300">4 · Select · pick one (other stays in history)</div>
+          <div class="grid grid-cols-2 gap-2">
+            <button onclick="app.pickPolish(${meta.id}, 0)" class="group relative overflow-hidden rounded border-2 border-zinc-800 hover:border-orange-400">
+              <div class="cell-9x16 ${s.cls} w-full"></div>
+              <span class="absolute inset-x-0 bottom-0 bg-zinc-900/90 py-1 text-center text-[10px] font-semibold text-zinc-200 group-hover:text-orange-300">Pick v1</span>
+            </button>
+            <button onclick="app.pickPolish(${meta.id}, 1)" class="group relative overflow-hidden rounded border-2 border-zinc-800 hover:border-orange-400">
+              <div class="cell-9x16 ${s.cls} w-full" style="filter: hue-rotate(15deg) brightness(1.05)"></div>
+              <span class="absolute inset-x-0 bottom-0 bg-zinc-900/90 py-1 text-center text-[10px] font-semibold text-zinc-200 group-hover:text-orange-300">Pick v2</span>
+            </button>
+          </div>
+          <div class="mt-2 text-[9px] text-zinc-500">N=2 · ultra-photoreal · L-W0-03/05</div>`;
+      } else { // confirmed
+        body = make("div", "p-3");
+        const filterStyle = s.polishPick === 1 ? "filter: hue-rotate(15deg) brightness(1.05)" : "";
+        const histHtml = s.polishHistory.length === 0 ? "" : `
+          <div class="mt-2 rounded border border-zinc-800 bg-black/30 p-1.5">
+            <div class="mb-1 text-[9px] text-zinc-500">history · ${s.polishHistory.length} prior fire${s.polishHistory.length === 1 ? "" : "s"} · bytes preserved</div>
+            <div class="flex flex-wrap gap-1">
+              ${s.polishHistory.map(h => `
+                <div class="relative">
+                  <div class="h-12 w-9 rounded border border-zinc-700 ${s.cls} opacity-60" title="prior pick v${h.pick + 1}" style="${h.pick === 1 ? "filter: hue-rotate(15deg) brightness(1.05)" : ""}"></div>
+                  <button onclick="app.restorePolish(${meta.id}, '${h.id}')" title="Restore this pick" class="absolute -top-1 -right-1 rounded bg-teal-500 px-1 py-[1px] text-[8px] font-bold uppercase text-zinc-950 shadow hover:bg-teal-400">↺</button>
+                </div>`).join("")}
+            </div>
+          </div>`;
+        body.innerHTML = `
+          <button onclick="app.openPreview('polish', {shotId:${meta.id}, pick:${s.polishPick}, cls:'${s.cls}', ordinal:${s.ordinal}})" class="relative block w-full overflow-hidden rounded border-2 border-orange-400">
+            <div class="cell-9x16 ${s.cls} w-full" style="${filterStyle}"></div>
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-2 py-1 text-[10px] font-semibold text-orange-300">v${s.polishPick + 1} locked · click to preview</div>
+          </button>
+          <div class="mt-2 flex items-center justify-between text-[10px]">
+            <span class="rounded bg-orange-500/20 px-1.5 py-0.5 font-semibold uppercase text-orange-300">final locked</span>
+            <button onclick="app.swapPolish(${meta.id})" class="text-[9px] text-zinc-400 hover:text-orange-300">swap pick</button>
+          </div>
+          <div class="mt-2 flex flex-col gap-1">
+            <button onclick="app.archivePolish(${meta.id})" class="w-full rounded border border-zinc-700 bg-zinc-950 px-2 py-1 text-[10px] text-zinc-400 hover:border-rose-500 hover:text-rose-300">⇓ Archive (kept · restorable)</button>
+          </div>
+          ${histHtml}`;
+      }
+      card.appendChild(body); col.appendChild(card); row.appendChild(col);
+    }
+  }
+
+  function renderArrowsPolishVideo() {
+    const row = $("#arrowsPolishVideo"); row.innerHTML = "";
+    for (const meta of SHOT_LABELS) {
+      const s = state.shots[meta.id];
+      const active = state.videoGateClicked && s.polishPhase === "confirmed";
+      const col = make("div", "arrow-col" + (active ? "" : " arrow-col-muted"));
+      if (!state.videoGateClicked) col.classList.add("lane-empty");
+      col.innerHTML = `<div class="arrow-line"></div><div class="arrow-head"></div>`;
+      row.appendChild(col);
+    }
+  }
+
+  function renderVideo() {
+    const row = $("#videoRow"); row.innerHTML = "";
+    for (const meta of SHOT_LABELS) {
+      const s = state.shots[meta.id];
+      const col = make("div", "");
+      if (!state.videoGateClicked || s.polishPhase !== "confirmed") {
+        col.innerHTML = `<div class="rounded-lg border border-dashed border-zinc-800 bg-zinc-950/40 p-4 text-center text-[10px] text-zinc-600">video lane idle</div>`;
+        row.appendChild(col); continue;
+      }
+      const card = make("div", "rounded-lg bg-zinc-950 ring-orange overflow-hidden");
+      card.appendChild(make("div", "flex items-center justify-between bg-zinc-800/60 px-2 py-1.5",
+        `<div class="kicker text-orange-300">⋮⋮ Video · Shot ${meta.id}</div>
+         <span class="text-[9px] text-zinc-500">${meta.framing} · ${meta.sec}s</span>`));
+      let body;
+      if (s.videoPhase === "idle") {
+        body = make("div", "p-3");
+        body.innerHTML = `
+          <div class="mb-2 flex items-center justify-between rounded bg-zinc-950 px-2 py-1 text-[10px]">
+            <span class="text-teal-400">Step 1 · Describe</span>
+            <span class="text-zinc-500">→ <span class="text-teal-400">2 · Review</span> → <span class="text-teal-400">3 · Generate</span></span>
+          </div>
+
+          <!-- polished still preview (no video yet) -->
+          <div class="mb-2 relative overflow-hidden rounded border border-zinc-800 bg-zinc-950">
+            <div class="cell-9x16 ${s.cls} w-full opacity-70"></div>
+            <div class="absolute inset-0 flex items-center justify-center text-[10px] text-zinc-400">polished still · no video yet</div>
+          </div>
+
+          <!-- 5 knobs -->
+          <div class="mb-2 flex flex-col gap-2.5">
+            <div>
+              <label class="kicker text-orange-300 mb-0.5 flex items-center justify-between">
+                <span>Motion intensity</span><span class="font-mono text-[9px] text-zinc-400">subtle</span>
+              </label>
+              <select class="w-full rounded border border-zinc-700 bg-zinc-950 px-2 py-1 text-xs text-zinc-100 focus:border-orange-400 focus:outline-none">
+                <option>subtle (default)</option>
+                <option>moderate</option>
+                <option>dramatic</option>
+              </select>
+              <p class="text-[9px] text-zinc-500 mt-0.5">How much the cast moves between frames.</p>
+            </div>
+
+            <div>
+              <label class="kicker text-orange-300 mb-0.5 flex items-center justify-between">
+                <span>Camera move</span><span class="font-mono text-[9px] text-zinc-400">push-in</span>
+              </label>
+              <select class="w-full rounded border border-zinc-700 bg-zinc-950 px-2 py-1 text-xs text-zinc-100 focus:border-orange-400 focus:outline-none">
+                <option>push-in (default)</option>
+                <option>pull-out</option>
+                <option>static</option>
+                <option>pan-left</option>
+                <option>pan-right</option>
+                <option>tilt-up</option>
+              </select>
+              <p class="text-[9px] text-zinc-500 mt-0.5">Camera trajectory across the clip.</p>
+            </div>
+
+            <div>
+              <label class="kicker text-orange-300 mb-0.5 block">Voiceover line (TTS)</label>
+              <input type="text" class="w-full rounded border border-zinc-700 bg-zinc-950 px-2 py-1 text-xs text-zinc-100 focus:border-orange-400 focus:outline-none"
+                     placeholder="e.g. And so, my child…"
+                     value="${meta.id === 1 ? "And so, my child, the river always knows."
+                          : meta.id === 2 ? "Listen carefully — every breath a prayer."
+                          : meta.id === 3 ? "We bathe at dawn, before the world wakes."
+                          : "Walk slow. The path is older than us."}">
+              <p class="text-[9px] text-zinc-500 mt-0.5">Spoken in the cast member's locked voice print.</p>
+            </div>
+
+            <div>
+              <label class="kicker text-orange-300 mb-0.5 flex items-center justify-between">
+                <span>Voice delivery</span><span class="font-mono text-[9px] text-zinc-400">natural</span>
+              </label>
+              <select class="w-full rounded border border-zinc-700 bg-zinc-950 px-2 py-1 text-xs text-zinc-100 focus:border-orange-400 focus:outline-none">
+                <option>natural (default)</option>
+                <option>energetic</option>
+                <option>reverent</option>
+                <option>calm</option>
+                <option>urgent</option>
+              </select>
+              <p class="text-[9px] text-zinc-500 mt-0.5">Tone passed to ElevenLabs TTS.</p>
+            </div>
+
+            <div>
+              <label class="kicker text-orange-300 mb-0.5 flex items-center justify-between">
+                <span>Tail (silence after speech)</span><span class="font-mono text-[9px] text-zinc-400">+0.5s</span>
+              </label>
+              <select class="w-full rounded border border-zinc-700 bg-zinc-950 px-2 py-1 text-xs text-zinc-100 focus:border-orange-400 focus:outline-none">
+                <option>+0.5s (default)</option>
+                <option>0s</option>
+                <option>+1.0s</option>
+                <option>+1.5s</option>
+              </select>
+              <p class="text-[9px] text-zinc-500 mt-0.5">Pad after voiceover ends. Helps lipsync land cleanly.</p>
+            </div>
+          </div>
+
+          <!-- prompt preview (collapsed teaser) -->
+          <div class="mb-2 rounded border border-zinc-800 bg-black/40 p-2">
+            <div class="mb-0.5 flex items-center justify-between text-[10px] uppercase tracking-wide">
+              <span class="text-teal-400">Step 2 · Review prompt</span>
+              <span class="font-mono text-[9px] text-zinc-500">${146 + (meta.id * 13)} chars</span>
+            </div>
+            <pre class="max-h-[64px] overflow-auto whitespace-pre-wrap text-[10px] leading-relaxed text-zinc-300">Cinematic ${meta.framing} shot · subtle motion · push-in camera. Cast: ${meta.cast}. TTS line locked from voice print. Lipsync via Kling advanced. ${meta.sec}s clip · 9:16 · 1080p.</pre>
+          </div>
+
+          <button onclick="app.startVideo(${meta.id})" class="w-full rounded bg-orange-500 px-2 py-2 text-[12px] font-semibold text-zinc-950 hover:bg-orange-400">Generate Video ↻</button>
+          <div class="mt-1 text-center text-[9px] text-zinc-500">~30–60s · TTS → img2video → advanced lipsync</div>`;
+      } else if (s.videoPhase === "gen") {
+        body = make("div", "p-3 gen-window-1500");
+        body.innerHTML = `
+          <div class="flex h-[200px] flex-col items-center justify-center gap-2 rounded border border-zinc-800 bg-zinc-950">
+            <div class="spin h-10 w-10 rounded-full border-2 border-orange-400 border-t-transparent"></div>
+            <div class="text-xs text-zinc-300">Generating video…</div>
+            <div class="text-[10px] text-zinc-500">Kling avatar UGC · ~1.5s sim</div>
+            <div class="text-[10px] text-zinc-600">Closing is safe — job keeps running.</div>
+          </div>
+          <div class="mt-2 rounded border border-dashed border-orange-500/40 p-1.5 text-center text-[9px] text-orange-300">TTS → img2video → advanced lipsync</div>`;
+        body.addEventListener("animationend", () => app.finishVideoGen(meta.id), { once: true });
+      } else if (s.videoPhase === "confirmed") {
+        body = make("div", "p-3");
+        const histHtml = s.videoHistory.length === 0 ? "" : `
+          <div class="mt-2 rounded border border-zinc-800 bg-black/30 p-1.5">
+            <div class="mb-1 flex items-center justify-between text-[9px]">
+              <span class="text-zinc-400">history · ${s.videoHistory.length} prior take${s.videoHistory.length === 1 ? "" : "s"}</span>
+              <span class="text-zinc-600">bytes preserved</span>
+            </div>
+            <div class="flex flex-wrap gap-1">
+              ${s.videoHistory.map(h => `
+                <div class="relative">
+                  <div class="h-12 w-9 overflow-hidden rounded border border-zinc-700 ${s.cls} opacity-60" title="${h.label}"></div>
+                  <button onclick="app.restoreVideo(${meta.id}, '${h.id}')" title="Restore this take" class="absolute -top-1 -right-1 rounded bg-teal-500 px-1 py-[1px] text-[8px] font-bold uppercase text-zinc-950 shadow hover:bg-teal-400">↺</button>
+                </div>`).join("")}
+            </div>
+          </div>`;
+        body.innerHTML = `
+          <button onclick="app.openPreview('video', {shotId:${meta.id}, label:'${s.videoActive ? s.videoActive.label : ""}', cls:'${s.cls}', sec:${meta.sec}, framing:'${meta.framing}', cast:'${meta.cast}'})" class="relative block w-full overflow-hidden rounded border-2 border-orange-400 bg-zinc-950">
+            <div class="cell-9x16 ${s.cls} flex w-full items-center justify-center">
+              <div class="rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-zinc-900">▶ Play</div>
+            </div>
+          </button>
+          <div class="mt-1 flex items-center justify-between text-[10px]">
+            <span class="text-emerald-400">final · ${meta.sec}.0s · ${s.videoActive ? s.videoActive.label : ""}</span>
+            <span class="text-zinc-500">TTS+Kling+lipsync</span>
+          </div>
+          <div class="mt-2 grid grid-cols-2 gap-1 rounded border border-zinc-800 bg-black/30 p-1.5 text-[10px] text-zinc-400">
+            <span>motion: <span class="text-orange-300">subtle</span></span>
+            <span>cam: <span class="text-orange-300">push-in</span></span>
+            <span>tail: <span class="text-orange-300">+0.5s</span></span>
+            <span>n: <span class="text-orange-300">1</span></span>
+          </div>
+          <div class="mt-2 flex flex-col gap-1">
+            <button onclick="app.regenVideo(${meta.id})" class="w-full rounded border border-orange-500/60 bg-zinc-950 px-2 py-1 text-[10px] font-semibold text-orange-300 hover:border-orange-400">↻ Regenerate (archives current)</button>
+            <button onclick="app.archiveVideo(${meta.id})" class="w-full rounded border border-zinc-700 bg-zinc-950 px-2 py-1 text-[10px] text-zinc-400 hover:border-rose-500 hover:text-rose-300">⇓ Archive (kept · restorable)</button>
+          </div>
+          ${histHtml}`;
+      } else {
+        body = make("div", "p-3 text-center text-[10px] text-zinc-500", "queued");
+      }
+      card.appendChild(body); col.appendChild(card); row.appendChild(col);
+    }
+  }
+
+  // ============== BGM RENDER ==============
+  function renderBgm() {
+    const root = $("#bgmContent");
+    if (!root) return;
+    if (!state.masterClicked) { root.innerHTML = ""; return; }
+
+    const stepIdx = state.bgmPhase === "idle" ? 1 : state.bgmPhase === "gen" ? 3 : 5;
+    const stepBadge = (i, label, active, color = "cyan") => {
+      const cls = i === active ? `bg-${color}-600 text-white font-semibold` :
+                  i < active ? "bg-zinc-700 text-zinc-300" : "bg-zinc-800 text-zinc-500";
+      return `<span class="rounded ${cls} px-1.5 py-0.5">${i}·${label}</span>`;
+    };
+    const totalSec = 32.0;
+
+    let bodyHtml;
+    if (state.bgmPhase === "idle") {
+      bodyHtml = `
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-3 text-[11px]">
+            <div class="kicker mb-1 text-cyan-300">Step 1 · Describe</div>
+            <label class="kicker mb-0.5 block text-zinc-400">Free-text brief (≤200 chars)</label>
+            <textarea class="mb-2 h-12 w-full resize-none rounded border border-zinc-700 bg-zinc-900 p-1.5 text-[11px] text-zinc-100 focus:border-cyan-400 focus:outline-none">ambient cinematic, slow build, no vocals</textarea>
+            <div class="mb-2">
+              <div class="kicker mb-0.5 text-zinc-400">Mood chips</div>
+              <div class="flex flex-wrap gap-1">
+                <span class="rounded-full bg-cyan-600 px-2 py-0.5 text-[10px] text-white">cinematic</span>
+                <span class="rounded-full bg-cyan-600 px-2 py-0.5 text-[10px] text-white">ambient</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">calm</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">uplifting</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">melancholic</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">energetic</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">tense</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">warm</span>
+              </div>
+            </div>
+            <div>
+              <div class="kicker mb-0.5 text-zinc-400">Genre chips</div>
+              <div class="flex flex-wrap gap-1">
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">lo-fi</span>
+                <span class="rounded-full bg-cyan-600 px-2 py-0.5 text-[10px] text-white">ambient</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">indie-pop</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">electronic</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">acoustic</span>
+                <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] text-zinc-300">orchestral</span>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2 rounded border border-zinc-800 bg-zinc-950 p-3 text-[11px]">
+            <div class="kicker mb-1 text-cyan-300">Step 2 · Review</div>
+            <pre class="max-h-[140px] overflow-auto whitespace-pre-wrap rounded bg-black/40 p-2 text-[10px] leading-relaxed text-zinc-300">Instrumental background music for short-form social video. No vocals, no lyrics. Target length: ${totalSec.toFixed(1)}s. Mood: cinematic, ambient. Genre: ambient. Creator brief: ambient cinematic, slow build, no vocals.</pre>
+            <div class="text-[10px] text-zinc-500">Edit the brief or chips on the left to update this. ElevenLabs Music · loops to fit if cap exceeded.</div>
+            <button onclick="app.startBgm()" class="mt-auto w-full rounded bg-cyan-600 px-2 py-2 text-[12px] font-semibold text-white hover:bg-cyan-500">Generate music ↻</button>
+            <div class="text-center text-[9px] text-zinc-500">~1.5s sim · creates new artifact each fire (history kept)</div>
+          </div>
+        </div>`;
+    } else if (state.bgmPhase === "gen") {
+      bodyHtml = `
+        <div class="gen-window-1500 flex h-32 flex-col items-center justify-center gap-2 rounded border border-zinc-800 bg-zinc-950 text-xs text-cyan-300" id="bgmGenBox">
+          <div class="spin h-8 w-8 rounded-full border-2 border-cyan-400 border-t-transparent"></div>
+          <div>Generating background music…</div>
+          <div class="text-zinc-500">Survives drawer close — come back any time.</div>
+        </div>`;
+    } else { // confirmed
+      bodyHtml = `
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-3">
+            <div class="kicker mb-1 text-cyan-300">Active · ${state.bgmActive ? state.bgmActive.label : ""}</div>
+            <button onclick="app.openPreview('bgm', {id:'${state.bgmActive?state.bgmActive.id:""}', label:'${state.bgmActive?state.bgmActive.label:""}'})" class="block w-full text-left">
+              <div class="flex h-12 items-end gap-[2px]">
+                ${[30,55,42,80,68,36,90,50,62,74,30,46,70,88,40,55,68,50,42,60,35,48,80,90,55,30,65,78,42,58].map(h => `<div class="w-[3px] bg-cyan-400/70" style="height:${h}%"></div>`).join("")}
+              </div>
+            </button>
+            <div class="mt-1 flex items-center justify-between text-[10px] text-zinc-500">
+              <span>▶ click waveform · 0:00 / 0:32</span>
+              <span>32.0s · loop=false</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2 rounded border border-zinc-800 bg-zinc-950 p-3 text-[11px]">
+            <div class="kicker text-cyan-300">Lock or replace</div>
+            <div class="text-zinc-400">Confirming locks this BGM as canonical. Replace = archive current and re-fire (non-destructive).</div>
+            <div class="mt-auto flex flex-col gap-1.5">
+              <button onclick="app.confirmBgm()" class="rounded bg-emerald-600 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-500">Confirm BGM ✓ → unlock Assembly</button>
+              <button onclick="app.regenBgm()" class="rounded border border-cyan-500/60 bg-zinc-950 px-3 py-1.5 text-xs font-semibold text-cyan-300 hover:border-cyan-400">↻ Regenerate (archives current)</button>
+              <button onclick="app.archiveBgm()" class="rounded border border-zinc-700 bg-zinc-950 px-3 py-1.5 text-[11px] text-zinc-400 hover:border-rose-500 hover:text-rose-300">⇓ Archive (kept · restorable)</button>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    const histHtml = state.bgmHistory.length === 0 ? "" : `
+      <div class="mt-3 border-t border-zinc-800 pt-2">
+        <div class="kicker mb-1 text-zinc-500">history · ${state.bgmHistory.length} prior take${state.bgmHistory.length === 1 ? "" : "s"} · bytes preserved</div>
+        <div class="flex gap-1.5 overflow-x-auto">
+          ${state.bgmHistory.map(h => `
+            <div class="relative flex h-12 w-24 flex-shrink-0 flex-col items-center justify-center rounded border border-zinc-700 bg-zinc-900 text-[9px] text-zinc-400">
+              <span>${h.label}</span>
+              <span class="text-[8px] text-zinc-600">archived</span>
+              <button onclick="app.restoreBgm('${h.id}')" title="Restore this take" class="absolute -top-1 -right-1 rounded bg-teal-500 px-1 py-[1px] text-[8px] font-bold uppercase text-zinc-950 shadow hover:bg-teal-400">↺</button>
+            </div>`).join("")}
+        </div>
+      </div>`;
+
+    root.innerHTML = `
+      <div class="rounded-xl bg-zinc-900 ring-cyan p-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <div class="kicker text-cyan-300">BGM · ElevenLabs Music</div>
+            <div class="text-sm font-semibold text-zinc-100">Background music</div>
+            <div class="text-[10px] text-zinc-500">target ~${totalSec.toFixed(1)}s · sum of 4 confirmed shot videos</div>
+          </div>
+          <div class="flex flex-wrap gap-1 text-[9px]">
+            ${stepBadge(1, "Describe", stepIdx)}
+            ${stepBadge(2, "Review",   stepIdx)}
+            ${stepBadge(3, "Generate", stepIdx)}
+            ${stepBadge(4, "Select",   stepIdx)}
+            ${stepBadge(5, "Confirm",  stepIdx)}
+          </div>
+        </div>
+        <div class="mt-3">${bodyHtml}</div>
+        ${histHtml}
+      </div>`;
+
+    if (state.bgmPhase === "gen") {
+      const box = root.querySelector("#bgmGenBox");
+      if (box) box.addEventListener("animationend", () => app.finishBgmGen(), { once: true });
+    }
+  }
+
+  // ============== ASSEMBLY RENDER ==============
+  function renderAssembly() {
+    const root = $("#assemblyContent");
+    if (!root) return;
+
+    const stepIdx = state.assemblyPhase === "idle" ? 1 : state.assemblyPhase === "gen" ? 3 : 5;
+    const stepBadge = (i, label, active) => {
+      const cls = i === active ? "bg-orange-500 text-white font-semibold" :
+                  i < active ? "bg-zinc-700 text-zinc-300" : "bg-zinc-800 text-zinc-500";
+      return `<span class="rounded ${cls} px-1.5 py-0.5">${i}·${label}</span>`;
+    };
+
+    const shotChips = `
+      <div class="rounded border border-zinc-800 bg-zinc-950 p-2">
+        <div class="kicker mb-1 text-zinc-500">Shot order · screenplay (read-only)</div>
+        <div class="flex flex-wrap gap-1">
+          ${SHOT_LABELS.map((m, i) => `<div class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] text-zinc-300"><span class="text-orange-400">#${i+1}</span> ${m.framing} · ${m.sec}s · ${m.cast}</div>`).join("")}
+        </div>
+      </div>`;
+
+    let bodyHtml;
+    if (state.assemblyPhase === "idle") {
+      bodyHtml = `
+        ${shotChips}
+        <div class="mt-3 grid grid-cols-3 gap-2 text-[11px]">
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-2">
+            <label class="kicker mb-0.5 block text-zinc-500">Output quality</label>
+            <select class="w-full rounded border border-zinc-700 bg-zinc-900 px-1.5 py-1 text-[11px] text-zinc-100 focus:border-orange-400 focus:outline-none">
+              <option>Standard · 1080p / 30fps</option>
+              <option selected>High · 1080p / 30fps premium</option>
+              <option>Max · 4K / 60fps</option>
+            </select>
+            <p class="mt-0.5 text-[9px] text-zinc-500">Premium encode quality, no resolution change.</p>
+          </div>
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-2">
+            <label class="kicker mb-0.5 block text-zinc-500">Captions</label>
+            <select class="w-full rounded border border-zinc-700 bg-zinc-900 px-1.5 py-1 text-[11px] text-zinc-100">
+              <option selected>On (auto-transcribed)</option>
+              <option>Off</option>
+            </select>
+            <p class="mt-0.5 text-[9px] text-zinc-500">Mute-viewer default for short-form social.</p>
+          </div>
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-2">
+            <label class="kicker mb-0.5 block text-zinc-500">Speed</label>
+            <select class="w-full rounded border border-zinc-700 bg-zinc-900 px-1.5 py-1 text-[11px] text-zinc-100">
+              <option>0.75× (slower)</option>
+              <option selected>1.0× (normal)</option>
+              <option>1.25× (brisk)</option>
+              <option>1.5× (fast)</option>
+            </select>
+            <p class="mt-0.5 text-[9px] text-zinc-500">BGM always plays at 1.0×.</p>
+          </div>
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-2">
+            <label class="kicker mb-0.5 block text-zinc-500">BGM volume</label>
+            <select class="w-full rounded border border-zinc-700 bg-zinc-900 px-1.5 py-1 text-[11px] text-zinc-100">
+              <option>Off</option>
+              <option>Subtle (0.10)</option>
+              <option selected>Balanced (0.20)</option>
+              <option>Prominent (0.35)</option>
+              <option>Loud (0.50)</option>
+            </select>
+            <p class="mt-0.5 text-[9px] text-zinc-500">Mix level under dialogue.</p>
+          </div>
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-2">
+            <label class="kicker mb-0.5 block text-zinc-500">Voice volume</label>
+            <select class="w-full rounded border border-zinc-700 bg-zinc-900 px-1.5 py-1 text-[11px] text-zinc-100">
+              <option>Soft (0.70×)</option>
+              <option selected>Normal (1.00×)</option>
+              <option>Boosted (1.20×)</option>
+            </select>
+            <p class="mt-0.5 text-[9px] text-zinc-500">Boost only if BGM crowds dialogue.</p>
+          </div>
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-2">
+            <label class="kicker mb-0.5 block text-zinc-500">Transition</label>
+            <select class="w-full rounded border border-zinc-700 bg-zinc-900 px-1.5 py-1 text-[11px] text-zinc-100">
+              <option selected>Cut (instant · default)</option>
+              <option>Fade (0.3s crossfade)</option>
+              <option>Slide (directional whip)</option>
+            </select>
+            <p class="mt-0.5 text-[9px] text-zinc-500">Applied uniformly between shots.</p>
+          </div>
+        </div>
+        <div class="mt-3 grid grid-cols-2 gap-3">
+          <div class="rounded border border-zinc-800 bg-zinc-950 p-3 text-[11px]">
+            <div class="kicker mb-1 text-orange-300">Step 2 · Review</div>
+            <ul class="text-[11px] text-zinc-400 leading-relaxed">
+              <li>• Final duration: <span class="text-zinc-200">32.0s</span></li>
+              <li>• Shotstack cost (est.): <span class="text-zinc-200">$0.64</span></li>
+              <li>• Shots stitched: <span class="text-zinc-200">4 (screenplay order)</span></li>
+              <li>• Output: <span class="text-zinc-200">9:16 · 1080p / 30fps premium · h.264+aac</span></li>
+              <li>• Captions: <span class="text-zinc-200">on · auto-transcribed</span></li>
+            </ul>
+          </div>
+          <div class="flex flex-col justify-between rounded border border-zinc-800 bg-zinc-950 p-3 text-[11px]">
+            <div>
+              <div class="kicker mb-1 text-orange-300">Step 3 · Generate</div>
+              <p class="text-zinc-400">Submits to Shotstack render queue. Survives panel close. New render = new artifact (prior preserved in history).</p>
+            </div>
+            <button onclick="app.startAssembly()" class="mt-2 rounded bg-orange-500 px-3 py-2 text-[12px] font-semibold text-zinc-950 hover:bg-orange-400">Assemble video ↻</button>
+            <div class="mt-1 text-center text-[9px] text-zinc-500">~1.5s sim · Shotstack stitch + caption track + BGM mix</div>
+          </div>
+        </div>`;
+    } else if (state.assemblyPhase === "gen") {
+      bodyHtml = `
+        ${shotChips}
+        <div class="mt-3 gen-window-1500 flex h-40 flex-col items-center justify-center gap-2 rounded border border-zinc-800 bg-zinc-950 text-xs text-orange-300" id="asmGenBox">
+          <div class="spin h-10 w-10 rounded-full border-2 border-orange-400 border-t-transparent"></div>
+          <div>Rendering final video…</div>
+          <div class="text-zinc-500">Close the panel if you want — render continues in the background.</div>
+        </div>`;
+    } else { // confirmed
+      const a = state.assemblyActive;
+      bodyHtml = `
+        ${shotChips}
+        <div class="mt-3 grid grid-cols-2 gap-3">
+          <button onclick="app.openPreview('finalVideo', {id:'${a?a.id:""}', label:'${a?a.label:""}'})" class="overflow-hidden rounded border-2 border-orange-400 bg-zinc-950">
+            <div class="stub-frame flex h-44 w-full items-center justify-center">
+              <div class="rounded-full bg-white/95 px-4 py-1.5 text-sm font-semibold text-zinc-900">▶ Play final video</div>
+            </div>
+          </button>
+          <div class="flex flex-col justify-between rounded border border-zinc-800 bg-zinc-950 p-3">
+            <div>
+              <div class="kicker mb-1 text-orange-300">Active · ${a ? a.label : ""}</div>
+              <ul class="text-[11px] text-zinc-400 leading-relaxed">
+                <li>• 4 clips stitched · transition: cut</li>
+                <li>• BGM mixed at 0.20 (balanced)</li>
+                <li>• captions burned in (1080p)</li>
+                <li>• ${a ? `${a.durationS.toFixed(1)}s · $${a.costUsd.toFixed(2)}` : ""}</li>
+                <li>• Shotstack render id <span class="font-mono text-zinc-500">${a ? a.id : ""}</span></li>
+              </ul>
+            </div>
+            <div class="mt-3 flex flex-col gap-1.5">
+              <button onclick="app.confirmAssembly()" class="rounded bg-emerald-600 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-500">Confirm ✓ (open final)</button>
+              <button onclick="app.regenAssembly()" class="rounded border border-orange-500/60 bg-zinc-950 px-3 py-1.5 text-xs font-semibold text-orange-300 hover:border-orange-400">↻ Re-render (archives current)</button>
+              <button onclick="app.archiveAssembly()" class="rounded border border-zinc-700 bg-zinc-950 px-3 py-1.5 text-[11px] text-zinc-400 hover:border-rose-500 hover:text-rose-300">⇓ Archive (kept · restorable)</button>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    const histHtml = state.assemblyHistory.length === 0 ? "" : `
+      <div class="mt-3 border-t border-zinc-800 pt-2">
+        <div class="kicker mb-1 text-zinc-500">history · ${state.assemblyHistory.length} prior render${state.assemblyHistory.length === 1 ? "" : "s"} · bytes preserved</div>
+        <div class="flex gap-1.5 overflow-x-auto">
+          ${state.assemblyHistory.map(h => `
+            <div class="relative">
+              <button onclick="app.openPreview('finalVideo', {id:'${h.id}', label:'${h.label}'})" class="block h-16 w-24 overflow-hidden rounded border border-zinc-700 bg-zinc-900">
+                <div class="stub-frame h-full w-full opacity-60"></div>
+              </button>
+              <div class="text-center text-[8px] text-zinc-500">${h.label} · $${h.costUsd.toFixed(2)}</div>
+              <button onclick="app.restoreAssembly('${h.id}')" title="Restore this render" class="absolute -top-1 -right-1 rounded bg-teal-500 px-1 py-[1px] text-[8px] font-bold uppercase text-zinc-950 shadow hover:bg-teal-400">↺</button>
+            </div>`).join("")}
+        </div>
+      </div>`;
+
+    root.innerHTML = `
+      <div class="rounded-xl bg-zinc-900 ring-orange p-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <div class="kicker text-orange-300">Assembly · Shotstack</div>
+            <div class="text-sm font-semibold text-zinc-100">Final MP4</div>
+            <div class="text-[10px] text-zinc-500">4 shots stitched · screenplay order · 32.0s · est $0.64</div>
+          </div>
+          <div class="flex flex-wrap gap-1 text-[9px]">
+            ${stepBadge(1, "Describe", stepIdx)}
+            ${stepBadge(2, "Review",   stepIdx)}
+            ${stepBadge(3, "Generate", stepIdx)}
+            ${stepBadge(4, "Select",   stepIdx)}
+            ${stepBadge(5, "Confirm",  stepIdx)}
+          </div>
+        </div>
+        <div class="mt-3">${bodyHtml}</div>
+        ${histHtml}
+      </div>`;
+
+    if (state.assemblyPhase === "gen") {
+      const box = root.querySelector("#asmGenBox");
+      if (box) box.addEventListener("animationend", () => app.finishAssemblyGen(), { once: true });
+    }
+  }
+
+  function renderGates() {
+    const c = counts();
+    console.log(`[gates] bound=${c.bound} polished=${c.polished} videoOK=${c.videoOK} polishGateClicked=${state.polishGateClicked} videoGateClicked=${state.videoGateClicked}`);
+
+    const pGate = $("#polishGate");
+    $("#polishGateCount").textContent = `${c.bound}/4 bound`;
+    if (c.bound === 4 && !state.polishGateClicked) {
+      pGate.disabled = false;
+      pGate.classList.remove("gate-btn-locked");
+      pGate.classList.add("gate-btn-active","pulse-ring");
+    } else if (state.polishGateClicked) {
+      pGate.disabled = true;
+      pGate.classList.remove("gate-btn-locked","pulse-ring");
+      pGate.classList.add("gate-btn-active");
+      pGate.innerHTML = `Polish lanes spawned ✓ <span id="polishGateCount" class="progress-pill">${c.bound}/4 bound</span>`;
+    } else {
+      pGate.disabled = true;
+      pGate.classList.add("gate-btn-locked");
+      pGate.classList.remove("gate-btn-active","pulse-ring");
+    }
+
+    const vGate = $("#videoGate");
+    $("#videoGateCount").textContent = `${c.polished}/4 polished`;
+    if (c.polished === 4 && !state.videoGateClicked) {
+      vGate.disabled = false;
+      vGate.classList.remove("gate-btn-locked");
+      vGate.classList.add("gate-btn-active","pulse-ring");
+    } else if (state.videoGateClicked) {
+      vGate.disabled = true;
+      vGate.classList.remove("gate-btn-locked","pulse-ring");
+      vGate.classList.add("gate-btn-active");
+      vGate.innerHTML = `Video lanes spawned ✓ <span id="videoGateCount" class="progress-pill">${c.polished}/4 polished</span>`;
+    } else {
+      vGate.disabled = true;
+      vGate.classList.add("gate-btn-locked");
+      vGate.classList.remove("gate-btn-active","pulse-ring");
+    }
+
+    const mBtn = $("#masterBtn");
+    $("#masterCount").textContent = `${c.videoOK}/4 ready`;
+    if (c.videoOK === 4) {
+      mBtn.disabled = false;
+      mBtn.classList.remove("bg-zinc-800","text-zinc-500");
+      mBtn.classList.add("bg-orange-500","text-zinc-950","hover:bg-orange-400","pulse-ring");
+    } else {
+      mBtn.disabled = true;
+      mBtn.classList.add("bg-zinc-800","text-zinc-500");
+      mBtn.classList.remove("bg-orange-500","text-zinc-950","hover:bg-orange-400","pulse-ring");
+    }
+
+    const collapse = $("#collapseArrow");
+    if (!$("#bgmRow").classList.contains("hidden")) collapse.classList.remove("lane-empty");
+    else collapse.classList.add("lane-empty");
+  }
+
+  function renderAll() {
+    renderShots();
+    renderArrowsShotPolish();
+    renderPolish();
+    renderArrowsPolishVideo();
+    renderVideo();
+    renderBgm();
+    renderAssembly();
+    renderGates();
+  }
+  window.renderAll = renderAll;
+
+  // ============== TOP-LEVEL HANDLERS ==============
+  $("#polishGate").addEventListener("click",  () => app.polishGate());
+  $("#videoGate").addEventListener("click",   () => app.videoGate());
+  $("#masterBtn").addEventListener("click",   () => app.masterClick());
+  // (#bgmConfirm and #assemblyConfirm now rendered via renderBgm/renderAssembly with inline onclick)
+  $("#finalClose").addEventListener("click",  () => app.closeFinal());
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") app.closePreview(); });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

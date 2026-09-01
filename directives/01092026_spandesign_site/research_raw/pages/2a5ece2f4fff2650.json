@@ -1,0 +1,26 @@
+{
+  "query": "llms.txt case study results traffic AI crawlers",
+  "url": "https://ahrefs.com/blog/llmstxt-study/",
+  "title": "We Analyzed 137K Sites: 97% of llms.txt Files Never Get ...",
+  "position": 5,
+  "sha": "2a5ece2f4fff2650",
+  "fetched_at": "2026-09-01T06:55:34.619776+00:00",
+  "status": "read",
+  "usd": 0.1075,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "llms.txt (publishing a markdown index file at site root intended for LLMs/AI agents)",
+    "what_was_done": "Ahrefs ran a large-scale observational data study rather than an intervention test. Using Ahrefs Web Analytics and Bot Analytics, the team examined all 137,210 domains that received traffic in May 2026, checked each domain root for an llms.txt file returning HTTP 200 (verifying it was real Markdown and not a soft 404 or HTML error page), then analyzed every request to /llms.txt paths across the population, split by HTTP response (200 vs 404) and classified by channel and individual user agent into twelve bot categories. Findings: 28% of domains publish llms.txt; 97% of those files got zero requests in May 2026; 96% of requests to existing files came from bots (4% humans); 77% of bots fetching llms.txt were not AI tools; AI bots combined were 19.5% of requests (AI agents/agentic infrastructure 10.5%, training crawlers 5.3%, assistants 2.5%, retrieval bots 1.1%); tools studying llms.txt (GEO/AEO tools 5.8%, discoverability bots 3.6%, research bots 2.7%) were 12.1%; Chrome Lighthouse's llms.txt audit made just 22 requests (~1 in 1,000); zero AI bot requests were made for llms.txt files that don't exist (404s were 98% human). Conclusion/verdict: llms.txt is largely decoration for AI search visibility today, though it may have utility for coding agents. No before/after performance measurement of any site was conducted.",
+    "client_or_site": "137,210 domains using Ahrefs Web Analytics (aggregate, unnamed); Ahrefs' own site referenced as an example with no llms.txt file",
+    "industry": "SEO / AI search (AEO/GEO) software and marketing analytics",
+    "metric_name": "Share of llms.txt files receiving zero requests; share of llms.txt requests by bot category (e.g., AI bots 19.5%, AI retrieval bots 1.1%); llms.txt adoption rate (28%)",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "May 2026 (traffic and request data); published June 15, 2026",
+    "evidence_quote": "Of the ~38,000 domains with a valid file, 97% saw no requests for it whatsoever in May. No bots. No humans. Nothing.",
+    "has_hard_numbers": false,
+    "published_date": "June 15, 2026",
+    "author_or_org": "Louise Linehan (Content Marketer at Ahrefs), contributor Xibeijia Guan — Ahrefs"
+  }
+}

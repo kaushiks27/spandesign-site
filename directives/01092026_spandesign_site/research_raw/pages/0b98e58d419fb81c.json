@@ -1,0 +1,26 @@
+{
+  "query": "Core Web Vitals improvement case study conversion rate increase",
+  "url": "https://websitespeedy.com/blog/how-do-core-web-vitals-impact-your-conversion-rates/",
+  "title": "How Do Core Web Vitals Impact Your Conversion Rates?",
+  "position": 3,
+  "sha": "0b98e58d419fb81c",
+  "fetched_at": "2026-09-01T06:46:59.223214+00:00",
+  "status": "read",
+  "usd": 0.1008,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Core Web Vitals / page speed optimization (reducing LCP, INP/FID and CLS via image compression, lazy loading, deferring non-essential JavaScript, minimizing third-party scripts, server-side caching/rendering, code splitting)",
+    "what_was_done": "This is an educational blog post explaining what Core Web Vitals (LCP, INP, CLS, formerly FID) are and how they affect conversions, SEO visibility and user trust, followed by three secondhand 'real-world examples' (HDFC Bank, BBC News, Booking.com) summarizing optimizations those companies reportedly made, plus a promotion of the Website Speedy tool. No first-party audit, test methodology, or measured before/after data from the author's own client work is presented, and no AEO/answer-engine results are reported.",
+    "client_or_site": "No client of the author; third-party examples cited: HDFC Bank, BBC News, Booking.com (page also generally references the Website Speedy tool)",
+    "industry": "Banking/finance (HDFC Bank), news/media (BBC News), online travel/e-commerce (Booking.com); article context is e-commerce/website performance",
+    "metric_name": "Reported example metrics: website load speed, bounce rate, user interactions, online transactions (HDFC); mobile load time, page views, user engagement, ad revenue (BBC); page load speed, bounce rate, bookings, conversion rate, repeat visits (Booking.com)",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "HDFC Bank: 25% improvement in website load speed, 15% decrease in bounce rates, 10% increase in user interactions, 12% increase in online transactions. BBC News: 50% improvement in mobile load times, 20% increase in page views, 12% increase in user engagement metrics, 5% growth in ad revenue. Booking.com: 35% improvement in page load speeds, 25% reduction in bounce rates, 15% increase in bookings, 20% boost in conversion rates, 10% rise in repeat customer visits. General claims: Google - sites meeting CWV see 24% lower abandonment; 0.1s faster load = 8% higher conversions (retail) and 10% (travel); Amazon - 100ms delay = 1% decrease in sales.",
+    "timeframe": "",
+    "evidence_quote": "Booking.com Increased Conversions By 20% and Bookings by 15% ... Results: 35% improvement in page load speeds, 25% reduction in bounce rates, 15% increase in bookings, 20% boost in conversion rates, A 10% rise in repeat customer visits",
+    "has_hard_numbers": true,
+    "published_date": "September 12, 2024 (last updated December 30, 2024)",
+    "author_or_org": "Ishan Makkar, Website Speedy (MakkPress Apps Studio)"
+  }
+}

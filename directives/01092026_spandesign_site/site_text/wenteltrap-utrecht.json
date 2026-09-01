@@ -1,0 +1,28 @@
+{
+  "url": "https://spandesign.nl/wenteltrap-utrecht/",
+  "slug": "wenteltrap-utrecht",
+  "page_type": "project",
+  "fetched_at": "2026-09-01T04:55:34.334308+00:00",
+  "sha256_html": "af9449888d01048b33cda75a4728804a96041778483f2f93b14585165f244584",
+  "model": "claude-opus-5",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "extracted": {
+    "project_name": "Wenteltrap Utrecht",
+    "client_name": "Mars Food Europe",
+    "city": "Veghel (paginatitel vermeldt Utrecht; de tekst noemt Veghel)",
+    "building_type": "Kantoorpand",
+    "sector": "Zakelijk / voedingsmiddelenindustrie (afdeling MVO)",
+    "products_used": [
+      "Print op translucent doek (bedrukt spandoek/spanplafond met afbeelding van de onderkant van een boom met doorstralend 'zonlicht')"
+    ],
+    "problem_solved": "In het kader van milieubewust produceren en duurzame bedrijfsvoering moest er een 'groene' ruimte voor de afdeling MVO ontstaan; door de print op translucent doek waan je je in de natuur",
+    "scope_description": "Inrichten van een 'groene' ruimte in het kantoorpand door een print van de onderkant van een boom waar 'zonlicht' doorheen straalt op een translucent doek te printen",
+    "size_or_m2": null,
+    "year_or_date": null,
+    "quote_from_client": null,
+    "other_parties_named": [
+      "Spandesign (Ringbaan Oost 94, 5013 CD Tilburg)"
+    ]
+  }
+}

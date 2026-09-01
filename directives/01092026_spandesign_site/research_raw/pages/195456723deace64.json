@@ -1,0 +1,27 @@
+{
+  "query": "llms.txt case study results traffic AI crawlers",
+  "url": "https://neilpatel.com/blog/llms-txt-files-for-seo/",
+  "title": "What Is LLMs.txt? & Do You Need One?",
+  "position": 9,
+  "sha": "195456723deace64",
+  "fetched_at": "2026-09-01T06:56:22.553459+00:00",
+  "status": "read",
+  "usd": 0.0069,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "",
+    "what_was_done": "",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "",
+    "has_hard_numbers": false,
+    "published_date": "",
+    "author_or_org": "",
+    "note": "NA - The scraped content contains only a JavaScript/cookies blocking message ('Enable JavaScript and cookies to continue') with no actual page content to audit."
+  }
+}

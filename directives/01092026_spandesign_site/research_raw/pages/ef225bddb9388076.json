@@ -1,0 +1,26 @@
+{
+  "query": "Core Web Vitals improvement case study conversion rate increase",
+  "url": "https://web.dev/case-studies/vitals-business-impact",
+  "title": "The business impact of Core Web Vitals",
+  "position": 1,
+  "sha": "ef225bddb9388076",
+  "fetched_at": "2026-09-01T06:46:10.548371+00:00",
+  "status": "read",
+  "usd": 0.0971,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "Core Web Vitals optimization (LCP, CLS, TTI/TBT) — server-side rendering of critical HTML/LCP element, preloading LCP and critical JS, image optimization (WebP, compression, image CDNs, lazy loading non-critical images, resizing hero images, specifying aspect ratio), reducing/deferring render-blocking and third-party JavaScript, reserving fixed space for ads and dynamic content, optimizing ad script loading (header bidding priority), microservices with single responsibility, RUM measurement, server-side A/B testing and continuous monitoring",
+    "what_was_done": "Google's web.dev compiled multiple real-world company case studies showing how improving Core Web Vitals correlated with business metrics. Examples: Vodafone Italy server-side rendered critical HTML, reduced render-blocking JS, optimized/resized hero images and deferred non-critical resources; iCook fixed ad slot sizes and prioritized header bidding while deferring non-critical JS; Tokopedia SSR'd and preloaded the LCP element plus image optimization; Redbus fixed component slots, removed unoptimized tag insertion scripts and optimized third-party scripts/microservices. Impact was validated with server-side A/B testing, RUM tools and performance dashboards.",
+    "client_or_site": "Multiple sites cited: Vodafone (Italy), iCook, Tokopedia, Redbus, Tencent Video, Cdiscount, Wix, Nykaa, NIKKEI STYLE, NDTV, Agrofy Market, Flipkart, Ameba Manga, Yahoo! Japan, AliExpress, GEDI",
+    "industry": "Mixed — telecom, ecommerce/marketplace, travel booking, food/recipes, news/media, video streaming, beauty retail, website building",
+    "metric_name": "Sales, ad revenue, average session duration, mobile conversion rate (mCVR), domain rankings, organic traffic, CTR, pageviews per session, bounce rate, load abandonment, revenue; alongside Core Web Vitals metrics LCP, CLS, TTI and TBT",
+    "before_value": "Redbus: CLS 1.65, TTI around 8 s, TBT around 1200 ms (other companies' before values not stated)",
+    "after_value": "Redbus: CLS 0, TTI around 4 s, TBT around 700 ms (other companies' after values not stated)",
+    "percent_change": "Vodafone Italy: LCP improved 31% → 8% more sales; iCook: CLS improved 15% → 10% more ad revenue; Tokopedia: LCP improved 55% → 23% better average session duration; Redbus: 80-100% increase in mCVR; Tencent Video: 70% better CTR; Cdiscount: 6% revenue uplift; Wix: over 250% year-on-year increase in mobile origins passing CWV; Nykaa: 40% LCP improvement → 28% more organic traffic; NIKKEI STYLE: 18% LCP improvement → 9% more pageviews per session; NDTV: 50% better bounce rate after halving LCP; Agrofy Market: 70% better LCP → 76% reduction in load abandonment; Flipkart: 2.6% reduction in bounce rate; Ameba Manga: comics read up 2-3x with 10x better CLS; Yahoo! Japan: 98% reduction in poor pages, 15% uplift in page views per session; AliExpress: 15% lower bounce rate; GEDI: 77% reduction in CLS and 8% reduction in bounce rate",
+    "timeframe": "Not specified for most; Wix figure is year-on-year, Cdiscount's 6% revenue uplift was during their Black Friday sale",
+    "evidence_quote": "Nykaa found that a 40% improvement in LCP led to 28% more organic traffic from T2/T3 cities. ... Reducing CLS from 1.65 to 0 significantly uplifted their domain rankings globally. ... Reducing TTI from around 8 s to around 4 s and TBT from around 1200 ms to around 700 ms contributed to an 80-100% increase in mCVR across global properties.",
+    "has_hard_numbers": true,
+    "published_date": "Last updated 2021-09-01 UTC",
+    "author_or_org": "Saurabh Rajpal and Swetha Gopalakrishnan — web.dev (Google Chrome team)"
+  }
+}

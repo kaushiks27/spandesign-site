@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "open-design": {
+      "command": "/Users/kaushiksayeemohan/.local/bin/opendesign",
+      "args": ["mcp", "--daemon-url", "http://127.0.0.1:7456"]
+    }
+  }
+}

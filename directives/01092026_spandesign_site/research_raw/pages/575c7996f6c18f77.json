@@ -1,0 +1,26 @@
+{
+  "query": "schema markup structured data case study organic traffic increase percent",
+  "url": "https://www.lumar.io/blog/best-practice/serp-content-using-structured-data-to-drive-more-organic-traffic/",
+  "title": "Using Structured Data for SEO (Schema Markup Explainer)",
+  "position": 7,
+  "sha": "575c7996f6c18f77",
+  "fetched_at": "2026-09-01T06:57:36.804614+00:00",
+  "status": "read",
+  "usd": 0.0597,
+  "extracted": {
+    "is_case_study": false,
+    "technique": "Structured data / schema markup implementation for SEO",
+    "what_was_done": "The page is an educational explainer article describing what structured data and schema markup are, how they display as rich snippets in the SERPs, how to add schema markup (JSON-LD recommended by Google), how to test it with Google's structured data testing tools, and how to audit/monitor schema sitewide using Lumar's Structured Data reports and custom extraction feature. No real client engagement, experiment, or measured outcome is reported.",
+    "client_or_site": "",
+    "industry": "",
+    "metric_name": "",
+    "before_value": "",
+    "after_value": "",
+    "percent_change": "",
+    "timeframe": "",
+    "evidence_quote": "Adding structured data or schema markup to your website can help boost click-through rates by enhancing the way your pages appear in the search engine results pages (SERPs).",
+    "has_hard_numbers": false,
+    "published_date": "15th Dec 2021",
+    "author_or_org": "Lumar"
+  }
+}

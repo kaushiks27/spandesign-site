@@ -1,0 +1,26 @@
+{
+  "query": "FAQ schema rich results case study click-through rate increase",
+  "url": "https://www.isocialweb.agency/en/success-cases/mass-faq-schema/",
+  "title": "SEO Case Study: 200 extra clicks a day with FAQ Schema",
+  "position": 2,
+  "sha": "a567633d44688197",
+  "fetched_at": "2026-09-01T06:53:27.458557+00:00",
+  "status": "read",
+  "usd": 0.0625,
+  "extracted": {
+    "is_case_study": true,
+    "technique": "FAQ Schema markup (structured data) mass implementation via JSON-LD",
+    "what_was_done": "The iSocialWeb SEO team, led by SEO Manager Jose Vicente Pérez (Josevi), identified 1,120 informational blog URLs suitable for FAQ Schema, defined the FAQ content by reusing/updating existing copy from the client's content team, and worked with the client's in-house dev team to deploy JSON-LD code that generated the FAQ markup at scale on a custom CMS (reducing implementation from weeks to hours). Code was validated in three phases: testing with Google's Structured Data Testing tool, previewing on a single test page with Google's Rich Results Test, and then requesting recrawl/reindexing of the 1,120 pages. No other changes (not even content edits) were made.",
+    "client_or_site": "Unnamed client (a SaaS/subscription-model business the agency had worked with for a year and a half)",
+    "industry": "SaaS / subscription-based software",
+    "metric_name": "Additional organic clicks per day (organic traffic); also FAQ rich result coverage in Google",
+    "before_value": "",
+    "after_value": "+200 organic clicks per day on average (≈6,000 additional monthly visits); FAQ rich result showing for 462 of 1,120 URLs (41%)",
+    "percent_change": "",
+    "timeframe": "Results measured in 7 days; full rollout of FAQ rich results in Google SERPs in less than 11 days",
+    "evidence_quote": "On average, the set of web pages where it was applied experienced a daily increase of 200 organic clicks... And out of the 1,120 URLs where it was applied, in less than 11 days the FAQ rich result was showing up in Google for 462 pages, 41% of the total",
+    "has_hard_numbers": false,
+    "published_date": "",
+    "author_or_org": "iSocialWeb (article attributed to the Co-CEO and Head of SEO at iSocialWeb; case work led by Jose Vicente Pérez 'Josevi', SEO Manager)"
+  }
+}
