@@ -72,7 +72,7 @@
 
 **Next step.** S-4: quiz + lead store + alerts. Step 0 intent lock first. Extend `build_signoff_docs.py` to include `project-text.json` so Michael's copy doc covers the project pages.
 
-## 01-09-2026 — S-4 quiz, lead store, alerts 🟡 (awaiting verify)
+## 01-09-2026 — S-4 quiz, lead store, alerts ✅ (verified by Kaushik, commit `4b73c3f`)
 
 **Built.** A 7-step quiz replacing the contact form on `/contact` and `/en/contact`, the WordPress-identical URL that every one of the 36 old project pages already links to, so it inherits that page's history and needs no 301. `lib/quiz.ts` holds the questions and an additive score whose weights are argued from the meeting: stage and timeline carry the most, because low intent and long timelines are what turned 60 leads into 2 sales (lines 130, 480). `lib/leads.ts` stores one row per submission with the answers, the score, the reason, and the signals behind it. `lib/alerts.ts` is one adapter for both channels. `/admin/leads` is a password-gated page where Michael reads the reason and overrides a score; the computed score is never overwritten, so a disagreement becomes labeled data instead of a lost correction.
 
@@ -90,4 +90,4 @@
 
 **Not done / honest gaps.** `MICHAEL_ALERT_NUMBER` is Kaushik's number, not Michael's. The Twilio auth token flagged as leaked is still not rotated. `flyctl postgres connect` cannot authenticate, so there is no operator route into the production database (known issue #13); S-4 used Postgres 18 in Docker locally. Still carried from earlier slices: no hero video, Lighthouse never measured, nothing deployed since S-0.
 
-**Next step.** Kaushik verifies, then commit and push, then S-5.
+**Next step.** S-5: the SEO/AEO layer, the 301 map from the 49 old WordPress URLs, Search Console, and GA4 behind a consent banner. Step 0 intent lock first.
