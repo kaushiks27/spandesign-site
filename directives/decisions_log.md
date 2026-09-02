@@ -221,3 +221,23 @@
 **Unchanged and not re-litigated:** B3-L7 (core design frozen, motion is the only variable), B3-L6 (the remote MCP receives public site code only, never `.env.local`, lead data or `context/`), B3-L5 (hero stays Kaushik's real footage, no stock GetLayers video background), and the B3-L9 test every candidate must pass: **does it make a photograph of a real room read better, or does it only decorate?**
 
 **Locked by Kaushik 02-09-2026.**
+
+## 02-09-2026 — P-3a closed: the GetLayers pick
+
+**Gate 2 passed on behaviour**, not on a status line: `getlayers_start` returned its guide, its five modes and its `revealChoreography` document. The route is mode 5, "add motion to an existing project", whose own first rule (read their code first) was already satisfied.
+
+**Audit delivered** to the B3-L11 breadth: all 21 Sections and all 42 Templates read individually via `getlayers_explore`; Scenes, Backgrounds and Gradients reached by `getlayers_search` in our own words. Written up in [`02092026_landing_page/getlayers_library_audit.md`](02092026_landing_page/getlayers_library_audit.md).
+
+**Two catalogue numbers I had reported were wrong** and the MCP corrected them: Sections is **21** not 10, Gradients is **98** not 1088. Lesson L30.
+
+**Three of five catalogues fell to GetLayers' own hard rule rather than to taste.** `tone` never mixes for Scenes and Backgrounds because their contrast is baked into shader constants and video; our site is light. Compositions are out of scope under B3-L7.
+
+| Q | Question | Answer (verbatim option) | Encoded as |
+|---|---|---|---|
+| P3-4 | Which of the three picks do we build in P-3b? | "cards-almanac (Recommended)" | **B3-L12**: P-3b builds `cards-almanac` and nothing else from the audit. It replaces `ProofStrip`'s three-column list of 15 building names with the real project photographs, pinned and piling on scroll, each settling flat over the last. `carousel-spotlight` and `shoal` are not built |
+
+**Why this pick, in one line, so P-3b does not drift from it:** it is the only candidate that fixes something measurably weak — the home page's trust argument is currently typed out as text while 241 real project photographs sit unused in `public/projects/`.
+
+**Still binding on P-3b:** B3-L7 (tokens, two-blue rule, 0.65 scrim, type, section order and every word of copy unchanged), the `apple-design` + `emil-design-eng` + `review-animations` gate which can still cut the proposal, `prefers-reduced-motion` static, both languages at 375 and 1280, and Lighthouse before and after because this adds the first JS animation dependency the site has carried.
+
+**Locked by Kaushik 02-09-2026.**
