@@ -20,7 +20,7 @@ skills) is the gate that keeps it from turning into clutter, which is what Kaush
 | # | Slice | Source | Status | Gate / Evidence |
 |---|---|---|---|---|
 | P-0 | Close S-5: verify approval, commit, push, pointer sync | Q4 | ✅ DONE 02-09-2026 (`0d39b3c`) | Kaushik approved the Fly site as served; `pnpm verify` exit 0; pointer files, tracker, checkpoint, lesson L26, issue #14 written |
-| P-1 | SEO/AEO audit with measured proof, no site changes | Goal 1, Q3 | ⏳ | Gate 2: Lighthouse 13.4.1 + Scrapegraph-ai 2.2.2 installed and run. Output `seo_audit_before.md`, every gap with a number |
+| P-1 | SEO/AEO audit with measured proof, no site changes | Goal 1, Q3 | ✅ DONE 02-09-2026 | Approved by Kaushik. `seo_audit_before.md` + `.json`, 7 ranked gaps each with a number. Lighthouse SEO **100** on 7 page types x 2 widths; schema complete 14/14; AI answers **29/30 cited 6/6** against spandesign.nl's **16/20 cited 2/4**; old site mobile perf **59** vs our **97**. Zero app changes, as scoped |
 | P-2 | SEO/AEO gap fixes, answer-first pages, deploy | Goal 1, B3-L5 | ⏳ | `seo_audit_after.md`: every red row improved, none regressed; Fly deploy; both languages |
 | P-3 | Home page motion with GetLayers, Apple-reviewed | Goal 2, Q1, Q2 | ⏳ | Gate 2: plugin installed, `getlayers_start` answers. Kaushik verifies 375 + 1280, NL + EN, reduced motion. Lighthouse measured after |
 | P-4 | Motion tuning, conditional | Q2 | ⏳ conditional | Runs only if P-3 measured home performance <90 at 375. Otherwise skipped with the number as evidence |
@@ -62,7 +62,7 @@ Measure the site as built. Nothing on the site changes.
 Fix what P-1 found, then measure again with the same script.
 
 **Goals:**
-- Every red row from `seo_audit_before.md`.
+- The 4 fixable rows from `seo_audit_before.md`, named rather than described: LCP over 2.5 s on 7 of 7 page types; `heading-order` on `/referenties/`; no FAQPage schema on the 6 query pages; 4 of 6 query pages not answering in their first 120 words. Rows 5 to 7 (price, lead time, specification) are blocked on Michael and stay blocked; they are not invented (L5).
 - Research technique T4: the 4 product and 6 branch pages open with the question a buyer types and a two-sentence answer, then a five-question FAQ block with FAQPage schema. Copy from `site_text/*.md` and the meeting only, humanizer pass, Dutch first, added to Michael's sign-off doc. No invented facts (L5).
 - Technique T5: hub links both ways, branch ↔ product ↔ project pages.
 - OG image per page and performance fixes only where P-1 measured a gap.
@@ -79,12 +79,13 @@ Keep the S-1 design. Add the motion of a 20,000 euro site, without clutter.
 
 **Goals:**
 - Gate 2 first: Kaushik runs the two `/plugin` commands from `image.png` in an interactive session and signs in. Verified by `getlayers_start` returning its guide. If it does not, the slice stops and reports (the S-1 open-design rule).
+- **Library audit before any build (added 02-09-2026, Kaushik).** Walk all five GetLayers catalogues, Templates, 3D Scenes, Sections, Backgrounds and Gradients (`image copy.png`), wearing the `apple-design` hat. Judge every candidate against one question: does it make a room photograph read better, or does it decorate? Then propose **the top three picks with the reason each survived**, and recommend one. Kaushik picks before a line is built.
 - GetLayers mode 5, "add motion to an existing project": reads the seven home components, proposes motion per section.
 - Every proposal passes `apple-design`, `emil-design-eng` and `review-animations` before it is built; anything that reads as clutter is cut.
 - Unchanged: tokens, the two-blue rule, the 0.65 scrim, type, and every word of copy. Static under `prefers-reduced-motion`. Both languages.
 - Lighthouse measured with P-1's script before and after; the numbers go in the audit table. Deploy to Fly.
 
-**Verify:** Kaushik at 375 and 1280, NL and EN, reduced motion on and off. Michael sees it on the Fly link.
+**Verify:** Kaushik reads the three picks and chooses one, then sees it built at 375 and 1280, NL and EN, reduced motion on and off. Michael sees it on the Fly link.
 **Depends on:** P-1 tooling. Kaushik's GetLayers account.
 
 ---
@@ -111,7 +112,8 @@ Only if P-3's home performance at 375 measured below 90.
 5. **B3-L5 — defaults taken, override any line and it changes:** FAQ and answer-first copy comes from sources only and goes into Michael's sign-off doc; Fly stays the deploy target and noindex until DNS; GA4, GTM, consent and Search Console stay in X-5; the hero stays real footage (Kaushik's Higgsfield cut), no stock GetLayers video background.
 6. **B3-L6 — the GetLayers remote MCP receives public site code only.** Never `.env.local`, lead data, or `directives/01092026_spandesign_site/context/`.
 7. **B3-L7 — the core design is frozen in P-3.** Tokens, two-blue rule, scrim, type, section order and all copy unchanged. Motion is the only variable.
-8. **B3-L8 — one script produces both numbers.** `seo_audit_before.md` and `seo_audit_after.md` come from the same `seo_audit.py`, so the comparison is honest.
+8. **B3-L9 — P-3 audits the GetLayers library before it builds anything** (Kaushik, 02-09-2026). All five catalogues, `apple-design` hat, three picks with reasons, one recommendation, his choice before code. The test each candidate must pass: does it make a photograph of a real room read better, or does it only decorate?
+9. **B3-L8 — one script produces both numbers.** `seo_audit_before.md` and `seo_audit_after.md` come from the same `seo_audit.py`, so the comparison is honest.
 
 ## Decision → slice coverage
 
@@ -122,6 +124,7 @@ Only if P-3's home performance at 375 measured below 90.
 | Goal 1 "make those changes and deploy" | — | — | ✅ fixes + after numbers + deploy | — | — |
 | Goal 2 "GetLayers, core design, reliable animations" | — | — | — | ✅ | ✅ if needed |
 | Goal 2 `image.png` install steps | — | — | — | ✅ Gate 2 | — |
+| `image copy.png` library audit, top 3, one recommendation | — | — | — | ✅ before any build | — |
 | Q1 GetLayers + Apple review | — | — | — | ✅ | — |
 | Q2 motion budget | — | — | — | ✅ measured | ✅ conditional |
 | Q3 proof, no paid calls | — | ✅ | ✅ reuse | ✅ reuse | ✅ reuse |

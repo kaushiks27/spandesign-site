@@ -105,3 +105,21 @@
 **Done.** Probe, batch decisions log, one-round interview, S-5 closed (commit, push, pointer sync, lesson L26, issue #14), `02092026_landing_page/slicing_plan.md` written and locked. No code this session, by Kaushik's instruction.
 
 **Next step.** P-1, next session: Step 0 intent lock, Gate 2 installs (Lighthouse 13.4.1, Scrapegraph-ai 2.2.2), `seo_audit.py`, `seo_audit_before.md`. Needs Kaushik's Anthropic key for the AEO probe.
+
+## 02-09-2026 — P-1 SEO/AEO audit 🟡 (awaiting Kaushik's read)
+
+**Built.** `directives/checkpoints/p1_tools/`: `targets.py` (the one shared target set, so before and after cannot drift), `page_text.py` (the crawler's view of a page, main landmark only), `measure.py` (access, schema required fields, the eight extractability checks), `lighthouse_run.py`, `aeo_probe.py` (Claude given one page and told it knows nothing else), `legacy_facts.py`, `report.py`, `seo_audit.py`, `finish.py`. Output: `02092026_landing_page/seo_audit_before.md` + `.json`.
+
+**Measured.** Lighthouse SEO **100 on all 7 page types, both widths** (14 runs). Performance 95 to 97 mobile locally, 96 to 97 on Fly. Accessibility 99 to 100. Both S-5 probes still PASS. Structured data complete on **14/14** page-and-language combinations. AI answers: **29/30, cited on 6 of 6** queries against **16/20, cited on 2 of 4** for spandesign.nl today. Old site mobile performance **59** on its home page against our 97.
+
+**The gap list, ranked, all ours unless stated.** (1) LCP over 2.5 s on 7 of 7 page types, 2603 to 2983 ms, measured with no network latency; the hero photograph is the LCP element. (2) `heading-order` fails on `/referenties/`, which is why accessibility reads 99 there. (3) No FAQPage schema on any of the 6 query pages. (4) 4 of 6 query pages do not answer the query in their first 120 words. (5, 6, 7) No page states a price, a lead time or a technical specification, raised on 6, 5 and 4 of the 6 AI answers; **blocked on Michael**, since L5 forbids inventing any of them.
+
+**Not our defects, and the report says so.** `link-name`, `image-size-responsive` and `errors-in-console` appear only on old-site runs. `is-crawlable` fails only on the fly.dev host, which is the deliberate preview `noindex` from `lib/seo.ts`.
+
+**Deviation from B3-L4.** Scrapegraph-ai was not installed; the AEO probe calls the Anthropic API directly. Reason and reasoning in the P-1 intent lock. Apify unused, as locked.
+
+**Two defects in my own work, caught by measurement.** A Lighthouse SEO of 92 that was my own canonical/origin mismatch, not the site (rebuilt with a matched origin, now 100). A generated gap list with broken grammar and a count of 7 out of 6 (one answer naming two price items was counted twice). Both fixed; lesson L27.
+
+**Not done.** Nothing committed yet, Step 5 waits on Kaushik's read. Rich Results Test on three urls is his click-only step. No site change was made, by design.
+
+**Next step.** Kaushik reads `seo_audit_before.md`. Then commit, flip P-1 to ✅, and pull P-2.

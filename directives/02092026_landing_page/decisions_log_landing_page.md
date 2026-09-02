@@ -42,3 +42,15 @@ One round, 02-09-2026, Kaushik's answers verbatim.
 ## Locked
 
 **Locked by Kaushik 02-09-2026** ("slicing plan locked"), against [`slicing_plan.md`](slicing_plan.md) as written this session: P-0 ✅, P-1 audit, P-2 fixes, P-3 GetLayers motion, P-4 conditional tuning, S-6 after. Defaults B3-L1 to B3-L8 stand as written, including the three in B3-L5 he did not tick but did not reject (FAQ slice, Fly noindex deploy, GA4 in X-5) and the real-footage hero. No code shipped this session, by his instruction.
+
+## Scope addition to P-3, 02-09-2026 (mid-session, Kaushik)
+
+**What he asked.** "not to execute now but add to the scope of the correct slice. see `image copy.png` sections. wear an apple hat and pick the section we can adopt. I hope you will do an audit with apple design skill to pick the right 3D scenes, sections, backgrounds, gradients. I'll let you do that first before you propose your top 3 picks and recommend one."
+
+**Where it lands.** P-3, as the step before any code, not P-1 and not this session. Nothing was executed.
+
+**What the screenshot shows.** The GetLayers library browser, five catalogues: Templates, 3D Scenes, **Sections**, Backgrounds, Gradients. The Sections tab filters by tone (Dark 4, Light 6) and type (Features 1, Cards 2, Carousel 5, Showcase 1, Process/Roadmap 1), so roughly ten sections. Named on screen: Mirror Hall, Slider Slipstream, Cards Cascade, Carousel Under The Radar, Carousel Spotlight, Colonnade, Cards Almanac. Kaushik's account shows Full Stack Lifetime, which settles Gate 2's licence question.
+
+**The bar the audit applies, stated now so it is not invented later.** Every candidate is judged on whether it makes a photograph of a real room read better. The library's own samples are abstract art and fluid renders, which is the opposite of this site's material: SPANdesign sells a ceiling in a pool, an office, a school. A section that needs abstract art to look good is a section that will look wrong here. Under `apple-design`, that is the same test as always, the content is the interface and the motion serves the content.
+
+**Deliverable.** Three picks with the reason each survived, one recommendation, and Kaushik chooses before anything is built. Recorded as B3-L9.

@@ -141,3 +141,18 @@ No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets bui
 | `image.png` | The GetLayers install page (plugin marketplace commands, needs a Full Stack Lifetime account). |
 | `decisions_log_landing_page.md` | Probe findings, the one-round interview verbatim, locked defaults B3-L1 to B3-L8. |
 | `slicing_plan.md` | P-0 → P-4, inserted before S-6. |
+
+## P-1 (the measured audit) — added 02-09-2026
+
+| File | What it is |
+|---|---|
+| `directives/checkpoints/p1_tools/targets.py` | The one target set: 7 page types, the 6 locked queries with the page each should win, the 3 AI crawler tokens, and the required schema fields per page type. Before and after read the same file so they cannot drift (B3-L8). |
+| `p1_tools/page_text.py` | A page as a crawler sees it: `<main>` only, headings preserved, script/style/nav/footer dropped. |
+| `p1_tools/measure.py` | Access (robots + a real fetch under each crawler's own token), structure (required fields, not just blocks), shape (8 extractability checks). |
+| `p1_tools/lighthouse_run.py` | Lighthouse, and the comment explaining which host each category is honest on. |
+| `p1_tools/aeo_probe.py` | Claude given one page and told it knows nothing else. Scores 5 facts an answer needs. Key read from the gitignored root `.env.local`, never printed. |
+| `p1_tools/legacy_facts.py` | The old spandesign.nl measured the same way: no hreflang, no llms.txt, no AI crawler named, `lang="en"` on Dutch pages, no English content. |
+| `p1_tools/report.py` | Renders the report and derives the ranked gap list from the run rather than from prose. |
+| `p1_tools/seo_audit.py` | The one command. Preflight refuses to score a dev server or a mismatched origin. |
+| `directives/02092026_landing_page/seo_audit_before.md` + `.json` | The baseline. P-2 writes `_after` from the same script. |
+| `directives/02092026_landing_page/rich_results_paste.md` | What to paste into Google's Rich Results Test, because the preview host blocks its fetcher on purpose. |

@@ -4,6 +4,27 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 02-09-2026 — P-1 intent lock (SEO/AEO audit, measured proof, no site changes)
+
+**Slice.** Measure the site as built and publish a ranked gap list with a number on every row, plus the same measurements on the live spandesign.nl so Michael has a real before and after. **Not in scope:** any change to the site, any fix, any copy. Those are P-2.
+
+| Q | Question | Answer |
+|---|---|---|
+| P1-1 | No Anthropic key on the machine, and B-0's Scrapegraph script imports a `dream100` folder that was never copied into this repo, so it cannot run | **The key is in the repo-root `.env.local`** (`ANTHROPIC_KEY`, gitignored by `.gitignore:18`, untracked, confirmed). So both halves ship: the extractability probe that needs no key, and a real Claude read of our pages and the old site's |
+| P1-2 | The old spandesign.nl is live and serving 200. Measure it too? | **Yes**, the six pages our six queries target. Without it the report compares us to a standard rather than to what Michael has today, and the go-live decision has no number |
+| P1-3 | Which six queries define success | **Pool, office, school, hotel.** `spanplafond zwembad`, `akoestisch plafond kantoor`, `akoestisch plafond school`, `spanplafond hotel`, `stretch ceiling swimming pool`, `acoustic ceiling office`. Both languages, four branches, and every one has real projects behind it in the grid |
+| P1-4 | S-5's two probes already pass. Re-run or rebuild? | **Re-run as is.** Their output becomes rows in the report. New code is only what is missing: Lighthouse, schema required-field checks, the AI-crawler fetch, and the AEO probe |
+
+**Deviation from B3-L4, flagged rather than taken quietly.** The locked default named Scrapegraph-ai as the AEO tool. P-1 calls the Anthropic API directly over stdlib `urllib` instead. Scrapegraph-ai 2.2.2 needs Python 3.12 and pulls the whole LangChain tree to do what one HTTPS POST does here, and the thing being measured is our own HTML, which we already fetch. The mechanism B3-L4 bought (a real model reading a real page and being scored) is unchanged. Apify stays unused, as locked.
+
+**Defaults taken without asking:**
+- **Performance is measured on production builds only.** A `next dev` server is slow by construction, so a Lighthouse performance score from it would be a fiction. Local production build with `SITE_INDEXABLE=true` for the SEO and accessibility audits (the fly.dev preview is `noindex` by design and would fail the SEO audit on purpose), plus the live Fly host and the live old site for performance over a real network.
+- **Seven page types, not a sample** (L1): home, product, branch, project detail, references grid, FAQ, contact. Both languages where the check is language-sensitive.
+- **The audit reports what it measures, including our own failures.** A red row against our own S-5 work is the point of the slice.
+
+**Locked by Kaushik 02-09-2026.**
+
+
 ## 02-09-2026 — S-5 closed on Kaushik's approval; batch 3 Gate 1 interview
 
 **S-5.** Kaushik approved the site as served on https://spandesign-site.fly.dev ("I approve what we have on fly today so you may close S-5"). `pnpm verify` exit 0, committed `0d39b3c`, pushed. That approval is S-5's Step 4.
