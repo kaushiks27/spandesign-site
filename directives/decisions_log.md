@@ -4,6 +4,12 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 02-09-2026 — S-5 closed on Kaushik's approval; batch 3 Gate 1 interview
+
+**S-5.** Kaushik approved the site as served on https://spandesign-site.fly.dev ("I approve what we have on fly today so you may close S-5"). `pnpm verify` exit 0, committed `0d39b3c`, pushed. That approval is S-5's Step 4.
+
+**Batch 3.** New directive [`02092026_landing_page/02092026_landing_page.md`](02092026_landing_page/02092026_landing_page.md): (1) SEO/AEO audit with measured proof, fix the gaps, deploy; (2) home page motion built with GetLayers. One-round interview and the locked defaults B3-L1 to B3-L8 live in [`02092026_landing_page/decisions_log_landing_page.md`](02092026_landing_page/decisions_log_landing_page.md); the plan is [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md), awaiting lock. Headline decisions: GetLayers admitted with the Apple review as the anti-clutter gate (amends L7); motion budget "whatever GetLayers gives", Lighthouse measured after with a conditional tuning slice; proof is a measured before/after with no paid calls.
+
 ## 01-09-2026 — S-3 intent lock (references grid)
 
 **Slice (locked).** `/referenties` (EN `/en/references`): all 36 projects as a photo card grid with branch × product filters synced to the URL; 36 project detail pages with the old page's photos in page order, its own text, tags with evidence, related projects; the S-2 project tables become links; "Referenties" enters the header. NOT in slice: new tags, reconciling Michael's tag sheet, deploy, quiz, Lighthouse.

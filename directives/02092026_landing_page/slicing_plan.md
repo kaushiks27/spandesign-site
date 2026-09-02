@@ -1,0 +1,139 @@
+# Slicing plan, batch 3: SEO/AEO proof + home page motion (`02092026_landing_page`)
+
+> **DRAFT, awaiting Kaushik's lock (written 02-09-2026).** Sits between S-5 ✅ and S-6 ⏳ of the website plan
+> [`../01092026_spandesign_site/slicing_plan.md`](../01092026_spandesign_site/slicing_plan.md); S-6 go-live still follows.
+> Directive: [`02092026_landing_page.md`](02092026_landing_page.md) · Decisions: [`decisions_log_landing_page.md`](decisions_log_landing_page.md) · Format: [`../templates/slicing_plan_example.md`](../templates/slicing_plan_example.md).
+> Rule: one slice per session. Kaushik verifies every slice on the Fly link. No code before Step 0 of that slice.
+> **Legend:** ⏳ PENDING · 🟡 IN PROGRESS · ✅ DONE · ❌ BLOCKED · 🗄️ BACKLOG
+> Slice count: **1 closed** (P-0) **+ 3 active** (P-1, P-2, P-3) **+ 1 conditional** (P-4).
+
+## What this is, in plain words
+
+Michael's whole site is live on the preview link. Two things are still owed. First, proof: we say the site is built
+for Google and for AI assistants, and today no number backs that (known issue #14). Batch 3 measures it, fixes what
+the measurement finds, and measures again with the same script, so the before and after are comparable. Second, the
+home page should move the way an expensive site moves. GetLayers builds that motion. The Apple review (emilkowalski
+skills) is the gate that keeps it from turning into clutter, which is what Kaushik asked for.
+
+## Roadmap tracker
+
+| # | Slice | Source | Status | Gate / Evidence |
+|---|---|---|---|---|
+| P-0 | Close S-5: verify approval, commit, push, pointer sync | Q4 | ✅ DONE 02-09-2026 (`0d39b3c`) | Kaushik approved the Fly site as served; `pnpm verify` exit 0; pointer files, tracker, checkpoint, lesson L26, issue #14 written |
+| P-1 | SEO/AEO audit with measured proof, no site changes | Goal 1, Q3 | ⏳ | Gate 2: Lighthouse 13.4.1 + Scrapegraph-ai 2.2.2 installed and run. Output `seo_audit_before.md`, every gap with a number |
+| P-2 | SEO/AEO gap fixes, answer-first pages, deploy | Goal 1, B3-L5 | ⏳ | `seo_audit_after.md`: every red row improved, none regressed; Fly deploy; both languages |
+| P-3 | Home page motion with GetLayers, Apple-reviewed | Goal 2, Q1, Q2 | ⏳ | Gate 2: plugin installed, `getlayers_start` answers. Kaushik verifies 375 + 1280, NL + EN, reduced motion. Lighthouse measured after |
+| P-4 | Motion tuning, conditional | Q2 | ⏳ conditional | Runs only if P-3 measured home performance <90 at 375. Otherwise skipped with the number as evidence |
+| S-6 | Go-live (website plan, unchanged) | | ⏳ | after P-2 and P-3 |
+| X-5 | GA4 via Michael's GTM, consent banner, Search Console | S5-4 | 🗄️ | needs Michael's GTM id + Search Console access |
+
+## Order logic (three axes)
+
+- **User impact.** Kaushik listed proof first, and finding the site is what it is for, so P-1 and P-2 lead. P-3 is visible polish and comes third.
+- **Structural surprise.** Two new tools. Lighthouse and Scrapegraph-ai are low risk (install routes checked against the npm registry and PyPI on 02-09-2026). GetLayers is v0.1.0, one star, a remote MCP behind a paid login, so it gets its own slice with Gate 2 as the first action and a stop rule if it does not answer.
+- **Hard dependencies.** P-0 clean tree → P-1 gap list → P-2 fixes. P-3 reuses P-1's measuring script for its own before and after. P-4 needs P-3's number. S-6 after all.
+
+## Slice details
+
+### P-0 — Close S-5 ✅
+
+Done this session. Kaushik approved the live Fly site, which is S-5's Step 4. Committed `0d39b3c`, pushed,
+pointer files synced. See the checkpoint entry and lesson L26 for why the close-out was owed.
+
+---
+
+### P-1 — SEO/AEO audit with measured proof
+
+Measure the site as built. Nothing on the site changes.
+
+**Goals:**
+- Gate 2: Lighthouse 13.4.1 via `pnpm dlx`; Scrapegraph-ai 2.2.2 in a `uv` venv on Python 3.12, under `directives/checkpoints/p1_tools/`, Kaushik's Anthropic key in that folder's gitignored `.env`, never in `app/`.
+- One script, `seo_audit.py`, per page type × NL/EN: Lighthouse SEO, performance, accessibility at mobile and desktop (SEO against a local `SITE_INDEXABLE=true` build, performance on Fly); JSON-LD parsed and required fields checked; hreflang reciprocity over all 104 urls; robots fetched as GPTBot and ClaudeBot; `llms.txt`; the 49 legacy url chains.
+- AEO probe: Scrapegraph-ai asks Claude the six target queries ("spanplafond zwembad", "akoestisch plafond kantoor", English forms, two more from the research) against our pages and the old spandesign.nl pages, and scores whether the answer names SPANdesign, Tilburg, the product and a real project.
+- Output `seo_audit_before.md`: ranked gap list, each row with its number.
+
+**Verify:** Kaushik reads the report and runs Google's Rich Results Test on three urls (click-only). No app diff.
+**Depends on:** P-0. Kaushik's Anthropic key.
+
+---
+
+### P-2 — SEO/AEO gap fixes, answer-first pages, deploy
+
+Fix what P-1 found, then measure again with the same script.
+
+**Goals:**
+- Every red row from `seo_audit_before.md`.
+- Research technique T4: the 4 product and 6 branch pages open with the question a buyer types and a two-sentence answer, then a five-question FAQ block with FAQPage schema. Copy from `site_text/*.md` and the meeting only, humanizer pass, Dutch first, added to Michael's sign-off doc. No invented facts (L5).
+- Technique T5: hub links both ways, branch ↔ product ↔ project pages.
+- OG image per page and performance fixes only where P-1 measured a gap.
+- Re-run `seo_audit.py` → `seo_audit_after.md`. Deploy to Fly (still noindex).
+
+**Verify:** before/after table, every red row improved, none regressed; both languages at 375 and 1280; Rich Results Test on three page types.
+**Depends on:** P-1.
+
+---
+
+### P-3 — Home page motion with GetLayers, Apple-reviewed
+
+Keep the S-1 design. Add the motion of a 20,000 euro site, without clutter.
+
+**Goals:**
+- Gate 2 first: Kaushik runs the two `/plugin` commands from `image.png` in an interactive session and signs in. Verified by `getlayers_start` returning its guide. If it does not, the slice stops and reports (the S-1 open-design rule).
+- GetLayers mode 5, "add motion to an existing project": reads the seven home components, proposes motion per section.
+- Every proposal passes `apple-design`, `emil-design-eng` and `review-animations` before it is built; anything that reads as clutter is cut.
+- Unchanged: tokens, the two-blue rule, the 0.65 scrim, type, and every word of copy. Static under `prefers-reduced-motion`. Both languages.
+- Lighthouse measured with P-1's script before and after; the numbers go in the audit table. Deploy to Fly.
+
+**Verify:** Kaushik at 375 and 1280, NL and EN, reduced motion on and off. Michael sees it on the Fly link.
+**Depends on:** P-1 tooling. Kaushik's GetLayers account.
+
+---
+
+### P-4 — Motion tuning (conditional)
+
+Only if P-3's home performance at 375 measured below 90.
+
+**Goals:**
+- Load the motion runtime after first paint; defer everything below the fold; cut the one item that costs the most.
+- Remeasure until ≥90 at 375 and 1280 with the motion still visible. Hero video slot unchanged.
+
+**Verify:** the after number, both widths, both languages.
+**Depends on:** P-3's number.
+
+---
+
+## Locked defaults (interview 02-09-2026, rationale in the decisions log)
+
+1. **B3-L1 — Q4 — S-5 closed on Kaushik's approval of the Fly site as served on 02-09-2026.** That approval is its Step 4.
+2. **B3-L2 — Q1 — GetLayers is admitted for the home page motion.** Amends L7: `apple-design`, `emil-design-eng` and `review-animations` stay the review gate for every proposal; open-design's three-variant step is skipped for this redesign because the layout is not changing.
+3. **B3-L3 — Q2 — Motion budget: whatever GetLayers gives.** No JS cap in P-3. Lighthouse is measured before and after, and P-4 brings the number back if it dropped. Flagged as a conflict with principle 4 before asking; Kaushik reaffirmed. Accessibility, contrast and reduced motion are not relaxed.
+4. **B3-L4 — Q3 — Proof is a measured before/after audit, no paid calls.** Lighthouse + Scrapegraph-ai with Kaushik's Anthropic key. Apify not used. No SEO skill exists on disk or in the official marketplace (checked 02-09-2026), so the audit script is ours.
+5. **B3-L5 — defaults taken, override any line and it changes:** FAQ and answer-first copy comes from sources only and goes into Michael's sign-off doc; Fly stays the deploy target and noindex until DNS; GA4, GTM, consent and Search Console stay in X-5; the hero stays real footage (Kaushik's Higgsfield cut), no stock GetLayers video background.
+6. **B3-L6 — the GetLayers remote MCP receives public site code only.** Never `.env.local`, lead data, or `directives/01092026_spandesign_site/context/`.
+7. **B3-L7 — the core design is frozen in P-3.** Tokens, two-blue rule, scrim, type, section order and all copy unchanged. Motion is the only variable.
+8. **B3-L8 — one script produces both numbers.** `seo_audit_before.md` and `seo_audit_after.md` come from the same `seo_audit.py`, so the comparison is honest.
+
+## Decision → slice coverage
+
+| Decision | P-0 | P-1 | P-2 | P-3 | P-4 |
+|---|---|---|---|---|---|
+| Goal 1 "critically review the stack, valid proof" | — | ✅ audit + report | — | — | — |
+| Goal 1 "Scrapegraph-ai, Apify, /find_skills" | — | ✅ Scrapegraph yes; Apify no (Q3); no skill exists | — | — | — |
+| Goal 1 "make those changes and deploy" | — | — | ✅ fixes + after numbers + deploy | — | — |
+| Goal 2 "GetLayers, core design, reliable animations" | — | — | — | ✅ | ✅ if needed |
+| Goal 2 `image.png` install steps | — | — | — | ✅ Gate 2 | — |
+| Q1 GetLayers + Apple review | — | — | — | ✅ | — |
+| Q2 motion budget | — | — | — | ✅ measured | ✅ conditional |
+| Q3 proof, no paid calls | — | ✅ | ✅ reuse | ✅ reuse | ✅ reuse |
+| Q4 close S-5 first | ✅ | — | — | — | — |
+
+## Per-slice session loop (reference)
+
+Per CLAUDE.md: Kickoff Gates → Step 0 intent lock → Step 1 design brief → Step 2 build → Step 3 audit table → Step 4
+Kaushik verifies on the Fly link, both languages, 375 and 1280 → Step 5 commit + push → Step 6 pointer sync → Step 7
+checkpoint + continuation prompt. A deploy is never the last action of a session; the pointer sync is (L26).
+
+```
+### Continuation prompt
+Batch 3, SEO/AEO proof. Kaushik locks directives/02092026_landing_page/slicing_plan.md, then Step 0 for P-1 (the audit). Read directives/project_state.md first.
+```

@@ -27,7 +27,7 @@ On a trigger, run these gates **in order, before Step 0**, then flow into the st
 
 **Gate 1 — Plan first, and emit a slicing plan.** Before anything else, plan (brainstorm → plan → verify → sign-off before any code). The procedure is [`directives/templates/plan_change_request_template.md`](directives/templates/plan_change_request_template.md); the output format is [`directives/templates/slicing_plan_example.md`](directives/templates/slicing_plan_example.md).
 
-- **Gate 1 is already DONE for the website.** The plan is locked at [`directives/01092026_spandesign_site/slicing_plan.md`](directives/01092026_spandesign_site/slicing_plan.md) (16 locked defaults, slices S-0 → S-6, signed off 01-09-2026 under Q16). Do not re-plan it. Pull the next ⏳ slice and run Step 0 on that. A new Gate 1 is owed only for genuinely new work — the ops track (X-1) is the known example, and it gets its own.
+- **Gate 1 is already DONE for the website.** The plan is locked at [`directives/01092026_spandesign_site/slicing_plan.md`](directives/01092026_spandesign_site/slicing_plan.md) (16 locked defaults, slices S-0 → S-6, signed off 01-09-2026 under Q16). Do not re-plan it. Pull the next ⏳ slice and run Step 0 on that. A new Gate 1 is owed only for genuinely new work — the ops track (X-1) is the known example, and it gets its own. **Batch 3 (SEO/AEO proof + home page motion) ran its Gate 1 on 02-09-2026**: [`directives/02092026_landing_page/slicing_plan.md`](directives/02092026_landing_page/slicing_plan.md), slices P-0 → P-4, inserted before S-6.
 - **For any multi-slice / multi-session work**, the plan is NOT prose in chat — it is written to `directives/DDMMYYYY_<feature>/slicing_plan.md`. That means: map each ask to real files; open a `decisions_log_<batch>.md` in the feature folder BEFORE the first question; interview one question at a time (Step 0 caps govern); flag conflicts with CLAUDE.md invariants before encoding an answer; **order slices on three axes — user-impact priority · structural-surprise risk · hard dependencies**; lock sign-off; then emit a **Roadmap Tracker** + per-slice ≤80-word details (Goals / Verify / Depends-on) + Locked Defaults + a Decision→Slice coverage table.
 - **Roadmap Tracker legend** (pin at the top of every slicing plan): ⏳ PENDING · 🟡 IN PROGRESS · ✅ DONE · ❌ BLOCKED · 🗄️ BACKLOG. Flip to 🟡 before starting a slice; to ✅ only with concrete evidence (commit hash, screenshot, file).
 - **One slice per session.** Each session, Step 0 pulls the *next* slice from the active slicing plan and locks it. No approved slicing plan = no build.
@@ -175,7 +175,7 @@ Promote the tokens into `directives/design_system.md` at S-1 and point to it her
 ## Live State Pointers
 
 - **Current phase + backlog** → [`directives/project_state.md`](directives/project_state.md)
-- **Active slicing plan (LOCKED, S-0 → S-6)** → [`directives/01092026_spandesign_site/slicing_plan.md`](directives/01092026_spandesign_site/slicing_plan.md)
+- **Active slicing plan (batch 3, P-0 → P-4)** → [`directives/02092026_landing_page/slicing_plan.md`](directives/02092026_landing_page/slicing_plan.md) · website plan (S-0 → S-5 ✅, S-6 ⏳) → [`directives/01092026_spandesign_site/slicing_plan.md`](directives/01092026_spandesign_site/slicing_plan.md)
 - **The client, in one page** → [`directives/01092026_spandesign_site/spandesign_brief.md`](directives/01092026_spandesign_site/spandesign_brief.md)
 - **Bundle contents + install list** → [`directives/01092026_spandesign_site/README.md`](directives/01092026_spandesign_site/README.md)
 - **The 16 questions behind the defaults** → [`directives/01092026_spandesign_site/decisions_log_b2_website.md`](directives/01092026_spandesign_site/decisions_log_b2_website.md)
@@ -186,7 +186,7 @@ Promote the tokens into `directives/design_system.md` at S-1 and point to it her
 - **Known issues** → [`directives/known_issues.md`](directives/known_issues.md)
 - **Engineering lessons (self-annealing — READ before Step 2 build + Step 4 verify)** → [`directives/engineering_lessons.md`](directives/engineering_lessons.md)
 - **Non-trivial file index** → [`directives/file_map.md`](directives/file_map.md)
-- **Active checkpoint** → [`directives/checkpoints/workspace_setup_in_progress.md`](directives/checkpoints/workspace_setup_in_progress.md)
+- **Active checkpoint** → [`directives/checkpoints/spandesign_site_in_progress.md`](directives/checkpoints/spandesign_site_in_progress.md)
 
 ## Project State
 

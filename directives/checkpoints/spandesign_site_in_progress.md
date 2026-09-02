@@ -91,3 +91,17 @@
 **Not done / honest gaps.** `MICHAEL_ALERT_NUMBER` is Kaushik's number, not Michael's. The Twilio auth token flagged as leaked is still not rotated. `flyctl postgres connect` cannot authenticate, so there is no operator route into the production database (known issue #13); S-4 used Postgres 18 in Docker locally. Still carried from earlier slices: no hero video, Lighthouse never measured, nothing deployed since S-0.
 
 **Next step.** S-5: the SEO/AEO layer, the 301 map from the 49 old WordPress URLs, Search Console, and GA4 behind a consent banner. Step 0 intent lock first.
+
+## 01-09-2026 → 02-09-2026 — S-5 SEO/AEO layer, redirects, first full deploy ✅ (approved by Kaushik on the live Fly site, commit `0d39b3c`)
+
+**Built (01-09-2026, recorded 02-09-2026, see lesson L26).** JSON-LD for LocalBusiness, WebSite, Service, FAQPage, CreativeWork and BreadcrumbList; hreflang and canonicals from the routing table; `sitemap.ts`; `robots.ts` naming the AI crawlers; `llms.txt`; OG meta per page; `trailingSlash: true` so all 49 WordPress urls match byte for byte, with three 308s for the urls that have no equal; privacy page NL/EN; indexability derived from the host so the Fly preview is `noindex` + `Disallow: /`; header menus one at a time (Kaushik's fold-in); alert recipients as lists. Deployed to https://spandesign-site.fly.dev, the first deploy since S-0.
+
+**Green checks (02-09-2026).** `pnpm verify` exit 0 on the working tree (lint, tsc, 6 test files, build). Live: `/` 200 with 2 JSON-LD blocks and the noindex meta, `/en/` 200, `/robots.txt`, `/sitemap.xml`, `/llms.txt` 200, `/producten/` 308 → `/spanplafond/`, `/privacy/` 307 → `/privacyverklaring/`.
+
+**Not done / honest gaps.** Nothing measured: no Lighthouse, no rich-results test, no AI-extractor read (known issue #14). Research techniques T4 (answer-first pages, FAQ blocks) and T5 (hub links) not built. Search Console and GA4 in X-5.
+
+## 02-09-2026 — Batch 3 Gate 1: SEO/AEO proof + home page motion (plan written, awaiting lock)
+
+**Done.** Probe, batch decisions log, one-round interview, S-5 closed (commit, push, pointer sync, lesson L26, issue #14), `02092026_landing_page/slicing_plan.md` written. No code.
+
+**Next step.** Kaushik locks the plan. Then P-1: Step 0 intent lock, Gate 2 installs (Lighthouse, Scrapegraph-ai), `seo_audit.py`, `seo_audit_before.md`.

@@ -27,8 +27,8 @@ Ops automation (quotes in 24 h, invoices) is a separate track with its own Gate 
 | S-2 | Product, branch, about, FAQ, downloads pages, copy NL → humanizer → EN | ✅ | 01-09-2026, commit `d937b61`. 13 pages x NL/EN = 30 urls, Dutch slugs byte-identical to WordPress. All 36 projects tagged in `projects.json` with per-tag evidence. 0 contrast failures and no overflow, measured on 30 urls x 375/1280. Copy doc + tag sheet ready for Michael |
 | S-3 | References grid, 36 projects tagged branch × product | ✅ | 01-09-2026, commit `a5828f6`, verified by Kaushik. `/referenties` + 36 project pages on WordPress-identical Dutch URLs, EN under `/en/references/`, 104 urls. 241 photos with provenance. 0 contrast failures and no overflow on 208 page loads; photo-card text 5.26:1 worst case; 84 filter assertions pass |
 | S-4 | Quiz + lead store + email + WhatsApp/SMS alert | ✅ | 01-09-2026, commit `4b73c3f`, verified by Kaushik. 7-step quiz on `/contact` + `/en/contact`, Postgres `leads`, scored hot/warm/cold with a shown reason, live email via Resend, SMS **delivered** (`SM020070e...`), password-gated `/admin/leads` with a working override. 34 unit tests + 88 browser assertions, 0 contrast failures, no overflow |
-| S-5 | SEO/AEO layer, redirects, Search Console, GA4 behind consent | ⏳ | |
-| S-6 | Go-live: DNS, 301s, WordPress retired, Michael approval | ⏳ | |
+| S-5 | SEO/AEO layer, redirects, first full Fly deploy (GA4 + Search Console moved to X-5) | ✅ | 02-09-2026, commit `0d39b3c`, approved by Kaushik on the live Fly site. JSON-LD on 5 page types, hreflang, sitemap, robots naming the AI crawlers, `llms.txt`, trailing slashes matching WordPress, 3 legacy 308s, privacy page NL/EN, header menus one at a time. Measured proof is batch 3 P-1 |
+| S-6 | Go-live: DNS, 301s, WordPress retired, Michael approval | ⏳ | after batch 3 (`02092026_landing_page/slicing_plan.md`) |
 | X-1 | Ops track (quotes, invoices, monthly admin task) | 🗄️ | own Gate 1 |
 | X-2 | Grid-wide AI upscale of the 281 photos | 🗄️ | |
 | X-3 | "Upload your room, see it with a ceiling" (meeting 52:04) | 🗄️ | |

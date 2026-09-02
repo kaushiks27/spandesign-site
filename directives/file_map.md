@@ -118,3 +118,26 @@ No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets bui
 | `directives/checkpoints/s4_tools/quiz_probe.py` | Walks all 7 steps in both languages at 375 and 1280, measures contrast and overflow per step, submits, drives the admin override. 88 assertions. |
 | `directives/checkpoints/s4_tools/build_4k_images.py` | Builds the web-sized hero poster and branch photographs from the 4K masters and records the upscale provenance. |
 
+## S-5 (SEO/AEO layer, redirects, deploy) — added 02-09-2026
+
+| File | What it is |
+|---|---|
+| `app/src/lib/seo.ts` | `SITE_URL` from `NEXT_PUBLIC_SITE_URL`; `IS_INDEXABLE` derived from it, so a `.fly.dev` host is always a noindex preview. `SITE_INDEXABLE=true` forces it on for Lighthouse SEO runs. |
+| `app/src/lib/jsonld.ts` + `jsonld.test.ts` | The six JSON-LD builders. A field with no confirmed source is omitted, never guessed (L5). |
+| `app/src/lib/site-urls.ts` | Every published url in both languages from one routing table; feeds sitemap, hreflang and the audits. |
+| `app/src/lib/locale-switch.ts` + test | The toggle's target url for dynamic pages, so `/en/references/<slug>` maps back to the Dutch root url. |
+| `app/src/lib/metadata.ts` | `pageSeo()`: title, description, canonical, hreflang, OG, and the robots meta that follows `IS_INDEXABLE`. |
+| `app/src/app/robots.ts`, `sitemap.ts`, `llms.txt/route.ts` | The crawler surfaces. Robots names GPTBot, ClaudeBot, PerplexityBot, Google-Extended. |
+| `app/src/components/JsonLd.tsx`, `NavMenus.tsx` | Script tag for the schema; header menus with one open at a time. |
+| `app/src/app/(site)/[locale]/privacy/` | Privacy statement, `/privacyverklaring/` and `/en/privacy/`. |
+| `app/next.config.ts` | `trailingSlash: true` (matches WordPress) and the three 308s. The comments explain the two-hop trap that was measured. |
+| `directives/checkpoints/s5_tools/legacy_urls.py`, `seo_sweep.py`, `nav_probe.py` | Redirect chain per old url; per-page SEO sweep; header menu probe. |
+
+## Batch 3 — `02092026_landing_page/` (added 02-09-2026)
+
+| File | What it is |
+|---|---|
+| `02092026_landing_page.md` | Kaushik's directive: SEO/AEO proof + fixes + deploy; home page motion with GetLayers. |
+| `image.png` | The GetLayers install page (plugin marketplace commands, needs a Full Stack Lifetime account). |
+| `decisions_log_landing_page.md` | Probe findings, the one-round interview verbatim, locked defaults B3-L1 to B3-L8. |
+| `slicing_plan.md` | P-0 → P-4, inserted before S-6. |
