@@ -106,7 +106,7 @@
 
 **Next step.** P-1, next session: Step 0 intent lock, Gate 2 installs (Lighthouse 13.4.1, Scrapegraph-ai 2.2.2), `seo_audit.py`, `seo_audit_before.md`. Needs Kaushik's Anthropic key for the AEO probe.
 
-## 02-09-2026 — P-1 SEO/AEO audit 🟡 (awaiting Kaushik's read)
+## 02-09-2026 — P-1 SEO/AEO audit ✅ (approved by Kaushik, commit `08008e8`)
 
 **Built.** `directives/checkpoints/p1_tools/`: `targets.py` (the one shared target set, so before and after cannot drift), `page_text.py` (the crawler's view of a page, main landmark only), `measure.py` (access, schema required fields, the eight extractability checks), `lighthouse_run.py`, `aeo_probe.py` (Claude given one page and told it knows nothing else), `legacy_facts.py`, `report.py`, `seo_audit.py`, `finish.py`. Output: `02092026_landing_page/seo_audit_before.md` + `.json`.
 
@@ -120,6 +120,10 @@
 
 **Two defects in my own work, caught by measurement.** A Lighthouse SEO of 92 that was my own canonical/origin mismatch, not the site (rebuilt with a matched origin, now 100). A generated gap list with broken grammar and a count of 7 out of 6 (one answer naming two price items was counted twice). Both fixed; lesson L27.
 
-**Not done.** Nothing committed yet, Step 5 waits on Kaushik's read. Rich Results Test on three urls is his click-only step. No site change was made, by design.
+**Not done.** Rich Results Test not run by either of us; `rich_results_paste.md` holds what to paste, since the preview host blocks Google's fetcher on purpose. No site change was made, by design.
 
-**Next step.** Kaushik reads `seo_audit_before.md`. Then commit, flip P-1 to ✅, and pull P-2.
+**The verdict this slice produced, and it changes P-2.** The premise the directive opened with, that the stack has SEO gaps, is not what the measurement found. The technical layer is done: SEO 100 everywhere, schema complete 14/14, hreflang reciprocal, 49 redirects clean, all three AI crawlers fetching real text. P-2's technical half is therefore small, roughly two fixes. What is actually holding the site back is one engineering problem (the hero photograph fails LCP on every page type) and one problem that is not ours to solve (no page states a price, a lead time or a specification, raised in every single AI answer). The third is not a defect at all: the site is not on spandesign.nl yet, so none of this reaches a buyer.
+
+**Sequencing risk, to settle at P-2's Step 0.** B3-L3 gave P-3 an unbounded motion budget while P-2's headline fix is LCP. Motion added afterwards can undo the fix, so P-2 should decide up front whether its LCP work is re-measured at the end of P-3.
+
+**Next step.** P-2: Step 0 intent lock, then the four fixable rows, then `seo_audit.py --label after` and a Fly deploy.
