@@ -118,7 +118,17 @@ export function ReferencesGrid({ items }: { items: GridItem[] }) {
         </form>
       </div>
 
-      <p aria-live="polite" className="tabular mt-6 text-sm text-ink-50">
+      {/* The grid used to run from the page's h1 straight into the cards' h3,
+          skipping a level, because the results region had no name. P-1 caught it
+          as `heading-order` and an accessibility score of 99. */}
+      <h2
+        className="mt-10 text-[clamp(1.5rem,3vw,2rem)] font-semibold text-ink"
+        style={{ lineHeight: "var(--leading-title)", letterSpacing: "var(--tracking-title)" }}
+      >
+        {t("resultsHeading")}
+      </h2>
+
+      <p aria-live="polite" className="tabular mt-3 text-sm text-ink-50">
         {t("count", { shown: shown.length, total: items.length })}
       </p>
 

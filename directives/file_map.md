@@ -156,3 +156,15 @@ No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets bui
 | `p1_tools/seo_audit.py` | The one command. Preflight refuses to score a dev server or a mismatched origin. |
 | `directives/02092026_landing_page/seo_audit_before.md` + `.json` | The baseline. P-2 writes `_after` from the same script. |
 | `directives/02092026_landing_page/rich_results_paste.md` | What to paste into Google's Rich Results Test, because the preview host blocks its fetcher on purpose. |
+
+## P-2 (gap fixes, FAQ blocks, the price band) — added 02-09-2026
+
+| File | What it is |
+|---|---|
+| `app/content/pricing.json` | The price answer and two separate flags: `confirmed` (does any page render it) and `michael_confirmed` (has the client approved the wording). Publishing or withdrawing it is an edit to this file, never a code change. |
+| `app/src/lib/faq.ts` | Pure. Resolves the five question ids a page names against the one place the answers live, and gates the price answer. Imports nothing, so `node --test` runs it (L21). |
+| `app/src/lib/pricing.ts` | The edge that reads `pricing.json` with `fs`. Server-only, so unapproved copy never ships to a browser. |
+| `app/src/lib/faq.test.ts` | 6 tests. The last one is the go-live gate: it fails the build if a price Michael has not confirmed would ship to a non-preview host. |
+| `app/messages/{nl,en}.json` | `faqPage.items` gained stable ids; each of the 10 product and branch pages names the five it shows; three branch leads rewritten to name the fix, not only the problem. |
+| `directives/02092026_landing_page/p2_before_after.md` | The one table: what P-1 measured, what P-2 changed, both columns from the same script. |
+| `directives/02092026_landing_page/vragen_voor_michael_prijs.md` | Three questions for Michael in Dutch: confirm the price, the lead time, an acoustic absorption value. |

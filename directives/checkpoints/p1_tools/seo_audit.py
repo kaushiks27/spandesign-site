@@ -105,8 +105,14 @@ def main() -> None:
                 print(f"  {key:28} perf {s.get('performance')} a11y {s.get('accessibility')} "
                       f"bp {s.get('best-practices')} seo {s.get('seo')}", flush=True)
         # Performance over a real network, ours and the one Michael has today.
-        for name, url in (("fly:home", FLY + "/"), ("fly:branch", FLY + "/branches/zwembad/"),
-                          ("old:home", OLD + "/"), ("old:product", OLD + "/spanplafond/")):
+        #
+        # ALL SEVEN page types on Fly, not a sample of two. The before-run measured
+        # two, reported "LCP fails on 7 of 7" from the LOCAL numbers, and was
+        # wrong on both counts (lesson L28). The gap list is judged on these rows,
+        # so a missing row here is a page whose real speed nobody knows.
+        network = [(f"fly:{kind}", FLY + nl_path) for kind, nl_path, _ in PAGE_TYPES]
+        network += [("old:home", OLD + "/"), ("old:product", OLD + "/spanplafond/")]
+        for name, url in network:
             r["lighthouse"][name] = run_one(url)
             s = r["lighthouse"][name].get("scores", {})
             print(f"  {name:28} perf {s.get('performance')} a11y {s.get('accessibility')} "

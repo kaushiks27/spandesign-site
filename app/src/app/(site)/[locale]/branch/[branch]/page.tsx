@@ -6,6 +6,7 @@ import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
+import { FaqList } from "@/components/FaqList";
 import { PageHero } from "@/components/PageHero";
 import { ProjectList } from "@/components/ProjectList";
 import { ProseSection } from "@/components/ProseSection";
@@ -21,7 +22,9 @@ import {
   type Product,
 } from "@/lib/content";
 import { getPathname } from "@/i18n/navigation";
-import { serviceLd } from "@/lib/jsonld";
+import { faqPageLd, serviceLd } from "@/lib/jsonld";
+import { selectFaq, type FaqItem } from "@/lib/faq";
+import { getPriceFaq } from "@/lib/pricing";
 import { pageSeo } from "@/lib/metadata";
 
 /**
@@ -78,17 +81,36 @@ function BranchPageBody({ branch }: { branch: Branch }) {
   const tb = useTranslations("branches");
   const tp = useTranslations("products");
   const tn = useTranslations("nav");
+  const tf = useTranslations("faqPage");
 
   const image = getBranchImage(branch);
   const sections = t.raw("sections") as Section[];
   const relevant = t.raw("products") as Product[];
+  const locale = useLocale() as Locale;
+
+  /**
+   * The five questions this page shows, plus the price answer when one is live.
+   *
+   * Technique 4 in `seo_aeo_research.md`, and the gap P-1 measured: an AI
+   * assistant reading this page could name the company, the city, the product
+   * and a real project, and then had to tell the buyer to ask us what it costs.
+   * The answers are the ones already on the FAQ page, chosen for what goes wrong
+   * in THIS room; nothing new is written here.
+   */
+  const faqItems: FaqItem[] = [
+    ...selectFaq(tf.raw("items") as FaqItem[], t.raw("faq") as string[]),
+    ...((): FaqItem[] => {
+      const price = getPriceFaq(locale);
+      return price ? [price] : [];
+    })(),
+  ];
+
   const projects = getProjectsByBranch(branch);
 
   const productLabels = Object.fromEntries(
     PRODUCTS.map((p) => [p, tp(`${p}.name`)]),
   ) as Record<Product, string>;
 
-  const locale = useLocale() as Locale;
   const pathname = getPathname({ href: `/branch/${branch}` as AppPathname, locale });
 
   return (
@@ -105,6 +127,7 @@ function BranchPageBody({ branch }: { branch: Branch }) {
             locale,
             image: image?.file,
           }),
+          faqPageLd({ pathname, items: faqItems }),
         ]}
       />
 
@@ -170,6 +193,8 @@ function BranchPageBody({ branch }: { branch: Branch }) {
           label: tb(`${b}.name`),
         }))}
       />
+
+      <FaqList heading={tc("faqHeading")} items={faqItems} />
 
       <ContactBlock />
     </>

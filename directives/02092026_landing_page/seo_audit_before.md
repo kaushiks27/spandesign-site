@@ -35,9 +35,9 @@ and the `noindex` on the fly.dev host is a decision (`lib/seo.ts`), not a defect
 - **2.** Principle 5 is not graded on a curve.
 - **3.** Research technique 4, answer-first pages. Scoped into P-2.
 - **4.** Research technique 4, answer-first pages. Scoped into P-2.
-- **5.** BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states. This is the single biggest thing standing between our pages and a complete AI answer.
-- **6.** BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states. This is the single biggest thing standing between our pages and a complete AI answer.
-- **7.** BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states. This is the single biggest thing standing between our pages and a complete AI answer.
+- **5.** BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states.
+- **6.** BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states.
+- **7.** BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states.
 
 ## 1. The two S-5 probes, re-run
 

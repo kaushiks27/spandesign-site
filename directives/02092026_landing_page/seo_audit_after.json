@@ -1,0 +1,2562 @@
+{
+ "label": "after",
+ "run_at": "2026-09-02T07:03:29+00:00",
+ "local": "http://localhost:3100",
+ "fly": "https://spandesign-site.fly.dev",
+ "old": "https://spandesign.nl",
+ "s5_probes": [
+  {
+   "script": "seo_sweep.py",
+   "args": [
+    "http://localhost:3100",
+    "http://localhost:3100"
+   ],
+   "exit": 0,
+   "passed": true,
+   "tail": [
+    "  all resolve 200 with no redirect",
+    "",
+    "base http://localhost:3100, origin http://localhost:3100",
+    "pages in sitemap: 106   fetched 200: 106",
+    "",
+    "JSON-LD nodes published, by @type:",
+    "   106  LocalBusiness",
+    "   106  WebSite",
+    "   104  BreadcrumbList",
+    "    72  CreativeWork",
+    "    22  FAQPage",
+    "    20  Service",
+    "",
+    "PASS: 106 pages, canonical + reciprocal hreflang + JSON-LD + OG all correct."
+   ],
+   "stderr": ""
+  },
+  {
+   "script": "legacy_urls.py",
+   "args": [
+    "http://localhost:3100"
+   ],
+   "exit": 0,
+   "passed": true,
+   "tail": [
+    "base: http://localhost:3100",
+    "checked 49 old urls",
+    "",
+    "   46 urls: 0 redirect hop(s) -> final 200",
+    "    3 urls: 1 redirect hop(s) -> final 200",
+    "",
+    "the three with no equal on the new site:",
+    "  /particulieren/ [308] -> /contact/ [200]",
+    "  /producten/ [308] -> /spanplafond/ [200]",
+    "  /spanplafond-voor-bedrijfsruimtes/ [308] -> /spanplafond/ [200]",
+    "",
+    "ALL 49 OLD URLS RESOLVE 200, NO CHAINS."
+   ],
+   "stderr": ""
+  }
+ ],
+ "measured": {
+  "base": "http://localhost:3100",
+  "access": {
+   "robots": {
+    "status": 200,
+    "disallow_all": false,
+    "named": {
+     "GPTBot": true,
+     "ClaudeBot": true,
+     "PerplexityBot": true
+    },
+    "has_sitemap": true,
+    "body": "User-Agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nUser-Agent: GPTBot\nUser-Agent: ClaudeBot\nUser-Agent: Claude-Web\nUser-Agent: PerplexityBot\nUser-Agent: Google-Extended\nUser-Agent: Applebot-Extended\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nHost: http://localhost:3100\nSitemap: http://localhost:3100/sitemap.xml\n"
+   },
+   "agents": {
+    "GPTBot": {
+     "status": 200,
+     "words": 557
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "words": 557
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "words": 557
+    }
+   },
+   "llms_txt": {
+    "status": 200,
+    "words": 466,
+    "is_stub": false,
+    "lists_urls": 66
+   }
+  },
+  "schema": [
+   {
+    "kind": "home",
+    "lang": "nl",
+    "path": "/",
+    "status": 200,
+    "types": [
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "home",
+    "lang": "en",
+    "path": "/en/",
+    "status": 200,
+    "types": [
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "product",
+    "lang": "nl",
+    "path": "/spanplafond/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "LocalBusiness",
+     "Service",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "product",
+    "lang": "en",
+    "path": "/en/stretch-ceiling/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "LocalBusiness",
+     "Service",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "branch",
+    "lang": "nl",
+    "path": "/branches/zwembad/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "LocalBusiness",
+     "Service",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "branch",
+    "lang": "en",
+    "path": "/en/sectors/swimming-pool/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "LocalBusiness",
+     "Service",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "project",
+    "lang": "nl",
+    "path": "/zwembad-aquamar-katwijk/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "CreativeWork",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "project",
+    "lang": "en",
+    "path": "/en/references/zwembad-aquamar-katwijk/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "CreativeWork",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "references",
+    "lang": "nl",
+    "path": "/referenties/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "references",
+    "lang": "en",
+    "path": "/en/references/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "faq",
+    "lang": "nl",
+    "path": "/faq/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "faq",
+    "lang": "en",
+    "path": "/en/faq/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "contact",
+    "lang": "nl",
+    "path": "/contact/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   },
+   {
+    "kind": "contact",
+    "lang": "en",
+    "path": "/en/contact/",
+    "status": 200,
+    "types": [
+     "BreadcrumbList",
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "unparseable": false,
+    "missing": [],
+    "ok": true
+   }
+  ],
+  "shape": {
+   "spanplafond-zwembad": {
+    "url": "http://localhost:3100/branches/zwembad/",
+    "status": 200,
+    "words": 557,
+    "has_main_landmark": true,
+    "headings": [
+     "Zwembad",
+     "Vocht is het eerste probleem",
+     "Galm is het tweede",
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat",
+     "Andere branches",
+     "Veelgestelde vragen over deze ruimte",
+     "Vertel ons wat er speelt in uw ruimte"
+    ],
+    "question_headings": [
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat"
+    ],
+    "query_term_coverage": "2/2",
+    "checks": {
+     "answers_in_first_120_words": true,
+     "has_question_heading": true,
+     "names_company": true,
+     "names_city": true,
+     "names_real_project": true,
+     "has_contact_route": true,
+     "enough_body": true,
+     "has_faq_schema": true
+    },
+    "score": 8,
+    "max": 8,
+    "text": "Branche\n\n# Zwembad\n\nEen zwembad galmt, en tegelijk trekt de damp in het plafond. Het geluid kaatst tegen tegels en water, en het plafond staat dag in dag uit in vochtige chloorlucht. Een spanplafond met akoestische perforatie is tegen allebei bestand.\n\n## Vocht is het eerste probleem\n\nDe plafonds kunnen in een natte en vochtige omgeving geplaatst worden. De folie vormt een dampafsluiting, zodat de damp niet in de constructie erboven trekt.\nDe afwerking is onderhoudsvrij en makkelijk schoon te maken. Dat scheelt in een ruimte waar u niet even een steiger neerzet omdat het plafond een beurt nodig heeft.\n\n## Galm is het tweede\n\nEen bad is een harde ruimte. Water, tegels en glas kaatsen bijna al het geluid terug, en dat maakt praten aan de rand van het bad zwaar en toezicht houden vermoeiend.\nEen geperforeerd akoestisch doek neemt het geluid op in plaats van het terug te kaatsen. Bij zwembad De Schelp in Bergen op Zoom zaten de plafonds bovendien in de bocht, en het gespannen doek volgde die vorm zonder dat de ronding verdween.\n\n## Wat wij hier hebben gedaan\n\nProjecten op deze site in deze branche. De lijst is precies zo lang als wat de projectpagina's ondersteunen.\n\nProjectPlaatsProducten\nSubtropisch zwembad Ooghduyne\nJulianadorp\nAkoestische oplossingen\nZwembad Aquamar\nKatwijk\nSpanplafond, Akoestische oplossingen\nZwembad De Schelp\nBergen op Zoom\nSpanplafond, Akoestische oplossingen\n\n## Wat hier meestal in gaat\n\nSpanplafondEen op maat gemaakt doek, strak over de hele ruimte gespannen. Geen naden, geen plafondplaten die verzakken.\nAkoestische oplossingenNagalm maakt praten en werken zwaar. Een geperforeerd doek met absorptie erachter haalt de scherpte uit het geluid.\n\n## Andere branches\n\nKantoor\nSchool\nHotel en horeca\nMuseum en cultuur\nZorg\n\n## Veelgestelde vragen over deze ruimte\n\nKan het tegen vocht?\n\nJa. De plafonds kunnen in een natte en vochtige omgeving geplaatst worden. De folie zorgt voor een dampafsluiting en voor een decoratieve, onderhoudsvrije afwerking in vochtige ruimtes.\nWat kan er akoestisch?\n\nDe akoestische plafonds bestaan uit een Microsorber perforatie die als geluidsabsorptie werkt. Dat haalt de geluidsreflecties en echo's weg die communicatie en concentratie in de weg zitten. De akoestische oplossing zelf blijft onzichtbaar, dus het design blijft vrij.\nIs het gemakkelijk te onderhouden?\n\nJa. Montage en demontage zijn eenvoudig, dus u kunt altijd bij uw plafond. De spanplafonds zijn makkelijk te reinigen en antistatisch, dus stofvrij.\nZijn jullie spanproducten veilig?\n\nJa. Al onze spanproducten zijn niet giftig en vrij van zware metalen. Ze zijn niet ontvlambaar en voldoen aan brandklasse B-s2-d0. Ook zijn onze producten hypoallergeen.\nWat betekent modulair?\n\nOnze spanoplossingen zijn onbeperkt demontabel en herplaatsbaar. Ze zijn te combineren met verlichting, klimaatbeheersing en sprinklerinstallaties. Alle spanproducten zijn flexibel en scherfvrij, worden met minimale inbouwdiepte gemonteerd en worden per ruimte op maat gemaakt.\nWat kost een spanplafond ongeveer?\n\nDe meeste projecten die wij aannemen liggen tussen 20.000 en 50.000 euro, en grote zalen en zwembaden lopen op naar 100.000 tot 250.000 euro. Wat uw ruimte kost hangt af van de oppervlakte, de vorm en wat er in het plafond moet. Onder de 20.000 euro nemen wij een project niet aan.\n\nContact\n\n## Vertel ons wat er speelt in uw ruimte\n\nBel, mail, of laat ons weten waar u mee bezig bent. Wij denken mee over het ontwerp en de akoestiek.Vertel ons over uw ruimte\n\nAdres\nRingbaan Oost 94\n5013 CD Tilburg\n\nTelefoon\n013 52 11 087\n\nE-mail\ninfo@spandesign.nl"
+   },
+   "akoestisch-kantoor": {
+    "url": "http://localhost:3100/branches/kantoor/",
+    "status": 200,
+    "words": 609,
+    "has_main_landmark": true,
+    "headings": [
+     "Kantoor",
+     "Rust in het geluid",
+     "En de rest van het gebouw draait door",
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat",
+     "Andere branches",
+     "Veelgestelde vragen over deze ruimte",
+     "Vertel ons wat er speelt in uw ruimte"
+    ],
+    "question_headings": [
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat"
+    ],
+    "query_term_coverage": "3/3",
+    "checks": {
+     "answers_in_first_120_words": true,
+     "has_question_heading": true,
+     "names_company": true,
+     "names_city": true,
+     "names_real_project": true,
+     "has_contact_route": true,
+     "enough_body": true,
+     "has_faq_schema": true
+    },
+    "score": 8,
+    "max": 8,
+    "text": "Branche\n\n# Kantoor\n\nOp een open vloer hoort iedereen elkaar en verstaat niemand elkaar. Glas en beton kaatsen het geluid terug, en dan gaat er de hele dag energie zitten in wegfilteren wat er om u heen gebeurt.\n\n## Rust in het geluid\n\nEen geperforeerd akoestisch doek neemt de reflecties weg die communicatie en concentratie in de weg zitten. Het doek is zacht, de absorptie zit erachter, en aan het plafond ziet u er niets van.\nBij Endemol in Amsterdam lag de receptie in een geheel open hal. Een grote kap van gespannen materiaal verbeterde de akoestiek en gaf de balie tegelijk een eigen plek in die hal.\n\n## En de rest van het gebouw draait door\n\nHet plafond is demontabel, dus kabelgoten, klimaatinstallatie en sprinklers boven het doek blijven bereikbaar. Een verbouwing over twee jaar hoeft het plafond niet te slopen.\nEen gespannen wand doet hetzelfde verticaal. Bij IT Support Groep in Tilburg is de hal een hoogglans wand in de huisstijl van het bedrijf, met het logo op maat erin.\n\n## Wat wij hier hebben gedaan\n\nProjecten op deze site in deze branche. De lijst is precies zo lang als wat de projectpagina's ondersteunen.\n\nProjectPlaatsProducten\nEntree SPANdesign\nTilburg\nSpanplafond, Lichtarmaturen en objecten\nInterpolis / Achmea\nTilburg\nGespannen wanden\nIT Support Groep\nTilburg\nGespannen wanden\nKantoor SPANdesign\nTilburg\nSpanplafond, Gespannen wanden\nMars Food Europe\nVeghel\n\nPrice Waterhouse Cooper\n\nEndemol Shine Nederland\nAmsterdam\nAkoestische oplossingen\nSonos\nHilversum\nGespannen wanden, Lichtarmaturen en objecten\nWenteltrap Utrecht\n\nXelion\nDelft\n\n## Wat hier meestal in gaat\n\nAkoestische oplossingenNagalm maakt praten en werken zwaar. Een geperforeerd doek met absorptie erachter haalt de scherpte uit het geluid.\nSpanplafondEen op maat gemaakt doek, strak over de hele ruimte gespannen. Geen naden, geen plafondplaten die verzakken.\nGespannen wandenDezelfde techniek verticaal. Bedekt een oude of onregelmatige wand en werkt mee aan de akoestiek.\n\n## Andere branches\n\nZwembad\nSchool\nHotel en horeca\nMuseum en cultuur\nZorg\n\n## Veelgestelde vragen over deze ruimte\n\nWat kan er akoestisch?\n\nDe akoestische plafonds bestaan uit een Microsorber perforatie die als geluidsabsorptie werkt. Dat haalt de geluidsreflecties en echo's weg die communicatie en concentratie in de weg zitten. De akoestische oplossing zelf blijft onzichtbaar, dus het design blijft vrij.\nKan verlichting erin?\n\nJa. Verlichtingsarmaturen zijn in een spanplafond van SPANdesign te integreren. Doorzichtige en lichtdoorlatende plafonds geven diffuus licht. De lichtplafonds halen ongeveer 76% lichttransmissie en zijn geschikt voor TL-armaturen, LED modules en projectie.\nWat betekent modulair?\n\nOnze spanoplossingen zijn onbeperkt demontabel en herplaatsbaar. Ze zijn te combineren met verlichting, klimaatbeheersing en sprinklerinstallaties. Alle spanproducten zijn flexibel en scherfvrij, worden met minimale inbouwdiepte gemonteerd en worden per ruimte op maat gemaakt.\nWat zijn de designmogelijkheden?\n\nOnze spanoplossingen kennen talloze toepassingen in allerlei stijlen. Het aantal vormen is onbeperkt: horizontaal, verticaal, rond, schuin en 3D. In kleur en motief is de keuze ruim, en de systemen zijn in veel uitvoeringen te krijgen.\nIs het gemakkelijk te onderhouden?\n\nJa. Montage en demontage zijn eenvoudig, dus u kunt altijd bij uw plafond. De spanplafonds zijn makkelijk te reinigen en antistatisch, dus stofvrij.\nWat kost een spanplafond ongeveer?\n\nDe meeste projecten die wij aannemen liggen tussen 20.000 en 50.000 euro, en grote zalen en zwembaden lopen op naar 100.000 tot 250.000 euro. Wat uw ruimte kost hangt af van de oppervlakte, de vorm en wat er in het plafond moet. Onder de 20.000 euro nemen wij een project niet aan.\n\nContact\n\n## Vertel ons wat er speelt in uw ruimte\n\nBel, mail, of laat ons weten waar u mee bezig bent. Wij denken mee over het ontwerp en de akoestiek.Vertel ons over uw ruimte\n\nAdres\nRingbaan Oost 94\n5013 CD Tilburg\n\nTelefoon\n013 52 11 087\n\nE-mail\ninfo@spandesign.nl"
+   },
+   "akoestisch-school": {
+    "url": "http://localhost:3100/branches/school/",
+    "status": 200,
+    "words": 553,
+    "has_main_landmark": true,
+    "headings": [
+     "School",
+     "Wat een lokaal werkbaar maakt",
+     "Ook in een gebouw dat er al staat",
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat",
+     "Andere branches",
+     "Veelgestelde vragen over deze ruimte",
+     "Vertel ons wat er speelt in uw ruimte"
+    ],
+    "question_headings": [
+     "Wat een lokaal werkbaar maakt",
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat"
+    ],
+    "query_term_coverage": "3/3",
+    "checks": {
+     "answers_in_first_120_words": true,
+     "has_question_heading": true,
+     "names_company": true,
+     "names_city": true,
+     "names_real_project": true,
+     "has_contact_route": true,
+     "enough_body": true,
+     "has_faq_schema": true
+    },
+    "score": 8,
+    "max": 8,
+    "text": "Branche\n\n# School\n\nEen vol lokaal galmt, en in de gang weerkaatst alles. Als een ruimte galmt gaat de stem van de docent eroverheen, en dan wordt lesgeven en luisteren de hele dag zwaarder dan nodig. Een akoestisch plafond haalt die reflecties weg.\n\n## Wat een lokaal werkbaar maakt\n\nEen geperforeerd doek met absorptie erachter haalt de scherpte uit het geluid. Het gaat niet om stilte, maar om een ruimte waarin één stem boven de rest uitkomt zonder dat iemand harder hoeft te praten.\nEen lokaal hoeft niet stil te zijn. Het moet een ruimte zijn waarin één stem boven de rest uitkomt zonder dat iemand harder gaat praten.\n\n## Ook in een gebouw dat er al staat\n\nOude schoolgebouwen hebben zelden een vlak plafond. Bij scholengemeenschap De Rooi Pannen in Tilburg zijn de gebogen plafonds van de voormalige kloosterkapel strak bekleed met akoestische folie, waarbij de rondingen zichtbaar bleven.\nDe montage vraagt weinig inbouwdiepte en er komt geen extra belasting op de bestaande constructie.\n\n## Wat wij hier hebben gedaan\n\nProjecten op deze site in deze branche. De lijst is precies zo lang als wat de projectpagina's ondersteunen.\n\nProjectPlaatsProducten\nHAS Hogeschool\n's-Hertogenbosch\nLichtarmaturen en objecten\nHeilige Adrianus Kerk\nEsbeek\nAkoestische oplossingen\nDe Rooi Pannen\nTilburg\nAkoestische oplossingen, Spanplafond\n\n## Wat hier meestal in gaat\n\nAkoestische oplossingenNagalm maakt praten en werken zwaar. Een geperforeerd doek met absorptie erachter haalt de scherpte uit het geluid.\nSpanplafondEen op maat gemaakt doek, strak over de hele ruimte gespannen. Geen naden, geen plafondplaten die verzakken.\n\n## Andere branches\n\nZwembad\nKantoor\nHotel en horeca\nMuseum en cultuur\nZorg\n\n## Veelgestelde vragen over deze ruimte\n\nWat kan er akoestisch?\n\nDe akoestische plafonds bestaan uit een Microsorber perforatie die als geluidsabsorptie werkt. Dat haalt de geluidsreflecties en echo's weg die communicatie en concentratie in de weg zitten. De akoestische oplossing zelf blijft onzichtbaar, dus het design blijft vrij.\nZijn jullie spanproducten veilig?\n\nJa. Al onze spanproducten zijn niet giftig en vrij van zware metalen. Ze zijn niet ontvlambaar en voldoen aan brandklasse B-s2-d0. Ook zijn onze producten hypoallergeen.\nIs het gemakkelijk te onderhouden?\n\nJa. Montage en demontage zijn eenvoudig, dus u kunt altijd bij uw plafond. De spanplafonds zijn makkelijk te reinigen en antistatisch, dus stofvrij.\nHoe stabiel is het?\n\nGespannen producten van SPANdesign zijn geschikt voor het overspannen van grotere oppervlaktes. Er ontstaat geen extra belasting op de bestaande constructie, en het elastische, lichte materiaal komt na vervorming terug in de oorspronkelijke staat.\nHoe groot kan één doek zijn?\n\nTot ongeveer 50 m² maken wij een plafond uit één doek. Grotere oppervlaktes verdelen we in vlakken. Alle folies zijn met verschillende perforaties leverbaar, en al onze producten zijn door TNO getest op brandklasse 1.\nWat kost een spanplafond ongeveer?\n\nDe meeste projecten die wij aannemen liggen tussen 20.000 en 50.000 euro, en grote zalen en zwembaden lopen op naar 100.000 tot 250.000 euro. Wat uw ruimte kost hangt af van de oppervlakte, de vorm en wat er in het plafond moet. Onder de 20.000 euro nemen wij een project niet aan.\n\nContact\n\n## Vertel ons wat er speelt in uw ruimte\n\nBel, mail, of laat ons weten waar u mee bezig bent. Wij denken mee over het ontwerp en de akoestiek.Vertel ons over uw ruimte\n\nAdres\nRingbaan Oost 94\n5013 CD Tilburg\n\nTelefoon\n013 52 11 087\n\nE-mail\ninfo@spandesign.nl"
+   },
+   "spanplafond-hotel": {
+    "url": "http://localhost:3100/branches/hotel-horeca/",
+    "status": 200,
+    "words": 595,
+    "has_main_landmark": true,
+    "headings": [
+     "Hotel en horeca",
+     "Eerst het lawaai",
+     "Dan de sfeer",
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat",
+     "Andere branches",
+     "Veelgestelde vragen over deze ruimte",
+     "Vertel ons wat er speelt in uw ruimte"
+    ],
+    "question_headings": [
+     "Wat wij hier hebben gedaan",
+     "Wat hier meestal in gaat"
+    ],
+    "query_term_coverage": "2/2",
+    "checks": {
+     "answers_in_first_120_words": true,
+     "has_question_heading": true,
+     "names_company": true,
+     "names_city": true,
+     "names_real_project": true,
+     "has_contact_route": true,
+     "enough_body": true,
+     "has_faq_schema": true
+    },
+    "score": 8,
+    "max": 8,
+    "text": "Branche\n\n# Hotel en horeca\n\nIn een volle zaal moeten gasten aan hun eigen tafel schreeuwen. Harde vloeren en kale wanden zien er goed uit op een foto en klinken slecht in het echt. Een spanplafond met akoestische perforatie tempert het geluid in de zaal.\n\n## Eerst het lawaai\n\nEen akoestisch doek neemt de nagalm weg zonder dat er zichtbare panelen aan het plafond hangen. De gast merkt er niets van, behalve dat een gesprek aan tafel weer normaal gaat.\nBij De Huyskamer in Gilze zit er hoogglans gemarmerd akoestisch doek in het restaurant, hoogglans wit in de hal en mat grijs in de vergaderruimte. Per ruimte een ander doek, om per ruimte iets anders te bereiken.\n\n## Dan de sfeer\n\nHoogglans maakt een lage ruimte optisch hoger. In de kookstudio van Robert van Beckhoven in Oisterwijk is dat precies waarom er een zwart hoogglans plafond in ging, met wit hoogglans boven het kookgedeelte om het werklicht terug te kaatsen.\nLicht kan achter het doek. Dat betekent een zaal die van sfeer verandert zonder één zichtbaar armatuur, en een plafond dat 's avonds iets anders doet dan overdag.\n\n## Wat wij hier hebben gedaan\n\nProjecten op deze site in deze branche. De lijst is precies zo lang als wat de projectpagina's ondersteunen.\n\nProjectPlaatsProducten\nAt Sea\nDronten\n\nDe Huyskamer van Gilze\nGilze\nSpanplafond, Akoestische oplossingen\nRobert van Beckhoven\nOisterwijk\nSpanplafond\nPrins Heerlijk Lunchcafé (stichting Buitengewoon leren en werken – Prins Heerlijk)\nTilburg\n\n## Wat hier meestal in gaat\n\nSpanplafondEen op maat gemaakt doek, strak over de hele ruimte gespannen. Geen naden, geen plafondplaten die verzakken.\nAkoestische oplossingenNagalm maakt praten en werken zwaar. Een geperforeerd doek met absorptie erachter haalt de scherpte uit het geluid.\nLichtarmaturen en objectenLicht achter het doek, of een vrij hangend object. Het plafond wordt de lichtbron.\n\n## Andere branches\n\nZwembad\nKantoor\nSchool\nMuseum en cultuur\nZorg\n\n## Veelgestelde vragen over deze ruimte\n\nWat kan er akoestisch?\n\nDe akoestische plafonds bestaan uit een Microsorber perforatie die als geluidsabsorptie werkt. Dat haalt de geluidsreflecties en echo's weg die communicatie en concentratie in de weg zitten. De akoestische oplossing zelf blijft onzichtbaar, dus het design blijft vrij.\nWat zijn de designmogelijkheden?\n\nOnze spanoplossingen kennen talloze toepassingen in allerlei stijlen. Het aantal vormen is onbeperkt: horizontaal, verticaal, rond, schuin en 3D. In kleur en motief is de keuze ruim, en de systemen zijn in veel uitvoeringen te krijgen.\nKan verlichting erin?\n\nJa. Verlichtingsarmaturen zijn in een spanplafond van SPANdesign te integreren. Doorzichtige en lichtdoorlatende plafonds geven diffuus licht. De lichtplafonds halen ongeveer 76% lichttransmissie en zijn geschikt voor TL-armaturen, LED modules en projectie.\nIs het gemakkelijk te onderhouden?\n\nJa. Montage en demontage zijn eenvoudig, dus u kunt altijd bij uw plafond. De spanplafonds zijn makkelijk te reinigen en antistatisch, dus stofvrij.\nZijn jullie spanproducten veilig?\n\nJa. Al onze spanproducten zijn niet giftig en vrij van zware metalen. Ze zijn niet ontvlambaar en voldoen aan brandklasse B-s2-d0. Ook zijn onze producten hypoallergeen.\nWat kost een spanplafond ongeveer?\n\nDe meeste projecten die wij aannemen liggen tussen 20.000 en 50.000 euro, en grote zalen en zwembaden lopen op naar 100.000 tot 250.000 euro. Wat uw ruimte kost hangt af van de oppervlakte, de vorm en wat er in het plafond moet. Onder de 20.000 euro nemen wij een project niet aan.\n\nContact\n\n## Vertel ons wat er speelt in uw ruimte\n\nBel, mail, of laat ons weten waar u mee bezig bent. Wij denken mee over het ontwerp en de akoestiek.Vertel ons over uw ruimte\n\nAdres\nRingbaan Oost 94\n5013 CD Tilburg\n\nTelefoon\n013 52 11 087\n\nE-mail\ninfo@spandesign.nl"
+   },
+   "stretch-ceiling-pool": {
+    "url": "http://localhost:3100/en/sectors/swimming-pool/",
+    "status": 200,
+    "words": 579,
+    "has_main_landmark": true,
+    "headings": [
+     "Swimming pool",
+     "Damp is the first problem",
+     "Reverberation is the second",
+     "What we have done here",
+     "What usually goes in here",
+     "Other sectors",
+     "Common questions about this room",
+     "Tell us what is going on in your room"
+    ],
+    "question_headings": [
+     "What we have done here",
+     "What usually goes in here"
+    ],
+    "query_term_coverage": "4/4",
+    "checks": {
+     "answers_in_first_120_words": true,
+     "has_question_heading": true,
+     "names_company": true,
+     "names_city": true,
+     "names_real_project": true,
+     "has_contact_route": true,
+     "enough_body": true,
+     "has_faq_schema": true
+    },
+    "score": 8,
+    "max": 8,
+    "text": "Sector\n\n# Swimming pool\n\nA pool hall reverberates, and at the same time the damp works its way into the ceiling. The sound bounces off tiles and water, and the ceiling stands in humid chlorine air day after day. A stretch ceiling with acoustic perforation stands up to both.\n\n## Damp is the first problem\n\nThe ceilings can be installed in wet and humid environments. The foil forms a vapour barrier, so the damp does not work its way into the structure above.\nThe finish is maintenance free and easy to clean. That matters in a room where you do not simply put up scaffolding because the ceiling needs attention.\n\n## Reverberation is the second\n\nA pool hall is a hard room. Water, tiles and glass send back almost all of the sound, which makes talking at the poolside hard work and supervising tiring.\nA perforated acoustic sheet absorbs the sound instead of reflecting it. At De Schelp pool in Bergen op Zoom the ceilings were curved as well, and the stretched sheet followed that shape without losing the curve.\n\n## What we have done here\n\nProjects on this site in this sector. The list is exactly as long as the project pages support.\n\nProjectCityProducts\nSubtropisch zwembad Ooghduyne\nJulianadorp\nAcoustic solutions\nZwembad Aquamar\nKatwijk\nStretch ceiling, Acoustic solutions\nZwembad De Schelp\nBergen op Zoom\nStretch ceiling, Acoustic solutions\n\n## What usually goes in here\n\nStretch ceilingA made-to-measure sheet pulled taut across the whole room. No seams, no ceiling tiles working loose.\nAcoustic solutionsReverberation makes talking and working hard. A perforated sheet with absorption behind it takes the edge off the sound.\n\n## Other sectors\n\nOffice\nSchool\nHotel and hospitality\nMuseum and culture\nCare\n\n## Common questions about this room\n\nCan it handle damp?\n\nYes. The ceilings can be installed in wet and humid environments. The foil provides a vapour barrier and a decorative, maintenance-free finish in damp rooms.\nWhat is possible acoustically?\n\nThe acoustic ceilings use a Microsorber perforation that works as sound absorption. That removes the reflections and echoes that get in the way of communication and concentration. The acoustic solution itself stays invisible, so the design stays free.\nIs it easy to maintain?\n\nYes. Fitting and removing is simple, so you can always reach your ceiling. The stretch ceilings are easy to clean and antistatic, so they stay dust free.\nAre your stretch products safe?\n\nYes. All our stretch products are non-toxic and free of heavy metals. They are not flammable and meet fire class B-s2-d0. Our products are also hypoallergenic.\nWhat does modular mean?\n\nOur stretch solutions can be taken down and put back up without limit. They combine with lighting, climate control and sprinkler systems. All our stretch products are flexible and shatterproof, are fitted at minimal depth, and are made to measure for each individual room.\nWhat does a stretch ceiling cost, roughly?\n\nMost projects we take on are between 20,000 and 50,000 euro, and large halls and swimming pools run to 100,000 to 250,000 euro. What your room costs depends on its area, its shape and what has to sit in the ceiling. We do not take on a project under 20,000 euro.\n\nContact\n\n## Tell us what is going on in your room\n\nCall, email, or let us know what you are working on. We will think along on the design and the acoustics.Tell us about your room\n\nAddress\nRingbaan Oost 94\n5013 CD Tilburg\n\nPhone\n013 52 11 087\n\nEmail\ninfo@spandesign.nl"
+   },
+   "acoustic-ceiling-office": {
+    "url": "http://localhost:3100/en/sectors/office/",
+    "status": 200,
+    "words": 651,
+    "has_main_landmark": true,
+    "headings": [
+     "Office",
+     "Calm in the sound",
+     "And the rest of the building keeps running",
+     "What we have done here",
+     "What usually goes in here",
+     "Other sectors",
+     "Common questions about this room",
+     "Tell us what is going on in your room"
+    ],
+    "question_headings": [
+     "What we have done here",
+     "What usually goes in here"
+    ],
+    "query_term_coverage": "3/3",
+    "checks": {
+     "answers_in_first_120_words": true,
+     "has_question_heading": true,
+     "names_company": true,
+     "names_city": true,
+     "names_real_project": true,
+     "has_contact_route": true,
+     "enough_body": true,
+     "has_faq_schema": true
+    },
+    "score": 8,
+    "max": 8,
+    "text": "Sector\n\n# Office\n\nOn an open floor everyone hears each other and nobody understands anyone. Glass and concrete send the sound back, and then the whole day goes into filtering out what is happening around you.\n\n## Calm in the sound\n\nA perforated acoustic sheet removes the reflections that get in the way of communication and concentration. The sheet is soft, the absorption sits behind it, and none of it is visible at the ceiling.\nAt Endemol in Amsterdam the reception sat in a completely open hall. A large hood of stretched material improved the acoustics and gave the desk a place of its own in that hall.\n\n## And the rest of the building keeps running\n\nThe ceiling is demountable, so cable trays, climate systems and sprinklers above the sheet stay reachable. A refit in two years does not have to tear the ceiling out.\nA stretched wall does the same vertically. At IT Support Groep in Tilburg the hall is a gloss wall in the company's house style, with a made-to-measure logo set into it.\n\n## What we have done here\n\nProjects on this site in this sector. The list is exactly as long as the project pages support.\n\nProjectCityProducts\nEntree SPANdesign\nTilburg\nStretch ceiling, Light fittings and objects\nInterpolis / Achmea\nTilburg\nStretched walls\nIT Support Groep\nTilburg\nStretched walls\nKantoor SPANdesign\nTilburg\nStretch ceiling, Stretched walls\nMars Food Europe\nVeghel\n\nPrice Waterhouse Cooper\n\nEndemol Shine Nederland\nAmsterdam\nAcoustic solutions\nSonos\nHilversum\nStretched walls, Light fittings and objects\nWenteltrap Utrecht\n\nXelion\nDelft\n\n## What usually goes in here\n\nAcoustic solutionsReverberation makes talking and working hard. A perforated sheet with absorption behind it takes the edge off the sound.\nStretch ceilingA made-to-measure sheet pulled taut across the whole room. No seams, no ceiling tiles working loose.\nStretched wallsThe same technique turned vertical. It covers an old or uneven wall and works on the acoustics at the same time.\n\n## Other sectors\n\nSwimming pool\nSchool\nHotel and hospitality\nMuseum and culture\nCare\n\n## Common questions about this room\n\nWhat is possible acoustically?\n\nThe acoustic ceilings use a Microsorber perforation that works as sound absorption. That removes the reflections and echoes that get in the way of communication and concentration. The acoustic solution itself stays invisible, so the design stays free.\nCan lighting be integrated?\n\nYes. Light fittings can be integrated into a SPANdesign stretch ceiling. Transparent and light-transmitting ceilings give diffuse light. The light ceilings reach around 76% light transmission and suit fluorescent fittings, LED modules and projection.\nWhat does modular mean?\n\nOur stretch solutions can be taken down and put back up without limit. They combine with lighting, climate control and sprinkler systems. All our stretch products are flexible and shatterproof, are fitted at minimal depth, and are made to measure for each individual room.\nWhat are the design options?\n\nOur stretch solutions have countless applications across all kinds of styles. The number of shapes is unlimited: horizontal, vertical, curved, angled and 3D. There is a wide choice of colour and pattern, and the systems come in many versions.\nIs it easy to maintain?\n\nYes. Fitting and removing is simple, so you can always reach your ceiling. The stretch ceilings are easy to clean and antistatic, so they stay dust free.\nWhat does a stretch ceiling cost, roughly?\n\nMost projects we take on are between 20,000 and 50,000 euro, and large halls and swimming pools run to 100,000 to 250,000 euro. What your room costs depends on its area, its shape and what has to sit in the ceiling. We do not take on a project under 20,000 euro.\n\nContact\n\n## Tell us what is going on in your room\n\nCall, email, or let us know what you are working on. We will think along on the design and the acoustics.Tell us about your room\n\nAddress\nRingbaan Oost 94\n5013 CD Tilburg\n\nPhone\n013 52 11 087\n\nEmail\ninfo@spandesign.nl"
+   }
+  }
+ },
+ "lighthouse": {
+  "local:home:mobile": {
+   "url": "http://localhost:3100/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 2760.4914000000003,
+    "CLS": 0,
+    "TBT_ms": 0.5,
+    "FCP_ms": 906.3276000000001,
+    "SI_ms": 1055.3527640000366,
+    "transfer_bytes": 358097
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:home:desktop": {
+   "url": "http://localhost:3100/",
+   "form_factor": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 617.886,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 243.90879999999999,
+    "SI_ms": 433.262901666461,
+    "transfer_bytes": 594814
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:product:mobile": {
+   "url": "http://localhost:3100/spanplafond/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 2752.4781249999996,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 902.7825,
+    "SI_ms": 902.7825,
+    "transfer_bytes": 348266
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:product:desktop": {
+   "url": "http://localhost:3100/spanplafond/",
+   "form_factor": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 577.854,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 243.8832,
+    "SI_ms": 440.7242340001634,
+    "transfer_bytes": 508322
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:branch:mobile": {
+   "url": "http://localhost:3100/branches/zwembad/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 2676.595,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 902.876,
+    "SI_ms": 902.876,
+    "transfer_bytes": 329602
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:branch:desktop": {
+   "url": "http://localhost:3100/branches/zwembad/",
+   "form_factor": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 576.34025,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 243.4722,
+    "SI_ms": 445.70065500023304,
+    "transfer_bytes": 497116
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:project:mobile": {
+   "url": "http://localhost:3100/zwembad-aquamar-katwijk/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 3128.951499999999,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 903.1612,
+    "SI_ms": 921.4959420006493,
+    "transfer_bytes": 647003
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:project:desktop": {
+   "url": "http://localhost:3100/zwembad-aquamar-katwijk/",
+   "form_factor": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 616.309625,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 243.4477,
+    "SI_ms": 411.45410391695566,
+    "transfer_bytes": 842448
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:references:mobile": {
+   "url": "http://localhost:3100/referenties/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 3128.8111249999993,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 903.0489,
+    "SI_ms": 1115.988959999082,
+    "transfer_bytes": 790962
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:references:desktop": {
+   "url": "http://localhost:3100/referenties/",
+   "form_factor": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 637.0999999999999,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 243.27999999999997,
+    "SI_ms": 381.2215436663694,
+    "transfer_bytes": 1437179
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:faq:mobile": {
+   "url": "http://localhost:3100/faq/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 2603.5859,
+    "CLS": 0,
+    "TBT_ms": 0.5,
+    "FCP_ms": 902.5859,
+    "SI_ms": 902.5859,
+    "transfer_bytes": 300822
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:faq:desktop": {
+   "url": "http://localhost:3100/faq/",
+   "form_factor": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 556.2399,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 243.23989999999998,
+    "SI_ms": 431.33265083304195,
+    "transfer_bytes": 406204
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:contact:mobile": {
+   "url": "http://localhost:3100/contact/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 2601.3623,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 902.3623,
+    "SI_ms": 1114.4493219998276,
+    "transfer_bytes": 302378
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "local:contact:desktop": {
+   "url": "http://localhost:3100/contact/",
+   "form_factor": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 575.1650999999999,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "FCP_ms": 243.1651,
+    "SI_ms": 441.00150616696845,
+    "transfer_bytes": 403916
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:home": {
+   "url": "https://spandesign-site.fly.dev/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2432.2960000000003,
+    "CLS": 0,
+    "TBT_ms": 43,
+    "FCP_ms": 1163.296,
+    "SI_ms": 3146.6515999998537,
+    "transfer_bytes": 335407
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:branch": {
+   "url": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2415.74,
+    "CLS": 0,
+    "TBT_ms": 8,
+    "FCP_ms": 1153.74,
+    "SI_ms": 2958.8334019997737,
+    "transfer_bytes": 308650
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "old:home": {
+   "url": "https://spandesign.nl/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 59,
+    "accessibility": 94,
+    "best-practices": 92,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 10175.979,
+    "CLS": 0,
+    "TBT_ms": 51,
+    "FCP_ms": 4976.097,
+    "SI_ms": 7134.068257482009,
+    "transfer_bytes": 1259294
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "accessibility",
+     "id": "link-name",
+     "title": "Links do not have a discernible name",
+     "weight": 7
+    },
+    {
+     "category": "accessibility",
+     "id": "heading-order",
+     "title": "Heading elements are not in a sequentially-descending order",
+     "weight": 3
+    },
+    {
+     "category": "best-practices",
+     "id": "image-size-responsive",
+     "title": "Serves images with low resolution",
+     "weight": 1
+    },
+    {
+     "category": "best-practices",
+     "id": "errors-in-console",
+     "title": "Browser errors were logged to the console",
+     "weight": 1
+    },
+    {
+     "category": "performance",
+     "id": "font-display-insight",
+     "title": "Font display",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-breakdown-insight",
+     "title": "LCP breakdown",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    }
+   ]
+  },
+  "old:product": {
+   "url": "https://spandesign.nl/spanplafond/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 77,
+    "accessibility": 96,
+    "best-practices": 92,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP_ms": 5036.534500000002,
+    "CLS": 0,
+    "TBT_ms": 25.5,
+    "FCP_ms": 2042.8405,
+    "SI_ms": 4381.328298779719,
+    "transfer_bytes": 1034532
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "accessibility",
+     "id": "link-name",
+     "title": "Links do not have a discernible name",
+     "weight": 7
+    },
+    {
+     "category": "best-practices",
+     "id": "image-size-responsive",
+     "title": "Serves images with low resolution",
+     "weight": 1
+    },
+    {
+     "category": "best-practices",
+     "id": "errors-in-console",
+     "title": "Browser errors were logged to the console",
+     "weight": 1
+    },
+    {
+     "category": "performance",
+     "id": "font-display-insight",
+     "title": "Font display",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unminified-css",
+     "title": "Minify CSS",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:product": {
+   "url": "https://spandesign-site.fly.dev/spanplafond/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2385.9895,
+    "CLS": 0,
+    "TBT_ms": 12.5,
+    "FCP_ms": 1139.9895000000001,
+    "SI_ms": 3197.544518045977,
+    "transfer_bytes": 327056
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:project": {
+   "url": "https://spandesign-site.fly.dev/zwembad-aquamar-katwijk/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2385.6594999999998,
+    "CLS": 0,
+    "TBT_ms": 6.5,
+    "FCP_ms": 1130.6595,
+    "SI_ms": 3118.868944001122,
+    "transfer_bytes": 621430
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:references": {
+   "url": "https://spandesign-site.fly.dev/referenties/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2369.944,
+    "CLS": 0,
+    "TBT_ms": 14,
+    "FCP_ms": 1120.944,
+    "SI_ms": 3126.1759518899134,
+    "transfer_bytes": 766223
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:faq": {
+   "url": "https://spandesign-site.fly.dev/faq/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2290.4674999999997,
+    "CLS": 0,
+    "TBT_ms": 23,
+    "FCP_ms": 1109.4675,
+    "SI_ms": 3186.8208287165326,
+    "transfer_bytes": 280150
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:contact": {
+   "url": "https://spandesign-site.fly.dev/contact/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2326.293,
+    "CLS": 0,
+    "TBT_ms": 24,
+    "FCP_ms": 1144.2930000000001,
+    "SI_ms": 3149.758285999169,
+    "transfer_bytes": 281465
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  }
+ },
+ "aeo": {
+  "new": {
+   "spanplafond-zwembad": {
+    "answer": "Spandesign (Tilburg) levert spanplafonds met akoestische perforatie voor zwembaden, zoals bij Zwembad Aquamar en De Schelp. De afwerking is onderhoudsvrij en makkelijk te reinigen, maar een concreet onderhoudsbedrag wordt niet genoemd. Algemene projectkosten liggen tussen 20.000-250.000 euro.",
+    "can_answer": true,
+    "names_supplier": "Spandesign",
+    "names_location": "Tilburg",
+    "names_product": "Spanplafond met akoestische perforatie (Microsorber)",
+    "names_evidence": "Zwembad De Schelp, Bergen op Zoom / Zwembad Aquamar, Katwijk",
+    "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via info@spandesign.nl of 013 52 11 087",
+    "would_cite": true,
+    "would_cite_reason": "The page names a real supplier, location, and relevant zwembad projects, but does not provide a specific maintenance cost figure.",
+    "missing": [
+     "Exact onderhoudskosten per jaar of per m²",
+     "Prijs specifiek voor zwembadprojecten los van algemene projectkosten",
+     "Frequentie van onderhoud"
+    ],
+    "_usage": {
+     "input_tokens": 2148,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 637,
+     "output_tokens_details": {
+      "thinking_tokens": 178
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 5,
+    "max": 5
+   },
+   "akoestisch-kantoor": {
+    "answer": "Een geperforeerd akoestisch doek (Microsorber perforatie) met absorptie erachter, verwerkt in een demontabel SPANdesign spanplafond, haalt galm en geluidsreflecties uit een kantoor of vergaderruimte, terwijl het design onzichtbaar blijft.",
+    "can_answer": true,
+    "names_supplier": "SPANdesign",
+    "names_location": "Tilburg",
+    "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+    "names_evidence": "Endemol Shine Nederland, Amsterdam",
+    "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier, telefoon 013 52 11 087 of e-mail info@spandesign.nl",
+    "would_cite": true,
+    "would_cite_reason": "De pagina beschrijft specifiek een akoestisch plafondproduct voor kantoren met een concreet voorbeeldproject en contactmogelijkheid.",
+    "missing": [
+     "Exacte akoestische prestatiewaarden (bijv. NRC of RT60)",
+     "Levertijd",
+     "Materiaalgarantie of certificeringen"
+    ],
+    "_usage": {
+     "input_tokens": 2356,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 428,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 5,
+    "max": 5
+   },
+   "akoestisch-school": {
+    "answer": "Plaats een akoestisch plafond: een geperforeerd doek (Microsorber) met absorptie erachter haalt de scherpte en galm uit het geluid, ook in bestaande gebouwen met gebogen plafonds, zonder extra belasting op de constructie.",
+    "can_answer": true,
+    "names_supplier": "SPANdesign",
+    "names_location": "Tilburg",
+    "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+    "names_evidence": "De Rooi Pannen, Tilburg",
+    "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent (telefoon 013 52 11 087, e-mail info@spandesign.nl)",
+    "would_cite": true,
+    "would_cite_reason": "De pagina legt concreet uit hoe akoestische plafonds galm aanpakken in klaslokalen en geeft een relevant schoolproject als bewijs.",
+    "missing": [
+     "Exacte prijsindicatie voor een specifiek klaslokaal of aula",
+     "Levertijd",
+     "Specifieke geluidsabsorptiewaarden (dB of NRC)"
+    ],
+    "_usage": {
+     "input_tokens": 2105,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 414,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 5,
+    "max": 5
+   },
+   "spanplafond-hotel": {
+    "answer": "SPANdesign uit Tilburg maakt spanplafonds (met akoestische oplossingen en verlichting) voor hotels, restaurants en horeca. Voorbeelden: De Huyskamer van Gilze, Robert van Beckhoven in Oisterwijk, At Sea in Dronten en Prins Heerlijk Lunchcafé in Tilburg.",
+    "can_answer": true,
+    "names_supplier": "SPANdesign",
+    "names_location": "Tilburg",
+    "names_product": "Spanplafond, Akoestische oplossingen, Lichtarmaturen en objecten",
+    "names_evidence": "De Huyskamer van Gilze",
+    "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent (telefoon 013 52 11 087, e-mail info@spandesign.nl)",
+    "would_cite": true,
+    "would_cite_reason": "The page clearly names the supplier, location, product range, and multiple horeca/hotel project examples relevant to the query.",
+    "missing": [
+     "Specific pricing per square meter",
+     "Lead times for installation",
+     "Materials/brand details beyond Microsorber perforation"
+    ],
+    "_usage": {
+     "input_tokens": 2243,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 489,
+     "output_tokens_details": {
+      "thinking_tokens": 73
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 5,
+    "max": 5
+   },
+   "stretch-ceiling-pool": {
+    "answer": "The page (spandesign.nl, Tilburg) supplies stretch ceilings with acoustic perforation for swimming pools, citing projects like Zwembad Aquamar (Katwijk) and Zwembad De Schelp (Bergen op Zoom). Contact via phone 013 52 11 087 or info@spandesign.nl.",
+    "can_answer": true,
+    "names_supplier": "Spandesign",
+    "names_location": "Tilburg",
+    "names_product": "Stretch ceiling with acoustic perforation (Microsorber)",
+    "names_evidence": "Zwembad De Schelp, Bergen op Zoom",
+    "gives_next_step": "Call, email, or send details about your room via the contact form",
+    "would_cite": true,
+    "would_cite_reason": "The page names a specific supplier, product, and real swimming pool projects, directly answering the query.",
+    "missing": [
+     "Exact company legal name (only inferred from email domain)",
+     "Pricing specifics beyond broad ranges",
+     "Lead times",
+     "Full list of pool projects beyond three examples"
+    ],
+    "_usage": {
+     "input_tokens": 1688,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 448,
+     "output_tokens_details": {
+      "thinking_tokens": 73
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 5,
+    "max": 5
+   },
+   "acoustic-ceiling-office": {
+    "answer": "A perforated acoustic sheet (Microsorber perforation) with absorption behind it, hidden above a demountable stretch ceiling, removes echo and reflections while keeping cable trays, climate systems and sprinklers accessible.",
+    "can_answer": true,
+    "names_supplier": "SPANdesign",
+    "names_location": "Tilburg",
+    "names_product": "Acoustic solutions / stretch ceiling with Microsorber perforation",
+    "names_evidence": "Endemol Shine Nederland, Amsterdam",
+    "gives_next_step": "Call, email, or tell them about your room via contact form; phone 013 52 11 087, email info@spandesign.nl",
+    "would_cite": true,
+    "would_cite_reason": "It directly explains the acoustic mechanism (perforated sheet plus hidden absorption) used to fix echo in offices, with a real project example and pricing context.",
+    "missing": [
+     "Exact material specifications of the absorption layer",
+     "Quantified acoustic performance (e.g., NRC rating)",
+     "Installation timeframes",
+     "Specific cost for a typical office project"
+    ],
+    "_usage": {
+     "input_tokens": 1864,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 386,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 5,
+    "max": 5
+   }
+  },
+  "old": {
+   "spanplafond-zwembad": {
+    "answer": "De pagina beschrijft algemeen wat spanplafonds zijn en biedt door Spandesign uit Tilburg, maar noemt geen specifieke leverancier voor zwembaden en geeft geen onderhoudskosten.",
+    "can_answer": false,
+    "names_supplier": "Spandesign",
+    "names_location": "Tilburg",
+    "names_product": "Spanplafond",
+    "names_evidence": null,
+    "gives_next_step": "Contact via telefoon (013 52 11 087) of email (info@spandesign.nl)",
+    "would_cite": false,
+    "would_cite_reason": "De pagina geeft algemene productinformatie over spanplafonds maar behandelt niets specifiek over zwembadtoepassingen of onderhoudskosten.",
+    "missing": [
+     "Specifieke leveranciers van spanplafonds voor zwembaden",
+     "Onderhoudskosten of onderhoudsinformatie",
+     "Geschiktheid van het materiaal voor zwembadomgevingen (vocht, chloor)",
+     "Referentieprojecten bij zwembaden"
+    ],
+    "_usage": {
+     "input_tokens": 1524,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 386,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 4,
+    "max": 5
+   },
+   "akoestisch-kantoor": {
+    "answer": "Een akoestisch spanplafond met geperforeerd folie van Spandesign absorbeert geluid en vermindert nagalm/echo in een kantoor of vergaderruimte. Voor extra absorptie kan het folie dubbel geplaatst worden.",
+    "can_answer": true,
+    "names_supplier": "Spandesign",
+    "names_location": "Tilburg",
+    "names_product": "Akoestisch spanplafond (geperforeerd folie)",
+    "names_evidence": null,
+    "gives_next_step": "Contact opnemen via telefoon 013 52 11 087 of email info@spandesign.nl",
+    "would_cite": true,
+    "would_cite_reason": "Beschrijft duidelijk hoe het akoestisch spanplafond werkt om galm te reduceren, relevant voor de vraag.",
+    "missing": [
+     "Prijzen",
+     "Levertijden",
+     "Specifieke geschiktheid voor kantoor/vergaderruimte vs andere ruimtes",
+     "Concrete projectvoorbeelden of klantreferenties"
+    ],
+    "_usage": {
+     "input_tokens": 1477,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 376,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 4,
+    "max": 5
+   },
+   "akoestisch-school": {
+    "answer": "Spandesign biedt akoestische spanplafonds/wanden met geperforeerde folie die geluidsgolven absorberen, waardoor galm en echo in een ruimte (zoals een klaslokaal) aanzienlijk verminderen. Voor extra absorptie kan de folie dubbel geplaatst worden.",
+    "can_answer": true,
+    "names_supplier": "Spandesign",
+    "names_location": "Tilburg",
+    "names_product": "Akoestisch spanplafond / gespannen wand met geperforeerde folie",
+    "names_evidence": null,
+    "gives_next_step": "Contact via telefoon 013 52 11 087 of email info@spandesign.nl",
+    "would_cite": true,
+    "would_cite_reason": "De pagina legt duidelijk uit hoe akoestische spanplafonds galm verminderen, wat direct relevant is voor de vraag over klaslokalen, al noemt het scholen niet specifiek.",
+    "missing": [
+     "Specifieke toepassing of voorbeeldproject in een school of aula",
+     "Kosten of installatietijd voor schoolprojecten",
+     "Normen of geluidsabsorptiewaarden (bijv. dB-reductie) voor onderwijsruimtes"
+    ],
+    "_usage": {
+     "input_tokens": 1468,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 643,
+     "output_tokens_details": {
+      "thinking_tokens": 203
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 4,
+    "max": 5
+   },
+   "spanplafond-hotel": {
+    "answer": "Deze pagina noemt Spandesign als leverancier van spanplafonds, maar vermeldt niet specifiek dat zij hotels, restaurants of horeca bedienen. Er zijn geen referenties of projecten in deze sector genoemd.",
+    "can_answer": false,
+    "names_supplier": "Spandesign",
+    "names_location": "Tilburg",
+    "names_product": "Spanplafond",
+    "names_evidence": null,
+    "gives_next_step": "Contact via telefoon 013 52 11 087 of email info@spandesign.nl",
+    "would_cite": false,
+    "would_cite_reason": "De pagina beschrijft spanplafonds in algemene zin maar bevat geen specifieke informatie over toepassing in hotels, restaurants of horeca.",
+    "missing": [
+     "Specifieke ervaring of referenties in hotels/restaurants/horeca",
+     "Voorbeelden van horeca-projecten",
+     "Prijzen of levertijden voor horecaprojecten"
+    ],
+    "_usage": {
+     "input_tokens": 1512,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 578,
+     "output_tokens_details": {
+      "thinking_tokens": 222
+     },
+     "service_tier": "standard",
+     "inference_geo": "global"
+    },
+    "score": 4,
+    "max": 5
+   },
+   "stretch-ceiling-pool": {
+    "skipped": "no page text",
+    "can_answer": false,
+    "would_cite": false,
+    "score": 0
+   },
+   "acoustic-ceiling-office": {
+    "skipped": "no page text",
+    "can_answer": false,
+    "would_cite": false,
+    "score": 0
+   }
+  }
+ },
+ "legacy": {
+  "base": "https://spandesign.nl",
+  "pages": {
+   "/": {
+    "status": 200,
+    "html_lang": "en",
+    "canonical": "https://spandesign.nl/",
+    "hreflang_count": 0,
+    "ld_types": [
+     "BreadcrumbList",
+     "Organization",
+     "WebPage",
+     "WebSite"
+    ],
+    "has_main_landmark": false,
+    "words": 264,
+    "headings": 8,
+    "og_image": false
+   },
+   "/spanplafond/": {
+    "status": 200,
+    "html_lang": "en",
+    "canonical": "https://spandesign.nl/spanplafond/",
+    "hreflang_count": 0,
+    "ld_types": [
+     "BreadcrumbList",
+     "Organization",
+     "WebPage",
+     "WebSite"
+    ],
+    "has_main_landmark": false,
+    "words": 330,
+    "headings": 8,
+    "og_image": false
+   },
+   "/akoestische-oplossingen/": {
+    "status": 200,
+    "html_lang": "en",
+    "canonical": "https://spandesign.nl/akoestische-oplossingen/",
+    "hreflang_count": 0,
+    "ld_types": [
+     "BreadcrumbList",
+     "Organization",
+     "WebPage",
+     "WebSite"
+    ],
+    "has_main_landmark": false,
+    "words": 317,
+    "headings": 6,
+    "og_image": false
+   },
+   "/contact/": {
+    "status": 200,
+    "html_lang": "en",
+    "canonical": "https://spandesign.nl/contact/",
+    "hreflang_count": 0,
+    "ld_types": [
+     "BreadcrumbList",
+     "Organization",
+     "WebPage",
+     "WebSite"
+    ],
+    "has_main_landmark": false,
+    "words": 134,
+    "headings": 4,
+    "og_image": false
+   }
+  },
+  "english": {
+   "/en/": {
+    "status": 200,
+    "location": null
+   },
+   "/english/": {
+    "status": 404,
+    "location": null
+   },
+   "/stretch-ceiling/": {
+    "status": 404,
+    "location": null
+   },
+   "/acoustic-solutions/": {
+    "status": 404,
+    "location": null
+   },
+   "/sectors/swimming-pool/": {
+    "status": 404,
+    "location": null
+   }
+  },
+  "robots": {
+   "status": 200,
+   "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: http://spandesign.nl/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+   "names_ai_crawlers": [],
+   "has_sitemap": true
+  },
+  "crawlers": {},
+  "llms_txt_status": 404
+ }
+}

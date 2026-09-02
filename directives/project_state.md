@@ -4,32 +4,27 @@
 
 ## Current
 
-- **Version:** v0.8 — batch 3 P-1 shipped 02-09-2026. The site is measured for the first time; `02092026_landing_page/seo_audit_before.md` is the baseline every later claim compares to.
+- **Version:** v0.9 — batch 3 P-2 shipped 02-09-2026 and deployed. Every gap P-1 measured that was ours to fix is closed, and the price band is on the preview for Michael to read.
 - **App name:** spandesign-site
-- **Phase (one line):** Batch 3 P-1 ✅ approved. P-2 (fix the 4 fixable gaps, deploy) is next; P-3 audits the GetLayers library before building motion. S-6 go-live follows.
-- **Live:** https://spandesign-site.fly.dev serves the whole site in both languages, `noindex` + `Disallow: /` by design until DNS moves (derived from `NEXT_PUBLIC_SITE_URL`, see `app/src/lib/seo.ts`).
-- **Published URLs:** 104 public + `/privacyverklaring/` and `/en/privacy/` + `/admin/leads`. Trailing slashes on, matching WordPress. Three 308s: `/producten/` and `/spanplafond-voor-bedrijfsruimtes/` → `/spanplafond/`, `/particulieren/` → `/contact/`.
-- **SEO layer, now measured (P-1, 02-09-2026):** Lighthouse **SEO 100** on all 7 page types at both widths, accessibility 99 to 100, performance 95 to 97 mobile. Structured data complete on **14/14** page-and-language combinations. All 3 named AI crawlers fetch a real page. Both S-5 probes still pass. Full report + raw json in `02092026_landing_page/`.
-- **Active slicing plan:** [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) — **LOCKED 02-09-2026.** P-0 ✅, P-1 ✅, P-2 → P-3 ⏳, P-4 conditional. Website plan [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md): S-0 to S-5 ✅, S-6 ⏳ after batch 3.
-- **Quiz, leads, alerts:** unchanged from S-4 (see part 2). `ALERT_EMAIL_TO` and `ALERT_PHONE_TO` are now comma-separated lists; `MICHAEL_ALERT_NUMBER` still read as a fallback.
-- **Design system:** [`design_system.md`](design_system.md). Motion tokens `--ease-out`, `--ease-in-out`, `--dur-press/fast/base/slow`; everything gated by `prefers-reduced-motion`.
-- **Local database:** Postgres 18 in Docker (`docker start spandesign-pg`). Known issue #13 still open.
-- **Waiting on Michael:** copy sign-off docs, `project_tags_for_michael.csv`, known issue #11, his mobile number, and for X-5 his GTM id + Search Console access.
-- **Waiting on Kaushik (batch 3):** the two `/plugin` commands + GetLayers sign-in, run interactively (P-3 Gate 2). The Anthropic key is in the repo-root `.env.local`, gitignored.
+- **Phase (one line):** P-0, P-1, P-2 ✅. **P-3 (GetLayers library audit, then home page motion) is next.** S-6 go-live follows batch 3.
+- **Live:** https://spandesign-site.fly.dev, deployed 02-09-2026 with the FAQ blocks and the price. Still `noindex` + `Disallow: /` by design.
+- **Measured, both runs from one script** (`checkpoints/p1_tools/seo_audit.py`): Lighthouse SEO **100** on 7 page types x 2 widths; accessibility **100** everywhere after the references fix; performance **97** on all 7 page types on Fly with every LCP under 2500 ms; structured data complete **14/14**; extractability **48/48**; AI answers **30/30, cited 6 of 6** against spandesign.nl's 16/20 cited 2 of 4. Reports: [`02092026_landing_page/p2_before_after.md`](02092026_landing_page/p2_before_after.md).
+- **The price is published, and gated.** `app/content/pricing.json` carries Michael's own band from the meeting at 12:33, switched on by Kaushik for the preview. `michael_confirmed` is **false**, and a test in `app/src/lib/faq.test.ts` fails the build if the site targets anything but a preview host while it stays false. **This blocks S-6.**
+- **Published URLs:** 104 public + privacy + `/admin/leads`. Product and branch pages now carry a five-question FAQ block plus the price, marked up as `FAQPage`.
+- **Waiting on Michael:** the three questions in [`02092026_landing_page/vragen_voor_michael_prijs.md`](02092026_landing_page/vragen_voor_michael_prijs.md) (confirm the price, the lead time, an acoustic absorption value), plus the S-2 copy sign-off, the tag CSV, known issue #11 and his mobile number.
+- **Waiting on Kaushik:** the two `/plugin` commands + GetLayers sign-in, run interactively (P-3 Gate 2).
+- **Active slicing plan:** [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) — LOCKED. P-0, P-1, P-2 ✅, P-3 next, P-4 conditional. Website plan: S-0 to S-5 ✅, S-6 ⏳.
 - **Active checkpoint:** [`checkpoints/spandesign_site_in_progress.md`](checkpoints/spandesign_site_in_progress.md)
-- **Verification tooling:** [`checkpoints/p1_tools/`](checkpoints/p1_tools/) (`seo_audit.py` produces both the before and the after from one target set; `aeo_probe.py` scores what an AI assistant can say from one page) + [`checkpoints/s5_tools/`](checkpoints/s5_tools/) (`legacy_urls.py` prints the whole redirect chain per old url; `seo_sweep.py`; `nav_probe.py`) + `s4_tools/` + `s3_tools/` + `s2_tools/` + `s1_tools/`.
+- **Verification tooling:** [`checkpoints/p1_tools/`](checkpoints/p1_tools/) + `s5_tools/` + `s4_tools/` + `s3_tools/` + `s2_tools/` + `s1_tools/`.
 - **Stack (as built):** Next.js 16.3.3 · React 19.2.8 · TypeScript 5.9.3 · Tailwind 4.3.3 · `next-intl` 4.14.1 · `pg` 8.23 · Inter via `next/font` · Node 24.18 · pnpm 11.9
-- **Git:** `main` at `0d39b3c`, pushed to private repo https://github.com/kaushiks27/spandesign-site.
+- **Git:** `main` pushed to https://github.com/kaushiks27/spandesign-site.
 - **App server:** `cd app && pnpm dev` → http://localhost:3000. Prod: `flyctl deploy --remote-only --ha=false` from `app/`.
 
 ## Next action
 
-Pull **P-2 (fix the 4 fixable gaps, deploy)**: Step 0 intent lock first. The targets are named in `02092026_landing_page/seo_audit_before.md`: LCP over 2.5 s on 7 of 7 page types, `heading-order` on `/referenties/`, no FAQPage schema on the 6 query pages, and 4 of 6 query pages not answering in their first 120 words. The price, lead-time and specification gaps stay blocked on Michael and are never invented (L5).
+Pull **P-3 (GetLayers)**: Step 0 intent lock, then Gate 2 (Kaushik runs the two `/plugin` commands and signs in; verified by `getlayers_start` answering), then **B3-L9: audit all five GetLayers catalogues wearing the `apple-design` hat and come back with three picks and one recommendation before any code**. Motion budget is unbounded per B3-L3, and P-4 re-measures if performance drops.
 
-**Sequencing risk to settle at P-2's Step 0:** B3-L3 gives P-3 an unbounded motion budget, and P-2's headline fix is LCP. Motion added after the fix can undo it, so decide whether P-2's LCP work is re-measured at the end of P-3.
-
-Carried, none of it blocking P-1: hero video still not generated; `ALERT_PHONE_TO` is Kaushik's number; Twilio auth token not rotated (known issue #12); `flyctl postgres connect` broken (known issue #13); project texts still missing from Michael's copy sign-off doc.
-
+Carried: hero video still not generated; `ALERT_PHONE_TO` is Kaushik's number; Twilio auth token not rotated (known issue #12); `flyctl postgres connect` broken (known issue #13); project texts still missing from Michael's copy sign-off doc.
 ## Backlog
 
 Carried from the slicing plans, not re-litigated here:

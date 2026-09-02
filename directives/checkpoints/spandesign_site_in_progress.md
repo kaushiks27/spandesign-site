@@ -127,3 +127,21 @@
 **Sequencing risk, to settle at P-2's Step 0.** B3-L3 gave P-3 an unbounded motion budget while P-2's headline fix is LCP. Motion added afterwards can undo the fix, so P-2 should decide up front whether its LCP work is re-measured at the end of P-3.
 
 **Next step.** P-2: Step 0 intent lock, then the four fixable rows, then `seo_audit.py --label after` and a Fly deploy.
+
+## 02-09-2026 — P-2 gap fixes, FAQ blocks, the price band ✅ (approved by Kaushik, deployed)
+
+**Built.** Ten product and branch pages gained a five-question FAQ block with `FAQPage` markup. The answers are the eleven SPANdesign already publishes; `faqPage.items` gained stable ids and each page names the five it shows, so an answer exists once and a correction is made once (principle 15c). `FaqList` gained an optional heading so the block has a name and the page keeps every heading level. Three branch leads were rewritten to name the fix as well as the problem, which is what principle 9 always asked for and what P-1 measured from the other side. The references grid gained the `h2` it was missing between its `h1` and the cards' `h3`.
+
+**The price.** Kaushik changed the locked answer mid-slice: publish now, let Michael correct it. Done. `app/content/pricing.json` carries his own band from the meeting at 12:33, live in both languages on the preview. Two flags, not one: `confirmed` says whether a page renders it, `michael_confirmed` says whether the client approved the wording, and the gap between them is what the last test in `faq.test.ts` refuses to let reach a public host. Proven by running the suite with `NEXT_PUBLIC_SITE_URL=https://spandesign.nl`, where it fails. Known issue #15, and S-6's goals now open with it.
+
+**Measured, same script both times (B3-L8).** FAQ markup 0/6 → **6/6**. Answer-first 2/6 → **6/6**. `heading-order` fixed, accessibility **100**. Page types over the LCP budget on Fly 1/7 → **0/7**, 2290 to 2432 ms. Extractability **38/48 → 48/48**. AI answers **29/30 → 30/30, cited 6 of 6**; the school page was the one that scored 4 and now scores 5. Both S-5 probes still PASS. `pnpm verify` exit 0 with 62 tests. Deployed to Fly, still `noindex`.
+
+**What the model asks for now, and why two of the three are not copy problems.** With the band published it stopped asking for a price and started asking for a quote for one specific room, which no supplier publishes and which the quiz answers. What remains genuinely unanswered is a lead time (5 of 6 answers) and a quantified acoustic value such as an alpha-w or NRC (4 of 6). Both are questions for Michael, written as `vragen_voor_michael_prijs.md`.
+
+**Two numbers that moved the wrong way, and why neither is a regression.** Two Fly pages read 99 before and 97 after, and one local run dropped three points. The home page, which P-2 did not touch at all, moved 85 ms between the same two runs, so that is this host's own variation. Every page type is under budget.
+
+**My own defect, for the second time.** The generated gap list produced broken English again. The string-gluing is replaced with a phrase table, which cannot assemble a broken sentence. L27 updated rather than duplicated.
+
+**Not done.** No answer from Michael yet, so the lead time and the acoustic value stay open. GetLayers not installed, which is P-3's Gate 2.
+
+**Next step.** P-3: Step 0 intent lock, Gate 2 (Kaushik runs the two `/plugin` commands and signs in), then B3-L9, the library audit with three picks and one recommendation before any code.

@@ -104,7 +104,7 @@ GA4 via Michael's GTM behind a consent banner, Search Console verified, privacy 
 
 ## S-6 Go-live
 
-**Goals.** Michael points DNS to Fly; TLS on; WordPress retired; sitemap submitted; 404 log watched two weeks; a one-page
+**Goals.** **First: settle the price.** `app/content/pricing.json` publishes Michael's own band with `michael_confirmed: false`; a test in `faq.test.ts` fails the build the moment the site targets a non-preview host while that is still false. Either he confirms the wording or `confirmed` goes back to false. Then: Michael points DNS to Fly; TLS on; WordPress retired; sitemap submitted; 404 log watched two weeks; a one-page
 "what changed and how to update the site" note for Michael.
 **Verify.** spandesign.nl serves the new site; Michael approves on his phone.
 **Depends on.** S-5, Michael's copy sign-off.

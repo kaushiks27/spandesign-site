@@ -1,0 +1,23 @@
+{
+  "_comment": "The price answer and who has signed off on it. Publishing or withdrawing it is an edit to THIS FILE, never a code change. `confirmed` gates whether any page renders it.",
+  "confirmed": true,
+  "confirmed_on": "2026-09-02",
+  "confirmed_by": "Kaushik, for the preview only",
+  "source": "meeting_notes.md 12:33, Michael's own bands: good orders 100k to 250k, a large part 20k to 50k, a few under 10k. The EUR 20.000 floor was locked for the flyer in 25_AI_company/01_AI_company_01/directives/01092026_span_design_prio1_2/offer/. Every number below is his.",
+  "proposed": {
+    "nl": {
+      "question": "Wat kost een spanplafond ongeveer?",
+      "answer": "De meeste projecten die wij aannemen liggen tussen 20.000 en 50.000 euro, en grote zalen en zwembaden lopen op naar 100.000 tot 250.000 euro. Wat uw ruimte kost hangt af van de oppervlakte, de vorm en wat er in het plafond moet. Onder de 20.000 euro nemen wij een project niet aan."
+    },
+    "en": {
+      "question": "What does a stretch ceiling cost, roughly?",
+      "answer": "Most projects we take on are between 20,000 and 50,000 euro, and large halls and swimming pools run to 100,000 to 250,000 euro. What your room costs depends on its area, its shape and what has to sit in the ceiling. We do not take on a project under 20,000 euro."
+    }
+  },
+  "lead_time": {
+    "confirmed": false,
+    "note": "Not known. spandesign_facts.md section 5 lists lead time, quote turnaround and slots per month as unknown. The site says only 'in enkele dagen afgewerkt' for the fitting itself, which is the fitting and not the lead time."
+  },
+  "michael_confirmed": false,
+  "go_live_gate": "BLOCKS S-6. Kaushik published this on 02-09-2026 so Michael can read it on the preview and correct it. The preview host is noindex with Disallow: / , so no stranger sees it. Michael has NOT confirmed the wording. Before DNS moves to spandesign.nl, either he confirms it or `confirmed` goes back to false. A price no one confirmed must not become public."
+}

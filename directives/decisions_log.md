@@ -4,6 +4,29 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 02-09-2026 — P-2 intent lock (the four fixable gaps, plus the pricing answers)
+
+**Slice.** Fix what P-1 measured, give the six query pages a question-led opening and a real FAQ block with FAQPage schema, and produce the pricing and lead-time answers as a sheet Michael signs. **Not in scope:** publishing any price before he signs it, the GetLayers motion (P-3), the DNS switch.
+
+**P-1's headline finding was corrected before this lock, and it shrank the slice.** "LCP over 2.5 s on 7 of 7 page types" was a localhost artefact; on the fly.dev host every page type is 2041 to 2511 ms and only the project page is over, by 11 ms. See lesson L28. So P-2's technical half is two small fixes, not a performance project.
+
+| Q | Question | Answer |
+|---|---|---|
+| P2-1 | With the technical half now small, what does the slice hold? | **Fold the pricing work in.** The FAQ blocks and the answers that belong in them are the same work, so splitting them would write the copy twice |
+| P2-2 | How far does the research go, when nothing unvetted is published? | **Reuse ours, scrape for context, sheet for Michael.** The meeting bands and `spandesign_facts.md` from `25_AI_company/01_AI_company_01` are the base; Dutch competitors are read for context only; the Hormozi hat turns it into a question sheet with a recommended answer per question |
+| P2-3 | Does Michael's own 20k floor go on the site? | **A band, after he confirms the wording.** Traceable to the meeting, published only once he approves the sentence. So P-2 writes the sentence and the sheet; it does not ship the number |
+
+**What the other repo already holds, found during this lock rather than assumed.** `25_AI_company/01_AI_company_01/directives/roles/` has all 8 role dossiers researched and cited, Hormozi included. `directives/01092026_span_design_prio1_2/offer/` holds a finished grand slam offer batch built from `spandesign_facts.md`, with a EUR 20.000 floor locked for the flyer and Michael's own bands quoted from the meeting at 12:33: good orders 100k to 250k, a large part 20k to 50k, a few under 10k. So the price is not an unknown, it is an unconfirmed-for-web known. Lead time, quote turnaround and slots per month are listed there as genuinely not known.
+
+**Defaults taken without asking:**
+- **The FAQ blocks are built from the 11 existing source-backed FAQ items**, selected per page, not newly invented. New questions are only added where a source supports the answer.
+- **The price band is written into the copy as a gated string** that renders nothing until Michael's answer arrives, so shipping it later is a content change and not a code change.
+- **Competitor pages are read for context only** and never quoted, never priced into our copy. A scraped number is a competitor's number.
+- **`seo_audit.py --label after` is the gate**, and no row may regress.
+
+**Locked by Kaushik 02-09-2026.**
+
+
 ## 02-09-2026 — P-1 intent lock (SEO/AEO audit, measured proof, no site changes)
 
 **Slice.** Measure the site as built and publish a ranked gap list with a number on every row, plus the same measurements on the live spandesign.nl so Michael has a real before and after. **Not in scope:** any change to the site, any fix, any copy. Those are P-2.

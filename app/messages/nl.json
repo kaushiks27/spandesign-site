@@ -256,6 +256,13 @@
         "Demontabel, dus installaties boven het plafond blijven bereikbaar",
         "100% recyclebaar, en voldoet aan NEN-EN 14716 op rook en giftigheid",
         "Onderhoudsvrij, antistatisch en hoeft nooit geschilderd te worden"
+      ],
+      "faq": [
+        "design",
+        "modular",
+        "damp",
+        "lighting",
+        "sheet-size"
       ]
     },
     "akoestisch": {
@@ -288,6 +295,13 @@
         "Werkt ook op gebogen en onregelmatige plafonds, waarbij de vorm zichtbaar blijft",
         "Te combineren met verlichting, klimaatbeheersing en sprinklerinstallaties",
         "Brandklasse B-s2-d0, niet giftig en vrij van zware metalen"
+      ],
+      "faq": [
+        "acoustic",
+        "design",
+        "maintenance",
+        "sheet-size",
+        "safety"
       ]
     },
     "gespannen-wand": {
@@ -320,6 +334,13 @@
         "Bedrukking mogelijk, inclusief huisstijl en logo op maat",
         "Werkt mee aan de akoestiek als er een geperforeerd doek in gaat",
         "Brandklasse B-s2-d0"
+      ],
+      "faq": [
+        "design",
+        "modular",
+        "stability",
+        "sheet-size",
+        "maintenance"
       ]
     },
     "licht": {
@@ -352,8 +373,16 @@
         "In kleur, met bedrukking, of transparant",
         "Verlichtingsarmaturen zijn in het plafond te integreren",
         "Brandklasse B-s2-d0"
+      ],
+      "faq": [
+        "lighting",
+        "design",
+        "modular",
+        "safety",
+        "maintenance"
       ]
-    }
+    },
+    "faqHeading": "Veelgestelde vragen over deze ruimte"
   },
   "branchPages": {
     "eyebrow": "Branche",
@@ -369,7 +398,7 @@
       "metaTitle": "Spanplafond en akoestiek voor zwembaden | SPANdesign",
       "metaDescription": "Vocht, chloorlucht en galm tegelijk. Een gespannen doek dat tegen een natte omgeving kan, een dampafsluiting vormt en het geluid in het bad tempert.",
       "heading": "Zwembad",
-      "lead": "Een zwembad galmt, en tegelijk trekt de damp in het plafond. Het geluid kaatst tegen tegels en water, en het plafond staat dag in dag uit in vochtige chloorlucht.",
+      "lead": "Een zwembad galmt, en tegelijk trekt de damp in het plafond. Het geluid kaatst tegen tegels en water, en het plafond staat dag in dag uit in vochtige chloorlucht. Een spanplafond met akoestische perforatie is tegen allebei bestand.",
       "imageAlt": "Wit gespannen plafond boven het bad van zwembad Aquamar in Katwijk",
       "products": [
         "spanplafond",
@@ -390,6 +419,13 @@
             "Een geperforeerd akoestisch doek neemt het geluid op in plaats van het terug te kaatsen. Bij zwembad De Schelp in Bergen op Zoom zaten de plafonds bovendien in de bocht, en het gespannen doek volgde die vorm zonder dat de ronding verdween."
           ]
         }
+      ],
+      "faq": [
+        "damp",
+        "acoustic",
+        "maintenance",
+        "safety",
+        "modular"
       ]
     },
     "kantoor": {
@@ -418,13 +454,20 @@
             "Een gespannen wand doet hetzelfde verticaal. Bij IT Support Groep in Tilburg is de hal een hoogglans wand in de huisstijl van het bedrijf, met het logo op maat erin."
           ]
         }
+      ],
+      "faq": [
+        "acoustic",
+        "lighting",
+        "modular",
+        "design",
+        "maintenance"
       ]
     },
     "school": {
       "metaTitle": "Akoestisch plafond voor scholen en lokalen | SPANdesign",
       "metaDescription": "Volle lokalen en gangen waar niemand elkaar verstaat. Een akoestisch spanplafond haalt de nagalm eruit, ook in een oud gebouw met gebogen plafonds.",
       "heading": "School",
-      "lead": "Een vol lokaal galmt, en in de gang weerkaatst alles. Als een ruimte galmt gaat de stem van de docent eroverheen, en dan wordt lesgeven en luisteren de hele dag zwaarder dan nodig.",
+      "lead": "Een vol lokaal galmt, en in de gang weerkaatst alles. Als een ruimte galmt gaat de stem van de docent eroverheen, en dan wordt lesgeven en luisteren de hele dag zwaarder dan nodig. Een akoestisch plafond haalt die reflecties weg.",
       "imageAlt": "Akoestisch plafond in een leslokaal van De Rooi Pannen in Tilburg",
       "products": [
         "akoestisch",
@@ -445,13 +488,20 @@
             "De montage vraagt weinig inbouwdiepte en er komt geen extra belasting op de bestaande constructie."
           ]
         }
+      ],
+      "faq": [
+        "acoustic",
+        "safety",
+        "maintenance",
+        "stability",
+        "sheet-size"
       ]
     },
     "hotel-horeca": {
       "metaTitle": "Spanplafond, akoestiek en licht voor hotel en horeca | SPANdesign",
       "metaDescription": "Een restaurant waar gasten moeten schreeuwen verliest ze. Een akoestisch gespannen plafond haalt het lawaai eruit en bepaalt tegelijk de sfeer van de zaal.",
       "heading": "Hotel en horeca",
-      "lead": "In een volle zaal moeten gasten aan hun eigen tafel schreeuwen. Harde vloeren en kale wanden zien er goed uit op een foto en klinken slecht in het echt.",
+      "lead": "In een volle zaal moeten gasten aan hun eigen tafel schreeuwen. Harde vloeren en kale wanden zien er goed uit op een foto en klinken slecht in het echt. Een spanplafond met akoestische perforatie tempert het geluid in de zaal.",
       "imageAlt": "Sfeervol verlicht plafond in lunchcafé Prins Heerlijk in Tilburg",
       "products": [
         "spanplafond",
@@ -473,6 +523,13 @@
             "Licht kan achter het doek. Dat betekent een zaal die van sfeer verandert zonder één zichtbaar armatuur, en een plafond dat 's avonds iets anders doet dan overdag."
           ]
         }
+      ],
+      "faq": [
+        "acoustic",
+        "design",
+        "lighting",
+        "maintenance",
+        "safety"
       ]
     },
     "museum-cultuur": {
@@ -501,6 +558,13 @@
             "Voor de Biënnale Brabant in Tilburg vormden twaalf cilinders van translucent materiaal met RGB LED verlichting het entreebos van de expositie, en werd het glaspaviljoen binnen en buiten met wit hoogglans folie bekleed."
           ]
         }
+      ],
+      "faq": [
+        "design",
+        "lighting",
+        "stability",
+        "modular",
+        "sheet-size"
       ]
     },
     "zorg": {
@@ -528,8 +592,16 @@
             "Onze producten zijn niet giftig, vrij van zware metalen en voldoen aan brandklasse B-s2-d0. Dat is de andere lijst waar een zorggebouw op wordt getoetst."
           ]
         }
+      ],
+      "faq": [
+        "safety",
+        "maintenance",
+        "acoustic",
+        "damp",
+        "environment"
       ]
-    }
+    },
+    "faqHeading": "Veelgestelde vragen over deze ruimte"
   },
   "aboutPage": {
     "metaTitle": "Over SPANdesign, Tilburg | SPANdesign",
@@ -566,47 +638,58 @@
     "items": [
       {
         "question": "Wat zijn de designmogelijkheden?",
-        "answer": "Onze spanoplossingen kennen talloze toepassingen in allerlei stijlen. Het aantal vormen is onbeperkt: horizontaal, verticaal, rond, schuin en 3D. In kleur en motief is de keuze ruim, en de systemen zijn in veel uitvoeringen te krijgen."
+        "answer": "Onze spanoplossingen kennen talloze toepassingen in allerlei stijlen. Het aantal vormen is onbeperkt: horizontaal, verticaal, rond, schuin en 3D. In kleur en motief is de keuze ruim, en de systemen zijn in veel uitvoeringen te krijgen.",
+        "id": "design"
       },
       {
         "question": "Wat betekent modulair?",
-        "answer": "Onze spanoplossingen zijn onbeperkt demontabel en herplaatsbaar. Ze zijn te combineren met verlichting, klimaatbeheersing en sprinklerinstallaties. Alle spanproducten zijn flexibel en scherfvrij, worden met minimale inbouwdiepte gemonteerd en worden per ruimte op maat gemaakt."
+        "answer": "Onze spanoplossingen zijn onbeperkt demontabel en herplaatsbaar. Ze zijn te combineren met verlichting, klimaatbeheersing en sprinklerinstallaties. Alle spanproducten zijn flexibel en scherfvrij, worden met minimale inbouwdiepte gemonteerd en worden per ruimte op maat gemaakt.",
+        "id": "modular"
       },
       {
         "question": "Wat kan er akoestisch?",
-        "answer": "De akoestische plafonds bestaan uit een Microsorber perforatie die als geluidsabsorptie werkt. Dat haalt de geluidsreflecties en echo's weg die communicatie en concentratie in de weg zitten. De akoestische oplossing zelf blijft onzichtbaar, dus het design blijft vrij."
+        "answer": "De akoestische plafonds bestaan uit een Microsorber perforatie die als geluidsabsorptie werkt. Dat haalt de geluidsreflecties en echo's weg die communicatie en concentratie in de weg zitten. De akoestische oplossing zelf blijft onzichtbaar, dus het design blijft vrij.",
+        "id": "acoustic"
       },
       {
         "question": "Kan verlichting erin?",
-        "answer": "Ja. Verlichtingsarmaturen zijn in een spanplafond van SPANdesign te integreren. Doorzichtige en lichtdoorlatende plafonds geven diffuus licht. De lichtplafonds halen ongeveer 76% lichttransmissie en zijn geschikt voor TL-armaturen, LED modules en projectie."
+        "answer": "Ja. Verlichtingsarmaturen zijn in een spanplafond van SPANdesign te integreren. Doorzichtige en lichtdoorlatende plafonds geven diffuus licht. De lichtplafonds halen ongeveer 76% lichttransmissie en zijn geschikt voor TL-armaturen, LED modules en projectie.",
+        "id": "lighting"
       },
       {
         "question": "Kan het tegen vocht?",
-        "answer": "Ja. De plafonds kunnen in een natte en vochtige omgeving geplaatst worden. De folie zorgt voor een dampafsluiting en voor een decoratieve, onderhoudsvrije afwerking in vochtige ruimtes."
+        "answer": "Ja. De plafonds kunnen in een natte en vochtige omgeving geplaatst worden. De folie zorgt voor een dampafsluiting en voor een decoratieve, onderhoudsvrije afwerking in vochtige ruimtes.",
+        "id": "damp"
       },
       {
         "question": "Zijn jullie spanproducten milieuvriendelijk?",
-        "answer": "Ja. Al onze producten zijn 100% recyclebaar en gaan lang mee."
+        "answer": "Ja. Al onze producten zijn 100% recyclebaar en gaan lang mee.",
+        "id": "environment"
       },
       {
         "question": "Zijn jullie spanproducten veilig?",
-        "answer": "Ja. Al onze spanproducten zijn niet giftig en vrij van zware metalen. Ze zijn niet ontvlambaar en voldoen aan brandklasse B-s2-d0. Ook zijn onze producten hypoallergeen."
+        "answer": "Ja. Al onze spanproducten zijn niet giftig en vrij van zware metalen. Ze zijn niet ontvlambaar en voldoen aan brandklasse B-s2-d0. Ook zijn onze producten hypoallergeen.",
+        "id": "safety"
       },
       {
         "question": "Is het gemakkelijk te onderhouden?",
-        "answer": "Ja. Montage en demontage zijn eenvoudig, dus u kunt altijd bij uw plafond. De spanplafonds zijn makkelijk te reinigen en antistatisch, dus stofvrij."
+        "answer": "Ja. Montage en demontage zijn eenvoudig, dus u kunt altijd bij uw plafond. De spanplafonds zijn makkelijk te reinigen en antistatisch, dus stofvrij.",
+        "id": "maintenance"
       },
       {
         "question": "Hoe zit het met thermische isolatie?",
-        "answer": "Het spanplafond vormt samen met het plafond erboven een luchtlaag die warmte goed vasthoudt. Het is te combineren met thermische isolatie."
+        "answer": "Het spanplafond vormt samen met het plafond erboven een luchtlaag die warmte goed vasthoudt. Het is te combineren met thermische isolatie.",
+        "id": "thermal"
       },
       {
         "question": "Hoe stabiel is het?",
-        "answer": "Gespannen producten van SPANdesign zijn geschikt voor het overspannen van grotere oppervlaktes. Er ontstaat geen extra belasting op de bestaande constructie, en het elastische, lichte materiaal komt na vervorming terug in de oorspronkelijke staat."
+        "answer": "Gespannen producten van SPANdesign zijn geschikt voor het overspannen van grotere oppervlaktes. Er ontstaat geen extra belasting op de bestaande constructie, en het elastische, lichte materiaal komt na vervorming terug in de oorspronkelijke staat.",
+        "id": "stability"
       },
       {
         "question": "Hoe groot kan één doek zijn?",
-        "answer": "Tot ongeveer 50 m² maken wij een plafond uit één doek. Grotere oppervlaktes verdelen we in vlakken. Alle folies zijn met verschillende perforaties leverbaar, en al onze producten zijn door TNO getest op brandklasse 1."
+        "answer": "Tot ongeveer 50 m² maken wij een plafond uit één doek. Grotere oppervlaktes verdelen we in vlakken. Alle folies zijn met verschillende perforaties leverbaar, en al onze producten zijn door TNO getest op brandklasse 1.",
+        "id": "sheet-size"
       }
     ]
   },
@@ -645,7 +728,8 @@
     "empty": "Geen project met deze combinatie op deze site. Kies een andere branche of een ander product.",
     "reset": "Alle filters wissen",
     "photoAlt": "{name} in {city}",
-    "photoAltNoCity": "{name}"
+    "photoAltNoCity": "{name}",
+    "resultsHeading": "De projecten"
   },
   "projectPage": {
     "metaTitle": "{name}, {city}: referentie | SPANdesign",

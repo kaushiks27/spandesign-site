@@ -127,7 +127,16 @@ def gap_list(r: dict) -> list[dict]:
     for qid, v in answers.items():
         for m in (v.get("missing") or []):
             key = str(m).lower()
-            bucket = ("price" if any(x in key for x in ("prijs", "kost", "pricing", "cost")) else
+            # "no price at all" and "give me a quote for MY room" are not the same
+            # gap, and lumping them together hid the whole effect of publishing the
+            # band. Before, the model said "cost or price range". After, it said
+            # "specific cost for a typical office project". The first is fixable
+            # copy; the second is a quote, which no supplier publishes and which
+            # this site answers with the quiz.
+            wants_a_quote = any(x in key for x in ("exact", "specifiek", "specific", "per m²", "per jaar"))
+            is_money = any(x in key for x in ("prijs", "kost", "pricing", "cost"))
+            bucket = ("an exact quote rather than a band" if is_money and wants_a_quote else
+                      "price" if is_money else
                       "lead time" if any(x in key for x in ("levertijd", "doorlooptijd", "lead time", "installation time")) else
                       "technical specification" if any(x in key for x in ("spec", "absorptie", "nrc", "materiaal", "material", "certific")) else
                       None)
@@ -137,11 +146,22 @@ def gap_list(r: dict) -> list[dict]:
         n = len(qids)
         gaps.append({
             "rank": len(gaps) + 1, "area": "content",
-            "gap": f"no page states a {bucket}",
+            # Written per bucket, not glued together from a noun. The first draft
+            # of this produced "no page states a an exact quote rather than a
+            # band", which is the second time a generated sentence in this report
+            # read as broken English (L27). A phrase table cannot do that.
+            "gap": {
+                "price": "no page states a price",
+                "lead time": "no page states a lead time",
+                "technical specification": "no page states a technical specification",
+                "an exact quote rather than a band": "the model now asks for a quote for one specific room",
+            }[bucket],
             "number": f"raised on {n} of the {len(answers)} AI answers",
             "where": "every product and branch page",
-            "note": "BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states. "
-                    "This is the single biggest thing standing between our pages and a complete AI answer.",
+            "note": ("NOT a gap to fix in copy. The band is published, so the model has moved on to asking for a "
+                     "quote for one specific room. That is what the quiz is for, and no supplier publishes it."
+                     if bucket.startswith("an exact quote") else
+                     "BLOCKED on Michael. L5 forbids printing a price, a lead time or a spec no source states."),
         })
     return gaps
 

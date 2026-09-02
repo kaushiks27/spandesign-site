@@ -12,11 +12,26 @@
  */
 export function FaqList({
   items,
+  heading,
 }: {
   items: Array<{ question: string; answer: string }>;
+  /**
+   * Optional, because the FAQ page's own h1 already introduces the list. On a
+   * branch or product page there is no such introduction, so the block gets an
+   * h2 and the page keeps a heading level for every level it uses.
+   */
+  heading?: string;
 }) {
   return (
     <section className="mx-auto w-full max-w-[var(--container)] px-6 py-[var(--space-2xl)] sm:px-8">
+      {heading ? (
+        <h2
+          className="mb-8 max-w-[24ch] text-[clamp(1.75rem,3.5vw,2.5rem)] font-semibold text-ink"
+          style={{ lineHeight: "var(--leading-title)", letterSpacing: "var(--tracking-title)" }}
+        >
+          {heading}
+        </h2>
+      ) : null}
       <ul className="grid list-none gap-0 overflow-hidden rounded-[var(--radius-lg)] border border-ink-15 p-0">
         {items.map((item) => (
           <li key={item.question} className="border-b border-ink-15 last:border-b-0">

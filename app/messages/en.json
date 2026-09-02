@@ -256,6 +256,13 @@
         "Demountable, so services above the ceiling stay reachable",
         "100% recyclable, and meets NEN-EN 14716 on smoke and toxicity",
         "Maintenance free, antistatic, and never needs painting"
+      ],
+      "faq": [
+        "design",
+        "modular",
+        "damp",
+        "lighting",
+        "sheet-size"
       ]
     },
     "akoestisch": {
@@ -288,6 +295,13 @@
         "Works on curved and irregular ceilings, with the shape still visible",
         "Combines with lighting, climate control and sprinkler systems",
         "Fire class B-s2-d0, non-toxic and free of heavy metals"
+      ],
+      "faq": [
+        "acoustic",
+        "design",
+        "maintenance",
+        "sheet-size",
+        "safety"
       ]
     },
     "gespannen-wand": {
@@ -320,6 +334,13 @@
         "Printing possible, including house style and made-to-measure logos",
         "Helps the acoustics when a perforated sheet is used",
         "Fire class B-s2-d0"
+      ],
+      "faq": [
+        "design",
+        "modular",
+        "stability",
+        "sheet-size",
+        "maintenance"
       ]
     },
     "licht": {
@@ -352,8 +373,16 @@
         "In colour, printed, or transparent",
         "Light fittings can be integrated into the ceiling",
         "Fire class B-s2-d0"
+      ],
+      "faq": [
+        "lighting",
+        "design",
+        "modular",
+        "safety",
+        "maintenance"
       ]
-    }
+    },
+    "faqHeading": "Common questions about this room"
   },
   "branchPages": {
     "eyebrow": "Sector",
@@ -369,7 +398,7 @@
       "metaTitle": "Stretch ceilings and acoustics for swimming pools | SPANdesign",
       "metaDescription": "Damp, chlorine air and reverberation at once. A stretched sheet that handles a wet environment, forms a vapour barrier, and calms the sound in the pool hall.",
       "heading": "Swimming pool",
-      "lead": "A pool hall reverberates, and at the same time the damp works its way into the ceiling. The sound bounces off tiles and water, and the ceiling stands in humid chlorine air day after day.",
+      "lead": "A pool hall reverberates, and at the same time the damp works its way into the ceiling. The sound bounces off tiles and water, and the ceiling stands in humid chlorine air day after day. A stretch ceiling with acoustic perforation stands up to both.",
       "imageAlt": "White stretched ceiling above the pool at Aquamar in Katwijk",
       "products": [
         "spanplafond",
@@ -390,6 +419,13 @@
             "A perforated acoustic sheet absorbs the sound instead of reflecting it. At De Schelp pool in Bergen op Zoom the ceilings were curved as well, and the stretched sheet followed that shape without losing the curve."
           ]
         }
+      ],
+      "faq": [
+        "damp",
+        "acoustic",
+        "maintenance",
+        "safety",
+        "modular"
       ]
     },
     "kantoor": {
@@ -418,13 +454,20 @@
             "A stretched wall does the same vertically. At IT Support Groep in Tilburg the hall is a gloss wall in the company's house style, with a made-to-measure logo set into it."
           ]
         }
+      ],
+      "faq": [
+        "acoustic",
+        "lighting",
+        "modular",
+        "design",
+        "maintenance"
       ]
     },
     "school": {
       "metaTitle": "Acoustic ceilings for schools and classrooms | SPANdesign",
       "metaDescription": "Full classrooms and corridors where nobody can be understood. An acoustic stretch ceiling takes the reverberation out, including in an old building with curved ceilings.",
       "heading": "School",
-      "lead": "A full classroom reverberates, and in the corridor everything echoes. When a room reverberates the teacher's voice goes over the top of it, and then teaching and listening are harder all day than they need to be.",
+      "lead": "A full classroom reverberates, and in the corridor everything echoes. When a room reverberates the teacher's voice goes over the top of it, and then teaching and listening are harder all day than they need to be. An acoustic ceiling takes those reflections away.",
       "imageAlt": "Acoustic ceiling in a classroom at De Rooi Pannen in Tilburg",
       "products": [
         "akoestisch",
@@ -445,13 +488,20 @@
             "Installation needs very little depth and puts no extra load on the existing structure."
           ]
         }
+      ],
+      "faq": [
+        "acoustic",
+        "safety",
+        "maintenance",
+        "stability",
+        "sheet-size"
       ]
     },
     "hotel-horeca": {
       "metaTitle": "Stretch ceilings, acoustics and light for hotels and hospitality | SPANdesign",
       "metaDescription": "A restaurant where guests have to shout loses them. An acoustic stretched ceiling takes the noise out and sets the mood of the room at the same time.",
       "heading": "Hotel and hospitality",
-      "lead": "In a full room guests have to shout at their own table. Hard floors and bare walls look good in a photograph and sound bad in person.",
+      "lead": "In a full room guests have to shout at their own table. Hard floors and bare walls look good in a photograph and sound bad in person. A stretch ceiling with acoustic perforation calms the sound in the room.",
       "imageAlt": "Warmly lit ceiling in the Prins Heerlijk lunch café in Tilburg",
       "products": [
         "spanplafond",
@@ -473,6 +523,13 @@
             "Light can sit behind the sheet. That means a room that changes mood without a single visible fitting, and a ceiling that does something different in the evening than during the day."
           ]
         }
+      ],
+      "faq": [
+        "acoustic",
+        "design",
+        "lighting",
+        "maintenance",
+        "safety"
       ]
     },
     "museum-cultuur": {
@@ -501,6 +558,13 @@
             "For the Biënnale Brabant in Tilburg, twelve cylinders of translucent material with RGB LED lighting formed the entrance grove of the exhibition, and the glass pavilion was clad inside and out with white gloss foil."
           ]
         }
+      ],
+      "faq": [
+        "design",
+        "lighting",
+        "stability",
+        "modular",
+        "sheet-size"
       ]
     },
     "zorg": {
@@ -528,8 +592,16 @@
             "Our products are non-toxic, free of heavy metals and meet fire class B-s2-d0. That is the other list a healthcare building is judged against."
           ]
         }
+      ],
+      "faq": [
+        "safety",
+        "maintenance",
+        "acoustic",
+        "damp",
+        "environment"
       ]
-    }
+    },
+    "faqHeading": "Common questions about this room"
   },
   "aboutPage": {
     "metaTitle": "About SPANdesign, Tilburg | SPANdesign",
@@ -566,47 +638,58 @@
     "items": [
       {
         "question": "What are the design options?",
-        "answer": "Our stretch solutions have countless applications across all kinds of styles. The number of shapes is unlimited: horizontal, vertical, curved, angled and 3D. There is a wide choice of colour and pattern, and the systems come in many versions."
+        "answer": "Our stretch solutions have countless applications across all kinds of styles. The number of shapes is unlimited: horizontal, vertical, curved, angled and 3D. There is a wide choice of colour and pattern, and the systems come in many versions.",
+        "id": "design"
       },
       {
         "question": "What does modular mean?",
-        "answer": "Our stretch solutions can be taken down and put back up without limit. They combine with lighting, climate control and sprinkler systems. All our stretch products are flexible and shatterproof, are fitted at minimal depth, and are made to measure for each individual room."
+        "answer": "Our stretch solutions can be taken down and put back up without limit. They combine with lighting, climate control and sprinkler systems. All our stretch products are flexible and shatterproof, are fitted at minimal depth, and are made to measure for each individual room.",
+        "id": "modular"
       },
       {
         "question": "What is possible acoustically?",
-        "answer": "The acoustic ceilings use a Microsorber perforation that works as sound absorption. That removes the reflections and echoes that get in the way of communication and concentration. The acoustic solution itself stays invisible, so the design stays free."
+        "answer": "The acoustic ceilings use a Microsorber perforation that works as sound absorption. That removes the reflections and echoes that get in the way of communication and concentration. The acoustic solution itself stays invisible, so the design stays free.",
+        "id": "acoustic"
       },
       {
         "question": "Can lighting be integrated?",
-        "answer": "Yes. Light fittings can be integrated into a SPANdesign stretch ceiling. Transparent and light-transmitting ceilings give diffuse light. The light ceilings reach around 76% light transmission and suit fluorescent fittings, LED modules and projection."
+        "answer": "Yes. Light fittings can be integrated into a SPANdesign stretch ceiling. Transparent and light-transmitting ceilings give diffuse light. The light ceilings reach around 76% light transmission and suit fluorescent fittings, LED modules and projection.",
+        "id": "lighting"
       },
       {
         "question": "Can it handle damp?",
-        "answer": "Yes. The ceilings can be installed in wet and humid environments. The foil provides a vapour barrier and a decorative, maintenance-free finish in damp rooms."
+        "answer": "Yes. The ceilings can be installed in wet and humid environments. The foil provides a vapour barrier and a decorative, maintenance-free finish in damp rooms.",
+        "id": "damp"
       },
       {
         "question": "Are your stretch products environmentally friendly?",
-        "answer": "Yes. All our products are 100% recyclable and have a long service life."
+        "answer": "Yes. All our products are 100% recyclable and have a long service life.",
+        "id": "environment"
       },
       {
         "question": "Are your stretch products safe?",
-        "answer": "Yes. All our stretch products are non-toxic and free of heavy metals. They are not flammable and meet fire class B-s2-d0. Our products are also hypoallergenic."
+        "answer": "Yes. All our stretch products are non-toxic and free of heavy metals. They are not flammable and meet fire class B-s2-d0. Our products are also hypoallergenic.",
+        "id": "safety"
       },
       {
         "question": "Is it easy to maintain?",
-        "answer": "Yes. Fitting and removing is simple, so you can always reach your ceiling. The stretch ceilings are easy to clean and antistatic, so they stay dust free."
+        "answer": "Yes. Fitting and removing is simple, so you can always reach your ceiling. The stretch ceilings are easy to clean and antistatic, so they stay dust free.",
+        "id": "maintenance"
       },
       {
         "question": "What about thermal insulation?",
-        "answer": "Together with the ceiling above it, the stretch ceiling forms a layer of air that holds heat well. It can be combined with thermal insulation."
+        "answer": "Together with the ceiling above it, the stretch ceiling forms a layer of air that holds heat well. It can be combined with thermal insulation.",
+        "id": "thermal"
       },
       {
         "question": "How stable is it?",
-        "answer": "SPANdesign stretched products suit spanning larger surfaces. No extra load is placed on the existing structure, and the elastic, lightweight material returns to its original state after deformation."
+        "answer": "SPANdesign stretched products suit spanning larger surfaces. No extra load is placed on the existing structure, and the elastic, lightweight material returns to its original state after deformation.",
+        "id": "stability"
       },
       {
         "question": "How large can a single sheet be?",
-        "answer": "Up to roughly 50 m² we make a ceiling from one sheet. Larger surfaces are divided into panels. All foils are available with different perforations, and all our products have been tested by TNO to fire class 1."
+        "answer": "Up to roughly 50 m² we make a ceiling from one sheet. Larger surfaces are divided into panels. All foils are available with different perforations, and all our products have been tested by TNO to fire class 1.",
+        "id": "sheet-size"
       }
     ]
   },
@@ -645,7 +728,8 @@
     "empty": "No project with this combination on this site. Pick another sector or another product.",
     "reset": "Clear all filters",
     "photoAlt": "{name} in {city}",
-    "photoAltNoCity": "{name}"
+    "photoAltNoCity": "{name}",
+    "resultsHeading": "The projects"
   },
   "projectPage": {
     "metaTitle": "{name}, {city}: reference | SPANdesign",
