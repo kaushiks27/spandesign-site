@@ -172,7 +172,31 @@ export function HeroLens() {
     };
     reduce.addEventListener("change", onReduceChange);
 
-    (async () => {
+    /**
+     * Nothing loads until a pointer actually moves.
+     *
+     * Parsing three.js is 290 ms of main-thread blocking, and on the deployed
+     * page that alone took desktop Lighthouse from the high nineties to 85.
+     * The scene's own contract says "the lens follows the pointer, and that IS
+     * the interaction", so before the first pointer movement there is nothing
+     * to show and no reason to have paid for it. An idle fallback with a long
+     * timeout still starts it for someone who only ever scrolls, late enough to
+     * be past the blocking-time window.
+     */
+    let started = false;
+    const start = () => {
+      if (started || disposed) return;
+      started = true;
+      window.removeEventListener("pointermove", start);
+      void boot(canvas);
+    };
+    window.addEventListener("pointermove", start, { passive: true });
+    const hasIdle = typeof window.requestIdleCallback === "function";
+    const idle: number = hasIdle
+      ? window.requestIdleCallback(start, { timeout: 3000 })
+      : window.setTimeout(start, 3000);
+
+    async function boot(canvas: HTMLCanvasElement) {
       const THREE = await import("three");
       const { GLTFLoader } = await import("three/examples/jsm/loaders/GLTFLoader.js");
       if (disposed) return;
@@ -371,11 +395,14 @@ export function HeroLens() {
         disposables.forEach((d) => d.dispose());
         renderer.dispose();
       };
-    })();
+    }
 
     return () => {
       disposed = true;
       cancelAnimationFrame(frame);
+      window.removeEventListener("pointermove", start);
+      if (hasIdle) window.cancelIdleCallback(idle);
+      else window.clearTimeout(idle);
       reduce.removeEventListener("change", onReduceChange);
       cleanupScene?.();
     };
