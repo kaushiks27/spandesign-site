@@ -8,7 +8,7 @@
 ## What ruled out four of the five catalogues before any taste
 
 - **Backgrounds (78): out by locked default.** B3-L5 locks the hero to Kaushik's real footage. Every Background is stock video of an abstract thing, and a stock room is not a SPANdesign room (principle 6). Not a judgement call, a rule.
-- **Scenes (114): out, and it is the same argument P-3a already made.** A scene and a photograph compete for identical pixels, and the combination rules allow at most one scene above the fold. `hero-mirror-hall`, the library's only `role: hero` Section, was rejected at P-3a for putting a ripple over a photograph. Nothing has changed.
+- **Scenes (114): 113 out, one in — and I had this wrong until Kaushik corrected it.** The blanket argument is sound for 113 of them: a scene and a photograph compete for identical pixels, and the combination rules allow at most one scene above the fold. `hero-mirror-hall` was rejected at P-3a on exactly that basis. **But `lens-refraction` breaks the premise**, because its subject IS an interior and its two interior planes are images we supply, so it does not compete with our photograph — it *is* our photograph. P-3a's scene sweep missed it because I searched for "a real architectural room" and this asset's text is about a lens. See PICK 4. This is the "never strict-filter, judge by reading" rule biting the person who wrote it down: a semantic search is still a filter, and mine excluded the one scene that qualified.
 - **Sections: one hero-role entry, already rejected.** The other 10 hero-adjacent Sections are loaders. A loader is a real capability and the house default, but it delays a B2B buyer who is checking whether we did a pool like theirs. Rejected at P-3a, still rejected, named here so the rejection is on the record rather than invisible.
 - **Gradients (98): searched, and none belong over a photograph.** Searched as "a calm pale wash that sits behind white text over a bright photograph of a real swimming pool ceiling, without hiding the room". The near misses are instructive: `shoal` (caustic, pool, pale, `light` tone) and `mere` ("a warm pool under a low sun", ripple, `dark` tone) are both thematically perfect for zwembad and both are **surfaces**, not overlays. Putting either over the Ooghduyne photograph would add a second image to a frame that already has one. `shoal` stays where P-3a put it: a candidate for a band that has no photograph, never this one.
 
@@ -30,7 +30,7 @@ Three compositions, seeded from three unrelated shipped projects, arriving at th
 
 So the diagnosis I reached by measuring is the same one the library reached by design. That is worth saying plainly, because it means the fix is not a matter of taste.
 
-## The three picks
+## The four picks
 
 ### PICK 1 — `lumora-hero` (Composition) · https://www.getlayers.ai/?layer=lumora-hero
 
