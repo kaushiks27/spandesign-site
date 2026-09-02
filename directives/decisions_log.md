@@ -126,3 +126,27 @@
 **Two findings behind S4-5 and S4-6, both from probing rather than reading.** The Twilio API answers `account ACb269…5291 with status 4 is not active`; usage records are empty and **no message has ever been sent** from the account, so Kaushik's question "which app in production uses the US number" resolves to *none* — there was nothing to stop. The likely cause is recorded in the env file itself: a note that the auth token was shown in a chat screenshot. Twilio scans public sources for leaked tokens and auto-suspends. Logged as known issue #12.
 
 **Locked by Kaushik 01-09-2026.**
+
+## 01-09-2026 — S-5 intent lock (SEO/AEO layer, redirects, Fly deploy) + header nav fix
+
+**Slice.** The full SEO/AEO layer over all 104 urls, plus a working deploy of the whole site to the Fly url so Michael can review it, plus a fold-in fix to the header dropdowns. **Not in scope:** GA4, GTM, the consent banner and Search Console (all moved to backlog by Kaushik this session), the DNS switch to spandesign.nl, the hero video, Lighthouse tuning.
+
+**Kaushik reframed the goal mid-lock**, and it changed the slice: the immediate objective is *a fully working standalone site on `spandesign-site.fly.dev` that Michael reviews*, with the migration to his real domain as a later step. Deploying is therefore part of S-5, not S-6, and the analytics half of S-5 moves out.
+
+| Q | Question | Answer |
+|---|---|---|
+| S5-1 | Three old WordPress urls have no equal on the new site (`/producten/`, `/particulieren/`, `/spanplafond-voor-bedrijfsruimtes/`) | Not answered directly; Kaushik reframed to the Fly-first plan. **Default taken: nearest real page.** `/producten/` and `/spanplafond-voor-bedrijfsruimtes/` -> `/spanplafond/`, `/particulieren/` -> `/contact/`. No new pages, no invented copy. Rejected "all three to home": Google reads a mass redirect to home as a soft 404 and drops the ranking those urls carry |
+| S5-2 | Every old url ends in a slash; Next drops it. Keep it? | "What would a 20+ year experienced architect do, do the same." **Answer: keep the slash** (`trailingSlash: true`). S-2 deliberately made every Dutch slug byte-identical to WordPress; that design only pays off if the slash matches too, otherwise all 49 old links cost a redirect hop and the routing table is half-delivered. Risk flagged and tested: the global switch also affects `POST /api/leads` |
+| S5-3 | Canonical domain, given the site is not on spandesign.nl yet | **The Fly url**, from one env var (`NEXT_PUBLIC_SITE_URL`), so S-6 is an env change and not a pass over every page |
+| S5-4 | GA4 + Search Console both need something from Michael | **Backlog.** "I need the website working as a real one in the fly link." Logged as X-5 |
+
+**Defaults taken without asking (override any of these and I will change them):**
+
+- **The Fly build is `noindex`.** Canonicals point at the Fly url as Kaushik chose, but if that host is indexable Google indexes `spandesign-site.fly.dev`, and at migration the site inherits a competing indexed host that splits ranking with spandesign.nl. Derived from the host in `NEXT_PUBLIC_SITE_URL` so it cannot be misconfigured: a `.fly.dev` host serves `noindex` and a `Disallow: /` robots, any other host serves the real thing. One env var flips it at S-6. Invisible to Michael.
+- **The privacy page stays in the slice even though GA4 left it.** The quiz stores a name, email, phone and a salted IP hash. A privacy statement is required for that whether or not an analytics tag ever ships, so it is not analytics work.
+- **Lighthouse SEO 100 is measured against the indexable configuration**, not against the noindex Fly build, because `noindex` fails that audit by design. Stated rather than quietly skipped.
+- **No invented facts** in the new privacy copy or any JSON-LD field. No founding year, no price, no lead time (L5). A schema field with no confirmed source is omitted, never guessed.
+
+**Fold-in (Kaushik, flagged critical, with a screenshot).** The header's Products and Sectors menus are native `<details>` elements, so both open at once and the two panels overlap on screen. Fix: Apple's behaviour, one menu open at a time.
+
+**Locked by Kaushik 01-09-2026.**

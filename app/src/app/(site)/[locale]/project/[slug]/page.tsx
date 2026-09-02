@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { ProjectGallery } from "@/components/ProjectGallery";
 import { RelatedProjects } from "@/components/RelatedProjects";
@@ -17,7 +18,9 @@ import {
   getProjectText,
   type Project,
 } from "@/lib/content";
-import { localeAlternates } from "@/lib/metadata";
+import { getPathname } from "@/i18n/navigation";
+import { creativeWorkLd } from "@/lib/jsonld";
+import { pageSeo } from "@/lib/metadata";
 import { toCardData } from "@/lib/project-cards";
 import { relatedProjects } from "@/lib/projects";
 
@@ -45,13 +48,18 @@ export async function generateMetadata({
   if (!project) return {};
   const t = await getTranslations({ locale, namespace: "projectPage" });
   const vars = { name: project.display_name, city: project.city ?? "" };
-  return {
+  return pageSeo({
+    href: { pathname: "/project/[slug]", params: { slug } },
+    locale,
     title: project.city ? t("metaTitle", vars) : t("metaTitleNoCity", vars),
     description: project.city
       ? t("metaDescription", vars)
       : t("metaDescriptionNoCity", vars),
-    alternates: localeAlternates({ pathname: "/project/[slug]", params: { slug } }),
-  };
+    // The project's first photograph. A project with no photograph falls back to
+    // the hero poster inside pageSeo rather than shipping an empty preview.
+    image: getProjectPhotos(project.slug)[0]?.file,
+    type: "article",
+  });
 }
 
 export default function ProjectPage({
@@ -133,6 +141,26 @@ function ProjectBody({ project }: { project: Project }) {
 
   return (
     <>
+      {/* One completed job. `description` is the project's own first paragraph
+          when the source page had one, and is omitted when it did not: there is
+          no generated summary here, because a sentence nobody wrote is exactly
+          the invented claim principle 6 forbids. Same for the branch in
+          `about`, which is null for the ten projects whose source page does not
+          support any of the six. */}
+      <JsonLd
+        nodes={[
+          creativeWorkLd({
+            name,
+            city,
+            pathname: getPathname({ href: { pathname: "/project/[slug]", params: { slug: project.slug } }, locale }),
+            locale,
+            description: text.body[0],
+            about: project.branch ? tb(`${project.branch}.name`) : undefined,
+            images: photos.map((photo) => photo.file),
+          }),
+        ]}
+      />
+
       <Breadcrumbs
         label={tn("breadcrumb")}
         trail={[

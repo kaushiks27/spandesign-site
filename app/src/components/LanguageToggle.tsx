@@ -1,8 +1,10 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { useParams } from "next/navigation";
-import { getPathname, usePathname } from "@/i18n/navigation";
+import { usePathname } from "next/navigation";
+import { getPathname } from "@/i18n/navigation";
+import { internalHrefFor } from "@/lib/locale-switch";
+import { withTrailingSlash } from "@/lib/seo";
 import {
   LOCALE_LABELS,
   LOCALE_LABELS_SHORT,
@@ -20,7 +22,19 @@ import {
  *    prefix for the target locale, which is what keeps the visitor on the page
  *    they were reading instead of sending them to the home page.
  *
- * 2. These are plain `<a>` elements, not next-intl's `<Link>`. `Link` sets
+ * 2. The pathname is stripped of its trailing slash BEFORE it goes into
+ *    `getPathname`, and the result gets one back afterwards. `trailingSlash` is
+ *    on so the Dutch urls stay byte-identical to WordPress, which means
+ *    `usePathname` now returns `/product/spanplafond/` while every key in the
+ *    `pathnames` map is written without that slash. The lookup missed, and
+ *    next-intl fell back to the literal internal route: the English toggle on
+ *    every product, branch and project page rendered `/en/product/spanplafond/`
+ *    instead of `/en/stretch-ceiling/`. It 307s to the right page, so clicking
+ *    it worked and nothing looked wrong, which is exactly lesson L11 again, and
+ *    it only ever appeared in a PRODUCTION build: `pnpm dev` resolved it
+ *    correctly and hid the defect.
+ *
+ * 3. These are plain `<a>` elements, not next-intl's `<Link>`. `Link` sets
  *    `forcePrefix` whenever it is given an explicit `locale` prop, which
  *    defeats `localePrefix: "as-needed"` and renders the Dutch link as `/nl`.
  *    That URL only 307s back to `/`, so it looks harmless, but it costs a
@@ -30,18 +44,16 @@ import {
  */
 export function LanguageToggle() {
   const t = useTranslations("nav");
-  const pathname = usePathname();
-  const params = useParams<{ slug?: string }>();
   const active = useLocale() as Locale;
 
-  // S-3: on a project page `usePathname` returns the TEMPLATE
-  // ("/project/[slug]"), and `getPathname` needs the slug to fill it. Without
-  // this the toggle would publish a literal "[slug]" in the other language's
-  // URL. Every other page is a static template and passes through as before.
-  const href =
-    pathname === "/project/[slug]"
-      ? { pathname, params: { slug: params.slug ?? "" } }
-      : pathname;
+  // The RAW pathname from next/navigation: the url the visitor is actually on.
+  // next-intl's own `usePathname` does its own reverse lookup and resolves
+  // `/referenties`, `/over-ons` and `/privacyverklaring` to the dynamic project
+  // template, because the Dutch project url is a bare `/[slug]` and those three
+  // single-segment paths match it too. `internalHrefFor` does the lookup with
+  // static entries tried first, which is the ordering that fixes it. See
+  // `lib/locale-switch.ts` for the whole story.
+  const href = internalHrefFor(usePathname(), active);
 
   return (
     <nav aria-label={t("languageLabel")}>
@@ -51,7 +63,11 @@ export function LanguageToggle() {
           return (
             <li key={locale}>
               <a
-                href={getPathname({ href, locale })}
+                href={
+                  href
+                    ? withTrailingSlash(getPathname({ href, locale }))
+                    : withTrailingSlash(getPathname({ href: "/", locale }))
+                }
                 hrefLang={locale}
                 lang={locale}
                 aria-current={isActive ? "true" : undefined}

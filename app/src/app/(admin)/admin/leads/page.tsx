@@ -220,7 +220,7 @@ function LeadCard({ lead }: { lead: LeadRow }) {
 
 function Notice({ title, body }: { title: string; body: string }) {
   return (
-    <main className="mx-auto mt-[12vh] w-full max-w-md px-6">
+    <main className="mx-auto mt-[12vh] w-full max-w-[var(--panel)] px-6">
       <h1 className="text-2xl font-semibold text-ink">{title}</h1>
       <p className="mt-3 text-base text-ink-70">{body}</p>
     </main>

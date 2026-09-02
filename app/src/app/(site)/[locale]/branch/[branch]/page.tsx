@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { PageHero } from "@/components/PageHero";
 import { ProjectList } from "@/components/ProjectList";
@@ -19,7 +20,9 @@ import {
   type Branch,
   type Product,
 } from "@/lib/content";
-import { localeAlternates } from "@/lib/metadata";
+import { getPathname } from "@/i18n/navigation";
+import { serviceLd } from "@/lib/jsonld";
+import { pageSeo } from "@/lib/metadata";
 
 /**
  * The six branch pages (locked default L5): zwembad, kantoor, school,
@@ -49,11 +52,13 @@ export async function generateMetadata({
   const { locale, branch } = await params;
   if (!isBranch(branch)) return {};
   const t = await getTranslations({ locale, namespace: `branchPages.${branch}` });
-  return {
+  return pageSeo({
+    href: `/branch/${branch}` as AppPathname,
+    locale,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: localeAlternates(`/branch/${branch}` as AppPathname),
-  };
+    image: getBranchImage(branch)?.file,
+  });
 }
 
 export default function BranchPage({
@@ -83,8 +88,26 @@ function BranchPageBody({ branch }: { branch: Branch }) {
     PRODUCTS.map((p) => [p, tp(`${p}.name`)]),
   ) as Record<Product, string>;
 
+  const locale = useLocale() as Locale;
+  const pathname = getPathname({ href: `/branch/${branch}` as AppPathname, locale });
+
   return (
     <>
+      {/* The branch hub is the top of its cluster (technique 5). Typed Service
+          rather than CollectionPage: the page is about the work SPANdesign does
+          for this kind of building, and the projects under it are the proof. */}
+      <JsonLd
+        nodes={[
+          serviceLd({
+            name: tb(`${branch}.name`),
+            description: t("metaDescription"),
+            pathname,
+            locale,
+            image: image?.file,
+          }),
+        ]}
+      />
+
       <Breadcrumbs
         label={tn("breadcrumb")}
         trail={[{ href: "/", label: tn("homeShort") }]}

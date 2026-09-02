@@ -17,7 +17,7 @@ export function LoginForm() {
   });
 
   return (
-    <form action={formAction} className="mx-auto mt-[12vh] w-full max-w-sm px-6">
+    <form action={formAction} className="mx-auto mt-[12vh] w-full max-w-[var(--panel)] px-6">
       <h1
         className="text-2xl font-semibold text-ink"
         style={{ lineHeight: "var(--leading-title)", letterSpacing: "var(--tracking-title)" }}

@@ -1,5 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import type { AppPathname } from "@/i18n/routing";
 import { BRANCHES, getBranchImage } from "@/lib/content";
 
 /**
@@ -45,7 +47,11 @@ export function BranchTiles() {
           const image = getBranchImage(branch);
           return (
             <li key={branch} className="h-full">
-              <article className="group flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-ink-15 bg-paper">
+              {/* Card-link pattern, same as the product tiles. `relative` is
+                  what the heading link's full-card overlay anchors to. Before
+                  S-5 this card had no link in it at all: the photograph, the
+                  heading and the "View swimming pool" line were all inert. */}
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-ink-15 bg-paper transition-shadow duration-[var(--dur-fast)] hover:shadow-lg">
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-ink-08">
                   {image ? (
                     <Image
@@ -66,13 +72,22 @@ export function BranchTiles() {
                     className="text-xl font-semibold text-ink"
                     style={{ letterSpacing: "var(--tracking-title)" }}
                   >
-                    {t(`${branch}.name`)}
+                    <Link
+                      href={`/branch/${branch}` as AppPathname}
+                      className="after:absolute after:inset-0 after:content-['']"
+                    >
+                      {t(`${branch}.name`)}
+                    </Link>
                   </h3>
                   <p className="mt-3 text-sm text-ink-70">{t(`${branch}.body`)}</p>
 
                   {/* mt-auto pins this to the bottom, so links line up across
                       the row regardless of body length. */}
-                  <span className="mt-auto pt-6 text-sm font-medium text-brand-text">
+                  {/* Decorative: the heading is the real link. */}
+                  <span
+                    aria-hidden="true"
+                    className="mt-auto pt-6 text-sm font-medium text-brand-text"
+                  >
                     {t("cta")} {t(`${branch}.name`).toLowerCase()}
                   </span>
                 </div>

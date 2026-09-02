@@ -191,7 +191,12 @@ export function Quiz() {
     setErrorKind(null);
 
     try {
-      const response = await fetch("/api/leads", {
+      // Trailing slash on purpose. `trailingSlash: true` (S-5, so the Dutch urls
+      // stay byte-identical to WordPress) makes `/api/leads` redirect here, and a
+      // redirected POST is a POST whose body can be dropped: a quiz that loses
+      // leads silently. Posting to the canonical form means there is no redirect
+      // to survive.
+      const response = await fetch("/api/leads/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

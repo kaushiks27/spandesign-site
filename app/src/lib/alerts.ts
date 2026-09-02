@@ -210,13 +210,59 @@ export async function sendPhoneAlert(lead: LeadRow): Promise<AlertOutcome> {
   const sid = process.env.TWILIO_ACCOUNT_SID;
   const token = process.env.TWILIO_AUTH_TOKEN;
   const from = process.env.TWILIO_FROM_NUMBER;
-  const to = process.env.MICHAEL_ALERT_NUMBER;
+  const recipients = phoneRecipients();
 
-  if (!sid || !token || !from || !to) {
-    return { channel: "sms", ok: false, status: "not configured (TWILIO_* or MICHAEL_ALERT_NUMBER)" };
+  if (!sid || !token || !from || recipients.length === 0) {
+    return { channel: "sms", ok: false, status: "not configured (TWILIO_* or ALERT_PHONE_TO)" };
   }
 
   const prefix = channel === "whatsapp" ? "whatsapp:" : "";
+
+  // One Twilio request per number: the API takes a single `To`, unlike Resend,
+  // which accepts an array. Sent in parallel so a second recipient does not
+  // double the time a visitor waits on the submit button.
+  const results = await Promise.all(
+    recipients.map((to) => sendOne({ sid, token, from, to, prefix, channel, lead })),
+  );
+
+  const failed = results.filter((result) => !result.ok);
+  // Partial success is a success with a caveat, not a failure. If Michael's
+  // phone got the lead and a second number did not, the lead is not lost, and
+  // reporting the whole thing as failed would hide that.
+  return {
+    channel: "sms",
+    ok: failed.length < results.length,
+    status: results.map((r) => `${r.to}: ${r.status}`).join(" | "),
+  };
+}
+
+/**
+ * Who gets the phone alert. Comma separated, so a second or third number is a
+ * config change and never a deploy.
+ *
+ * `MICHAEL_ALERT_NUMBER` is still read as a fallback because that is the name
+ * S-4 deployed under and the Fly secret still exists. It is deprecated: the
+ * name stopped being true the moment the list could hold someone other than
+ * Michael.
+ */
+export function phoneRecipients(): string[] {
+  const raw = process.env.ALERT_PHONE_TO ?? process.env.MICHAEL_ALERT_NUMBER ?? "";
+  return raw
+    .split(",")
+    .map((number) => number.trim())
+    .filter(Boolean);
+}
+
+async function sendOne(input: {
+  sid: string;
+  token: string;
+  from: string;
+  to: string;
+  prefix: string;
+  channel: AlertChannel;
+  lead: LeadRow;
+}): Promise<{ to: string; ok: boolean; status: string }> {
+  const { sid, token, from, to, prefix, channel, lead } = input;
   const body = new URLSearchParams({
     From: `${prefix}${from}`,
     To: `${prefix}${to}`,
@@ -244,13 +290,13 @@ export async function sendPhoneAlert(lead: LeadRow): Promise<AlertOutcome> {
 
     if (!response.ok) {
       return {
-        channel: "sms",
+        to,
         ok: false,
         status: `twilio ${response.status}${payload.code ? ` (${payload.code})` : ""}: ${payload.message ?? "unknown"}`,
       };
     }
-    return { channel: "sms", ok: true, status: `${channel} ${payload.status ?? "queued"} ${payload.sid ?? ""}`.trim() };
+    return { to, ok: true, status: `${channel} ${payload.status ?? "queued"} ${payload.sid ?? ""}`.trim() };
   } catch (error) {
-    return { channel: "sms", ok: false, status: `twilio request failed: ${(error as Error).message}` };
+    return { to, ok: false, status: `twilio request failed: ${(error as Error).message}` };
   }
 }

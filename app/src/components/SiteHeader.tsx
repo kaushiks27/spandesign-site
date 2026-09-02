@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { AppPathname } from "@/i18n/routing";
 import { LanguageToggle } from "@/components/LanguageToggle";
+import { NavMenus } from "@/components/NavMenus";
 import { BRANCHES, PRODUCTS } from "@/lib/content";
 
 /**
@@ -16,9 +17,13 @@ import { BRANCHES, PRODUCTS } from "@/lib/content";
  * pages, and there was no mobile nav at all before: below `md` the site had no
  * way to reach any page but the home page.
  *
- * Both menus are native `<details>` disclosures. No JavaScript ships for the
- * navigation, they are keyboard operable and correctly announced for free, and
- * they cannot break the way a hover-only dropdown breaks on a touch screen.
+ * The mobile menu is still a native `<details>`: it is one disclosure with
+ * nothing to coordinate, so it needs no JavaScript to behave correctly.
+ *
+ * The two desktop menus are not, as of S-5. Two independent `<details>` could
+ * both be open at once and their panels overlapped on screen; coordinating them
+ * needs shared state, so they moved into `NavMenus`, which is the only client
+ * component in the header. See that file for the behaviour.
  */
 export function SiteHeader() {
   const t = useTranslations("nav");
@@ -60,12 +65,12 @@ export function SiteHeader() {
 
         <nav aria-label={t("primary")} className="hidden md:block">
           <ul className="flex list-none items-center gap-7 p-0">
-            <li>
-              <DisclosureMenu label={t("products")} links={productLinks} />
-            </li>
-            <li>
-              <DisclosureMenu label={t("branches")} links={branchLinks} />
-            </li>
+            <NavMenus
+              menus={[
+                { key: "products", label: t("products"), links: productLinks },
+                { key: "branches", label: t("branches"), links: branchLinks },
+              ]}
+            />
             <li>
               <Link href="/references" className="text-sm text-ink-70 transition-colors duration-[var(--dur-fast)] hover:text-ink">
                 {t("references")}
@@ -110,42 +115,6 @@ export function SiteHeader() {
         </div>
       </div>
     </header>
-  );
-}
-
-function DisclosureMenu({
-  label,
-  links,
-}: {
-  label: string;
-  links: Array<{ href: AppPathname; label: string }>;
-}) {
-  return (
-    <details className="group relative">
-      <summary className="flex cursor-pointer items-center gap-1.5 text-sm text-ink-70 transition-colors duration-[var(--dur-fast)] hover:text-ink">
-        {label}
-        <span
-          aria-hidden="true"
-          className="transition-transform duration-[var(--dur-fast)] ease-[var(--ease-out)] group-open:rotate-180 motion-reduce:transition-none"
-        >
-          <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
-            <path d="M1 1l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-          </svg>
-        </span>
-      </summary>
-      <ul className="absolute left-0 top-[calc(100%+0.75rem)] z-50 grid w-64 list-none gap-0.5 rounded-[var(--radius-lg)] border border-ink-15 bg-paper p-2 shadow-lg">
-        {links.map((link) => (
-          <li key={link.href}>
-            <Link
-              href={link.href}
-              className="block rounded-[var(--radius-sm)] px-3 py-2 text-sm text-ink-70 transition-colors duration-[var(--dur-fast)] hover:bg-paper-off hover:text-ink"
-            >
-              {link.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </details>
   );
 }
 

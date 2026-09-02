@@ -123,7 +123,17 @@ export function SiteFooter() {
             </a>
             .
           </p>
-          <p className="mt-6 text-sm text-ink-50">{t("rights")}</p>
+          <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-ink-50">
+            <span>{t("rights")}</span>
+            {/* S-5. The privacy statement is reachable from every page, which is
+                where a visitor looks for it and where a regulator expects it. */}
+            <Link
+              href="/privacy"
+              className="text-brand-text underline-offset-4 hover:text-brand-deep hover:underline"
+            >
+              {t("privacy")}
+            </Link>
+          </p>
         </div>
       </div>
     </footer>

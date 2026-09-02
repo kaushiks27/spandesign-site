@@ -7,7 +7,7 @@ import { ContactBlock } from "@/components/ContactBlock";
 import { PageHero } from "@/components/PageHero";
 import { Quiz } from "@/components/Quiz";
 import type { Locale } from "@/i18n/routing";
-import { localeAlternates } from "@/lib/metadata";
+import { pageSeo } from "@/lib/metadata";
 
 /**
  * Contact, and since S-4 the home of the quiz.
@@ -31,11 +31,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "contactPage" });
-  return {
+  return pageSeo({
+    href: "/contact",
+    locale,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: localeAlternates("/contact"),
-  };
+  });
 }
 
 export default function ContactPage({

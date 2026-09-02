@@ -9,7 +9,7 @@ import { ProductTiles } from "@/components/ProductTiles";
 import { BranchTiles } from "@/components/BranchTiles";
 import { ProofStrip } from "@/components/ProofStrip";
 import { ContactBlock } from "@/components/ContactBlock";
-import { localeAlternates } from "@/lib/metadata";
+import { pageSeo } from "@/lib/metadata";
 
 /**
  * Home page (S-1).
@@ -25,11 +25,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
-  return {
+  return pageSeo({
+    href: "/",
+    locale,
     title: t("title"),
     description: t("description"),
-    alternates: localeAlternates("/"),
-  };
+  });
 }
 
 export default function HomePage({

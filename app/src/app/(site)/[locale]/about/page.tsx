@@ -8,7 +8,7 @@ import { PageHero } from "@/components/PageHero";
 import { ProseSection } from "@/components/ProseSection";
 import type { Locale } from "@/i18n/routing";
 import { getPageImage } from "@/lib/content";
-import { localeAlternates } from "@/lib/metadata";
+import { pageSeo } from "@/lib/metadata";
 
 /**
  * About. Dutch URL `/over-ons`, identical to the WordPress one.
@@ -32,11 +32,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "aboutPage" });
-  return {
+  return pageSeo({
+    href: "/about",
+    locale,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: localeAlternates("/about"),
-  };
+  });
 }
 
 export default function AboutPage({

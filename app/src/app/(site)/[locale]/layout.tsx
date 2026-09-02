@@ -6,6 +6,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { JsonLd } from "@/components/JsonLd";
+import { organizationLd, websiteLd } from "@/lib/jsonld";
+import { ROBOTS_META, SITE_URL } from "@/lib/seo";
 import "../../globals.css";
 
 /**
@@ -37,8 +40,16 @@ export async function generateMetadata({
   // would have been wrong for all thirteen pages S-2 added. Each page builds its
   // own from `lib/metadata.ts`.
   return {
+    // Every relative url in any page's metadata resolves against this. It is the
+    // same constant the canonicals, the sitemap and the JSON-LD are built from,
+    // so there is exactly one place the site's own address is written down.
+    metadataBase: new URL(SITE_URL),
     title: t("title"),
     description: t("description"),
+    // Repeated per page by `pageSeo`, and set here as well so a page that ships
+    // without calling it still inherits the right answer. On the fly.dev preview
+    // host this is what keeps the staging copy out of Google.
+    robots: ROBOTS_META,
   };
 }
 
@@ -57,6 +68,22 @@ export default async function LocaleLayout({
 
   const t = await getTranslations({ locale, namespace: "nav" });
 
+  // The two nodes every page shares. They live in the layout rather than in
+  // nine pages so the company's address is stated once, and every page's own
+  // Service / FAQPage / CreativeWork node can just reference it by @id.
+  const tc = await getTranslations({ locale, namespace: "contact" });
+  const tm = await getTranslations({ locale, namespace: "meta" });
+  const siteNodes = [
+    organizationLd({
+      street: tc("street"),
+      postcode: tc("postcode"),
+      phone: tc("phone"),
+      email: tc("email"),
+      description: tm("description"),
+    }),
+    websiteLd(locale),
+  ];
+
   return (
     // The `lang` attribute is derived from the route, never hardcoded. The site
     // we replace ships `<html lang="en">` on Dutch pages (known issue #3); this
@@ -71,6 +98,7 @@ export default async function LocaleLayout({
           >
             {t("skipToContent")}
           </a>
+          <JsonLd nodes={siteNodes} />
           <SiteHeader />
           <main id="main">{children}</main>
           <SiteFooter />

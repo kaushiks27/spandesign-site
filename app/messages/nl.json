@@ -204,7 +204,8 @@
     "companyHeading": "Bedrijf",
     "sitemapLabel": "Overzicht van de site",
     "consumerLine": "Een spanplafond bij u thuis? Wij werken voor bedrijven, maar u kunt plafonds en wanden in het echt zien in de showroom van Wuijts Wooncomfort aan de woonboulevard AaBe-fabriek in Tilburg:",
-    "consumerLinkLabel": "Wuijts Wooncomfort"
+    "consumerLinkLabel": "Wuijts Wooncomfort",
+    "privacy": "Privacyverklaring"
   },
   "productPages": {
     "eyebrow": "Product",
@@ -662,5 +663,90 @@
     "photoAltNoCity": "{name}: foto {n} van {total}",
     "relatedHeading": "Andere projecten",
     "allLink": "Alle referenties"
+  },
+  "privacyPage": {
+    "metaTitle": "Privacyverklaring | SPANdesign",
+    "metaDescription": "Welke gegevens SPANdesign bewaart als u de vragenlijst invult, waar ze staan, wie ze verder ziet en hoe u ze laat verwijderen.",
+    "eyebrow": "Privacy",
+    "heading": "Privacyverklaring",
+    "lead": "Zolang u alleen leest, legt deze site niets over u vast. Vult u de vragenlijst in, dan bewaren wij uw antwoorden en uw contactgegevens, want anders kunnen wij u niet antwoorden.",
+    "updated": "Laatst bijgewerkt op 1 september 2026.",
+    "sections": [
+      {
+        "heading": "Wie wij zijn",
+        "body": [
+          "SPANdesign BV, Ringbaan Oost 94, 5013 CD Tilburg. Telefoon 013 52 11 087, e-mail info@spandesign.nl.",
+          "Wij bepalen wat er met de gegevens gebeurt die via deze site binnenkomen, en u kunt ons daarop aanspreken."
+        ]
+      },
+      {
+        "heading": "Wat wij bewaren",
+        "body": [
+          "Alleen wat u zelf invult in de vragenlijst op de contactpagina, plus een paar technische velden die bij die inzending horen."
+        ],
+        "items": [
+          "Uw naam, bedrijf, e-mailadres en telefoonnummer.",
+          "Uw antwoorden over de ruimte, het soort gebouw, de fase van het project en de termijn.",
+          "De score die de site aan uw aanvraag geeft en de reden daarbij, zodat wij kunnen zien waarom een aanvraag hoog of laag uitkomt en die zo nodig corrigeren.",
+          "De pagina waarvandaan u de vragenlijst verstuurde, en het tijdstip.",
+          "Een versleutelde weergave van uw IP-adres. Die versleuteling werkt maar een kant op, dus wij kunnen er geen adres uit terughalen. Hij staat er om te voorkomen dat iemand het formulier honderden keren achter elkaar verstuurt.",
+          "Uw toestemming, met het moment waarop u die gaf."
+        ]
+      },
+      {
+        "heading": "Waarvoor wij het gebruiken",
+        "body": [
+          "Om uw aanvraag te beantwoorden en een voorstel te maken. Verder niets.",
+          "Wij verkopen uw gegevens niet door en wij sturen geen nieuwsbrief waar u niet om heeft gevraagd."
+        ]
+      },
+      {
+        "heading": "Waar de gegevens staan",
+        "body": [
+          "De database staat bij Fly.io in Amsterdam.",
+          "De e-mail en het tekstbericht die wij van uw aanvraag krijgen, lopen via twee Amerikaanse aanbieders. Die twee berichten verlaten dus de Europese Unie. Zij verwerken de gegevens alleen in onze opdracht en gebruiken ze niet voor zichzelf."
+        ],
+        "items": [
+          "Resend, voor de e-mail waarmee uw aanvraag bij ons binnenkomt.",
+          "Twilio, voor het bericht dat wij op de telefoon krijgen zodat een aanvraag niet blijft liggen."
+        ]
+      },
+      {
+        "heading": "Cookies en meten",
+        "body": [
+          "Deze site zet geen cookies. Er staat geen Google Analytics op, geen advertentiepixel en geen chatwidget. Het lettertype komt van onze eigen server, dus ook daarvoor gaat er geen verzoek naar een andere partij.",
+          "Onze webserver houdt wel gewone technische logs bij, zoals elke webserver, en daar staat het IP-adres van een verzoek in. Die logs gebruiken wij om storingen te vinden, niet om bezoekers te volgen."
+        ]
+      },
+      {
+        "heading": "Hoe lang wij het bewaren",
+        "body": [
+          "Wij bewaren een aanvraag zolang wij met u over het project in gesprek zijn, en daarna nog twee jaar, zodat wij een oud voorstel kunnen terugvinden. Daarna verwijderen wij hem.",
+          "Vraagt u eerder om verwijdering, dan doen wij dat."
+        ]
+      },
+      {
+        "heading": "Wat u kunt vragen",
+        "body": [
+          "Stuur een mail naar info@spandesign.nl en wij reageren binnen een maand. U kunt ons vragen om:"
+        ],
+        "items": [
+          "te laten zien welke gegevens wij van u hebben,",
+          "een fout te corrigeren,",
+          "uw gegevens te verwijderen,",
+          "uw gegevens in een leesbaar bestand mee te geven,",
+          "te stoppen met het gebruik ervan."
+        ],
+        "after": [
+          "Bent u het niet eens met wat wij doen, dan kunt u klagen bij de Autoriteit Persoonsgegevens."
+        ]
+      },
+      {
+        "heading": "Wijzigingen",
+        "body": [
+          "Verandert er iets aan deze verklaring, dan passen wij de datum bovenaan aan."
+        ]
+      }
+    ]
   }
 }

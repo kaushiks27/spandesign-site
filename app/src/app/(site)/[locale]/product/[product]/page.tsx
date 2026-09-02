@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { PageHero } from "@/components/PageHero";
 import { ProjectList } from "@/components/ProjectList";
@@ -18,7 +19,9 @@ import {
   PRODUCTS,
   type Product,
 } from "@/lib/content";
-import { localeAlternates } from "@/lib/metadata";
+import { getPathname } from "@/i18n/navigation";
+import { serviceLd } from "@/lib/jsonld";
+import { pageSeo } from "@/lib/metadata";
 
 /**
  * The four product pages (locked default L5).
@@ -48,11 +51,15 @@ export async function generateMetadata({
   const { locale, product } = await params;
   if (!isProduct(product)) return {};
   const t = await getTranslations({ locale, namespace: `productPages.${product}` });
-  return {
+  return pageSeo({
+    href: `/product/${product}` as AppPathname,
+    locale,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: localeAlternates(`/product/${product}` as AppPathname),
-  };
+    // The same photograph the page leads with, so the link preview and the page
+    // show the same room.
+    image: getPageImage(`product-${product}`)?.file,
+  });
 }
 
 export default function ProductPage({
@@ -82,8 +89,26 @@ function ProductPageBody({ product }: { product: Product }) {
     PRODUCTS.map((p) => [p, tp(`${p}.name`)]),
   ) as Record<Product, string>;
 
+  const locale = useLocale() as Locale;
+  const pathname = getPathname({ href: `/product/${product}` as AppPathname, locale });
+
   return (
     <>
+      {/* What SPANdesign will come and do for you, as a machine-readable claim.
+          `provider` is an @id reference to the LocalBusiness node the layout
+          emits, so the company's address is not restated here. */}
+      <JsonLd
+        nodes={[
+          serviceLd({
+            name: tp(`${product}.name`),
+            description: t("metaDescription"),
+            pathname,
+            locale,
+            image: image?.file,
+          }),
+        ]}
+      />
+
       <Breadcrumbs
         label={tn("breadcrumb")}
         trail={[{ href: "/", label: tn("homeShort") }]}

@@ -78,6 +78,21 @@
 
   --measure: 68ch;            /* Max line length for body copy.               */
   --container: 78rem;
+  --panel: 24rem;             /* Narrow single-column panel: the admin login. */
+
+  /* WHY --panel EXISTS INSTEAD OF `max-w-sm`.
+     
+     The --spacing-* block below names its steps sm / md / lg, and Tailwind 4
+     resolves those names for EVERY spacing-based utility, `max-w-` included.
+     So `max-w-sm` compiled to `max-width: var(--space-sm)`, which is 12px, and
+     the admin login collapsed to a column one word wide with a circular
+     button; `max-w-md` did the same to the notice panel at 16px. Defining a
+     `--container-*` namespace does not reclaim the names: spacing wins.
+     
+     The named max-width scale is therefore unusable in this codebase, and
+     `design-tokens.test.ts` fails the build if anyone reaches for it. Every
+     width here is an explicit token, which is what the rest of the site
+     already does (`max-w-[var(--container)]`, `max-w-[var(--measure)]`). */
 
   --radius-sm: 0.375rem;
   --radius-md: 0.625rem;
@@ -308,4 +323,51 @@ time,
   width: 1px;
   height: 1px;
   overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Desktop navigation panel (S-5, components/NavMenus.tsx).
+
+   apple-design §7: a panel is anchored to the control that opened it, so it
+   scales out of the trigger rather than appearing from nowhere. §12: a surface
+   materialises, it does not merely fade, so scale and opacity move together.
+
+   The closed state is opacity 0 plus `inert` (set in the component) rather than
+   display:none, because the links have to stay in the served HTML for a
+   crawler. `visibility` is what stops a closed panel intercepting a click, and
+   it is delayed to the end of the exit so the panel is still visible while it
+   leaves.
+
+   Exit is faster than enter. A menu the visitor has dismissed should get out of
+   the way; one they are opening is the thing they want to look at.
+-------------------------------------------------------------------------- */
+
+.nav-panel {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-0.375rem) scale(0.97);
+  transform-origin: top left;
+  transition:
+    opacity var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out),
+    visibility 0s linear var(--dur-fast);
+}
+
+.nav-panel[data-open] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out),
+    visibility 0s;
+}
+
+/* The global reduce rule already collapses the durations. Dropping the
+   transform as well makes the remaining change a pure appearance rather than a
+   1-frame jump in position (apple-design §14). */
+@media (prefers-reduced-motion: reduce) {
+  .nav-panel {
+    transform: none;
+  }
 }

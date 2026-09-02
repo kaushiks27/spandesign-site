@@ -8,7 +8,7 @@ import { PageHero } from "@/components/PageHero";
 import { ReferencesGrid } from "@/components/ReferencesGrid";
 import type { Locale } from "@/i18n/routing";
 import { getProjects } from "@/lib/content";
-import { localeAlternates } from "@/lib/metadata";
+import { pageSeo } from "@/lib/metadata";
 import { toGridItems } from "@/lib/project-cards";
 
 /**
@@ -25,11 +25,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "referencesPage" });
-  return {
+  return pageSeo({
+    href: "/references",
+    locale,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: localeAlternates("/references"),
-  };
+  });
 }
 
 export default function ReferencesPage({

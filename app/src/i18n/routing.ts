@@ -81,6 +81,13 @@ export const pathnames = {
   "/faq": { nl: "/faq", en: "/faq" },
   "/downloads": { nl: "/downloads", en: "/downloads" },
   "/contact": { nl: "/contact", en: "/contact" },
+
+  /**
+   * S-5. The only page here with no WordPress ancestor, so rule 1 does not
+   * apply and rule 2 does: the Dutch slug is the word a Dutch visitor looks for
+   * in a footer, the English slug is the English one.
+   */
+  "/privacy": { nl: "/privacyverklaring", en: "/privacy" },
 } as const;
 
 export const routing = defineRouting({
@@ -88,6 +95,19 @@ export const routing = defineRouting({
   defaultLocale: "nl",
   localePrefix: "as-needed",
   localeDetection: false,
+  /**
+   * S-5. next-intl sets a `NEXT_LOCALE` cookie by default, and this site was
+   * setting one on every visit to `/`. With `localeDetection: false` nothing
+   * ever reads it: the language comes from the url, which is the whole point of
+   * L15. A cookie that is written and never read is not a privacy problem so
+   * much as a claim we would then have to make on the privacy page about
+   * something that does nothing.
+   *
+   * So it is off, and `/privacyverklaring` can say the site sets no cookies at
+   * all and be exactly true. Verified by `curl -I`, not by reading this line
+   * (L9): the response carries no `set-cookie` header in either language.
+   */
+  localeCookie: false,
   pathnames,
 });
 

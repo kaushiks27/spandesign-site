@@ -1,4 +1,6 @@
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import type { AppPathname } from "@/i18n/routing";
 import { PRODUCTS } from "@/lib/content";
 
 /**
@@ -37,7 +39,14 @@ export function ProductTiles() {
         <ul className="mt-12 grid list-none grid-cols-1 items-stretch gap-px overflow-hidden rounded-[var(--radius-lg)] border border-ink-15 bg-ink-15 p-0 sm:grid-cols-2 lg:grid-cols-4">
           {PRODUCTS.map((product, index) => (
             <li key={product} className="h-full">
-              <article className="flex h-full flex-col bg-paper p-7">
+              {/* `relative` plus the heading link's `after:absolute after:inset-0`
+                  is the card-link pattern: the whole tile is the click target
+                  and the accessible name is just the product name, rather than
+                  the number, the body copy and the word "View" read out as one
+                  long link. Until S-5 there was no link here at all. The tile
+                  was styled to look clickable, the "View" affordance was a
+                  <span>, and all four did nothing. */}
+              <article className="relative flex h-full flex-col bg-paper p-7 transition-colors duration-[var(--dur-fast)] hover:bg-paper-off">
                 {/* The index is decorative numbering, so it is aria-hidden and
                     tabular so the digits do not shift between tiles. */}
                 {/* --brand is 4.03:1 on white and this is 14px, so it must use
@@ -55,10 +64,18 @@ export function ProductTiles() {
                   className="mt-5 text-lg font-semibold text-ink"
                   style={{ letterSpacing: "var(--tracking-title)" }}
                 >
-                  {t(`${product}.name`)}
+                  <Link
+                    href={`/product/${product}` as AppPathname}
+                    className="after:absolute after:inset-0 after:content-['']"
+                  >
+                    {t(`${product}.name`)}
+                  </Link>
                 </h3>
                 <p className="mt-3 text-sm text-ink-70">{t(`${product}.body`)}</p>
-                <span className="mt-auto pt-6 text-sm font-medium text-brand-text">
+                {/* Decorative: the heading above is the real link, and this
+                    would otherwise be a second link to the same place, which a
+                    screen reader announces twice. */}
+                <span aria-hidden="true" className="mt-auto pt-6 text-sm font-medium text-brand-text">
                   {t("cta")}
                 </span>
               </article>

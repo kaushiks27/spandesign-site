@@ -8,7 +8,7 @@ import { DownloadList } from "@/components/DownloadList";
 import { PageHero } from "@/components/PageHero";
 import type { Locale } from "@/i18n/routing";
 import { getDownloadsByGroup, type DownloadGroup } from "@/lib/content";
-import { localeAlternates } from "@/lib/metadata";
+import { pageSeo } from "@/lib/metadata";
 
 /**
  * Downloads. Dutch URL `/downloads`, identical to the WordPress one, and the old
@@ -27,11 +27,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "downloadsPage" });
-  return {
+  return pageSeo({
+    href: "/downloads",
+    locale,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: localeAlternates("/downloads"),
-  };
+  });
 }
 
 export default function DownloadsPage({
