@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { HeroLens } from "@/components/HeroLens";
 import { HERO_VIDEO } from "@/lib/hero";
 
 /**
@@ -34,6 +35,13 @@ export function Hero() {
         sizes="100vw"
         className="object-cover object-center"
       />
+
+      {/* P-5: the GetLayers Scene `lens-refraction`, over our own two rooms.
+          It renders nothing at all under reduced motion, without a fine
+          pointer, or below 1024px, and the poster above stays the hero on all
+          three - so the poster is always the first paint and always the
+          fallback, and three.js never loads on a phone. */}
+      <HeroLens />
 
       {HERO_VIDEO.available ? (
         <video

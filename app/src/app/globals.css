@@ -593,10 +593,10 @@ time,
   .hero-scrim {
     background: linear-gradient(
       to top,
-      rgb(29 29 27 / 0.50) 0%,
-      rgb(29 29 27 / 0.20) 30%,
-      rgb(29 29 27 / 0.16) 72%,
-      rgb(29 29 27 / 0.12) 100%
+      rgb(29 29 27 / 0.42) 0%,
+      rgb(29 29 27 / 0.12) 30%,
+      rgb(29 29 27 / 0.10) 72%,
+      rgb(29 29 27 / 0.08) 100%
     );
   }
 
@@ -618,9 +618,9 @@ time,
     background: linear-gradient(
       to right,
       rgb(29 29 27 / 0.62) 0%,
-      rgb(29 29 27 / 0.60) 58%,
-      rgb(29 29 27 / 0.30) 72%,
-      rgb(29 29 27 / 0) 84%
+      rgb(29 29 27 / 0.61) 46%,
+      rgb(29 29 27 / 0.28) 62%,
+      rgb(29 29 27 / 0) 74%
     );
     -webkit-mask-image: linear-gradient(
       to top,

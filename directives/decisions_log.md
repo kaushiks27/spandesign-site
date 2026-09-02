@@ -300,3 +300,45 @@ caption are block `<p>`s whose boxes span the container while their sentences do
 toward.
 
 **Locked as B3-L14.**
+
+## 02-09-2026 — P-5 built: `lens-refraction` is the hero (B3-L15)
+
+**Kaushik chose "lens-refraction straight away"** over the gated prototype, after being told the three costs up
+front. That is his call and it was reaffirmed, so the full thing is built rather than a trial.
+
+**Why the asset is usable at all.** Its contract: "the scene is two photographic interior planes seen through a
+glass lens ... re-skinning means replacing the two images, not tinting." So it carries SPANdesign rooms, not stock
+ones. It is the only Scene of 114 that can.
+
+**The two rooms.** Back plane: Ooghduyne, the room the hero already showed, so the Dutch subline about a swimming
+pool still matches the picture. Floating card: RMR Moergestel, a high-gloss stretch ceiling over an upholstered
+stretched wall (`products: ["spanplafond"]`). Interpolis was built first and rejected on sight: all three of its
+frames are the same "Zeehuis" signage wall, and in the lens the lettering reads as another company's sign.
+Kaushik reviewed RMR and kept it.
+
+**Three things the scene shipped without, all added:**
+1. `prefers-reduced-motion` — zero handling in the source. The scene now never starts, and the poster is the hero,
+   the same choice L6 made for the hero video.
+2. A touch fallback — `pointermove` only, and "the lens follows the pointer, and that IS the interaction". Rather
+   than invent an ambient drift in a layer the contract preserves, the scene does not mount without a fine pointer.
+3. Vendoring — the source pulls three.js from unpkg and its `.glb` from raw.githubusercontent.com. Both are now
+   ours: `three@0.170.0` as a dependency, the mesh de-DRACO'd at build time (dropping a 279 KB wasm decoder plus a
+   57 KB wrapper for 143 KB of geometry that gzips to 57).
+
+**One deliberate departure from the preserved composition, and why.** The scene's back plane is 4 x 5.266 world
+units, an island in a full-screen canvas. In our wide, short hero that left bare ground either side and a hard
+vertical edge — Kaushik: "empty background and sharp corners are bugging me". The back plane now covers the frame,
+oversized 1.12x to hide its own parallax drift and re-measured on resize. The floating card keeps its shipped 3x3
+and gained a corner radius.
+
+**A bug Kaushik caught that I introduced.** Rounding the card's corners with `transparent: true` made it invisible
+to the lens: three builds the transmission render target from opaque objects only, so the glass refracted straight
+past the card to the plane behind. Corners are now cut with `discard` and the card stays opaque.
+
+**Measured.** Hero contrast over the rendered scene, sampled under the glyphs: every run 6.72:1 to 10.48:1 at 1280
+and 1440, against 4.5 (3.0 for the display). Gates proven in bytes: desktop pays 648 KB for the scene, every gated
+case under 1 KB. Site sweep still 0 contrast failures, `scrollWidth == clientWidth`, all images complete. The proof
+stack is unaffected: 8 probe combinations, no failures. `pnpm verify` exit 0.
+
+**Owed:** Lighthouse on the home page, which now covers the pile AND the hero (B3-L14 accepted that), the deploy,
+and `/review-animations`.
