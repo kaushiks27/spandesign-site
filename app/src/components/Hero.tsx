@@ -52,20 +52,19 @@ tabIndex={-1}
         </video>
       ) : null}
 
-      {/* Scrim.
-          Full --scrim strength (0.65) across the whole band the text occupies,
-          then fading above it so the ceiling still reads as a photograph. A flat
-          0.65 over the entire frame passes contrast but flattens the image, and
-          the image is the reason a buyer stays. The 76% stop sits above the
-          eyebrow, which is the topmost text in this section; measured, not guessed. */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-0"
-        style={{
-          background:
-            "linear-gradient(to top, rgb(29 29 27 / 0.82) 0%, var(--scrim) 40%, var(--scrim) 76%, rgb(29 29 27 / 0.28) 90%, rgb(29 29 27 / 0.14) 100%)",
-        }}
-      />
+      {/* Scrim, in two layers (P-5). Both live in globals.css, which carries the
+          measurements and the arithmetic behind the alphas.
+
+          `.hero-scrim` is the veil: the vertical shape this hero always had,
+          heaviest at the foot under the caption. Below 1024px it is still the
+          full 0.65 band, unchanged, because the copy spans 72 to 94% of the
+          width there and there is no column to clear toward.
+
+          `.hero-wash` only exists from 1024px up, where the widest line ends at
+          53.8%. It carries the contrast under the copy so the veil does not have
+          to carry it across the whole frame, which is what was dimming the room. */}
+      <div aria-hidden="true" className="hero-scrim absolute inset-0" />
+      <div aria-hidden="true" className="hero-wash absolute inset-0" />
 
       <div className="relative mx-auto flex min-h-[85svh] w-full max-w-[var(--container)] flex-col justify-end px-6 pb-16 pt-32 sm:px-8 sm:pb-20 lg:pb-24">
         <p

@@ -268,3 +268,35 @@ returned the `cards-almanac` card (light tone, luxe/calm, `role: cards`, tags st
    Michael approves go-live on his phone, so the phone gets the design, not a fallback.
 
 **Locked as B3-L13** in the batch 3 slicing plan.
+
+## 02-09-2026 — P-5 intent lock (hero scrim)
+
+**Raised by Kaushik** with a screenshot at `02092026_landing_page/bugs/image.png`, asking what the P-3a lens says
+about the landing page. Known issue #15.
+
+**The finding, measured on that real browser rendering rather than a headless capture (L32):** `hero-poster.jpg` is
+a bright photograph (mean luminance 180/255, its ceiling 189). The page shows it at **105**. The left third, where
+every word of copy sits, measures 110; the right third, which carries no text at all, measures **102.5**. The scrim
+holds a flat 0.65 across the full width, so two thirds of the frame are dimmed to protect text that occupies one.
+The 0.65 value is not wrong — S-1 measured it as what white text needs over a blown-out white ceiling — applying it
+where there is no text is.
+
+**Ruled out before proposing, wearing the same lens:** no GetLayers asset belongs in the hero. `hero-mirror-hall`
+was already rejected at P-3a for putting a ripple over a photograph, and `shoal` was picked precisely because it
+works where there is no photograph to compete with. Adding either decorates around the actual problem.
+
+**Q P-5.1 — how should the hero stop dimming the room?** → **Directional scrim.** Keep full strength under the copy,
+fade horizontally across the frame. No new dependency, no layout change, and the existing contrast sweep re-measures
+it. Rejected: a vibrancy panel behind the copy (strongest guarantee, but a visible panel and a real composition
+change on the one screen S-1 settled); reframing the crop (cheapest, but treats the symptom and leaves the ceiling dim).
+
+**Q P-5.2 — sequencing?** → **Hero slice now, deploy P-3b and P-5 together.** Accepted consequence, stated before
+the choice: P-4's Lighthouse number then covers two changes at once and cannot attribute a regression to one of them.
+
+**The breakpoint is measured, not chosen.** Glyph extent (a Range over the text nodes, because the eyebrow and the
+caption are block `<p>`s whose boxes span the container while their sentences do not): 375px **93.6%**, 390px 93.8%,
+768px 71.7%, 1024px **53.8%**, 1280px 44.3%, 1440px 44.9%, 1280 /en 42.8%. So the horizontal clear applies at
+**≥1024px only**. Below that the hero renders exactly as it does today, because there is no dark column to clear
+toward.
+
+**Locked as B3-L14.**

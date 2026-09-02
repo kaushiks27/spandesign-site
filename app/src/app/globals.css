@@ -546,3 +546,95 @@ time,
     will-change: auto;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Hero scrim (P-5).
+
+   The problem it fixes, measured on the rendered page: `hero-poster.jpg` is a
+   bright photograph (mean luminance 180/255, its ceiling 189) and the hero was
+   showing it at 105, because one gradient held a flat --scrim (0.65) across the
+   FULL WIDTH while the copy occupies a column. The two thirds carrying no text
+   measured 102.5 against the copy third's 110 - dimmed just as hard, for nothing.
+
+   The 0.65 is not the mistake. S-1 measured it as what white text needs over a
+   blown-out white ceiling, and 0.55 fails at 3.79:1. So it is kept where the
+   text is and released where the text is not.
+
+   Two layers, because CSS composites gradients OVER each other and two dark
+   layers can only ever get darker: a light veil for depth across the whole
+   frame, plus a wash over the copy column. Their composite under text is
+   1 - (1 - 0.18)(1 - 0.60) = 0.672, which is at or above what shipped before.
+-------------------------------------------------------------------------- */
+
+.hero-scrim {
+  background: linear-gradient(
+    to top,
+    rgb(29 29 27 / 0.82) 0%,
+    var(--scrim) 40%,
+    var(--scrim) 76%,
+    rgb(29 29 27 / 0.28) 90%,
+    rgb(29 29 27 / 0.14) 100%
+  );
+}
+
+.hero-wash {
+  display: none;
+}
+
+/* Only from 1024px up, and the breakpoint is measured rather than picked. The
+   rightmost glyph or CTA pill in the hero reaches 93.6% of the viewport at
+   375px, 71.7% at 768px, 53.8% at 1024px and 44.3% at 1280px. Below 1024 there
+   is no column to clear toward, so the hero renders exactly as it did before
+   and mobile is untouched. */
+@media (min-width: 1024px) {
+  /* The veil. Keeps the vertical shape - heavier at the foot under the caption,
+     lightest at the top where the ceiling is - at roughly a quarter of the old
+     strength, so the room reads as a photograph again. */
+  .hero-scrim {
+    background: linear-gradient(
+      to top,
+      rgb(29 29 27 / 0.50) 0%,
+      rgb(29 29 27 / 0.20) 30%,
+      rgb(29 29 27 / 0.16) 72%,
+      rgb(29 29 27 / 0.12) 100%
+    );
+  }
+
+  /* The wash. Full strength across the copy column, gone by 84%. The widest
+     line at this breakpoint ends at 53.8%, so 58% holds it with margin before
+     the fade even begins.
+
+     It is also masked vertically, and that is not a refinement - without it the
+     first version of this measured DARKER than what it replaced on the left two
+     thirds (102.8 -> 89.0 and 90.7 -> 83.3 at 1280), because a purely horizontal
+     wash also covers the sky above the headline, which the old gradient
+     deliberately left bright. The topmost text is the eyebrow, measured at 75.3%
+     of the hero height at 1280 and 1440 and 79.7% at 1024, so the wash holds at
+     full strength to 82% and only weakens above that. It weakens rather than
+     vanishing, so a shorter viewport that pushes the eyebrow higher still gets
+     help from it, with the veil underneath as the floor. */
+  .hero-wash {
+    display: block;
+    background: linear-gradient(
+      to right,
+      rgb(29 29 27 / 0.62) 0%,
+      rgb(29 29 27 / 0.60) 58%,
+      rgb(29 29 27 / 0.30) 72%,
+      rgb(29 29 27 / 0) 84%
+    );
+    -webkit-mask-image: linear-gradient(
+      to top,
+      #000 0%,
+      #000 82%,
+      rgb(0 0 0 / 0.35) 94%,
+      rgb(0 0 0 / 0.25) 100%
+    );
+    mask-image: linear-gradient(
+      to top,
+      #000 0%,
+      #000 82%,
+      rgb(0 0 0 / 0.35) 94%,
+      rgb(0 0 0 / 0.25) 100%
+    );
+  }
+}
