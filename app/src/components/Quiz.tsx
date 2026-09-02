@@ -282,7 +282,10 @@ export function Quiz() {
             <span data-numeric>{t("progress", { current: step + 1, total: STEPS.length })}</span>
           </p>
           <div className="mt-3 h-1 w-full overflow-hidden rounded-full bg-ink-15" aria-hidden="true">
-            <div className="progress-fill h-full rounded-full bg-brand" style={{ width: `${progress}%` }} />
+            <div
+              className="progress-fill h-full w-full bg-brand"
+              style={{ transform: `scaleX(${progress / 100})` }}
+            />
           </div>
         </div>
 

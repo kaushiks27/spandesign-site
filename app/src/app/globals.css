@@ -105,6 +105,7 @@
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-press: 100ms;         /* Feedback on pointer-down, never on release.  */
   --dur-fast: 180ms;
+  --dur-menu: 220ms;         /* Dropdowns/selects sit in a 150-250ms band.   */
   --dur-base: 320ms;
   --dur-slow: 520ms;
 }
@@ -309,9 +310,16 @@ time,
   }
 }
 
-/* The progress bar grows toward the answer, never jumps to it. */
+/* The progress bar grows toward the answer, never jumps to it.
+
+   `scaleX` on a full-width bar rather than an animated `width`: width is a
+   layout property, so every frame of the 320ms cost layout + paint + composite,
+   where a transform composites on the GPU alone (review-animations STANDARDS,
+   Performance). The track above it is `overflow-hidden rounded-full`, so the
+   track does the rounding and the scaled bar needs none of its own. */
 .progress-fill {
-  transition: width var(--dur-base) var(--ease-out);
+  transform-origin: left center;
+  transition: transform var(--dur-base) var(--ease-out);
 }
 
 /* The honeypot. Off-screen rather than display:none, because some bots skip
@@ -340,6 +348,11 @@ time,
 
    Exit is faster than enter. A menu the visitor has dismissed should get out of
    the way; one they are opening is the thing they want to look at.
+
+   The open used to run at --dur-base (320ms), which is over the 300ms UI
+   ceiling and outside the 150-250ms band a dropdown belongs in. It is
+   --dur-menu (220ms) now: still slower than the 180ms exit, so the asymmetry
+   above survives, but no longer the slowest thing in the header.
 -------------------------------------------------------------------------- */
 
 .nav-panel {
@@ -358,8 +371,8 @@ time,
   visibility: visible;
   transform: none;
   transition:
-    opacity var(--dur-base) var(--ease-out),
-    transform var(--dur-base) var(--ease-out),
+    opacity var(--dur-menu) var(--ease-out),
+    transform var(--dur-menu) var(--ease-out),
     visibility 0s;
 }
 
@@ -399,7 +412,26 @@ time,
   aspect-ratio: 4 / 3;
   margin: 0 auto var(--proof-gap);
   transform-origin: 50% 0;
-  will-change: transform, filter;
+  will-change: transform;
+}
+
+/* The buried-card dim. CONFIG.dimStep is unchanged; only how it is painted is.
+
+   It used to be `filter: brightness(1 - dimStep * b)` written inline on the
+   card every frame, which forces a filter pass over a card-sized layer on all
+   six cards for the whole scroll, and pinned a standing filter layer via
+   will-change. Compositing black at opacity `dimStep * b` is the same
+   arithmetic - both multiply each channel by (1 - dimStep * b) - and opacity
+   composites on the GPU with nothing to recompute.
+
+   Pure black, not --ink: brightness() scales toward black, so any tinted
+   overlay would shift the hue instead of only the level. */
+.proof-dim {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0);
+  opacity: 0;
+  pointer-events: none;
 }
 
 .proof-card:last-of-type {

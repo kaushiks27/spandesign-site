@@ -34,7 +34,7 @@ STATE = r"""
         top: getComputedStyle(c).top,
         offsetH: c.offsetHeight,
         inlineTransform: c.style.transform || '',
-        inlineFilter: c.style.filter || '',
+        inlineDim: c.querySelector('[data-proof-dim]')?.style.opacity || '',
         zIndex: c.style.zIndex || '',
         isIn: c.classList.contains('is-in'),
         nameOpacity: name ? getComputedStyle(name).opacity : null,
@@ -134,7 +134,7 @@ def main() -> int:
                             if moved:
                                 failures.append(f"{tag}: {len(moved)} cards still carry an "
                                                 f"inline transform under reduced motion")
-                            dim = [c_ for c_ in s["cards"] if c_["inlineFilter"]]
+                            dim = [c_ for c_ in s["cards"] if c_["inlineDim"]]
                             if dim:
                                 failures.append(f"{tag}: {len(dim)} cards still dimmed "
                                                 f"under reduced motion")
@@ -149,6 +149,12 @@ def main() -> int:
                                                 f"so the pile is not running")
                             if not any(c_["isIn"] for c_ in s["cards"]):
                                 failures.append(f"{tag}: no card has revealed")
+                            # The buried-card dim is an overlay's opacity, not a
+                            # filter on the card, so a missing overlay would now
+                            # fail silently rather than visibly.
+                            if not any(c_["inlineDim"] for c_ in s["cards"]):
+                                failures.append(f"{tag}: no card carries a dim overlay, "
+                                                f"so the buried-card dim is not running")
                             if not s["live"].strip():
                                 failures.append(f"{tag}: the live region announced nothing")
 

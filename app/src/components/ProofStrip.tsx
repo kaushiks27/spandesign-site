@@ -87,6 +87,9 @@ export function ProofStrip() {
                   <p className="proof-tagline">{card.tagline}</p>
                 ) : null}
               </div>
+              {/* Last child, so the buried-card dim covers the caption as the
+                  filter it replaces did. Driven by ProofStack, inert here. */}
+              <div className="proof-dim" data-proof-dim aria-hidden="true" />
             </Link>
           </article>
         ))}

@@ -73,6 +73,13 @@ export function ProofStack({
     );
     if (cards.length === 0) return;
 
+    // The dim overlays, resolved once. CONFIG.dimStep is applied to these as an
+    // opacity rather than to the card as `filter: brightness()`; the two are the
+    // same multiplication, but opacity does not cost a filter pass per frame.
+    const dims = cards.map((el) =>
+      el.querySelector<HTMLElement>("[data-proof-dim]"),
+    );
+
     stack.classList.add("is-armed");
 
     const n = cards.length;
@@ -114,6 +121,9 @@ export function ProofStack({
       restTops = cards.map((el, i) => {
         const t = Math.round(base + i * CONFIG.peekPx);
         el.style.setProperty("--proof-top", `${t}px`);
+        // Set here, not in update(): it is a function of DOM order alone, so
+        // rewriting it every frame was six style invalidations for no change.
+        el.style.zIndex = String(10 + i);
         return t;
       });
     }
@@ -143,17 +153,17 @@ export function ProofStack({
         const b = suffix;
         const el = cards[i];
 
+        const dim = dims[i];
         if (reduce) {
           el.style.transform = "";
-          el.style.filter = "";
+          if (dim) dim.style.opacity = "";
         } else {
           const rx = CONFIG.arriveTilt * (1 - risen[i]) - CONFIG.buriedTilt * b;
           el.style.transform =
             `perspective(${CONFIG.persp}px) translateY(${(-b * CONFIG.liftPx).toFixed(2)}px) ` +
             `rotateX(${rx.toFixed(2)}deg) scale(${(1 - CONFIG.scaleStep * b).toFixed(4)})`;
-          el.style.filter = `brightness(${(1 - CONFIG.dimStep * b).toFixed(4)})`;
+          if (dim) dim.style.opacity = (CONFIG.dimStep * b).toFixed(4);
         }
-        el.style.zIndex = String(10 + i);
 
         if (!shown[i] && tops[i] <= revealLine) {
           el.classList.add("is-in");
@@ -202,10 +212,12 @@ export function ProofStack({
       window.removeEventListener("resize", onResize);
       motionQuery.removeEventListener("change", onMotionChange);
       stack.classList.remove("is-armed");
-      cards.forEach((el) => {
+      cards.forEach((el, i) => {
         el.style.transform = "";
-        el.style.filter = "";
+        el.style.zIndex = "";
         el.classList.remove("is-in");
+        const dim = dims[i];
+        if (dim) dim.style.opacity = "";
       });
     };
   }, []);
