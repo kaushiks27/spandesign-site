@@ -5,7 +5,7 @@
 > Directive: [`02092026_landing_page.md`](02092026_landing_page.md) · Decisions: [`decisions_log_landing_page.md`](decisions_log_landing_page.md) · Format: [`../templates/slicing_plan_example.md`](../templates/slicing_plan_example.md).
 > Rule: one slice per session. Kaushik verifies every slice on the Fly link. No code before Step 0 of that slice.
 > **Legend:** ⏳ PENDING · 🟡 IN PROGRESS · ✅ DONE · ❌ BLOCKED · 🗄️ BACKLOG
-> Slice count: **5 closed** (P-0, P-1, P-2, P-3a, P-3b) **+ 1 conditional** (P-4). A hero slice is proposed but not planned; it needs its own Gate 1.
+> Slice count: **7 closed** (P-0, P-1, P-2, P-3a, P-3b, P-5, and P-4 closed as not-triggered). Batch 3 is complete; S-6 go-live is next.
 
 ## What this is, in plain words
 
@@ -24,7 +24,8 @@ skills) is the gate that keeps it from turning into clutter, which is what Kaush
 | P-2 | SEO/AEO gap fixes, answer-first pages, price band, deploy | Goal 1, B3-L5 | ✅ DONE 02-09-2026 | Approved by Kaushik. All 4 fixable gaps closed: FAQ markup 0/6 → 6/6, answer-first 2/6 → 6/6, `heading-order` fixed, LCP over budget 1/7 → 0/7. Extractability **38/48 → 48/48**, AI answers **29/30 → 30/30 cited 6/6**. Price band published to the preview with a build-time gate that blocks a public host. Deployed, still noindex. [`p2_before_after.md`](p2_before_after.md) |
 | P-3a | GetLayers Gate 2 + library audit, three picks, one recommendation | B3-L9, B3-L10 | ✅ DONE 02-09-2026 | **Gate 2 PASSED** (`getlayers_start` answered). Audit delivered: [`getlayers_library_audit.md`](getlayers_library_audit.md), 21 Sections + 42 Templates read individually, other three catalogues searched. Picks: `cards-almanac` (recommended), `carousel-spotlight`, `shoal`. **Kaushik chose `cards-almanac`** (B3-L12). Zero app changes, as scoped |
 | P-3b | Home page motion with GetLayers, Apple-reviewed | Goal 2, Q1, Q2, B3-L12 | ✅ DONE 02-09-2026 (`03fba27`) | Approved by Kaushik. `cards-almanac` built over six real rooms, one per branch, replacing the 26-name list. Contract honoured: all 10 CONFIG constants verbatim, skin ours. Measured: contrast 0 failures, `scrollWidth == clientWidth`, 14/14 images, pins step a flat 34px, buried scale 1 → 0.825, reduced motion strips every transform — 8 probe combinations, no failures. `pnpm verify` exit 0. **Owed: `/review-animations` (user-invocation only) and the Lighthouse number.** Not deployed |
-| P-4 | Motion tuning, conditional | Q2 | ⏳ conditional | Runs only if P-3b measured home performance <90 at 375. Otherwise skipped with the number as evidence |
+| P-5 | Hero: the GetLayers Scene `lens-refraction` over our own two rooms | B3-L14, B3-L15 | ✅ DONE 02-09-2026 (`057b555`+) | Approved by Kaushik, deployed. Library audit first ([`getlayers_hero_audit.md`](getlayers_hero_audit.md)). Reduced motion, touch and vendoring all added, none shipped with the asset. Hero contrast over the rendered scene **6.72:1 to 10.48:1** under every glyph at 1280 and 1440. Gates proven in bytes: 648 KB desktop, under 1 KB gated |
+| P-4 | Motion tuning, conditional | Q2 | ✅ NOT TRIGGERED 02-09-2026 | Its condition was home performance <90 at 375. Deployed and warm: **mobile 94, accessibility 100**, TBT 10 ms — the scene is gated off touch entirely, so a phone never loads it. Desktop, with the scene running, is **88** (TBT 290 → 150 ms after deferring the import to the first pointer move). Host is noisy: mobile read 98 / 86 / 94 across three runs, so TBT is the trustworthy figure |
 | S-6 | Go-live (website plan, unchanged) | | ⏳ | after P-2 and P-3 |
 | X-5 | GA4 via Michael's GTM, consent banner, Search Console | S5-4 | 🗄️ | needs Michael's GTM id + Search Console access |
 

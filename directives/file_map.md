@@ -182,3 +182,16 @@ No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets bui
 | `app/public/proof/*.jpg` | The two 2400px 3:2 derivatives built from the unused `data/4k` masters (Zwembad De Schelp, Endemol). |
 | `directives/checkpoints/p3b_tools/build_hd_proof_images.py` | Builds those two. Documents why only two of eight masters were usable, and crops to 3:2 off the **sides** so the stretched ceiling survives. |
 | `directives/checkpoints/p3b_tools/stack_probe.py` | Asserts the pile on numbers at 2 widths x 2 languages x motion/reduced: card count, flat 34px pin steps, card never taller than the viewport, no inline transform or dimmed caption under reduced motion, live region announcing. Run it with `directives/checkpoints/s1_tools/.venv/bin/python`. |
+
+
+## P-5 — the lens hero (02-09-2026)
+
+| File | What it is |
+|---|---|
+| `app/src/components/HeroLens.tsx` | The `lens-refraction` scene ported into our stack. Every CONFIG value, the camera, both plane positions and the two dampings are the shipped ones. Adds what the asset lacks: reduced-motion, a fine-pointer gate, a >=1024px gate, and deferral of the three.js import to the first pointer move. Renders nothing anywhere else, so the poster is the hero and three never loads. |
+| `app/public/hero/lens/` | `plane-left.jpg` (Ooghduyne), `plane-right.jpg` (RMR Moergestel), `lens.glb` (de-DRACO'd, 143 KB / 57 KB gzipped). |
+| `directives/checkpoints/p5_tools/build_lens_planes.py` | Builds the two planes. Derives their aspects from the scene's own camera rather than hardcoding, and documents why RMR replaced Interpolis. |
+| `directives/checkpoints/p5_tools/hero_contrast_lens.py` | Hero contrast over the rendered WebGL scene, sampled under the **glyphs** via Range rects. Runs with software GL, because the S-1 tool's `--disable-gpu` means the canvas never draws and it measures the poster instead. |
+| `directives/checkpoints/p5_tools/hero_gates.py` | Proves the three mount gates **in bytes** from the transfer list, not from a flag. |
+| `directives/checkpoints/p5_tools/lighthouse_home.py` | P-4's number. Desktop runs with software GL so the scene actually loads; mobile runs stock because the gate genuinely keeps it off phones. |
+| `directives/02092026_landing_page/getlayers_hero_audit.md` | The hero audit: 28 hero Compositions read individually, the other catalogues ruled out with reasons, four picks, and the record of the Scene ruling that `lens-refraction` disproved. |

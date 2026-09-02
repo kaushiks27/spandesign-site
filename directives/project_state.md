@@ -4,10 +4,10 @@
 
 ## Current
 
-- **Version:** v1.0 — batch 3 **P-3b shipped 02-09-2026** (`03fba27`, pushed, not yet deployed). The home page's proof strip is six real rooms that pin and pile on scroll instead of 26 building names in a list.
+- **Version:** v1.1 — **batch 3 is complete and deployed 02-09-2026.** The home page's proof strip is six real rooms that pin and pile (P-3b), and the hero is the GetLayers Scene `lens-refraction` refracting two SPANdesign rooms through a glass lens (P-5).
 - **App name:** spandesign-site
-- **Phase (one line):** P-0, P-1, P-2, P-3a, **P-3b ✅**. **P-4 (motion tuning) is conditional** on a Lighthouse home number below 90 at 375, which is not measured yet. Then S-6 go-live.
-- **Live:** https://spandesign-site.fly.dev, deployed 02-09-2026 with the FAQ blocks and the price. Still `noindex` + `Disallow: /` by design.
+- **Phase (one line):** P-0, P-1, P-2, P-3a, P-3b, **P-5 ✅**; **P-4 closed as not triggered** (mobile 94, its gate was <90). Batch 3 done. **S-6 go-live is next.**
+- **Live:** https://spandesign-site.fly.dev, redeployed 02-09-2026 with the pile and the lens hero. Still `noindex` + `Disallow: /` by design. **Lighthouse warm: mobile 94 / desktop 88, accessibility 100 both.** The host is noisy (mobile read 98 / 86 / 94 across three runs); TBT, 10 ms mobile and 150 ms desktop, is the figure to trust.
 - **Measured, both runs from one script** (`checkpoints/p1_tools/seo_audit.py`): Lighthouse SEO **100** on 7 page types x 2 widths; accessibility **100** everywhere after the references fix; performance **97** on all 7 page types on Fly with every LCP under 2500 ms; structured data complete **14/14**; extractability **48/48**; AI answers **30/30, cited 6 of 6** against spandesign.nl's 16/20 cited 2 of 4. Reports: [`02092026_landing_page/p2_before_after.md`](02092026_landing_page/p2_before_after.md).
 - **The price is published, and gated.** `app/content/pricing.json` carries Michael's own band from the meeting at 12:33, switched on by Kaushik for the preview. `michael_confirmed` is **false**, and a test in `app/src/lib/faq.test.ts` fails the build if the site targets anything but a preview host while it stays false. **This blocks S-6.**
 - **Published URLs:** 104 public + privacy + `/admin/leads`. Product and branch pages now carry a five-question FAQ block plus the price, marked up as `FAQPage`.
@@ -22,11 +22,12 @@
 
 ## Next action
 
-**Decide the hero.** P-3b is shipped and pushed but **not deployed**, and P-4's number has not been taken. Two candidates, Kaushik's call:
-(a) deploy P-3b and run `p1_tools/seo_audit.py` for the home Lighthouse number that opens or closes P-4;
-(b) the **hero**, which Kaushik raised on 02-09-2026 with a screenshot at [`02092026_landing_page/bugs/image.png`](02092026_landing_page/bugs/image.png). Measured on that real rendering: the poster is a bright photograph (L=180, its ceiling L=189) and the page shows it at **L=105**, with the two thirds of the frame carrying no text dimmed exactly as hard as the third that does (L=102.5 vs L=110). Known issue #15. New work, so it needs its own Gate 1 slice.
+**S-6, go-live.** Batch 3 is finished and deployed. S-6 is blocked on Michael, not on us: the price gate
+(`michael_confirmed: false` in `content/pricing.json`, enforced by a test) plus his copy sign-off. See
+"Waiting on Michael" above.
 
-Also still owed on P-3b: `/review-animations` (reserved for explicit user invocation, cannot be run from a tool call).
+**Owed from batch 3, small:** `/review-animations` on the pile and the hero. It is reserved for explicit user
+invocation and cannot be called from a tool, so Kaushik runs it. Nothing else is outstanding.
 
 Carried: hero video still not generated (`HERO_VIDEO.available` is false, so the hero is a poster); `ALERT_PHONE_TO` is Kaushik's number; Twilio auth token not rotated (known issue #12); `flyctl postgres connect` broken (known issue #13); project texts still missing from Michael's copy sign-off doc.
 ## Backlog

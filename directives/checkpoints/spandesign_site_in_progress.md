@@ -202,3 +202,54 @@
 **Raised by Kaushik at the end of the session.** The hero. Screenshot at `02092026_landing_page/bugs/image.png`. Measured on that real rendering: the poster is a bright photograph (L=180, ceiling L=189) and the page shows it at L=105, with the two thirds of the frame carrying no text dimmed exactly as hard as the third that does (102.5 vs 110). The scrim value is not wrong; applying it across the full width is. Known issue #15. New work — needs its own Gate 1.
 
 **Next step.** Kaushik's call between deploying P-3b for the P-4 number, and opening a hero slice.
+
+
+## 02-09-2026 — P-5 hero: the GetLayers Scene `lens-refraction` ✅ (deployed)
+
+**How this slice started.** Kaushik asked what the P-3a lens said about the landing page, with a screenshot in
+`02092026_landing_page/bugs/`. Measured on that real rendering rather than a headless capture: the poster is a bright
+photograph (mean luminance 180/255, its ceiling 189) shown at **105**, with the two thirds of the frame carrying no
+text dimmed as hard as the third that does. Known issue #15. I proposed a directional scrim, and when he asked
+whether that came from GetLayers or from me I said plainly that it came from me. He asked for a proper audit, so
+one was run: [`getlayers_hero_audit.md`](../02092026_landing_page/getlayers_hero_audit.md).
+
+**What the audit found.** Three hero compositions from three unrelated projects — `lumora-hero`, `stackside-hero`,
+`noema-hero` — independently state the same rule in their own notes: content goes to the edges, the middle of the
+image is left alone. Our hero did the opposite. **Kaushik then found what my own sweep had missed**: `lens-refraction`,
+the only Scene of 114 whose subject is an interior. I had ruled Scenes out as a category at P-3a because I searched
+for "a real architectural room" and that asset's text is about a lens. The audit records the miss.
+
+**Built, at Kaushik's explicit choice of "straight away" over a gated prototype.** Back plane Ooghduyne, so the
+Dutch subline about a pool still matches the picture; floating card RMR Moergestel, a high-gloss stretch ceiling over
+an upholstered stretched wall. Interpolis was built first and dropped on sight — all three of its frames are the
+same "Zeehuis" signage wall and in the lens the lettering reads as another company's sign.
+
+**Everything the asset shipped without was added.** No `prefers-reduced-motion` at all, so the scene now never
+starts and the poster is the hero (L6's choice for the video). `pointermove` and no touch handling, so with no fine
+pointer it does not mount rather than sitting motionless. three.js from unpkg and the mesh from
+raw.githubusercontent.com, both now ours; the mesh was de-DRACO'd at build time, trading a 279 KB wasm decoder plus
+a 57 KB wrapper for 143 KB of geometry that gzips to 57.
+
+**Two fixes from Kaushik's own review, both real.** "Empty background and sharp corners" — the scene's back plane is
+an island sized for a full-screen canvas, and our hero is a wide short band, so it now covers the frame, oversized
+1.12x against its own parallax drift and re-measured on resize. And "the lens on the smaller image is not working,
+instead reading from the image beneath" — I had made the card `transparent: true` for rounded corners, and three
+builds the transmission target from opaque objects only, so the glass refracted straight past it. Corners are cut
+with `discard` now.
+
+**Measured.** Hero contrast over the rendered scene, sampled under the GLYPHS: every run **6.72:1 to 10.48:1** at
+1280 and 1440 against 4.5 (3.0 for the display). An earlier reading of 1.77:1 was my probe's fault and not the
+page's — the eyebrow and caption are block `<p>`s 1184px wide, and it sampled the bright card on the right where no
+text sits. That is L31 for the third time in one day, now also logged as the reason `hero_contrast_lens.py` measures
+Range rectangles. Gates proven in **bytes**, not flags: 648 KB on desktop, under 1 KB in every gated case.
+
+**Deployed, and P-4 closed.** Lighthouse on the live host, warm: **mobile 94, desktop 88, accessibility 100 both**.
+P-4's condition was <90 at 375, so it is not triggered — the scene is gated off touch entirely. Deferring the import
+to the first pointer move (the asset's own "the lens follows the pointer, and that IS the interaction") took desktop
+TBT from **290 ms to 150 ms**. The host is noisy: mobile read 98, then 86, then 94 across three runs, and the 86 was
+a cold machine straight after a deploy. TBT is the figure to trust.
+
+**Owed.** `/review-animations` on both the pile and the hero. It is reserved for explicit user invocation and cannot
+be called from a tool.
+
+**Next step.** S-6 go-live, which is blocked on Michael: the price gate and his copy sign-off.
