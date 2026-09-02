@@ -249,7 +249,36 @@ to the first pointer move (the asset's own "the lens follows the pointer, and th
 TBT from **290 ms to 150 ms**. The host is noisy: mobile read 98, then 86, then 94 across three runs, and the 86 was
 a cold machine straight after a deploy. TBT is the figure to trust.
 
-**Owed.** `/review-animations` on both the pile and the hero. It is reserved for explicit user invocation and cannot
-be called from a tool.
+## Motion review — 02-09-2026 (`37eab4c`), approved by Kaushik
+
+**The owed `/review-animations`, run over every animated surface rather than only the pile and the hero.** 16
+findings, 4 of them blocking. All four are fixed, pushed, and measured on the running app.
+
+**What blocked, and why each one was real.** The quiz progress bar animated `width` — the only layout-property
+animation in the codebase, costing layout + paint + composite on every frame of its 320ms; it is `scaleX` on a
+full-width bar now, and the computed `transitionProperty` reads `transform` alone. The branch tiles' hover zoom was
+ungated, so a tap on a phone left the photograph zoomed until the visitor tapped elsewhere — `ProjectCard` already
+carried the correct `(hover:hover) and (pointer:fine)` gate and `BranchTiles` simply had not been given it; exactly
+one `1.03` scale rule now exists in the built CSS and it sits inside the gate. The nav dropdown opened at 320ms,
+over the 300ms UI ceiling and outside the 150-250ms band a dropdown belongs in, so it is `--dur-menu` (220ms) with
+the deliberate 180ms exit intact. And the proof pile wrote `filter: brightness()` inline on six card-sized layers
+every frame while pinning a standing filter layer through `will-change` — compositing black at the same opacity is
+the identical multiplication with nothing to recompute.
+
+**The GetLayers contract held.** `CONFIG` is untouched: `dimStep` is still 0.02, only how it is painted changed.
+`stack_probe.py` was updated in the same commit so its reduced-motion assertion keeps its teeth — it reads the
+overlay's opacity instead of the card's filter, and now also fails if the dim goes missing under motion rather than
+passing vacuously.
+
+**Measured.** `pnpm verify` exit 0. `stack_probe.py` **PASS 8/8** (2 widths x 2 languages x motion/reduced). Quiz bar
+`matrix(0.142857,0,0,1,0,0)`, `transitionProperty: transform`, 0.32s. Nav 0.22s open / 0.18s shut, origin top-left.
+
+**Deliberately not applied — 12 findings, logged.** The largest is that the blanket `prefers-reduced-motion` rule in
+`globals.css` sets `transition-duration: 0.01ms !important` on `*`, which deletes motion rather than reducing it;
+that is why `.proof-stack` and `.nav-panel` each had to write their way back out of it. Also open: symmetric
+`.press` timing, the nav hover-swap replaying a full materialize, a stray built-in `ease` on the proof captions
+against a custom curve on the same element, a 100ms stagger gap where the band is 30-80ms, `BranchTiles`'
+`hover:shadow-lg` repainting the card, `HeroLens` fading up on a half-built scene, `LanguageToggle`'s undefined
+`foreground`/`background` tokens making its hover transition a no-op, and the dead `--ease-in-out`.
 
 **Next step.** S-6 go-live, which is blocked on Michael: the price gate and his copy sign-off.
