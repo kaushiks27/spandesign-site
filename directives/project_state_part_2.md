@@ -120,3 +120,9 @@ Run **S-4 (quiz + lead store + alerts)**: Step 0 intent lock first (L4 questions
 - **App server:** not scaffolded.
 - **Blocking installs:** emilkowalski/skills, open-design, `flyctl` — all missing.
 - **Next action at the time:** run S-0 from the locked slicing plan.
+
+
+## Superseded 02-09-2026 by P-3b
+
+- **v0.9 — P-2 shipped and deployed 02-09-2026.** Every gap P-1 measured that was ours to fix was closed and the price band went onto the preview for Michael. Phase line then read: P-0, P-1, P-2, P-3a ✅, P-3b next.
+- **P-3a's own entry:** GetLayers Gate 2 passed, `getlayers_start` returned its guide, five modes and `revealChoreography`; the library audit picked `cards-almanac`, `carousel-spotlight` and `shoal`, and Kaushik chose `cards-almanac` (B3-L12). Real catalogue sizes recorded there: Styles 43 · Sections 21 · Scenes 114 · Gradients 98 · Backgrounds 78 · Templates 42 · Compositions 109 (L30 corrects the earlier 10 and 1088).

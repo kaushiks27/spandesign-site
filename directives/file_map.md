@@ -168,3 +168,17 @@ No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets bui
 | `app/messages/{nl,en}.json` | `faqPage.items` gained stable ids; each of the 10 product and branch pages names the five it shows; three branch leads rewritten to name the fix, not only the problem. |
 | `directives/02092026_landing_page/p2_before_after.md` | The one table: what P-1 measured, what P-2 changed, both columns from the same script. |
 | `directives/02092026_landing_page/vragen_voor_michael_prijs.md` | Three questions for Michael in Dutch: confirm the price, the lead time, an acoustic absorption value. |
+
+
+## P-3b — the home page proof stack (02-09-2026)
+
+| File | What it is |
+|---|---|
+| `app/content/proof-stack.json` | The six rooms in the home page pile, one per branch, **curated not derived** — the home page's featured rooms are an editorial choice, and a rule keyed on photo count would reshuffle the home page whenever a project row is added. Every row carries `source_asset`, `source_url` and the reason it was picked. Edit a row to change a card; no code change. |
+| `app/src/lib/proof-stack.ts` | Resolves those rows against `projects.json` in the page's language. Names and cities come from the project data, never from the curated file, so the stack cannot drift; a row whose slug has gone is dropped rather than rendered. |
+| `app/src/lib/proof-stack.test.ts` | The invariants a curated list does not get for free: one card per branch in taxonomy order, every slug real and filed under that branch, every photograph traceable to that project's own page, all six landscape and close to 3:2, and **no photograph shared with a branch tile** — compared by `source_asset`, because the same photograph ships under two different paths. |
+| `app/src/components/ProofStack.tsx` | Client, behaviour only. The `cards-almanac` mechanic with all ten CONFIG constants verbatim per the asset's contract. Finds cards by `[data-proof-card]`, so no content crosses the client boundary. Arms the hidden reveal state from JS, so a blocked bundle leaves six readable photographs. Centres the pile in the space the sticky header leaves, measured at layout time. |
+| `app/src/components/ProofStrip.tsx` | Server. Unchanged header and CTA; the six cards are rendered here and passed into `ProofStack` as children. |
+| `app/public/proof/*.jpg` | The two 2400px 3:2 derivatives built from the unused `data/4k` masters (Zwembad De Schelp, Endemol). |
+| `directives/checkpoints/p3b_tools/build_hd_proof_images.py` | Builds those two. Documents why only two of eight masters were usable, and crops to 3:2 off the **sides** so the stretched ceiling survives. |
+| `directives/checkpoints/p3b_tools/stack_probe.py` | Asserts the pile on numbers at 2 widths x 2 languages x motion/reduced: card count, flat 34px pin steps, card never taller than the viewport, no inline transform or dimmed caption under reduced motion, live region announcing. Run it with `directives/checkpoints/s1_tools/.venv/bin/python`. |

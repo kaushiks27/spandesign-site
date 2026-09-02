@@ -55,3 +55,26 @@
 S-0 deleted both as a competing instruction source (lesson L10). They came back the moment `next dev` ran in S-1. The file is written by `node_modules/next/dist/server/lib/generate-agent-files.js` and says so in its own header: removing it from a diff only recreates it, and committing it keeps the tree clean.
 
 Their content does not actually conflict with this repo's rules; it restates L10 ("this is NOT the Next.js you know, read `node_modules/next/dist/docs/`"). **Decision for S-1: commit them rather than fight the generator**, and treat `CLAUDE.md` at the repo root as the single source of truth as before. Revisit only if Next starts writing guidance that contradicts ours.
+
+
+## #15 — the hero scrim dims the whole photograph to protect text in one third of it (open, raised by Kaushik 02-09-2026)
+
+**Symptom.** The landing page's hero room reads grey rather than as a white stretch ceiling. Screenshot: [`02092026_landing_page/bugs/image.png`](02092026_landing_page/bugs/image.png).
+
+**Measured on that screenshot**, which is a real browser rendering the real page, not a headless capture (L32):
+
+| | mean luminance |
+|---|---|
+| `hero-poster.jpg` as the photographer shot it | **180** / 255 |
+| its ceiling (top 45% of the frame) | **189** |
+| the hero as the page shows it | **105** |
+| left third, where every word of copy sits | 110 |
+| right third, no text on it at all | **102.5** |
+
+**Cause.** `Hero.tsx`'s scrim is a vertical-only gradient holding a flat `--scrim` (0.65) from 40% to 76% of the frame height, so it spans the full width. The copy occupies roughly the left third. The two thirds carrying no text are dimmed as hard as the third that does — 102.5 against 110 is within noise. The scrim value itself is not wrong: S-1 measured 0.65 as what white text needs over a blown-out white ceiling, and the contrast sweep still reports 0 failures. What is wrong is that it is applied everywhere instead of where the text is.
+
+**Not a bug in the image pipeline.** The optimizer returns a correct 2560x1429 JPEG, and the sweep reports the hero `<img>` complete with a non-zero `naturalWidth` at both widths.
+
+**Compounding.** `HERO_VIDEO.available` is still false, so this dimmed poster is the whole hero.
+
+**Candidate fixes, none built:** a directional scrim that is strong under the copy and clears across the frame; a local vibrancy panel behind the copy only (the site header already uses that material); a crop that puts the copy over a naturally darker part of the room. Needs its own Gate 1 slice.
