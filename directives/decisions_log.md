@@ -200,3 +200,24 @@
 **Fold-in (Kaushik, flagged critical, with a screenshot).** The header's Products and Sectors menus are native `<details>` elements, so both open at once and the two panels overlap on screen. Fix: Apple's behaviour, one menu open at a time.
 
 **Locked by Kaushik 01-09-2026.**
+
+## 02-09-2026 — P-3a intent lock (GetLayers Gate 2 + library audit)
+
+**Slice.** Gate 2 (Kaushik installs the GetLayers plugin and signs in; verified by `getlayers_start` answering), then the B3-L9 library audit under the `apple-design` hat, ending in **three picks with the reason each survived and one recommendation**. **Not in scope:** any motion code, any change to `app/`, any deploy. The build is P-3b, a separate session with its own verify.
+
+**Probe findings that changed the slice, all measured before the questions.**
+
+- GetLayers is **not installed**; `~/.claude/plugins` holds only the official marketplace. Install route resolved from the registry, not from `image.png`: `textura-agency/getlayers-plugin` returns 200, its `.claude-plugin/marketplace.json` names the plugin `getlayers@getlayers`, and `plugin.json` registers a **remote** MCP at `https://mcp.getlayers.ai/mcp`. The sign-in is a browser flow, so Gate 2 is Kaushik's action and nothing else in the slice can start without it (L8, L14).
+- **The library is 5 to 100x bigger than the screenshot implied.** Read off each catalogue's own `ItemList` on getlayers.ai: Templates **42**, 3D Scenes **114**, Sections **10**, Backgrounds **78**, Gradients **1088**. The plan's phrase "walk all five catalogues" is only literally possible for Sections and Templates. Every catalogue's public page lists just its first 24, so the counts came from `numberOfItems`, not from counting cards (L1).
+- The public pages carry names, tags and thumbnails but **not the judgement material** (descriptions, compositions, `recomposeOptions`, previews), which is why the audit needs the MCP rather than a scrape.
+- Preliminary read from public data, explicitly not the deliverable: **Sections is the only catalogue whose items hold photographs** (Mirror Hall, Slider Slipstream, Carousel Spotlight, Showcase Equator are slider / draggable / scroll-driven card walls). The other three are abstract art and fluid renders, which is the material this site does not sell.
+
+| Q | Question | Answer (verbatim option) | Encoded as |
+|---|---|---|---|
+| P3-1 | GetLayers needs two `/plugin` commands and a browser sign-in only Kaushik can run | "You run them now (Recommended)" | Gate 2 stands as the first action. No fallback scrape, no hand-built substitute. Slice waits on `getlayers_start` answering |
+| P3-2 | P-3 as locked is audit + pick + build + review + Lighthouse + deploy, more than one session | "Split: P-3a audit, P-3b build (Recommended)" | **B3-L10**: P-3 splits into P-3a (this session, ends at the three picks) and P-3b (the build). Tracker gains one row. Everything else in P-3's detail block is unchanged and carries to P-3b |
+| P3-3 | 1088 gradients and 114 scenes cannot honestly be walked one by one | "Exhaustive on Sections + Templates, searched elsewhere (Recommended)" | **B3-L11**: all 10 Sections and all 42 Templates read individually; Scenes, Backgrounds and Gradients reached with `getlayers_search` in our own words plus a spread sample. The report states exactly what was looked at and what was not (L1, L17) |
+
+**Unchanged and not re-litigated:** B3-L7 (core design frozen, motion is the only variable), B3-L6 (the remote MCP receives public site code only, never `.env.local`, lead data or `context/`), B3-L5 (hero stays Kaushik's real footage, no stock GetLayers video background), and the B3-L9 test every candidate must pass: **does it make a photograph of a real room read better, or does it only decorate?**
+
+**Locked by Kaushik 02-09-2026.**

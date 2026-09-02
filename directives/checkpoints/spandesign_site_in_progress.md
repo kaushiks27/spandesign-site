@@ -145,3 +145,21 @@
 **Not done.** No answer from Michael yet, so the lead time and the acoustic value stay open. GetLayers not installed, which is P-3's Gate 2.
 
 **Next step.** P-3: Step 0 intent lock, Gate 2 (Kaushik runs the two `/plugin` commands and signs in), then B3-L9, the library audit with three picks and one recommendation before any code.
+
+## 02-09-2026 — P-3a GetLayers Gate 2 + library audit 🟡 (blocked on Gate 2, no app change)
+
+**Intent locked** (`directives/decisions_log.md`, P-3a block): Gate 2, then the B3-L9 audit ending in three picks and one recommendation. No motion code, no `app/` change, no deploy. Kaushik split P-3 into P-3a (audit) and P-3b (build) and set the audit breadth. New defaults B3-L10 and B3-L11 written into the batch 3 plan; tracker now carries P-3a 🟡 and P-3b ⏳.
+
+**Probed before asking, not read off the screenshot.** GetLayers is not installed (`~/.claude/plugins` holds only the official marketplace). The install route was resolved from the registry: `textura-agency/getlayers-plugin` returns 200, `.claude-plugin/marketplace.json` names the plugin `getlayers@getlayers`, and `plugin.json` registers a remote MCP at `https://mcp.getlayers.ai/mcp`, so the sign-in is a browser flow only Kaushik can run (L8, L14).
+
+**The library is much bigger than the plan assumed.** Read off each catalogue's own `ItemList` on getlayers.ai: Templates **42**, 3D Scenes **114**, Sections **10**, Backgrounds **78**, Gradients **1088**. Each public page renders only its first 24 cards, so the counts came from `numberOfItems`, never from counting cards (L1). "Walk all five catalogues" is literally possible for two of them, which is what B3-L11 now says out loud.
+
+**Preliminary read, public data only, explicitly not the deliverable.** Sections is the only catalogue whose items hold photographs: Mirror Hall, Slider Slipstream, Carousel Spotlight and Showcase Equator are slider / draggable / scroll-driven card walls. Scenes, Backgrounds and Gradients are abstract art and fluid renders. The public pages carry names, tags and thumbnails but not descriptions, compositions or `recomposeOptions`, which is why the audit needs the MCP rather than a scrape.
+
+**Gate 2 is installed and authenticated, and I ran it myself.** Kaushik authorized the install rather than typing the slash commands, and the CLI does the same job: `claude plugin marketplace add textura-agency/getlayers-plugin` and `claude plugin install getlayers@getlayers` both exit 0, `claude plugin list` shows **getlayers@getlayers v0.1.0, enabled**, and `claude mcp list` shows `plugin:getlayers:getlayers` at `https://mcp.getlayers.ai/mcp` **✔ Connected**.
+
+**The OAuth needed a real terminal, which is a reusable trick.** `claude mcp login <name>` prints the authorize URL and then dies with "stdin isn't a terminal"; `script -q /dev/null` also refuses, because this shell's stdin is a socket. The fix was a small `pty.openpty()` + `subprocess` wrapper that holds the process open, keeps the `127.0.0.1:3118` callback listener alive, and logs the pty output. Kaushik opened the URL, and the wrapper's log recorded "Authenticated with plugin:getlayers:getlayers". Lesson L29.
+
+**Still blocked, and this is the honest half.** A plugin's MCP registers at **session start**, and this session started before the plugin existed, so no `getlayers_*` tool is callable here (`ToolSearch` for "getlayers" returns nothing). The transport is proven; the tool is not. Under L14 that means **Gate 2 is not stamped passed** until `getlayers_start` returns its guide. The login is banked in `~/.claude`, so a restart of Claude Code is the whole remaining step.
+
+**Next step.** Restart Claude Code, call `getlayers_start` to close Gate 2 properly, then run the B3-L11 audit: all 10 Sections and all 42 Templates read individually, Scenes (114) / Backgrounds (78) / Gradients (1088) reached by `getlayers_search` in our own words plus a spread sample, ending in three picks with the reason each survived and one recommendation. Kaushik picks; the build is P-3b.

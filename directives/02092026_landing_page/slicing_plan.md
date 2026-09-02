@@ -5,7 +5,7 @@
 > Directive: [`02092026_landing_page.md`](02092026_landing_page.md) · Decisions: [`decisions_log_landing_page.md`](decisions_log_landing_page.md) · Format: [`../templates/slicing_plan_example.md`](../templates/slicing_plan_example.md).
 > Rule: one slice per session. Kaushik verifies every slice on the Fly link. No code before Step 0 of that slice.
 > **Legend:** ⏳ PENDING · 🟡 IN PROGRESS · ✅ DONE · ❌ BLOCKED · 🗄️ BACKLOG
-> Slice count: **1 closed** (P-0) **+ 3 active** (P-1, P-2, P-3) **+ 1 conditional** (P-4).
+> Slice count: **3 closed** (P-0, P-1, P-2) **+ 2 active** (P-3a, P-3b) **+ 1 conditional** (P-4).
 
 ## What this is, in plain words
 
@@ -22,8 +22,9 @@ skills) is the gate that keeps it from turning into clutter, which is what Kaush
 | P-0 | Close S-5: verify approval, commit, push, pointer sync | Q4 | ✅ DONE 02-09-2026 (`0d39b3c`) | Kaushik approved the Fly site as served; `pnpm verify` exit 0; pointer files, tracker, checkpoint, lesson L26, issue #14 written |
 | P-1 | SEO/AEO audit with measured proof, no site changes | Goal 1, Q3 | ✅ DONE 02-09-2026 | Approved by Kaushik. `seo_audit_before.md` + `.json`, 7 ranked gaps each with a number. Lighthouse SEO **100** on 7 page types x 2 widths; schema complete 14/14; AI answers **29/30 cited 6/6** against spandesign.nl's **16/20 cited 2/4**; old site mobile perf **59** vs our **97**. Zero app changes, as scoped |
 | P-2 | SEO/AEO gap fixes, answer-first pages, price band, deploy | Goal 1, B3-L5 | ✅ DONE 02-09-2026 | Approved by Kaushik. All 4 fixable gaps closed: FAQ markup 0/6 → 6/6, answer-first 2/6 → 6/6, `heading-order` fixed, LCP over budget 1/7 → 0/7. Extractability **38/48 → 48/48**, AI answers **29/30 → 30/30 cited 6/6**. Price band published to the preview with a build-time gate that blocks a public host. Deployed, still noindex. [`p2_before_after.md`](p2_before_after.md) |
-| P-3 | Home page motion with GetLayers, Apple-reviewed | Goal 2, Q1, Q2, B3-L9 | ⏳ NEXT | Gate 2: plugin installed, `getlayers_start` answers. Kaushik verifies 375 + 1280, NL + EN, reduced motion. Lighthouse measured after |
-| P-4 | Motion tuning, conditional | Q2 | ⏳ conditional | Runs only if P-3 measured home performance <90 at 375. Otherwise skipped with the number as evidence |
+| P-3a | GetLayers Gate 2 + library audit, three picks, one recommendation | B3-L9, B3-L10 | 🟡 IN PROGRESS 02-09-2026 | Gate 2 half done: plugin installed + OAuth authenticated, `plugin:getlayers:getlayers` ✔ Connected. Not stamped passed until `getlayers_start` answers, which needs one restart (plugin MCPs register at session start). No app change in this slice |
+| P-3b | Home page motion with GetLayers, Apple-reviewed | Goal 2, Q1, Q2 | ⏳ after P-3a | Kaushik's pick from P-3a. Verifies 375 + 1280, NL + EN, reduced motion. Lighthouse measured after |
+| P-4 | Motion tuning, conditional | Q2 | ⏳ conditional | Runs only if P-3b measured home performance <90 at 375. Otherwise skipped with the number as evidence |
 | S-6 | Go-live (website plan, unchanged) | | ⏳ | after P-2 and P-3 |
 | X-5 | GA4 via Michael's GTM, consent banner, Search Console | S5-4 | 🗄️ | needs Michael's GTM id + Search Console access |
 
@@ -113,7 +114,9 @@ Only if P-3's home performance at 375 measured below 90.
 6. **B3-L6 — the GetLayers remote MCP receives public site code only.** Never `.env.local`, lead data, or `directives/01092026_spandesign_site/context/`.
 7. **B3-L7 — the core design is frozen in P-3.** Tokens, two-blue rule, scrim, type, section order and all copy unchanged. Motion is the only variable.
 8. **B3-L9 — P-3 audits the GetLayers library before it builds anything** (Kaushik, 02-09-2026). All five catalogues, `apple-design` hat, three picks with reasons, one recommendation, his choice before code. The test each candidate must pass: does it make a photograph of a real room read better, or does it only decorate?
-9. **B3-L8 — one script produces both numbers.** `seo_audit_before.md` and `seo_audit_after.md` come from the same `seo_audit.py`, so the comparison is honest.
+9. **B3-L10 — P-3 splits into P-3a (audit) and P-3b (build), 02-09-2026.** The audit ends where the plan already said Kaushik chooses, so the build gets its own session and its own verify.
+10. **B3-L11 — audit breadth is stated, not implied, 02-09-2026.** All 10 Sections and all 42 Templates read individually; Scenes (114), Backgrounds (78) and Gradients (1088) reached by `getlayers_search` in our own words plus a spread sample. The report names what was looked at and what was not.
+11. **B3-L8 — one script produces both numbers.** `seo_audit_before.md` and `seo_audit_after.md` come from the same `seo_audit.py`, so the comparison is honest.
 
 ## Decision → slice coverage
 
