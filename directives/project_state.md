@@ -10,12 +10,12 @@
 - **Live:** https://spandesign-site.fly.dev serves the whole site in both languages, `noindex` + `Disallow: /` by design until DNS moves (derived from `NEXT_PUBLIC_SITE_URL`, see `app/src/lib/seo.ts`).
 - **Published URLs:** 104 public + `/privacyverklaring/` and `/en/privacy/` + `/admin/leads`. Trailing slashes on, matching WordPress. Three 308s: `/producten/` and `/spanplafond-voor-bedrijfsruimtes/` → `/spanplafond/`, `/particulieren/` → `/contact/`.
 - **SEO layer:** JSON-LD (LocalBusiness, WebSite, Service, FAQPage, CreativeWork, BreadcrumbList) via `lib/jsonld.ts` + `JsonLd.tsx`; hreflang and canonicals from the routing table; `sitemap.ts`, `robots.ts` naming GPTBot, ClaudeBot, PerplexityBot, Google-Extended; `llms.txt`; OG meta per page. **Never measured yet**: Lighthouse, rich results, an AI-extractor read. That is batch 3 P-1.
-- **Active slicing plan:** [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) — DRAFT, awaiting lock. P-0 ✅, P-1 → P-3 ⏳, P-4 conditional. Website plan [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md): S-0 to S-5 ✅, S-6 ⏳ after batch 3.
+- **Active slicing plan:** [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) — **LOCKED 02-09-2026.** P-0 ✅, P-1 → P-3 ⏳, P-4 conditional. Website plan [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md): S-0 to S-5 ✅, S-6 ⏳ after batch 3.
 - **Quiz, leads, alerts:** unchanged from S-4 (see part 2). `ALERT_EMAIL_TO` and `ALERT_PHONE_TO` are now comma-separated lists; `MICHAEL_ALERT_NUMBER` still read as a fallback.
 - **Design system:** [`design_system.md`](design_system.md). Motion tokens `--ease-out`, `--ease-in-out`, `--dur-press/fast/base/slow`; everything gated by `prefers-reduced-motion`.
 - **Local database:** Postgres 18 in Docker (`docker start spandesign-pg`). Known issue #13 still open.
 - **Waiting on Michael:** copy sign-off docs, `project_tags_for_michael.csv`, known issue #11, his mobile number, and for X-5 his GTM id + Search Console access.
-- **Waiting on Kaushik (batch 3):** lock the plan; an Anthropic API key for the Scrapegraph-ai probe (P-1); the two `/plugin` commands + GetLayers sign-in run interactively (P-3 Gate 2).
+- **Waiting on Kaushik (batch 3):** an Anthropic API key for the Scrapegraph-ai probe (P-1); the two `/plugin` commands + GetLayers sign-in run interactively (P-3 Gate 2).
 - **Active checkpoint:** [`checkpoints/spandesign_site_in_progress.md`](checkpoints/spandesign_site_in_progress.md)
 - **Verification tooling:** [`checkpoints/s5_tools/`](checkpoints/s5_tools/) (`legacy_urls.py` prints the whole redirect chain per old url; `seo_sweep.py`; `nav_probe.py`) + `s4_tools/` + `s3_tools/` + `s2_tools/` + `s1_tools/`.
 - **Stack (as built):** Next.js 16.3.3 · React 19.2.8 · TypeScript 5.9.3 · Tailwind 4.3.3 · `next-intl` 4.14.1 · `pg` 8.23 · Inter via `next/font` · Node 24.18 · pnpm 11.9
@@ -24,7 +24,7 @@
 
 ## Next action
 
-Kaushik locks [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md). Then pull **P-1 (SEO/AEO audit with measured proof, no site changes)**: Step 0 intent lock, Gate 2 installs (Lighthouse 13.4.1 via `pnpm dlx`, Scrapegraph-ai 2.2.2 in a uv venv on Python 3.12, both registry-checked 02-09-2026), then `seo_audit.py` → `seo_audit_before.md`.
+Plan locked 02-09-2026. Pull **P-1 (SEO/AEO audit with measured proof, no site changes)**: Step 0 intent lock, Gate 2 installs (Lighthouse 13.4.1 via `pnpm dlx`, Scrapegraph-ai 2.2.2 in a uv venv on Python 3.12, both registry-checked 02-09-2026), then `seo_audit.py` → `seo_audit_before.md`.
 
 Carried, none of it blocking P-1: hero video still not generated; Lighthouse never measured, now five slices old (P-1 closes this); `ALERT_PHONE_TO` is Kaushik's number; Twilio auth token not rotated (known issue #12); `flyctl postgres connect` broken (known issue #13); project texts still missing from Michael's copy sign-off doc.
 

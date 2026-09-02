@@ -100,8 +100,8 @@
 
 **Not done / honest gaps.** Nothing measured: no Lighthouse, no rich-results test, no AI-extractor read (known issue #14). Research techniques T4 (answer-first pages, FAQ blocks) and T5 (hub links) not built. Search Console and GA4 in X-5.
 
-## 02-09-2026 — Batch 3 Gate 1: SEO/AEO proof + home page motion (plan written, awaiting lock)
+## 02-09-2026 — Batch 3 Gate 1: SEO/AEO proof + home page motion ✅ (plan LOCKED by Kaushik)
 
-**Done.** Probe, batch decisions log, one-round interview, S-5 closed (commit, push, pointer sync, lesson L26, issue #14), `02092026_landing_page/slicing_plan.md` written. No code.
+**Done.** Probe, batch decisions log, one-round interview, S-5 closed (commit, push, pointer sync, lesson L26, issue #14), `02092026_landing_page/slicing_plan.md` written and locked. No code this session, by Kaushik's instruction.
 
-**Next step.** Kaushik locks the plan. Then P-1: Step 0 intent lock, Gate 2 installs (Lighthouse, Scrapegraph-ai), `seo_audit.py`, `seo_audit_before.md`.
+**Next step.** P-1, next session: Step 0 intent lock, Gate 2 installs (Lighthouse 13.4.1, Scrapegraph-ai 2.2.2), `seo_audit.py`, `seo_audit_before.md`. Needs Kaushik's Anthropic key for the AEO probe.

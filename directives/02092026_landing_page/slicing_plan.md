@@ -1,6 +1,6 @@
 # Slicing plan, batch 3: SEO/AEO proof + home page motion (`02092026_landing_page`)
 
-> **DRAFT, awaiting Kaushik's lock (written 02-09-2026).** Sits between S-5 ✅ and S-6 ⏳ of the website plan
+> **LOCKED 02-09-2026 by Kaushik ("slicing plan locked").** Sits between S-5 ✅ and S-6 ⏳ of the website plan
 > [`../01092026_spandesign_site/slicing_plan.md`](../01092026_spandesign_site/slicing_plan.md); S-6 go-live still follows.
 > Directive: [`02092026_landing_page.md`](02092026_landing_page.md) · Decisions: [`decisions_log_landing_page.md`](decisions_log_landing_page.md) · Format: [`../templates/slicing_plan_example.md`](../templates/slicing_plan_example.md).
 > Rule: one slice per session. Kaushik verifies every slice on the Fly link. No code before Step 0 of that slice.
@@ -135,5 +135,5 @@ checkpoint + continuation prompt. A deploy is never the last action of a session
 
 ```
 ### Continuation prompt
-Batch 3, SEO/AEO proof. Kaushik locks directives/02092026_landing_page/slicing_plan.md, then Step 0 for P-1 (the audit). Read directives/project_state.md first.
+Batch 3, SEO/AEO proof, plan locked. Run Step 0 intent lock for P-1, the measured audit. Read directives/project_state.md first.
 ```

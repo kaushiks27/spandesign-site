@@ -38,3 +38,7 @@ One round, 02-09-2026, Kaushik's answers verbatim.
 | Q4 | Defaults to keep? | "Close S-5 first, I approve what we have on fly today so you may close S-5, don't want on me to continue further" | B3-L1: the Fly site as served on 02-09-2026 is S-5's Step 4 approval. Closed this session (commit, push, pointer sync). Read as "do not wait on me", not as a rejection of the other three defaults, which are encoded as B3-L5 with an override line. |
 
 **Conflict resolution on Q2.** Principle 4 (Lighthouse >=90 with the video) stays the site's standard; Q2 lets P-3 ship the GetLayers result first and measure, with P-4 as the slice that brings the number back if it dropped. Accessibility, `prefers-reduced-motion` and contrast are NOT relaxed by Q2.
+
+## Locked
+
+**Locked by Kaushik 02-09-2026** ("slicing plan locked"), against [`slicing_plan.md`](slicing_plan.md) as written this session: P-0 ✅, P-1 audit, P-2 fixes, P-3 GetLayers motion, P-4 conditional tuning, S-6 after. Defaults B3-L1 to B3-L8 stand as written, including the three in B3-L5 he did not tick but did not reject (FAQ slice, Fly noindex deploy, GA4 in X-5) and the real-footage hero. No code shipped this session, by his instruction.
