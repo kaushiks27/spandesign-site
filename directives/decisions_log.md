@@ -241,3 +241,30 @@
 **Still binding on P-3b:** B3-L7 (tokens, two-blue rule, 0.65 scrim, type, section order and every word of copy unchanged), the `apple-design` + `emil-design-eng` + `review-animations` gate which can still cut the proposal, `prefers-reduced-motion` static, both languages at 375 and 1280, and Lighthouse before and after because this adds the first JS animation dependency the site has carried.
 
 **Locked by Kaushik 02-09-2026.**
+
+## 02-09-2026 — P-3b intent lock (batch 3, home page motion)
+
+**Slice:** `ProofStrip` stops being a three-column list of 26 building names and becomes a pinned, piling
+column of real project photographs, built from the GetLayers Section `cards-almanac` (chosen at P-3a, B3-L12).
+
+**Not in this slice:** tokens, type, copy, section order, every other home section, the references page,
+`carousel-spotlight`, `shoal`. B3-L7 holds: motion is the only variable.
+
+**Gate 2 (this slice):** passed. `getlayers_start` returned its guide and `catalogHealth`; `getlayers_browse`
+returned the `cards-almanac` card (light tone, luxe/calm, `role: cards`, tags sticky-stack/scroll/editorial).
+
+**Questions asked in one round, all three answered with the recommendation:**
+
+1. **Q P-3b.1 — How many projects pile, and which?** → **6, one per branch.** One project each for zwembad,
+   kantoor, school, zorg, hotel-horeca, museum-cultuur, picked by photo count inside each branch. Reason: six
+   screens shows the whole range, which is the home page's second job ("find work like theirs in two clicks"),
+   and every card gets a cover from a project that actually has photographs. Rejected: 8 photo-richest (four of
+   eight land in one branch), all 26 (26 screens of scroll stops reading as a gesture).
+2. **Q P-3b.2 — What does the card carry, is it clickable?** → **the same face as `ProjectCard`.** Photograph
+   full-bleed, name + city + "Branch · Product" over the existing `.photo-scrim`, whole card links to the
+   project page. Reason: the home page and the references grid then speak one language, and it reuses S-3's
+   card rather than forking a second one (principle 1).
+3. **Q P-3b.3 — Does it pile at 375px?** → **yes, on every width**, with shorter cards on mobile. Reason:
+   Michael approves go-live on his phone, so the phone gets the design, not a fallback.
+
+**Locked as B3-L13** in the batch 3 slicing plan.

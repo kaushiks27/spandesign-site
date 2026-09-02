@@ -183,23 +183,11 @@ export function getProjectsByProduct(product: Product): Project[] {
   return projectsDoc.items.filter((p) => p.products.includes(product));
 }
 
-/**
- * Buildings for the home page's proof strip.
- *
- * Only projects carrying a branch tag: those are the public buildings a B2B
- * buyer is looking for, and it keeps private houses out of a business proof
- * strip without a second list to maintain. `limit` trims, never pads, so the
- * strip can only ever show fewer real buildings and never an invented one.
- */
-export function getProofItems(limit?: number): Project[] {
-  const items = projectsDoc.items.filter((p) => p.branch !== null);
-  return typeof limit === "number" ? items.slice(0, limit) : items;
-}
-
-/** Total project count, for copy that refers to the whole reference set. */
-export function getProofSourceCount(): number {
-  return projectsDoc._total;
-}
+/* `getProofItems` and `getProofSourceCount` lived here until P-3b. They fed the
+   home page's list of branch-tagged building names, which is now six
+   photographs curated in `content/proof-stack.json` and resolved by
+   `lib/proof-stack.ts`. Nothing referenced them afterwards, so they are gone
+   rather than left as exports the next reader has to check. */
 
 /**
  * The photograph for a branch.

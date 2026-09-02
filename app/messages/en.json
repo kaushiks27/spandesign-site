@@ -183,7 +183,8 @@
     "heading": "Where our work hangs",
     "body": "A selection of the projects on this site.",
     "cta": "See all references",
-    "photoCredit": "Photo from the project"
+    "photoCredit": "Photo from the project",
+    "cardOf": "Card {n} of {total}"
   },
   "contact": {
     "eyebrow": "Contact",

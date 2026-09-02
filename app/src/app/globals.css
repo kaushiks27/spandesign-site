@@ -371,3 +371,178 @@ time,
     transform: none;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Proof stack (P-3b) — the skin of the GetLayers Section `cards-almanac`.
+
+   The asset's contract marks `motion` and `composition` preserve, `skin`
+   mutable. So the mechanic lives in ProofStack.tsx with its constants intact,
+   and everything below is skin: our tokens, our radius, our scrim, our type.
+
+   The pile itself is `position: sticky` per card at `top: base + i * 34px`,
+   which is the mechanic, not decoration — the offsets are set from JS at layout
+   time. The fallback below keeps the sticky behaviour sane before hydration.
+-------------------------------------------------------------------------- */
+
+.proof-stack {
+  --proof-gap: 46vh; /* scroll length between cards: the pacing of the reveal */
+  width: 100%;
+  margin-top: var(--space-2xl);
+}
+
+.proof-card {
+  position: sticky;
+  top: var(--proof-top, 12vh);
+  /* svh, not vh: a mobile URL bar collapsing mid-scroll must not resize every
+     card in the pile and re-run the whole layout under the visitor's finger. */
+  width: min(92vw, calc(62svh * 4 / 3));
+  aspect-ratio: 4 / 3;
+  margin: 0 auto var(--proof-gap);
+  transform-origin: 50% 0;
+  will-change: transform, filter;
+}
+
+.proof-card:last-of-type {
+  margin-bottom: 0;
+}
+
+/* 3:2 from `sm` up, which is the aspect every photograph in the stack is stored
+   at, so nothing is cropped on the screens most buyers use. Below that the card
+   is 4:3 and the crop comes off the sides, never the top, because the top of
+   one of these frames is the ceiling we are selling. */
+@media (min-width: 640px) {
+  .proof-card {
+    width: min(86vw, calc(62svh * 3 / 2));
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .proof-card {
+    width: min(80vw, min(1080px, calc(62svh * 3 / 2)));
+  }
+}
+
+.proof-link {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--color-ink-08, rgb(0 0 0 / 0.08));
+  /* Two shadows: a hairline that keeps the card's edge legible against paper,
+     and a long soft one that puts real distance between the pile and the page
+     (apple-design §12 — a bigger surface reads as thicker). */
+  box-shadow:
+    0 1px 2px rgb(28 22 16 / 0.06),
+    0 40px 80px -34px rgb(40 30 20 / 0.4);
+}
+
+.proof-cover {
+  object-fit: cover;
+}
+
+.proof-meta {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 1.25rem 1.25rem 1.25rem;
+  padding-top: 6rem; /* matches the .photo-scrim fade length */
+}
+
+@media (min-width: 640px) {
+  .proof-meta {
+    padding: 6rem 1.5rem 1.5rem;
+  }
+}
+
+.proof-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: var(--tracking-title);
+}
+
+@media (min-width: 640px) {
+  .proof-name {
+    font-size: 1.5rem;
+  }
+}
+
+.proof-city {
+  margin-top: 0.125rem;
+  font-size: 0.875rem;
+  color: #fff;
+}
+
+.proof-tagline {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  color: #fff;
+}
+
+.proof-tail {
+  height: 66vh; /* room for the last card to rise fully and rest on top */
+}
+
+/* The reveal. `is-armed` is added by ProofStack after mount, so a blocked or
+   failed bundle leaves six readable photographs instead of six invisible
+   captions. The stagger and durations are the asset's own. */
+.proof-stack.is-armed .proof-cover {
+  transform: scale(1.12);
+  transition: transform 1.15s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.proof-stack.is-armed .proof-name,
+.proof-stack.is-armed .proof-city,
+.proof-stack.is-armed .proof-tagline {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.proof-stack.is-armed .proof-card.is-in .proof-cover {
+  transform: scale(1);
+}
+
+.proof-stack.is-armed .proof-card.is-in .proof-name,
+.proof-stack.is-armed .proof-card.is-in .proof-city,
+.proof-stack.is-armed .proof-card.is-in .proof-tagline {
+  opacity: 1;
+  transform: none;
+}
+
+.proof-stack.is-armed .proof-card.is-in .proof-name {
+  transition-delay: 0.12s;
+}
+
+.proof-stack.is-armed .proof-card.is-in .proof-city {
+  transition-delay: 0.2s;
+}
+
+.proof-stack.is-armed .proof-card.is-in .proof-tagline {
+  transition-delay: 0.3s;
+}
+
+/* Reduce, don't delete (apple-design §14). The global reduce rule above already
+   collapses every transition to 0.01ms, which would turn this reveal into a
+   snap the moment a card crossed its line. So under reduced motion nothing is
+   hidden in the first place: the six rooms are simply there, and the pile still
+   pins, because sticky is layout responding to scroll rather than animation.
+   ProofStack drops the incline, scale and dim to match. */
+@media (prefers-reduced-motion: reduce) {
+  .proof-stack.is-armed .proof-cover,
+  .proof-stack.is-armed .proof-name,
+  .proof-stack.is-armed .proof-city,
+  .proof-stack.is-armed .proof-tagline {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .proof-card {
+    will-change: auto;
+  }
+}

@@ -183,7 +183,8 @@
     "heading": "Waar ons werk hangt",
     "body": "Een greep uit de projecten op deze site.",
     "cta": "Bekijk alle referenties",
-    "photoCredit": "Foto uit het project"
+    "photoCredit": "Foto uit het project",
+    "cardOf": "Kaart {n} van {total}"
   },
   "contact": {
     "eyebrow": "Contact",

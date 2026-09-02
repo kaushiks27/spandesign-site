@@ -1,20 +1,35 @@
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { getProofItems } from "@/lib/content";
+import { ProofStack } from "@/components/ProofStack";
+import { getProofStack } from "@/lib/proof-stack";
 
 /**
- * Named buildings.
+ * Named buildings, as rooms rather than as a list (P-3b).
  *
- * Every row comes from `content/projects.json`, whose names and cities were read
- * out of that project's own scraped page. Nothing here is typed by hand, so a
- * building that is not really a SPANdesign project cannot appear on the page.
+ * This section used to render every branch-tagged project as text in a
+ * three-column grid, while 241 real photographs sat unused. It now shows six
+ * rooms, one per branch, that pin and pile as you scroll: the GetLayers Section
+ * `cards-almanac`, re-skinned to our tokens.
  *
- * The list scrolls inside its own container on narrow screens rather than
- * widening the page (CLAUDE.md design system: grids scroll inside overflow).
+ * Every card is server-rendered here and handed to `ProofStack` as children, so
+ * the names, cities and photographs are in the HTML a crawler reads and only the
+ * scroll behaviour ships as JavaScript. Names and cities come from
+ * `projects.json` through `getProofStack`, so nothing on a card is typed by
+ * hand and a building that is not really a SPANdesign project cannot appear.
  */
 export function ProofStrip() {
   const t = useTranslations("proof");
-  const items = getProofItems();
+  const tr = useTranslations("referencesPage");
+  const tb = useTranslations("branches");
+  const tp = useTranslations("products");
+
+  const cards = getProofStack({
+    branchName: (b) => tb(`${b}.name`),
+    productName: (p) => tp(`${p}.name`),
+    alt: (name, city) =>
+      city ? tr("photoAlt", { name, city }) : tr("photoAltNoCity", { name }),
+  });
 
   return (
     <section
@@ -38,27 +53,50 @@ export function ProofStrip() {
           {t("heading")}
         </h2>
         <p className="mt-3 text-sm text-ink-70">{t("body")}</p>
+      </div>
 
-        <ul className="mt-10 grid list-none grid-cols-1 gap-x-10 gap-y-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((item) => (
-            <li
-              key={item.slug}
-              className="flex flex-wrap items-baseline gap-x-3 border-b border-ink-15 pb-3"
+      <ProofStack
+        announcements={cards.map((_, i) =>
+          t("cardOf", { n: i + 1, total: cards.length }),
+        )}
+      >
+        {cards.map((card, i) => (
+          <article key={card.slug} className="proof-card" data-proof-card>
+            <Link
+              href={{ pathname: "/project/[slug]", params: { slug: card.slug } }}
+              className="proof-link press"
             >
-              <span className="text-base font-medium text-ink">
-                {item.display_name}
-              </span>
-              {item.city ? (
-                <span className="text-sm text-ink-50">{item.city}</span>
-              ) : null}
-            </li>
-          ))}
-        </ul>
+              <Image
+                src={card.photo.file}
+                alt={card.alt}
+                fill
+                /* The card is capped at 1080 CSS px, and is close to the full
+                   viewport width below that. */
+                sizes="(max-width: 640px) 92vw, (max-width: 1024px) 86vw, 1080px"
+                /* Only the first card can be near the fold on a tall screen;
+                   the rest are five viewports down and must not compete with
+                   the hero for bandwidth. */
+                priority={false}
+                loading={i === 0 ? "eager" : "lazy"}
+                className="proof-cover"
+              />
+              <div className="photo-scrim proof-meta">
+                <h3 className="proof-name">{card.name}</h3>
+                {card.city ? <p className="proof-city">{card.city}</p> : null}
+                {card.tagline ? (
+                  <p className="proof-tagline">{card.tagline}</p>
+                ) : null}
+              </div>
+            </Link>
+          </article>
+        ))}
+      </ProofStack>
 
+      <div className="mx-auto w-full max-w-[var(--container)] px-6 sm:px-8">
         {/* S-3: the strip now has somewhere to go. */}
         <Link
           href="/references"
-          className="press mt-10 inline-flex rounded-full bg-ink px-6 py-3 text-sm font-medium text-white transition-colors duration-[var(--dur-fast)] hover:bg-brand-deep"
+          className="press inline-flex rounded-full bg-ink px-6 py-3 text-sm font-medium text-white transition-colors duration-[var(--dur-fast)] hover:bg-brand-deep"
         >
           {t("cta")}
         </Link>

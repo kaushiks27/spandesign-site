@@ -1,0 +1,99 @@
+{
+  "_comment": "The six rooms in the home page proof stack (P-3b). One per branch, in taxonomy order. This is a CURATED list, deliberately not derived: the home page's six featured rooms are an editorial choice, and a rule keyed on photo count would silently reshuffle the home page every time a project row is added. Every field below traces to content/projects.json, content/project-images.json or content/branch-images.json - nothing here is typed from memory. To change a card, edit its row; no code changes.",
+  "_generated": "2026-09-02, P-3b, from the locked decision B3-L13 (Kaushik).",
+  "_source_of_truth": "content/projects.json for name and city; content/project-images.json for the photograph and its provenance; content/branch-images.json for what the branch tiles already show.",
+  "_rule_no_photo_appears_twice": "BranchTiles renders directly above ProofStrip on the home page. Every `photo.source_asset` below was checked against the six branch tile assets and none of them match, so no photograph is printed twice within one scroll. The test app/src/lib/proof-stack.test.ts fails the build if that ever stops being true.",
+  "items": [
+    {
+      "branch": "zwembad",
+      "slug": "zwembad-de-schelp-bergen-op-zoom",
+      "photo": {
+        "file": "/proof/zwembad-de-schelp-bergen-op-zoom.jpg",
+        "width": 2400,
+        "height": 1600,
+        "kb": 466,
+        "source_asset": "2019/12/1_BDF3468.jpg",
+        "source_url": "https://spandesign.nl/zwembad-de-schelp-bergen-op-zoom/",
+        "resolution": "hd",
+        "master": "data/4k/p1_4k.png",
+        "note": "4K master, identity confirmed by signature over all 283 scraped assets (separation 1.22x) and by eye. Centre-cropped to 3:2 off the sides so the stretched ceiling survives. Built by directives/checkpoints/p3b_tools/build_hd_proof_images.py."
+      },
+      "why": "The zwembad branch tile is Aquamar. De Schelp is a different pool, it is the only unused 4K master in the swimming-pool branch, and zwembad is the flagship branch so it opens the pile."
+    },
+    {
+      "branch": "kantoor",
+      "slug": "receptie-endemol-amsterdam",
+      "photo": {
+        "file": "/proof/receptie-endemol-amsterdam.jpg",
+        "width": 2400,
+        "height": 1600,
+        "kb": 427,
+        "source_asset": "2019/08/Endemol-3.jpg",
+        "source_url": "https://spandesign.nl/receptie-endemol-amsterdam/",
+        "resolution": "hd",
+        "master": "data/4k/p3_4k.png",
+        "note": "4K master, identity confirmed the same way (separation 1.37x). The web copy of this frame is only 700x467, so this is the card that gains most from the master."
+      },
+      "why": "The kantoor branch tile is Price Waterhouse Cooper. Endemol is a different office, and the second of the two unused 4K masters."
+    },
+    {
+      "branch": "school",
+      "slug": "scholengemeenschap-de-rooi-pannen-tilburg",
+      "photo": {
+        "file": "/projects/scholengemeenschap-de-rooi-pannen-tilburg/02.jpg",
+        "width": 1400,
+        "height": 934,
+        "kb": 169,
+        "source_asset": "2019/07/DSC7906lr.jpg",
+        "source_url": "https://spandesign.nl/scholengemeenschap-de-rooi-pannen-tilburg/",
+        "resolution": "web",
+        "note": "Frame 02, not 01. The school branch tile is this project's 01.jpg (2019/07/DSC7902lr.jpg), so the cover would have repeated it."
+      },
+      "why": "De Rooi Pannen is the school project with the most photographs after the church, and it is an actual school, which is what a buyer scanning the branch expects to see."
+    },
+    {
+      "branch": "hotel-horeca",
+      "slug": "de-huyskamer-gilze",
+      "photo": {
+        "file": "/projects/de-huyskamer-gilze/01.jpg",
+        "width": 1336,
+        "height": 891,
+        "kb": 250,
+        "source_asset": "2019/12/2_BDF3549.jpg",
+        "source_url": "https://spandesign.nl/de-huyskamer-gilze/",
+        "resolution": "web"
+      },
+      "why": "Prins Heerlijk has one more photograph, but it is already the hotel-horeca branch tile AND its display_name is a 79-character legal name that cannot sit on a card. De Huyskamer van Gilze is next by photo count with a clean building name."
+    },
+    {
+      "branch": "museum-cultuur",
+      "slug": "de-kuyper-royal-distillers-schiedam",
+      "photo": {
+        "file": "/projects/de-kuyper-royal-distillers-schiedam/01.jpg",
+        "width": 929,
+        "height": 622,
+        "kb": 147,
+        "source_asset": "2019/08/kuyper55.jpg",
+        "source_url": "https://spandesign.nl/de-kuyper-royal-distillers-schiedam/",
+        "resolution": "web",
+        "note": "929px is the narrowest photograph in the stack. It is the widest frame this project has that is not already the museum-cultuur branch tile (2019/08/kuyper04.jpg). Logged against X-2, the grid-wide upscale."
+      },
+      "why": "De Kuyper is the museum-cultuur project with a named client rather than an event title, which reads as a reference on a business page."
+    },
+    {
+      "branch": "zorg",
+      "slug": "ijsselland-ziekenhuis-capelle-aan-den-ijssel",
+      "photo": {
+        "file": "/projects/ijsselland-ziekenhuis-capelle-aan-den-ijssel/04.jpg",
+        "width": 1400,
+        "height": 927,
+        "kb": 137,
+        "source_asset": "2019/08/DSC_0370.jpg",
+        "source_url": "https://spandesign.nl/ijsselland-ziekenhuis-capelle-aan-den-ijssel/",
+        "resolution": "web",
+        "note": "Frame 04. Frame 01 is the zorg branch tile, and 02 and 03 are portrait, which would break the uniform 3:2 pile."
+      },
+      "why": "The only project the data files under zorg. One real hospital is the honest answer here; padding the branch would mean inventing a reference."
+    }
+  ]
+}
