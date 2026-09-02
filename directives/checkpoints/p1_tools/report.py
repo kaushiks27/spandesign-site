@@ -57,18 +57,34 @@ def gap_list(r: dict) -> list[dict]:
     shape = r.get("measured", {}).get("shape", {})
     gaps: list[dict] = []
 
-    # LCP, measured on the local production build, where there is no network to blame.
-    local_lcp = {k: v["metrics"]["LCP_ms"] for k, v in lh.items()
-                 if k.startswith("local:") and k.endswith("mobile") and v.get("metrics", {}).get("LCP_ms")}
-    over = {k: v for k, v in local_lcp.items() if v > 2500}
-    if over:
-        worst = max(over.values())
+    # LCP is judged on the host that serves real people, never on localhost.
+    #
+    # THE MISTAKE THIS ENCODES AGAINST (lesson L28). The first version of this
+    # function read the local production build and reported "LCP over 2.5s on 7 of
+    # 7 page types", and the note blamed the hero photograph. Both were wrong. On
+    # the fly.dev host every page type comes in at 2041 to 2511 ms, and on
+    # /contact/ the LCP element is a paragraph of text, not an image at all. A
+    # localhost origin has a near-zero time to first byte, so Lighthouse's
+    # simulated 4G model substitutes its own latency and the resulting number
+    # describes the simulation, not the site.
+    fly_lcp = {k: v["metrics"]["LCP_ms"] for k, v in lh.items()
+               if k.startswith("fly:") and v.get("metrics", {}).get("LCP_ms")}
+    over = {k: v for k, v in fly_lcp.items() if v > 2500}
+    if fly_lcp and over:
         gaps.append({
             "rank": 1, "area": "performance",
-            "gap": f"Largest Contentful Paint is over 2.5s on {len(over)} of {len(local_lcp)} page types, mobile",
-            "number": f"{min(over.values()):.0f} to {worst:.0f} ms, budget 2500",
-            "where": "every page type, on the local production build with no network latency",
-            "note": "Lighthouse still scores 95 to 100 overall, so this costs the audit and the buyer's first impression, not the headline number. The LCP element is the hero photograph.",
+            "gap": f"Largest Contentful Paint is over 2.5s on {len(over)} of {len(fly_lcp)} page types, mobile",
+            "number": f"{min(over.values()):.0f} to {max(over.values()):.0f} ms, budget 2500",
+            "where": ", ".join(sorted(k.split(":")[1] for k in over)),
+            "note": "Measured on the fly.dev host over a real network. The other page types pass.",
+        })
+    elif fly_lcp:
+        gaps.append({
+            "rank": 1, "area": "performance",
+            "gap": "no gap: Largest Contentful Paint passes on every page type",
+            "number": f"{min(fly_lcp.values()):.0f} to {max(fly_lcp.values()):.0f} ms, budget 2500",
+            "where": "all " + str(len(fly_lcp)) + " page types on the fly.dev host, mobile",
+            "note": "Kept as a row on purpose. The first run of this audit reported the opposite from the local build and blamed the hero photograph; the correction is the finding (L28).",
         })
 
     # Accessibility failures that are ours.

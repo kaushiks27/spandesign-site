@@ -1714,6 +1714,442 @@
      "weight": 0
     }
    ]
+  },
+  "fly:product": {
+   "url": "https://spandesign-site.fly.dev/spanplafond/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2066.0015000000003,
+    "CLS": 0,
+    "TBT_ms": 23,
+    "FCP_ms": 1196.0015,
+    "SI_ms": 2763.068572000752,
+    "transfer_bytes": 323122
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "server-response-time",
+     "title": "Reduce initial server response time",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:project": {
+   "url": "https://spandesign-site.fly.dev/zwembad-aquamar-katwijk/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2510.99,
+    "CLS": 0,
+    "TBT_ms": 26,
+    "FCP_ms": 1182.99,
+    "SI_ms": 3154.8630736583937,
+    "transfer_bytes": 619642
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "lcp-discovery-insight",
+     "title": "LCP request discovery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:references": {
+   "url": "https://spandesign-site.fly.dev/referenties/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 99,
+    "accessibility": 99,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2041.49,
+    "CLS": 0.02955415092982233,
+    "TBT_ms": 0,
+    "FCP_ms": 1312.49,
+    "SI_ms": 2626.7339220006315,
+    "transfer_bytes": 765293
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "accessibility",
+     "id": "heading-order",
+     "title": "Heading elements are not in a sequentially-descending order",
+     "weight": 3
+    },
+    {
+     "category": "performance",
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:faq": {
+   "url": "https://spandesign-site.fly.dev/faq/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2301.4809999999998,
+    "CLS": 0,
+    "TBT_ms": 14,
+    "FCP_ms": 1121.481,
+    "SI_ms": 3170.763669997753,
+    "transfer_bytes": 279496
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
+  },
+  "fly:contact": {
+   "url": "https://spandesign-site.fly.dev/contact/",
+   "form_factor": "mobile",
+   "scores": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "metrics": {
+    "LCP_ms": 2328.485,
+    "CLS": 0,
+    "TBT_ms": 42,
+    "FCP_ms": 1154.4850000000001,
+    "SI_ms": 2615.86915400052,
+    "transfer_bytes": 280753
+   },
+   "failed_audits": [
+    {
+     "category": "performance",
+     "id": "largest-contentful-paint",
+     "title": "Largest Contentful Paint",
+     "weight": 25
+    },
+    {
+     "category": "performance",
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "weight": 10
+    },
+    {
+     "category": "performance",
+     "id": "speed-index",
+     "title": "Speed Index",
+     "weight": 10
+    },
+    {
+     "category": "seo",
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "weight": 4.043478260869565
+    },
+    {
+     "category": "performance",
+     "id": "legacy-javascript-insight",
+     "title": "Legacy JavaScript",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "network-dependency-tree-insight",
+     "title": "Network dependency tree",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "render-blocking-insight",
+     "title": "Render-blocking requests",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "interactive",
+     "title": "Time to Interactive",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "weight": 0
+    },
+    {
+     "category": "performance",
+     "id": "unused-javascript",
+     "title": "Reduce unused JavaScript",
+     "weight": 0
+    }
+   ]
   }
  },
  "aeo": {

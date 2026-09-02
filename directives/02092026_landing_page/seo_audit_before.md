@@ -23,7 +23,7 @@ and the `noindex` on the fly.dev host is a decision (`lib/seo.ts`), not a defect
 
 | # | Area | Gap | Number | Where |
 |---|---|---|---|---|
-| 1 | performance | Largest Contentful Paint is over 2.5s on 7 of 7 page types, mobile | 2603 to 2983 ms, budget 2500 | every page type, on the local production build with no network latency |
+| 1 | performance | Largest Contentful Paint is over 2.5s on 1 of 7 page types, mobile | 2511 to 2511 ms, budget 2500 | project |
 | 2 | accessibility | `heading-order` fails | 2 runs; accessibility 99 instead of 100 | references |
 | 3 | AEO | the page does not carry FAQPage schema | 6 of 6 query pages | spanplafond-zwembad, akoestisch-kantoor, akoestisch-school, spanplafond-hotel, stretch-ceiling-pool, acoustic-ceiling-office |
 | 4 | AEO | the page does not answer the query in its first 120 words | 4 of 6 query pages | spanplafond-zwembad, akoestisch-school, spanplafond-hotel, stretch-ceiling-pool |
@@ -31,7 +31,7 @@ and the `noindex` on the fly.dev host is a decision (`lib/seo.ts`), not a defect
 | 6 | content | no page states a lead time | raised on 5 of the 6 AI answers | every product and branch page |
 | 7 | content | no page states a technical specification | raised on 4 of the 6 AI answers | every product and branch page |
 
-- **1.** Lighthouse still scores 95 to 100 overall, so this costs the audit and the buyer's first impression, not the headline number. The LCP element is the hero photograph.
+- **1.** Measured on the fly.dev host over a real network. The other page types pass.
 - **2.** Principle 5 is not graded on a curve.
 - **3.** Research technique 4, answer-first pages. Scoped into P-2.
 - **4.** Research technique 4, answer-first pages. Scoped into P-2.
@@ -154,17 +154,22 @@ Performance on a local build is a ceiling, not a promise; the fly.dev and spande
 | fly:branch | 96 | 100 | 100 | 69 | 2399 | 0.000 | 20 | 298 KB |
 | old:home | 59 | 94 | 92 | 100 | 9980 | 0.000 | 43 | 1230 KB |
 | old:product | 75 | 96 | 92 | 100 | 5461 | 0.000 | 24 | 1010 KB |
+| fly:product | 99 | 100 | 100 | 69 | 2066 | 0.000 | 23 | 316 KB |
+| fly:project | 96 | 100 | 100 | 69 | 2511 | 0.000 | 26 | 605 KB |
+| fly:references | 99 | 99 | 100 | 69 | 2041 | 0.030 | 0 | 747 KB |
+| fly:faq | 97 | 100 | 100 | 69 | 2301 | 0.000 | 14 | 273 KB |
+| fly:contact | 98 | 100 | 100 | 69 | 2328 | 0.000 | 42 | 274 KB |
 
 ### Failing Lighthouse audits, by weight
 
 | Audit | Category | Weight | Runs affected |
 |---|---|---|---|
-| `largest-contentful-paint` Largest Contentful Paint | performance | 25 | 16 |
-| `first-contentful-paint` First Contentful Paint | performance | 10 | 4 |
-| `speed-index` Speed Index | performance | 10 | 4 |
+| `largest-contentful-paint` Largest Contentful Paint | performance | 25 | 21 |
+| `first-contentful-paint` First Contentful Paint | performance | 10 | 9 |
+| `speed-index` Speed Index | performance | 10 | 9 |
 | `link-name` Links do not have a discernible name | accessibility | 7 | 2 |
-| `is-crawlable` Page is blocked from indexing | seo | 4.043478260869565 | 2 |
-| `heading-order` Heading elements are not in a sequentially-descending order | accessibility | 3 | 3 |
+| `is-crawlable` Page is blocked from indexing | seo | 4.043478260869565 | 7 |
+| `heading-order` Heading elements are not in a sequentially-descending order | accessibility | 3 | 4 |
 | `image-size-responsive` Serves images with low resolution | best-practices | 1 | 2 |
 | `errors-in-console` Browser errors were logged to the console | best-practices | 1 | 2 |
 
