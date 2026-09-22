@@ -98,7 +98,9 @@ Next.js 16 App Router, TypeScript, Tailwind 4, `next-intl` 4. Dutch at `/`, Engl
 
 Plus 13 **taste-skill** skills installed at S-1 at Kaushik's request (`taste-skill`, `taste-skill-v1`, `brandkit`, `redesign-skill`, `soft-skill`, `minimalist-skill`, `brutalist-skill`, `stitch-skill`, `image-to-code-skill`, `imagegen-frontend-web`, `imagegen-frontend-mobile`, `gpt-tasteskill`, `output-skill`). These are **additive**: L7 still names emilkowalski/skills as this repo's base and `apple-design` as the reference. Provenance in `.claude/skills/TASTE-SKILL-PROVENANCE.md`.
 
-No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets built once as `.claude/skills/<name>/SKILL.md` and indexed here.
+**`dataforseo-seo`** (built B4-0, 22-09-2026) - real SEO and competitor research through the DataForSEO API under a spend ledger that refuses a call before it crosses a cap. Lives at `~/.claude/skills/dataforseo-seo/` and is **symlinked** to `.claude/skills/dataforseo-seo` so every future client repo gets it (B4-A36); a fresh clone will not resolve the symlink, which is the accepted cost. Carries the 40104 unverified-account trap, the three-level 200-is-not-an-answer rule, the async crawl pattern, and `ledger.py` / `dfs_client.py` / `model_rates.py` copied verbatim as a reference implementation.
+
+Per CLAUDE.md principle 14, any further repeatable procedure gets built once as `.claude/skills/<name>/SKILL.md` and indexed here.
 
 ## S-4 (quiz, leads, alerts) — added 01-09-2026
 
@@ -151,6 +153,13 @@ No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets bui
 | `p1_tools/measure.py` | Access (robots + a real fetch under each crawler's own token), structure (required fields, not just blocks), shape (8 extractability checks). |
 | `p1_tools/lighthouse_run.py` | Lighthouse, and the comment explaining which host each category is honest on. |
 | `p1_tools/aeo_probe.py` | Claude given one page and told it knows nothing else. Scores 5 facts an answer needs. Key read from the gitignored root `.env.local`, never printed. |
+| `directives/checkpoints/b4_tools/ledger.py` | **The batch 4 spend ledger, and every paid call goes through it.** `reserve()` raises and makes no call if it would cross a cap; `record()` writes the row afterwards from the cost the API reported. Measured (DataForSEO, which returns its own cost) is never summed with estimated (model APIs, derived from token counts) into one unqualified figure. Caps: USD 50 batch, USD 2.00 for B4-0. |
+| `directives/checkpoints/b4_tools/model_rates.py` | Per-token rates with a source url, an `as_of` date and a `confirmed` flag. `confirmed: False` means the money is provisional even though the token counts are exact. |
+| `directives/checkpoints/b4_tools/dfs_client.py` | Auth from the gitignored `.env.local`, the lazy API-class loader, and `unwrap()` - the one definition of "this actually answered". Checks envelope status, task status and a non-empty result carrying the required field, so no caller can treat a 200 as a pass. |
+| `directives/checkpoints/b4_tools/check_account.py` | The free `appendix/user_data` call. **Run it first, always**: it separates a credentials or funding problem from a code problem before anything bills. |
+| `directives/checkpoints/b4_tools/prove_dataforseo.py` | Gate 2 for the four families. Keywords Data and Labs on the real Dutch terms; On-Page both instant and as a posted-and-polled crawl; Backlinks. Targets `spandesign.nl`, not our Fly preview, because the preview serves `Disallow: /` and a robots-respecting crawler would refuse it. Exits 1 with the stop-rule message if any family fails. |
+| `directives/checkpoints/b4_tools/prove_models.py` | A real completion from OpenAI `gpt-5.5` and Gemini `gemini-3.1-pro-preview`, not a `/models` listing. Records exact token counts and an estimated cost. |
+| `directives/checkpoints/b4_tools/spend_ledger.jsonl` | The append-only cost record. Committed: no PII, and it is the audit trail the whole batch's budget rests on. |
 | `p1_tools/legacy_facts.py` | The old spandesign.nl measured the same way: no hreflang, no llms.txt, no AI crawler named, `lang="en"` on Dutch pages, no English content. |
 | `p1_tools/report.py` | Renders the report and derives the ranked gap list from the run rather than from prose. |
 | `p1_tools/seo_audit.py` | The one command. Preflight refuses to score a dev server or a mismatched origin. |
@@ -195,3 +204,20 @@ No house skills yet. Per CLAUDE.md principle 14, a repeatable procedure gets bui
 | `directives/checkpoints/p5_tools/hero_gates.py` | Proves the three mount gates **in bytes** from the transfer list, not from a flag. |
 | `directives/checkpoints/p5_tools/lighthouse_home.py` | P-4's number. Desktop runs with software GL so the scene actually loads; mobile runs stock because the gate genuinely keeps it off phones. |
 | `directives/02092026_landing_page/getlayers_hero_audit.md` | The hero audit: 28 hero Compositions read individually, the other catalogues ruled out with reasons, four picks, and the record of the Scene ruling that `lens-refraction` disproved. |
+
+
+## Batch 4 — the SEO proof document for Michael (22-09-2026, Gate 1 only)
+
+| File | What it is |
+|---|---|
+| `directives/22092026_2pager/22092026_2pager.md` | Kaushik's directive. A 2-page fifth-grade English document so Michael buys into the SEO work already built, plus four things to infer from the meeting: a paste-a-link measurement tool, an Apify/Scrapegraph scrape of the top three performing sites, the strategy behind the build, and remediation if the analysis falls short. |
+| `directives/22092026_2pager/meeting_notes_1.md` | The 21-09-2026 call with Michael, full transcript plus summary. The source for every objection the document answers. Read it in slices; it is the reason this batch exists. |
+| `directives/22092026_2pager/slicing_plan.md` | **The Gate 1 output.** B4-0 to B4-6, 27 locked defaults, order logic on three axes, a decision-to-slice coverage table, and the four risks the plan carries deliberately. |
+| `directives/22092026_2pager/decisions_log_b4_2pager.md` | Part 1: why the batch exists, and interview rounds 6 to 9 — the three-assistant probe, the remediation bar, sector validation, evidence depth, the confession-first architecture, the self-disclosure list, the close, and the DataForSEO scope. |
+| `directives/22092026_2pager/decisions_log_b4_2pager_part_2.md` | Part 2, the older tranche: the state-of-disk probe table taken before the first question, and rounds 1 to 5 (deadline, batch scope, two-stage verification, competitor selection, volumes, the acceptance table, no forecast, the ownership page, page budget, query set, tool transparency, language, writing rules). |
+| `directives/checkpoints/spandesign_site_in_progress_part_2.md` | The rolling checkpoint's older tranche, S-0 to S-5, split off on 22-09-2026 at the 300-line cap. Part 1 stays the file to read first. |
+
+**Planned by this batch, not yet built:** `directives/checkpoints/b4_tools/` (the DataForSEO client, the spend ledger,
+the extended AEO probe), `.claude/skills/dataforseo-seo/` (the reusable house skill, principle 14), and in
+`directives/22092026_2pager/`: `keyword_research.md`, `competitor_benchmark.md`, `seo_audit_b4.md`, and the two
+documents themselves with their PDFs.

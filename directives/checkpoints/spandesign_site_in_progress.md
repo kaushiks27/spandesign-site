@@ -2,103 +2,12 @@
 
 > Supersedes `workspace_setup_in_progress.md`, which covered B-0 only.
 
-## 01-09-2026 — S-0 bootstrap ✅
+## S-0 to S-5, the original website build
 
-**Built.** `app/` scaffolded: Next.js 16.3.3, React 19.2.8, TypeScript 5.9.3, Tailwind 4.3.3, `next-intl` 4.14.1. Dutch at `/`, English at `/en`, header toggle that keeps the current page. `<html lang>` derived from the route. All copy in `messages/*.json`; language endonyms in the routing config so no one "translates" them. Deployed to Fly `ams`, org `aura-442`, at https://spandesign-site.fly.dev. `spandesign-site-db` (unmanaged Postgres, `ams`) created and attached, `DATABASE_URL` a deployed secret, table-less until S-4. `git init` → private repo `kaushiks27/spandesign-site`, `main` at `20514c8`, 774 files, no `data/`, no `.env`.
-
-**Gate 2 installs**, each verified by running it: 10 emilkowalski skills into `.claude/skills/` (copied from `26_ Xyvorine_Engine`, no network); `flyctl` v0.4.96 → `~/.fly/bin`, added to `~/.zshrc`, already authed; open-design 0.21.1 from the DMG (sha256 matched), shim at `~/.local/bin/opendesign`, MCP in `.mcp.json`.
-
-**Green checks:** `pnpm lint`, `pnpm exec tsc --noEmit`, `pnpm build` all exit 0 on a clean `.next`. Live re-verified after the final deploy: `/` 200 `lang="nl"` Dutch, `/en` 200 `lang="en"` English, toggle hrefs `/` and `/en`, no browser-language redirect in either direction, http → https 301.
-
-**Found and fixed.** `next-intl`'s `<Link locale=…>` forces a locale prefix, which rendered Dutch as `/nl` and would have published a duplicate URL for every page — invisible in a browser because it 307s. Rewrote the toggle on `getPathname`. Also: Next 16 renamed `middleware.ts` → `proxy.ts`; pnpm 11 renamed `onlyBuiltDependencies` → `allowBuilds`; deleted `create-next-app`'s `CLAUDE.md`/`AGENTS.md` as a second instruction source. Lessons L8–L12.
-
-**Found, open.** Known issue #6: the bundle README's open-design install line does not install anything (three separate errors in one command). Known issue #7: the Postgres superuser password was printed into the transcript by `flyctl postgres create`; rotated the same session (`ALTER ROLE` confirmed), old value deleted, blast radius limited by the DB having no public IP and the app using a separate user.
-
-**Resolved.** Issues #1 (private repo settles `context/`), #2 (installs), #3 (`<html lang>`, for the new site), #4 (`od` collision, sidestepped by naming the shim `opendesign`).
-
-**Next step.** S-1: design system + home page. Step 0 intent-lock first, then Gate 3 (`apple-design` + open-design, 3 variants, one chosen), tokens from the logo, then the home page. `page.tsx` is a placeholder written to be thrown away.
-
-## 01-09-2026 — S-1 design system + home page 🟡 (awaiting verify)
-
-**Gate 3 first: open-design was repaired, not worked around.** Kaushik chose repair over the in-repo fallback. It had never run: its native modules are built for Electron's ABI (145) and the S-0 shim invoked system node (ABI 137), and the installer leaves every native module plus all ten `@open-design/*` packages in `node_modules/.ignored/` where bare-specifier resolution cannot see them. Fixed with `ELECTRON_RUN_AS_NODE=1` against the app's own binary plus symlinks out of `.ignored/`; `~/.local/bin/opendesign` rewritten and commented. Proven by the daemon listening on 7456, `opendesign tools directions --json` returning data, and the MCP `list_projects` call succeeding. Known issue #8, lesson L14. 0.21.1 is the latest release, so "reinstall it" was never the fix.
-
-**Three home variants generated through open-design**, project `spandesign-home-s1`: editorial-quiet, architectural-grid, immersive. Kaushik chose **C, immersive**. Variant B had printed an unconfirmed "20.000 tot 250.000 euro" price block, which principle 6 forbids; it is not in the build. Kaushik also caught a label-over-CTA collision in C's branch tiles, which the React rebuild makes structurally impossible (normal flow, `mt-auto`, nothing absolutely positioned but the photo).
-
-**Colour is measured, not chosen.** The logo is flat two-colour across 149,426 opaque pixels: `#1D1D1B` (87.3%) and `#0085CA` (12.7%). The logo blue is 4.03:1 on white and cannot carry body text, so the palette splits into `--brand` (large text and non-text) and `--brand-text` `#0072AD` (5.24:1). The scrim is 0.65 rather than the obvious 0.55 because the worst case behind hero text is a blown-out white ceiling, where 0.55 measures 3.79:1 and fails.
-
-**Built.** `globals.css` token layer; `directives/design_system.md`; `lib/content.ts`; `lib/hero.ts` (checks the video on disk at build time, so dropping `hero.webm`/`hero.mp4` in ships it with no code change); components `SiteHeader`, `Hero`, `PromiseLine`, `QuizEntry`, `ProductTiles`, `BranchTiles`, `ProofStrip`, `ContactBlock`; full NL and EN copy. `content/proof.json` (15 buildings) and `content/branch-images.json` are generated from the scraped pages, so every name, city and photo carries its source url. Hero poster and six branch photos cut from real project assets.
-
-**Green checks.** `pnpm verify` (lint + tsc + build) exits 0, both locales prerendered. Measured contrast sweep: **0 failures** on `/` and `/en` at 375 and 1280. Hero text over the photograph measured from rendered pixels at 7.13 to 9.35:1. No horizontal overflow (`scrollWidth == clientWidth == 375`). All eight images decode. `lang` correct per route, hreflang emitted, toggle hrefs are `/` and `/en` with no `/nl` regression. All three accessibility preferences verified live.
-
-**Found and fixed in my own work.** I broke my own two-blue rule (`text-brand` on 14px numerals, exactly 4.03:1) and put em dashes in both meta titles, which are a hard ban. Both caught by measurement, not by reading. Lessons L15, L16.
-
-**Not done / honest gaps.** No hero video exists, so the `[data-hero-video]` reduced-motion rule is written but untested against a real video. Product and branch tiles have no destination pages until S-2, so their links are not yet anchors to real routes. Lighthouse ≥90 not yet run. Not committed: Step 5 waits on Kaushik's verify.
-
-**Next step.** Kaushik verifies at 375 and 1280 in both languages. Then commit, flip S-1 to ✅, and pull S-2.
-
-## 01-09-2026 — S-2 content pages ✅ (verified by Kaushik, commit `d937b61`)
-
-**Built.** 13 pages in both languages, 30 published URLs, all prerendered. Four product pages and six branch pages each come from one route keyed by `PRODUCTS` / `BRANCHES`; about, FAQ, downloads and contact are single routes. Eight new shared components (`PageHero`, `Breadcrumbs`, `ProseSection`, `SpecList`, `ProjectList`, `FaqList`, `DownloadList`, `RelatedLinks`) plus a real `SiteFooter`. `FaqList` is native `<details>`, so the FAQ and both navigation menus ship zero JavaScript.
-
-**The URL decision, and why it is the most valuable thing in this slice.** Every Dutch slug is byte-identical to the WordPress URL it replaces. Those pages carry the site's entire Google history, and an identical URL needs no 301 at all, so nothing is lost in a redirect hop. English gets translated slugs so an English search has something to match. `next-intl` cannot localize a dynamic parameter's *value*, so `/branches/[branch]` would have published `/en/sectors/zwembad`; each page therefore has a literal `pathnames` entry and the internal routes are `/product/x` and `/branch/x`. Verified against the installed types, not from memory.
-
-**Data.** `content/projects.json` tags all 36 scraped projects by branch and product. Each tag names the source field it was read from and quotes it, and `build_projects.py` asserts that the quote is still present in that field, so a tag whose evidence disappears fails the build instead of shipping. **Ten projects carry `branch: null`** because the source is a private house, a shop, a showroom, an ice rink, or a page with nothing but a title and photographs. That is an answer, not a gap. `proof.json` was deleted rather than kept as a second copy of the same projects.
-
-**Copy.** Dutch written from `site_text/*.md`, `humanizer` pass, then English. That pass earned its place twice: it caught **a fabricated claim** ("in de vakantie erin, na de vakantie in gebruik", an installation time no source states, removed under L5) and a rule-of-three lead repeated on all ten product and branch pages with eight of ten opening on the same word. Lesson L19.
-
-**Three defects found in my own work.** The header cluster measured `right: 375.72` in a 375px viewport, so every page scrolled a pixel sideways on a phone; the language toggle now shows `NL`/`EN` below `sm` with the full endonym as the accessible name. **My own overflow probe hid that** behind a `+1` tolerance while its summary claimed equality (L17). And a `gap-px` grid over an `ink-15` ground painted unfilled last-row cells as dead grey blocks in three components, which every numeric probe passed and one screenshot caught (L18, now a rule in `design_system.md` §5).
-
-**Green checks, measured on the shipped code.** `pnpm verify` exit 0, 33 pages prerendered. 30 urls × 375 and 1280 × both languages: **0 contrast failures** over every text node, `scrollWidth == clientWidth` everywhere measured strictly with no pixel tolerance, every `<img>` complete with a non-zero `naturalWidth` after scrolling to trigger lazy load. 624 copy strings with 0 em dashes and 0 banned words. `lang` correct per route, hreflang cross-linking the translated slugs both ways, toggle `href`s read out of the served HTML with no `/nl` regression (L11).
-
-**Waiting on Michael.** `copy_signoff_s2.md` + part 2 (every Dutch line, generated from `nl.json`, ending in 5 questions including whether he wants a founding year, a price or a lead time, none of which any source supports) and `project_tags_for_michael.csv` (36 projects, 16 rows need him).
-
-**Not done / honest gaps.** Still no hero video. Lighthouse ≥90 still not run, now two slices old. **Nothing has been deployed to Fly since S-0**, so the live URL still serves the hello page. The project tables name buildings but link nowhere, because detail pages are S-3.
-
-**Next step.** S-3: the references grid at `/referenties` with URL-addressable branch × product filters, project detail pages, related projects. The tagging S-3 was scoped to do is already done and verified, so S-3 inherits `projects.json` and builds on it.
-
-## 01-09-2026 — S-3 references grid ✅ (verified by Kaushik, commit `a5828f6`)
-
-**Built.** `/referenties` + `/en/references`: all 36 projects as photo cards, branch × product filter chips with live counts, URL-synced (`?branche=zwembad&product=akoestisch`, EN `?sector=swimming-pool&product=acoustic-solutions`), static HTML with every card in it. 36 project pages at the **WordPress root URL, byte for byte** (`/zwembad-aquamar-katwijk`; EN `/en/references/<slug>`): cover, source-written text, facts card, gallery in the old page's order, three other projects. The S-2 project tables now link, "Referenties" is in the header, footer and the home proof strip's CTA. 107 pages prerendered (was 33).
-
-**Gate 3.** Three open-design variants (project `spandesign-references-s3`: editorial, immersive, architectural), Kaushik chose **B immersive**; C's per-chip counts were folded in.
-
-**Data.** `content/project-images.json` + `public/projects/` (241 photos, 51.9 MB, capped 1400px, each with source url + sha256, order from the old page). `content/project-text.json` authored from the 36 pages, humanizer pass on the set (two inferred sentences removed), 8 photo-only pages left without body. Generator fixes: two cities (a note had been stored as a city; the disputed Wenteltrap gets none under L5) and three display names (the page's own title where `client_name` made two cards identical). Michael's tag CSV regenerated.
-
-**Logic + tests.** `lib/projects.ts` pure, 10 tests on the real JSON under `node --test` (counts against the independent probe, AND filtering, related ordering, URL round trip both locales, lenient parsing). `pnpm verify` now includes `pnpm test`.
-
-**Measured.** Filter probe: 84/84 behaviour assertions pass (nl + en × 375 + 1280: counts, URL after clicks, `aria-pressed`, empty state + reset, deep link, cross-locale param). Card contrast on the photos: first run **failed** at 2.5 to 4.4:1 (percentage gradient put the fade under the text); rebuilt the gradient on lengths so every text line sits on ≥0.65 scrim, now **5.26:1 worst case** on all 36 cards at both widths, both languages. Two defects caught by screenshot (L18): gallery cells stretching to paint a grey block under a short photo, and a floating facts card on photo-only pages; both fixed and re-shot. Toggle hrefs on project pages read from the HTML: `/zwembad-aquamar-katwijk` ↔ `/en/references/zwembad-aquamar-katwijk`, no `[slug]`. hreflang correct on all three new templates. Copy lint 682 strings, 0 findings. Sweep over all 104 urls × 375 and 1280 (208 page loads): 0 contrast failures on every text node, `scrollWidth == clientWidth` everywhere with no tolerance, every `<img>` complete with non-zero `naturalWidth` after scroll.
-
-**Not done / honest gaps.** Project texts are not yet in Michael's copy sign-off doc (`build_signoff_docs.py` reads `nl.json` only). Deep link shows all 36 for one frame before the filter applies (documented trade in `ReferencesGrid.tsx`). Known issue #11 (Wenteltrap) needs Michael. Hero video, Lighthouse and the Fly deploy still carried.
-
-**Next step.** S-4: quiz + lead store + alerts. Step 0 intent lock first. Extend `build_signoff_docs.py` to include `project-text.json` so Michael's copy doc covers the project pages.
-
-## 01-09-2026 — S-4 quiz, lead store, alerts ✅ (verified by Kaushik, commit `4b73c3f`)
-
-**Built.** A 7-step quiz replacing the contact form on `/contact` and `/en/contact`, the WordPress-identical URL that every one of the 36 old project pages already links to, so it inherits that page's history and needs no 301. `lib/quiz.ts` holds the questions and an additive score whose weights are argued from the meeting: stage and timeline carry the most, because low intent and long timelines are what turned 60 leads into 2 sales (lines 130, 480). `lib/leads.ts` stores one row per submission with the answers, the score, the reason, and the signals behind it. `lib/alerts.ts` is one adapter for both channels. `/admin/leads` is a password-gated page where Michael reads the reason and overrides a score; the computed score is never overwritten, so a disagreement becomes labeled data instead of a lost correction.
-
-**Both alerts are live, not stubbed.** Email through Resend from `info@buloop.com`, a domain already verified on the key (spandesign.nl is not, and verifying it needs DNS only Michael can add, which is S-6). SMS through Twilio `+13313203372`, **delivered**, message `SM020070e789d3597805132f527f203aa1`. The Twilio account was suspended when the slice started and Kaushik reactivated it mid-session (known issue #12).
-
-**Two decisions worth keeping.** The quiz's single-choice steps advance themselves after a beat, because picking an answer and then pressing Next is two actions for one decision; multi-select keeps its Next, since nothing can know the visitor is finished. And the admin page is Dutch only and lives outside the `[locale]` tree, so it publishes no second URL and needs no translation nobody reads.
-
-**A real bug from earlier slices, found and fixed.** `ContactBlock` is on nine pages and its call to action pointed at `href="#quiz"`, an anchor that only ever existed on the home page. On the other eight it resolved to nothing. `QuizEntry`'s button pointed at its own section, so it did nothing at all. All three CTAs now go to the quiz's real URL.
-
-**Images.** The hero poster and five of six branch photographs were replaced with 4K upscales of the same photographs (Kaushik authorised). Each pairing was checked, not assumed: every 4K file was hashed against all 283 scraped assets and for five of six its closest match across the whole library is exactly the `source_asset` already recorded for the image it replaces. `hotel-horeca` keeps its original because no 4K version of that photograph exists, and substituting a different building to complete the set is the invented reference this project forbids. Masters stay gitignored; only web-sized derivatives ship, 137 to 322 KB each.
-
-**Measured.** `pnpm verify` exit 0, 34 unit tests. `quiz_probe.py`: **88 assertions, all passing**, walking all 7 steps in both languages at 375 and 1280, measuring contrast and overflow on every step including the filled contact step and the success state, then driving the real override button and reading the database back. **0 contrast failures** on every text node; `scrollWidth == clientWidth` everywhere, strictly. Stored scores match what the pure scorer predicts. Endpoint behaviour checked directly: honeypot and a sub-3-second submission both store nothing while returning success, no consent is a 422, and the rate limit allows exactly 5 an hour then returns 429 with a `Retry-After`. The 14 pages whose images changed re-swept: 0 contrast failures, no overflow, every image decodes.
-
-**Three of my own probe's failures were the probe, not the app** (lesson L25), and I twice judged a new photograph from a stale image cache because Next 16 keeps optimized images at `.next/dev/cache/images` (lesson L23).
-
-**Not done / honest gaps.** `MICHAEL_ALERT_NUMBER` is Kaushik's number, not Michael's. The Twilio auth token flagged as leaked is still not rotated. `flyctl postgres connect` cannot authenticate, so there is no operator route into the production database (known issue #13); S-4 used Postgres 18 in Docker locally. Still carried from earlier slices: no hero video, Lighthouse never measured, nothing deployed since S-0.
-
-**Next step.** S-5: the SEO/AEO layer, the 301 map from the 49 old WordPress URLs, Search Console, and GA4 behind a consent banner. Step 0 intent lock first.
-
-## 01-09-2026 → 02-09-2026 — S-5 SEO/AEO layer, redirects, first full deploy ✅ (approved by Kaushik on the live Fly site, commit `0d39b3c`)
-
-**Built (01-09-2026, recorded 02-09-2026, see lesson L26).** JSON-LD for LocalBusiness, WebSite, Service, FAQPage, CreativeWork and BreadcrumbList; hreflang and canonicals from the routing table; `sitemap.ts`; `robots.ts` naming the AI crawlers; `llms.txt`; OG meta per page; `trailingSlash: true` so all 49 WordPress urls match byte for byte, with three 308s for the urls that have no equal; privacy page NL/EN; indexability derived from the host so the Fly preview is `noindex` + `Disallow: /`; header menus one at a time (Kaushik's fold-in); alert recipients as lists. Deployed to https://spandesign-site.fly.dev, the first deploy since S-0.
-
-**Green checks (02-09-2026).** `pnpm verify` exit 0 on the working tree (lint, tsc, 6 test files, build). Live: `/` 200 with 2 JSON-LD blocks and the noindex meta, `/en/` 200, `/robots.txt`, `/sitemap.xml`, `/llms.txt` 200, `/producten/` 308 → `/spanplafond/`, `/privacy/` 307 → `/privacyverklaring/`.
-
-**Not done / honest gaps.** Nothing measured: no Lighthouse, no rich-results test, no AI-extractor read (known issue #14). Research techniques T4 (answer-first pages, FAQ blocks) and T5 (hub links) not built. Search Console and GA4 in X-5.
+Moved to [`spandesign_site_in_progress_part_2.md`](spandesign_site_in_progress_part_2.md) on 22-09-2026 when
+this file passed 300 lines (principle 13). That part holds the bootstrap, the design system and home page,
+the content pages, the references grid, the quiz and lead store, and the SEO/AEO layer with the first full
+deploy. All six are ✅ and none of them is re-litigated here.
 
 ## 02-09-2026 — Batch 3 Gate 1: SEO/AEO proof + home page motion ✅ (plan LOCKED by Kaushik)
 
@@ -282,3 +191,47 @@ against a custom curve on the same element, a 100ms stagger gap where the band i
 `foreground`/`background` tokens making its hover transition a no-op, and the dead `--ease-in-out`.
 
 **Next step.** S-6 go-live, which is blocked on Michael: the price gate and his copy sign-off.
+
+## 22-09-2026 — Batch 4 Gate 1: the SEO proof document for Michael ✅ (plan written, awaiting lock)
+
+**Why this batch exists.** Michael rejected the growth-partner proposal on 21-09-2026. He did not reject Kaushik,
+he rejected a black box: he will not commit to something he cannot take apart and check. He agreed instead to one
+small job, made conditional on SEO results he defines up front and verifies with his own hands afterwards. The
+document batch 4 produces is the prerequisite for that decision.
+
+**Done this session.** Full probe before the first question (Execution Speed rule 3), a nine-round interview,
+`decisions_log_b4_2pager.md` + part 2, `slicing_plan.md` with B4-0 to B4-6, 27 locked defaults, a decision-to-slice
+coverage table and a stated risk list. Pointer sync: `project_state.md` rewritten and its displaced block archived
+to part 2 the same session (principle 15), backlog X-7 added, `CLAUDE.md` pointers updated. No code, by design.
+
+**The two findings that reshaped the plan.**
+
+1. **Two things Kaushik told Michael were done are not on disk.** The Dutch and English keyword study (46:21) and
+   the top-three competitor benchmark (31:44). `research_raw/` is the SEO *technique* case-study research, not a
+   keyword study, and every comparison we hold is against spandesign.nl, which is Michael's own old site. His
+   sharpest question on the call, "what are the best performing websites?", has no answer in this repo. Batch 4
+   does that work for real. B4-L21: date everything honestly, never imply it predates the build, do not volunteer
+   the overstatement.
+2. **DataForSEO is not just a volume source.** Scoped as one, it turns out **Labs** returns SERP competitors,
+   their ranked keywords and the keyword gap, which answers "who is winning" far better than the Apify SERP
+   scrape originally planned; **On-Page** audits any domain, so the head-to-head needs no crawler of ours; and
+   **Backlinks** measures the one dimension this project has never looked at. Apify is demoted to a fallback.
+
+**The governing decision.** Confession first, Kaushik's instruction mid-session. Both documents name every
+negative before any positive claim, and every "but" runs negative then positive. And they contain **no money at
+all**: no fee, no investment, no deliverable pricing. The self-disclosure list is eight substantive items Michael
+has not found yet, led by the fact that the site is invisible to Google today and that he was right that we had
+never measured against a competitor.
+
+**New credentials, root `.env.local`, gitignored.** `OPENAI_KEY`, `GEMINI_KEY`, `DATAFORSEO_USER`,
+`DATAFORSRO_API_PASS`. **That last name is a typo, missing the E.** Found in the probe, reported to Kaushik, not
+silently edited; renaming it is the first action of B4-0 so no tool enshrines the misspelling.
+
+**Not done, honestly.** Nothing is built or measured. The plan is unlocked. `spandesign.pro`, Michael's second
+live domain, is out of scope and sits in the backlog as X-7. Known issue #15 is untouched and still blocks S-6.
+
+**Next step.** Kaushik locks the plan, then B4-0: Gate 2 only. Rename the key, install the DataForSEO Python
+client under `directives/checkpoints/b4_tools/`, prove all four API families with real calls returning real data
+(L14: the tool doing its job, never `--version`), verify the OpenAI and Gemini keys with real completions, write
+the spend ledger against the USD 50 cap, build `.claude/skills/dataforseo-seo/`. Stop rule: if a family will not
+answer, re-plan rather than substituting Apify silently.

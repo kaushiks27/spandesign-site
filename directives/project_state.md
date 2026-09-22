@@ -4,33 +4,49 @@
 
 ## Current
 
-- **Version:** v1.1 — **batch 3 is complete and deployed 02-09-2026.** The home page's proof strip is six real rooms that pin and pile (P-3b), and the hero is the GetLayers Scene `lens-refraction` refracting two SPANdesign rooms through a glass lens (P-5).
+- **Version:** v1.1 deployed. **Batch 4 slicing plan LOCKED 22-09-2026. B4-0 ✅ DONE the same day.**
 - **App name:** spandesign-site
-- **Phase (one line):** P-0, P-1, P-2, P-3a, P-3b, **P-5 ✅**; **P-4 closed as not triggered** (mobile 94, its gate was <90). Batch 3 done, **including the owed `/review-animations`**. **S-6 go-live is next.**
-- **Live:** https://spandesign-site.fly.dev, redeployed 02-09-2026 with the pile and the lens hero. Still `noindex` + `Disallow: /` by design. **Lighthouse warm: mobile 94 / desktop 88, accessibility 100 both.** The host is noisy (mobile read 98 / 86 / 94 across three runs); TBT, 10 ms mobile and 150 ms desktop, is the figure to trust.
-- **Measured, both runs from one script** (`checkpoints/p1_tools/seo_audit.py`): Lighthouse SEO **100** on 7 page types x 2 widths; accessibility **100** everywhere after the references fix; performance **97** on all 7 page types on Fly with every LCP under 2500 ms; structured data complete **14/14**; extractability **48/48**; AI answers **30/30, cited 6 of 6** against spandesign.nl's 16/20 cited 2 of 4. Reports: [`02092026_landing_page/p2_before_after.md`](02092026_landing_page/p2_before_after.md).
-- **The price is published, and gated.** `app/content/pricing.json` carries Michael's own band from the meeting at 12:33, switched on by Kaushik for the preview. `michael_confirmed` is **false**, and a test in `app/src/lib/faq.test.ts` fails the build if the site targets anything but a preview host while it stays false. **This blocks S-6.**
-- **Published URLs:** 104 public + privacy + `/admin/leads`. Product and branch pages now carry a five-question FAQ block plus the price, marked up as `FAQPage`.
-- **Waiting on Michael:** the three questions in [`02092026_landing_page/vragen_voor_michael_prijs.md`](02092026_landing_page/vragen_voor_michael_prijs.md) (confirm the price, the lead time, an acoustic absorption value), plus the S-2 copy sign-off, the tag CSV, known issue #11 and his mobile number.
-- **GetLayers `cards-almanac` is built.** Its contract (motion + composition preserve, skin mutable) is honoured: all ten CONFIG constants ship verbatim in `app/src/components/ProofStack.tsx`, the skin is our tokens. The six rooms are curated in `app/content/proof-stack.json` with per-row provenance, and `app/src/lib/proof-stack.test.ts` fails the build if a card ever repeats a branch-tile photograph. Audit: [`02092026_landing_page/getlayers_library_audit.md`](02092026_landing_page/getlayers_library_audit.md).
-- **The motion review is done** (02-09-2026, `37eab4c`). `/review-animations` over every animated surface, not just the pile and the hero: 16 findings, **4 blocking, all 4 fixed**. The quiz progress bar animated `width` (now `scaleX`); the branch tiles' hover zoom was ungated, so a tap on a phone left the photo zoomed (now gated like `ProjectCard`); the nav dropdown opened at 320ms, over the 300ms ceiling (now `--dur-menu`, 220ms in / 180ms out); the proof pile wrote `filter: brightness()` on six card-sized layers every frame (now an opacity overlay, same arithmetic, no filter pass). **The 12 non-blocking findings are logged, not applied** — the biggest is that the blanket `prefers-reduced-motion` rule deletes motion rather than reducing it, which is why `.proof-stack` and `.nav-panel` each need a hand-written escape hatch.
-- **Active slicing plan:** [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) — LOCKED. P-0, P-1, P-2, P-3a, P-3b ✅, P-4 conditional. Website plan: S-0 to S-5 ✅, S-6 ⏳.
-- **Active checkpoint:** [`checkpoints/spandesign_site_in_progress.md`](checkpoints/spandesign_site_in_progress.md)
-- **Verification tooling:** [`checkpoints/p3b_tools/`](checkpoints/p3b_tools/) (`stack_probe.py` asserts the pile at 2 widths x 2 languages x motion/reduced; `build_hd_proof_images.py`) + `p1_tools/` + `s5_tools/` + `s4_tools/` + `s3_tools/` + `s2_tools/` + `s1_tools/`. **Run them with `directives/checkpoints/s1_tools/.venv/bin/python`** — the system python has no `websockets`.
+- **Phase (one line):** Website plan S-0 to S-5 ✅, **S-6 ⏳ blocked on Michael**. Batch 3 (P-0 to P-5) ✅. **Batch 4: B4-0 ✅, **B4-1 next**, B4-2 to B4-6 ⏳.**
+- **What batch 4 is.** Michael rejected the growth proposal on 21-09-2026, not Kaushik. He rejected a black box. He agreed to one small job conditional on SEO results he can define up front and verify himself. Batch 4 does the keyword research, the competitor benchmark, the re-measurement, the remediation, and then writes the two documents that decision hangs on. See [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md).
+- **The governing rule of both documents:** confession first. Every negative is named before any positive claim, and the documents contain **no money at all** (B4-L9, B4-L20).
+- **B4-0 ✅ all six proofs green.** `prove_dataforseo.py` exit 0 in one run: Keywords Data, Labs, On-Page instant, On-Page crawl (10 pages of spandesign.nl, onpage_score 92.98) and Backlinks. OpenAI `gpt-5.5` and Gemini `gemini-3.1-pro-preview` both answered a real prompt. Account verification (known issue #16) resolved by Kaushik the same day. See [`checkpoints/b4_0_gate2_checkpoint.md`](checkpoints/b4_0_gate2_checkpoint.md).
+- **Spend so far: USD 0.2675 of the USD 50 batch cap** (USD 0.2608 measured + USD 0.0067 estimated), all inside B4-0's USD 2.00 slice cap. `checkpoints/b4_tools/spend_ledger.jsonl` is the record.
+- **First real numbers, and one of them is uncomfortable.** `spanplafond` **6600/mo**, `akoestisch plafond` **1600/mo** in the Netherlands. But `spanplafond zwembad`, one of the six queries locked at P-1, returned a **null volume**. If B4-1 confirms it, a locked target query has no measurable demand and B4-L20 says we disclose that first, not last.
+- **spandesign.nl already holds 38 referring domains and domain rank 100, first seen 2023-11-14.** A real asset on the OLD site, which strengthens the case for the 301 map (site job 5) and is a number Michael can check himself.
+- **B4-1 must not use Labs `keyword_ideas`.** Seeded with `spanplafond` it returned a DIY chain's product range (`kunststof`, `spotjes`, `gamma verf`, `schimmel`). Use `keyword_suggestions` and `related_keywords`, and eyeball the first ten rows before building a query set.
+- **Reusable skill:** `~/.claude/skills/dataforseo-seo/`, symlinked to `.claude/skills/dataforseo-seo`. Listed and invocable. Carries the 40104 trap and the reference modules.
+- **Env keys** in the gitignored root `.env.local`: `OPENAI_KEY`, `GEMINI_KEY`, `DATAFORSEO_USER`, `DATAFORSEO_API_PASS` (**the DATAFORSRO typo was renamed in B4-0**). DataForSEO funded with USD 50.
+- **`gemini-2.5-pro` is closed to new keys** and 404s. B4-3's Gemini leg runs on `gemini-3.1-pro-preview` by necessity. The model id is recorded beside every score.
+- **Live:** https://spandesign-site.fly.dev, `noindex` + `Disallow: /` by design. Lighthouse warm: mobile 94 / desktop 88, accessibility 100 both. Old site https://spandesign.nl still live. **`spandesign.pro` never examined** - backlog X-7.
+- **Measured proof already held** (`p1_tools/seo_audit.py`): Lighthouse SEO 100 on 7 page types x 2 widths; accessibility 100; performance 97 on Fly; structured data 14/14; extractability 48/48; AI answers 30/30 cited 6 of 6 against spandesign.nl's 16/20 cited 2 of 4. Reports in [`02092026_landing_page/p2_before_after.md`](02092026_landing_page/p2_before_after.md). **All of it measured against Michael's own old site, never a competitor** - the gap batch 4 closes.
+- **The price is published, and gated.** `app/content/pricing.json`, `michael_confirmed: false`, a test blocks any non-preview host. **Known issue #15 stays OPEN and still blocks S-6.**
+- **Waiting on Michael:** confirm the price band, a lead time, an acoustic absorption value ([`02092026_landing_page/vragen_voor_michael_prijs.md`](02092026_landing_page/vragen_voor_michael_prijs.md)), the S-2 copy sign-off, the tag CSV, known issue #11, his mobile number, and his own photographs. **Two AI models independently named the absorption value as the single field that decides whether an acoustic page is worth citing** - it is an SEO gap, not a nicety.
+- **Active slicing plan:** [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md) (LOCKED, B4-0 🟡). Batch 3: [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) ✅. Website: [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md), S-6 ⏳.
+- **Active checkpoint:** [`checkpoints/b4_0_gate2_checkpoint.md`](checkpoints/b4_0_gate2_checkpoint.md) · site work: [`checkpoints/spandesign_site_in_progress.md`](checkpoints/spandesign_site_in_progress.md)
+- **Verification tooling:** [`checkpoints/p1_tools/`](checkpoints/p1_tools/) is the one B4-3 extends. New: [`checkpoints/b4_tools/`](checkpoints/b4_tools/), run with its own `.venv/bin/python`. Others: `p3b_tools/`, `p5_tools/`, `s5_tools/` ... `s1_tools/`.
 - **Stack (as built):** Next.js 16.3.3 · React 19.2.8 · TypeScript 5.9.3 · Tailwind 4.3.3 · `next-intl` 4.14.1 · `pg` 8.23 · Inter via `next/font` · Node 24.18 · pnpm 11.9
 - **Git:** `main` pushed to https://github.com/kaushiks27/spandesign-site.
-- **App server:** `cd app && pnpm dev` → http://localhost:3000. Prod: `flyctl deploy --remote-only --ha=false` from `app/`.
+- **App server:** `cd app && pnpm dev` -> http://localhost:3000. Prod: `flyctl deploy --remote-only --ha=false` from `app/`.
 
 ## Next action
 
-**S-6, go-live.** Batch 3 is finished and deployed. S-6 is blocked on Michael, not on us: the price gate
-(`michael_confirmed: false` in `content/pricing.json`, enforced by a test) plus his copy sign-off. See
-"Waiting on Michael" above.
+**B4-1: keyword research and sector validation.** Real Dutch and English volumes, intent and
+keyword ideas across the six sectors and four products; answer whether each of the six sectors has
+real search demand and whether one is missing; re-derive the target query set and state the delta
+from the six locked at P-1.
 
-**Nothing is owed from batch 3.** The motion review ran on 02-09-2026 and its four blocking findings are fixed and
-pushed. The 12 non-blocking rows sit in the commit message of `37eab4c` and in L19 below; none of them blocks S-6.
+Two things B4-0 hands it, both load-bearing:
+- **Use `keyword_suggestions` and `related_keywords`, never `keyword_ideas`** (which returned a DIY
+  chain's catalogue on a `spanplafond` seed). Eyeball the first ten rows before trusting a set.
+- **`spanplafond zwembad` came back with a null volume.** Confirm or refute it early. If it holds,
+  a locked P-1 query has no measurable demand and that goes in the document first, not last.
 
-Carried: hero video still not generated (`HERO_VIDEO.available` is false, so the hero is a poster); `ALERT_PHONE_TO` is Kaushik's number; Twilio auth token not rotated (known issue #12); `flyctl postgres connect` broken (known issue #13); project texts still missing from Michael's copy sign-off doc.
+Budget remaining: **USD 49.73** of the USD 50 batch cap.
+
+Carried, unchanged: hero video not generated; `ALERT_PHONE_TO` is Kaushik's number; Twilio auth
+token not rotated (issue #12); `flyctl postgres connect` broken (issue #13); project texts missing
+from Michael's copy sign-off doc.
+
 ## Backlog
 
 Carried from the slicing plans, not re-litigated here:
@@ -40,6 +56,7 @@ Carried from the slicing plans, not re-litigated here:
 - **X-3** "Upload your room, see it with a ceiling" (meeting 52:04).
 - **X-4** CRM sync of quiz leads, after a CRM exists.
 - **X-5** GA4 via Michael's GTM behind a consent banner, Search Console verification (moved out of S-5 by Kaushik, 01-09-2026). Needs his GTM id and Search Console access.
+- **X-7** `spandesign.pro`, Michael's second live domain (raised by him 21-09-2026). Never examined. Two live domains selling the same thing can compete for the same words. Answer before go-live. Out of scope for batch 4 by B4-A19.
 ## History
 
 Superseded "Current" blocks live in [`project_state_part_2.md`](project_state_part_2.md). Slice detail also lives in `directives/checkpoints/` and the decisions log.

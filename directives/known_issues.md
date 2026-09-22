@@ -50,6 +50,27 @@
 
 **Note.** 0.21.1 is the latest published release, so "reinstall it" was never a fix. The daemon must be running for any Gate 3 design exploration; start it with `opendesign --no-open`.
 
+## #16 - the DataForSEO account was not verified, and every paid family was refused (RESOLVED 22-09-2026, B4-0)
+
+All four paid families return HTTP 403 with `status_code: 40104`, "Please verify your account
+before using the API. You can complete verification in the user panel: https://app.dataforseo.com/".
+
+**It is not a credentials problem and not a funding problem.** The free `appendix/user_data`
+endpoint authenticates on the same credentials in the same session and reports login
+`kaushik@buloop.com` with a balance of USD 51.00. Free passes, paid is refused: the signature of
+an unverified account.
+
+**It is not the B4-0 stop-rule condition.** That rule fires when a family will not answer. These
+families were never reached. No re-plan is owed, and nothing was substituted for them.
+
+**RESOLVED.** Kaushik verified the account the same day. `prove_dataforseo.py` then passed all five
+checks in one run, exit 0: Keywords Data, Labs, On-Page instant, On-Page crawl (10 pages) and Backlinks.
+
+**One thing worth keeping.** Clearing verification is NOT instant. For several minutes afterwards the
+same request returned 20000 on 2 of 8 attempts and 40104 on the rest, because the flag propagates
+across their fleet node by node. `dfs_client.raw()` now carries a bounded retry on 40104 alone, which
+logs every time it fires. See lessons L34 (amended), L36 and L37.
+
 ## #9 — `next dev` keeps regenerating `app/AGENTS.md` and `app/CLAUDE.md` (open, low)
 
 S-0 deleted both as a competing instruction source (lesson L10). They came back the moment `next dev` ran in S-1. The file is written by `node_modules/next/dist/server/lib/generate-agent-files.js` and says so in its own header: removing it from a diff only recreates it, and committing it keeps the tree clean.
