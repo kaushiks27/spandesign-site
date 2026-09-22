@@ -1,0 +1,22 @@
+{
+ "answer": "Acoustic stretch ceilings absorb sound in large rooms by using a soft sheet with \"Microsorber\" perforation. Sound-absorbing material is placed behind this perforated foil, taking in sound waves rather than reflecting them. This removes the echoes and reverberations that typically occur in large halls.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Acoustic stretch ceilings with Microsorber perforation",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Call 013 52 11 087 or email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page directly addresses how their acoustic ceilings use perforation and hidden absorption materials to stop reverberation in large rooms.",
+ "missing": [
+  "the exact cost for the user's specific room size",
+  "lead times for manufacturing and installation",
+  "the formal name of the company"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1341,
+ "out_tokens": 249,
+ "score": 4,
+ "max": 5
+}

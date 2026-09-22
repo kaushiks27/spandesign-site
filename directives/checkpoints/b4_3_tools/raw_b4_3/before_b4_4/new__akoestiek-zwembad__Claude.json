@@ -1,0 +1,22 @@
+{
+ "answer": "Gebruik een gespannen akoestisch spanplafond met Microsorber-perforatie en absorptiemateriaal erachter. Dit doek neemt geluid op in plaats van het terug te kaatsen tegen tegels/water, is bestand tegen vocht/chloordamp (dampafsluitende folie) en volgt ook gebogen plafonds, zoals bij zwembad De Schelp.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "Zwembad De Schelp, Bergen op Zoom",
+ "gives_next_step": "Bel, mail (013 52 11 087 / info@spandesign.nl), of vertel via het contactformulier over uw ruimte",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft direct het akoestische probleem in zwembaden en de specifieke oplossing (geperforeerd spandoek met absorptie) inclusief een concreet referentieproject.",
+ "missing": [
+  "Exacte technische specificaties (absorptiecoëfficiënt, materiaaldikte)",
+  "Installatieproces en tijdlijn",
+  "Prijs specifiek voor akoestische module (alleen algemene projectprijzen genoemd)"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2129,
+ "out_tokens": 575,
+ "score": 5,
+ "max": 5
+}

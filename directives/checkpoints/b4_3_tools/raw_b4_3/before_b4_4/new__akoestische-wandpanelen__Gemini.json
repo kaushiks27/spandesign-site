@@ -1,0 +1,21 @@
+{
+ "answer": "In plaats van losse wandpanelen biedt deze oplossing 'gespannen wanden'. Dit is een zacht, verticaal gespannen doek voorzien van een 'Microsorber' perforatie met geluidsabsorptie erachter. Het neemt geluid op en voorkomt hinderlijke echo's en nagalm in zalen of kantoren. De akoestische techniek zit volledig onzichtbaar achter het doek verborgen.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden / Microsorber perforatie",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of via de site laten weten wat er speelt.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt gedetailleerd uit hoe hun specifieke wandoplossing (gespannen wanden met doek) geluidsoverlast en galm in zalen tegengaat.",
+ "missing": [
+  "Informatie over traditionele, losse akoestische wandpanelen",
+  "Oplossingen voor budgetten onder de 20.000 euro"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1599,
+ "out_tokens": 324,
+ "score": 4,
+ "max": 5
+}

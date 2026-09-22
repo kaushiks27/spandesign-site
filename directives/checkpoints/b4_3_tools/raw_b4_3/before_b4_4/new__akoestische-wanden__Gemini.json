@@ -1,0 +1,22 @@
+{
+ "answer": "Je maakt een wand akoestisch door er een zacht, geperforeerd doek overheen te spannen met geluidsabsorptie erachter (Microsorber). Dit absorbeert het geluid in plaats van het terug te kaatsen. Het verwijdert galm en echo's, wat praten en concentreren makkelijker maakt, terwijl de oplossing zelf onzichtbaar blijft.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden met Microsorber perforatie",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Bellen, mailen of een bericht achterlaten over uw ruimte",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt duidelijk uit hoe het doek met de absorptie werkt op wanden en wat de voordelen zijn voor de akoestiek en concentratie.",
+ "missing": [
+  "De exacte prijs voor enkel een akoestische wand (projectprijzen starten pas vanaf 20.000 euro)",
+  "Specifieke kleuren of motieven die gekozen kunnen worden",
+  "Hoe dik de wand wordt door het toevoegen van het absorptiemateriaal"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1597,
+ "out_tokens": 316,
+ "score": 4,
+ "max": 5
+}

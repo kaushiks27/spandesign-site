@@ -1,0 +1,21 @@
+{
+ "answer": "De pagina beantwoordt de vraag niet volledig. Het bedrijf biedt geen plafondpanelen aan, maar akoestische spanplafonds (doeken) voorzien van Microsorber perforatie en achterliggende absorptie. Hoeveel geluid er exact wordt opgenomen, staat niet vermeld; er wordt enkel gesproken over 'hoge akoestische waardes'.",
+ "can_answer": false,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds met Microsorber perforatie (spanplafonds)",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of laten weten wat er speelt in uw ruimte.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina geeft geen specifieke absorptiewaarden voor het geluid en beschrijft spanplafonds in plaats van plafondpanelen.",
+ "missing": [
+  "De exacte hoeveelheid of het percentage geluid dat wordt opgenomen",
+  "Informatie over akoestische plafondpanelen (het aanbod betreft spanplafonds)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1600,
+ "out_tokens": 297,
+ "score": 4,
+ "max": 5
+}

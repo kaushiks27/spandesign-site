@@ -1,0 +1,23 @@
+{
+ "answer": "Deze pagina bevat algemene informatie van Spandesign over spanplafonds (materiaal, akoestiek, brandklasse), maar noemt geen zwembadtoepassingen, leveranciers specifiek voor zwembaden, of onderhoudskosten.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "Spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon 035 20 82 670 of email info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina behandelt spanplafonds in het algemeen maar geeft geen informatie over zwembadtoepassingen of onderhoudskosten, wat de kern van de vraag is.",
+ "missing": [
+  "Specifieke geschiktheid van spanplafonds voor zwembaden (vochtbestendigheid)",
+  "Onderhoudskosten of onderhoudsadvies",
+  "Referentieprojecten bij zwembaden",
+  "Prijsindicatie"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1522,
+ "out_tokens": 394,
+ "score": 4,
+ "max": 5
+}

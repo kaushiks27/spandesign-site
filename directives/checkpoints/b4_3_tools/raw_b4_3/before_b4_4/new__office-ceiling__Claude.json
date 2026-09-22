@@ -1,0 +1,23 @@
+{
+ "answer": "For offices, perforated acoustic stretch ceilings (Microsorber) work well—they absorb reflections that hurt communication/concentration while staying invisible. They're demountable for access to cables, climate systems and sprinklers, and can integrate lighting. Stretched walls offer a vertical alternative.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling, Stretched walls, Acoustic solutions (Microsorber)",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Call, email, or fill out the contact form to discuss your room's design and acoustics.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly addresses office ceiling acoustics, materials, maintenance, lighting integration and rough pricing with named example projects.",
+ "missing": [
+  "Exact material composition of the ceiling sheet",
+  "Installation timeframes",
+  "Warranty details",
+  "Specific price for a given office size beyond broad ranges"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1856,
+ "out_tokens": 386,
+ "score": 5,
+ "max": 5
+}

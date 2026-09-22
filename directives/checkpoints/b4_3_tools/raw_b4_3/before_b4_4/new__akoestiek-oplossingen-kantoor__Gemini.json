@@ -1,0 +1,21 @@
+{
+ "answer": "Voor kantoren noemt deze pagina specifieke oplossingen, zoals geperforeerde akoestische spanplafonds met absorptiemateriaal en gespannen wanden. Deze onzichtbare, demontabele spanoplossingen nemen hinderlijke geluidsreflecties weg. Ook zijn er maatwerkoplossingen mogelijk, zoals een grote, akoestische kap van gespannen materiaal om een specifieke werkplek in een open ruimte te markeren.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond, Gespannen wanden, Geperforeerd akoestisch doek",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of vertel via de website wat er in uw ruimte speelt",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft heldere voorbeelden van akoestische oplossingen voor kantoren, gebaseerd op spanplafonds en spanwanden, inclusief praktijkvoorbeelden.",
+ "missing": [
+  "Andere veelvoorkomende akoestische oplossingen zoals losse wandpanelen, plafondbaffles of akoestisch meubilair",
+  "Exacte prijzen per vierkante meter of voor projecten onder de 20.000 euro"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1501,
+ "out_tokens": 337,
+ "score": 5,
+ "max": 5
+}

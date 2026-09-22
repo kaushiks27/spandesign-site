@@ -1,0 +1,21 @@
+{
+ "answer": "SPANdesign maakt spanplafonds voor de hotel- en horecabranche. Ze leveren op maat gemaakte (akoestische) plafonds en lichtplafonds die nagalm verminderen en de sfeer in restaurants en zalen verbeteren, met projecten vanaf 20.000 euro.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond en akoestische oplossingen",
+ "names_evidence": "De Huyskamer in Gilze, Robert van Beckhoven in Oisterwijk, At Sea in Dronten",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of langskomen",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft direct antwoord op de vraag door specifieke oplossingen, projecten en contactgegevens van de leverancier voor de horeca te vermelden.",
+ "missing": [
+  "exacte kosten voor een specifieke ruimte",
+  "levertijd of doorlooptijd van een project"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1443,
+ "out_tokens": 291,
+ "score": 5,
+ "max": 5
+}

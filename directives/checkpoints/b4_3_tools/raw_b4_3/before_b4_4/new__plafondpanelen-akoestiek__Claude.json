@@ -1,0 +1,23 @@
+{
+ "answer": "De pagina beschrijft akoestische spanplafonds met een Microsorber-perforatie: een zacht doek met absorptie erachter dat geluid opneemt in plaats van terugkaatst, geschikt voor vlakke en gebogen plafonds, brandklasse B-s2-d0.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen (Microsorber perforatie spanplafond)",
+ "names_evidence": "IJsselland Ziekenhuis, Capelle aan den IJssel",
+ "gives_next_step": "Bel (013 52 11 087), mail (info@spandesign.nl) of laat via het contactformulier weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina benoemt specifiek het akoestische mechanisme (Microsorber-perforatie) en toont projecten waar het is toegepast, wat direct relevant is voor de vraag over akoestische plafondpanelen.",
+ "missing": [
+  "Concrete geluidsabsorptiewaarden (bijv. NRC/alpha-waarde)",
+  "Materiaalsamenstelling van de absorptielaag",
+  "Installatie- en onderhoudsdetails specifiek voor akoestische panelen",
+  "Prijs specifiek voor alleen akoestische oplossingen (los van spanplafond totaalprojecten)"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2484,
+ "out_tokens": 963,
+ "score": 4,
+ "max": 5
+}

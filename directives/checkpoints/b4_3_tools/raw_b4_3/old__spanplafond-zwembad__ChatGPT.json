@@ -1,0 +1,24 @@
+{
+ "answer": "Deze pagina noemt Spandesign als aanbieder van spanplafonds en geeft contactgegevens in Blaricum, maar zegt niet dat zij spanplafonds voor zwembaden leveren en noemt geen onderhoudskosten.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact via adres Deltazijde 20-E, 1261 ZM Blaricum, tel. 035 20 82 670 of email info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina noemt wel een leverancier en algemene informatie over spanplafonds, maar beantwoordt niets over zwembaden of onderhoudskosten.",
+ "missing": [
+  "of Spandesign spanplafonds voor zwembaden levert",
+  "welke leveranciers in Nederland spanplafonds voor zwembaden leveren",
+  "wat het onderhoud kost",
+  "welk onderhoud nodig is voor een spanplafond in een zwembad",
+  "voorbeelden of referenties van zwembadprojecten"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 921,
+ "out_tokens": 494,
+ "score": 4,
+ "max": 5
+}

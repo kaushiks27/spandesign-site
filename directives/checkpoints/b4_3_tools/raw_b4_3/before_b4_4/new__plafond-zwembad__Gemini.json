@@ -1,0 +1,22 @@
+{
+ "answer": "Een spanplafond, eventueel voorzien van akoestische perforatie, is uitstekend bestand tegen een zwembadklimaat. De folie fungeert als dampafsluiting en is opgewassen tegen vocht en chloorlucht, waardoor damp niet in de bovenliggende constructie trekt. Bovendien is de afwerking onderhoudsvrij en makkelijk schoon te maken.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met akoestische perforatie",
+ "names_evidence": "Zwembad De Schelp in Bergen op Zoom",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of laten weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft een zeer direct en duidelijk antwoord op de vraag door spanplafonds aan te wijzen als de oplossing voor vocht, damp en chloorlucht in zwembaden.",
+ "missing": [
+  "exacte prijs per vierkante meter voor een specifiek zwembad (enkel een vanaf-projectprijs van 20.000 euro wordt genoemd)",
+  "levertijd en installatietijd",
+  "beschikbare kleuren en specifieke afwerkingen"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1392,
+ "out_tokens": 340,
+ "score": 4,
+ "max": 5
+}

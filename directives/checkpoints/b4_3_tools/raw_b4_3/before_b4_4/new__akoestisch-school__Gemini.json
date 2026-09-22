@@ -1,0 +1,21 @@
+{
+ "answer": "Tegen galm in een klaslokaal kunt u een akoestisch (span)plafond plaatsen. Dit bestaat uit een geperforeerd doek met absorptiemateriaal erachter (Microsorber perforatie). Dit haalt de geluidsreflecties weg, waardoor één stem boven de rest uitkomt en de docent niet harder hoeft te praten. Het past ook in bestaande, oude schoolgebouwen.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch plafond met Microsorber perforatie en absorptie",
+ "names_evidence": "De Rooi Pannen (Tilburg)",
+ "gives_next_step": "Bel, mail of vul in waar u mee bezig bent via de contactgegevens (013 52 11 087 / info@spandesign.nl).",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft direct antwoord op de vraag over galm in klaslokalen en beschrijft de specifieke akoestische spanplafond-oplossing.",
+ "missing": [
+  "Prijs voor één enkel klaslokaal (aangezien de minimale projectprijs 20.000 euro is)",
+  "Levertijd of installatietijd"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1362,
+ "out_tokens": 328,
+ "score": 5,
+ "max": 5
+}

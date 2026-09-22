@@ -1,0 +1,23 @@
+{
+ "answer": "Een akoestische wand wordt 'zacht' gemaakt met geperforeerd folie: geluidsgolven verliezen energie (omgezet in warmte) aan de perforatieranden, waardoor reflectie en nagalm/echo sterk afnemen. Dit verbetert concentratie en communicatie. Voor extra effect kan het folie dubbel geplaatst worden.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond / gespannen wand met geperforeerd folie",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon 013 52 11 087 of email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page clearly explains how the acoustic wall works and its benefits, directly answering the user's query, though it lacks specific performance data.",
+ "missing": [
+  "Exacte geluidsabsorptiewaarden (dB of NRC)",
+  "Kosten of prijsindicatie",
+  "Installatieproces of materialen buiten het folie",
+  "Concrete praktijkvoorbeelden of referentieprojecten"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1469,
+ "out_tokens": 528,
+ "score": 4,
+ "max": 5
+}

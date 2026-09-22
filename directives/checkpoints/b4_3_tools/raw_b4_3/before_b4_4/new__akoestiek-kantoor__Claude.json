@@ -1,0 +1,22 @@
+{
+ "answer": "Galm in een kantoor of vergaderruimte los je op met een geperforeerd akoestisch doek (Microsorber-perforatie) met absorptiemateriaal erachter, verwerkt in een spanplafond of gespannen wand. Dit haalt geluidsreflecties en echo's weg, blijft onzichtbaar en is demontabel zodat installaties bereikbaar blijven.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch doek (Microsorber) in spanplafond of gespannen wand",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via info@spandesign.nl of 013 52 11 087",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt concreet uit welk akoestisch product galm oplost en geeft een relevant praktijkvoorbeeld en contactmogelijkheid.",
+ "missing": [
+  "Exacte technische specificaties van de absorptie (bv. NRC-waarde)",
+  "Prijs specifiek voor akoestische oplossingen (alleen algemene spanplafondprijzen genoemd)",
+  "Installatietijd of levertijd"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2349,
+ "out_tokens": 543,
+ "score": 5,
+ "max": 5
+}

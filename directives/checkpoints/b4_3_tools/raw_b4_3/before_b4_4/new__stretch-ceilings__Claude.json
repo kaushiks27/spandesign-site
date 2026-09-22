@@ -1,0 +1,22 @@
+{
+ "answer": "Stretch ceilings hide sagging ceilings or exposed pipework, improve acoustics, allow integrated lighting, work in damp/humid rooms, and can be perforated for sound absorption or bioproof for healthcare. Used in homes, offices, schools, shops and swimming pools.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Call, email, or fill in the contact form describing your room; phone 013 52 11 087, email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page directly explains the uses, benefits, and applications of stretch ceilings with supporting details and examples.",
+ "missing": [
+  "Specific installation time",
+  "Warranty details",
+  "Exact cost for a given project size"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2237,
+ "out_tokens": 421,
+ "score": 5,
+ "max": 5
+}

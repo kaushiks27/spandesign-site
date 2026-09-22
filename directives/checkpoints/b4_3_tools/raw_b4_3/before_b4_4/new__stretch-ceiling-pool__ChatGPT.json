@@ -1,0 +1,23 @@
+{
+ "answer": "This page cannot fully answer who supplies them, because it does not state a supplier company name. It does show a swimming-pool stretch-ceiling offering with contact details in Tilburg: info@spandesign.nl, 013 52 11 087.",
+ "can_answer": false,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling, Acoustic solutions",
+ "names_evidence": "Zwembad De Schelp",
+ "gives_next_step": "Call 013 52 11 087, email info@spandesign.nl, or use the contact form: “Tell us about your room.”",
+ "would_cite": false,
+ "would_cite_reason": "I would not cite it as the answer to who supplies these ceilings because the page does not state the supplier company name.",
+ "missing": [
+  "supplier company name",
+  "explicit statement that the supplier serves the Netherlands",
+  "full geographic service area",
+  "named sales contact or ordering process"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1110,
+ "out_tokens": 748,
+ "score": 4,
+ "max": 5
+}

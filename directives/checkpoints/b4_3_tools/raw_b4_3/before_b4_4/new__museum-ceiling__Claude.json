@@ -1,0 +1,23 @@
+{
+ "answer": "A stretch ceiling suits museums/exhibitions: a demountable, seamless sheet hiding equipment (spots, cabling, ducts) without adding load to the structure—key for listed buildings. It can integrate lighting behind translucent panels for diffuse or colored illumination, as used at De Kuyper Royal Distillers and Huis Roodenburch.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Huis Roodenburch, Dordrecht",
+ "gives_next_step": "Call, email, or tell them about your room via the contact form; phone 013 52 11 087, email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "It directly addresses museum/exhibition ceiling needs with product details, use cases, and named projects.",
+ "missing": [
+  "Specific material/fabric type",
+  "Acoustic performance details",
+  "Exact cost for a museum-scale project",
+  "Maintenance or cleaning requirements"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1813,
+ "out_tokens": 382,
+ "score": 5,
+ "max": 5
+}

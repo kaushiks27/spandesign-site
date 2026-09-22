@@ -1,0 +1,22 @@
+{
+ "answer": "Spandesign (Tilburg) levert spanplafonds met akoestische perforatie voor zwembaden, o.a. bij Zwembad Aquamar en De Schelp. Het plafond is onderhoudsvrij en makkelijk te reinigen; concrete onderhoudskosten worden niet genoemd. Projectkosten voor zwembaden liggen doorgaans tussen €100.000-€250.000.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met akoestische perforatie (Microsorber)",
+ "names_evidence": "Zwembad De Schelp, Bergen op Zoom / Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Bel, mail (info@spandesign.nl, 013 52 11 087) of neem contact op via de site",
+ "would_cite": true,
+ "would_cite_reason": "Names a supplier, location, product and real zwembad projects, and gives a general price range, though it lacks specific maintenance cost figures.",
+ "missing": [
+  "Exact onderhoudskosten per jaar",
+  "Onderhoudsfrequentie of contractopties",
+  "Prijs specifiek voor onderhoud i.p.v. installatie"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2148,
+ "out_tokens": 718,
+ "score": 5,
+ "max": 5
+}

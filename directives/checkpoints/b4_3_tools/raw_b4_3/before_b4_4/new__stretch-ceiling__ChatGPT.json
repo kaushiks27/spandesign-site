@@ -1,0 +1,23 @@
+{
+ "answer": "A stretch ceiling is a made-to-measure sheet pulled taut into an aluminium or plastic profile across a room, hiding services while remaining demountable for access. The page presents SPANdesign’s stretch ceiling projects and says to contact them by phone, email, or form about your room.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Call, email, or let them know what you are working on; phone 013 52 11 087, email info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly defines a stretch ceiling, describes how it works, gives project examples, and provides SPANdesign contact details.",
+ "missing": [
+  "whether SPANdesign installs directly or uses separate installers",
+  "installation lead time",
+  "detailed installation process",
+  "service area beyond the listed address and project cities"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1431,
+ "out_tokens": 758,
+ "score": 5,
+ "max": 5
+}

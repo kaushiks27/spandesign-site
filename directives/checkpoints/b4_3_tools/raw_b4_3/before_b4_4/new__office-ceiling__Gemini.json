@@ -1,0 +1,21 @@
+{
+ "answer": "In an office, a stretch ceiling with a perforated acoustic sheet works well. It absorbs sound to reduce noise in open-plan spaces. These ceilings are demountable, allowing easy access to cable trays and climate systems above. They can also seamlessly integrate lighting and are easy to clean and maintain.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Call 013 52 11 087, email info@spandesign.nl, or submit details about your room.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly answers the query by explaining how acoustic stretch ceilings solve noise issues in offices while maintaining access to infrastructure.",
+ "missing": [
+  "exact price per square meter",
+  "lead times for manufacturing and installation"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1281,
+ "out_tokens": 236,
+ "score": 5,
+ "max": 5
+}

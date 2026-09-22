@@ -1,0 +1,23 @@
+{
+ "answer": "De pagina noemt akoestische plafonds en wanden van Spandesign: een ‘zachte’ oplossing met geperforeerde folie; dubbel plaatsen kan de geluidsabsorptie verbeteren. De pagina geeft echter niet aan hoeveel geluid ze opnemen, zoals absorptiewaarden of percentages.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "akoestisch spanplafond met geperforeerde folie",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via tel. 013 52 11 087 of email info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina beschrijft de akoestische werking, maar geeft geen concrete geluidsabsorptiewaarden waar de gebruiker om vraagt.",
+ "missing": [
+  "welke specifieke plafondpanelen akoestisch zijn",
+  "geluidsabsorptiewaarden of absorptieklasse",
+  "hoeveel geluid wordt opgenomen per product",
+  "vergelijking tussen verschillende panelen of oplossingen"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 904,
+ "out_tokens": 443,
+ "score": 4,
+ "max": 5
+}

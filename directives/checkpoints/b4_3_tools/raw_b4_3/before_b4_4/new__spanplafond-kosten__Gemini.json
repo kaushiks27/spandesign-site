@@ -1,0 +1,20 @@
+{
+ "answer": "De pagina vermeldt geen specifieke prijs per vierkante meter. Wel staat er dat projectprijzen doorgaans tussen de €20.000 en €50.000 liggen (minimaal €20.000). De uiteindelijke kosten zijn afhankelijk van de oppervlakte, de vorm van de ruimte en wat er in het plafond moet worden geïntegreerd.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Huis Roodenburch",
+ "gives_next_step": "Bellen, mailen of een bericht achterlaten over uw project",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beantwoordt deels de vraag door de prijsbepalende factoren en de minimale projectkosten te benoemen, ook al ontbreekt de vierkantemeterprijs.",
+ "missing": [
+  "De exacte prijs per vierkante meter voor een spanplafond"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1789,
+ "out_tokens": 267,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,21 @@
+{
+ "answer": "De pagina biedt geen traditionele akoestische panelen, maar akoestische spanplafonds en -wanden. Deze werken met een zacht doek en een onzichtbare 'Microsorber'-perforatie om galm uit ruimtes te halen. Een exacte bedrijfsnaam ontbreekt, maar de leverancier is gevestigd in Tilburg en bereikbaar via info@spandesign.nl.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds en wanden (doek met Microsorber perforatie)",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of contact opnemen over uw project.",
+ "would_cite": true,
+ "would_cite_reason": "De tekst verklaart precies hoe hun akoestische doeken galm in grote ruimtes tegengaan en biedt de contactgegevens van de leverancier aan.",
+ "missing": [
+  "De exacte formele bedrijfsnaam van de leverancier",
+  "Of zij ook losse, traditionele akoestische panelen leveren in plaats van enkel op maat gespannen doeken"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1603,
+ "out_tokens": 322,
+ "score": 4,
+ "max": 5
+}

@@ -1,0 +1,22 @@
+{
+ "answer": "Volgens deze pagina liggen de meeste spanplafond-projecten tussen €20.000 en €50.000; grote zalen en zwembaden lopen op naar €100.000–€250.000. Onder de €20.000 neemt men geen project aan. Prijs hangt af van oppervlakte, vorm en wat er in het plafond moet.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of vertel ons over uw ruimte",
+ "would_cite": true,
+ "would_cite_reason": "The page directly answers the price question with concrete euro ranges and context on what drives the cost.",
+ "missing": [
+  "Exact price per m²",
+  "Price breakdown by size or feature",
+  "Cost for small residential rooms specifically"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2796,
+ "out_tokens": 391,
+ "score": 5,
+ "max": 5
+}

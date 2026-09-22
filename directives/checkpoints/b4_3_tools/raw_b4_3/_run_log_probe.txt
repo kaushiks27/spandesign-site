@@ -1,0 +1,42 @@
+  new museum-ceiling                     Gemini   5/5 cite
+  new office-ceiling                     Claude   5/5 cite
+  new office-ceiling                     ChatGPT  5/5 cite
+  new office-ceiling                     Gemini   5/5 cite
+  new fabric-ceiling                     Claude   5/5 cite
+  new fabric-ceiling                     ChatGPT  5/5 cite
+  new fabric-ceiling                     Gemini   5/5 no-cite
+  new spanplafond-zwembad                Claude   5/5 cite
+  new spanplafond-zwembad                ChatGPT  4/5 cite
+  new spanplafond-zwembad                Gemini   4/5 cite
+  old spanplafond-zwembad                Claude   4/5 no-cite
+  old spanplafond-zwembad                ChatGPT  4/5 no-cite
+  old spanplafond-zwembad                Gemini   4/5 no-cite
+  new akoestisch-kantoor                 Claude   5/5 cite
+  new akoestisch-kantoor                 ChatGPT  5/5 cite
+  new akoestisch-kantoor                 Gemini   5/5 cite
+  old akoestisch-kantoor                 Claude   4/5 cite
+  old akoestisch-kantoor                 ChatGPT  4/5 cite
+  old akoestisch-kantoor                 Gemini   4/5 cite
+  new akoestisch-school                  Claude   5/5 cite
+  new akoestisch-school                  ChatGPT  5/5 cite
+  new akoestisch-school                  Gemini   5/5 cite
+  old akoestisch-school                  Claude   4/5 cite
+  old akoestisch-school                  ChatGPT  4/5 cite
+  old akoestisch-school                  Gemini   4/5 cite
+  new spanplafond-hotel                  Claude   5/5 cite
+  new spanplafond-hotel                  ChatGPT  5/5 cite
+  new spanplafond-hotel                  Gemini   5/5 cite
+  old spanplafond-hotel                  Claude   4/5 no-cite
+  old spanplafond-hotel                  ChatGPT  4/5 no-cite
+  old spanplafond-hotel                  Gemini   4/5 no-cite
+  new stretch-ceiling-pool               Claude   4/5 cite
+  new stretch-ceiling-pool               ChatGPT  4/5 no-cite
+  new stretch-ceiling-pool               Gemini   4/5 cite
+  new acoustic-ceiling-office            Claude   5/5 cite
+  new acoustic-ceiling-office            ChatGPT  5/5 cite
+  new acoustic-ceiling-office            Gemini   5/5 cite
+
+150 cells
+B4-3: 156 calls, USD 0.0450 measured + USD 1.3367 estimated = USD 1.3817 of USD 6.00
+
+[exited with code 0]

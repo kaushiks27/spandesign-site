@@ -1,0 +1,21 @@
+{
+ "answer": "Je lost galm in een kantoor op door een geperforeerd akoestisch doek met absorptiemateriaal erachter te plaatsen, zoals een spanplafond of gespannen wand. SPANdesign gebruikt hiervoor een Microsorber perforatie. Dit systeem absorbeert het geluid en haalt storende reflecties en echo's weg zonder dat de akoestische oplossing zichtbaar is.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond en gespannen wanden met Microsorber perforatie",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel naar 013 52 11 087 of stuur een e-mail naar info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "De tekst geeft een duidelijk en concreet antwoord op de vraag hoe nagalm in een kantoor bestreden kan worden met akoestische doeken en perforaties.",
+ "missing": [
+  "Opties voor kleinere ruimtes of projecten met een budget onder de 20.000 euro",
+  "Precieze waarden van geluidsreductie of nagalmtijd"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1499,
+ "out_tokens": 315,
+ "score": 5,
+ "max": 5
+}

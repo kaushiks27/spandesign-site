@@ -1,0 +1,23 @@
+{
+ "answer": "Deze pagina noemt geen prijs per m². Ze zegt alleen dat de meeste aangenomen projecten tussen €20.000 en €50.000 liggen, grote zalen/zwembaden €100.000-€250.000, en dat projecten onder €20.000 niet worden aangenomen. De prijs hangt af van oppervlakte, vorm en wat er in het plafond moet.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat ons weten waar u mee bezig bent.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina geeft wel projectbudgetten en prijsfactoren, maar geen kosten per vierkante meter waar de gebruiker specifiek naar zoekt.",
+ "missing": [
+  "prijs per vierkante meter",
+  "hoeveel elke prijsfactor de m²-prijs verhoogt of verlaagt",
+  "voorbeeldberekening per ruimte-oppervlakte",
+  "aparte kosten voor doek, profielen, montage of verlichting"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1612,
+ "out_tokens": 616,
+ "score": 5,
+ "max": 5
+}

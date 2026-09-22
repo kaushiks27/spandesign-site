@@ -1,0 +1,22 @@
+{
+ "answer": "Een akoestisch spanplafond met geperforeerd Microsorber-doek (absorptie erachter) haalt galm en geluidsreflecties weg in kantoren en vergaderruimtes, blijft demontabel en onzichtbaar in het design. Toegepast bij Endemol Shine in Amsterdam.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft specifiek een akoestisch plafondproduct met werkingsprincipe en een concreet kantoorproject dat direct aansluit op de vraag.",
+ "missing": [
+  "Exacte geluidsabsorptiewaarden of NRC-cijfers",
+  "Levertijd voor een akoestisch plafond",
+  "Specifieke prijs voor een kantoorproject van gemiddelde omvang"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2356,
+ "out_tokens": 427,
+ "score": 5,
+ "max": 5
+}

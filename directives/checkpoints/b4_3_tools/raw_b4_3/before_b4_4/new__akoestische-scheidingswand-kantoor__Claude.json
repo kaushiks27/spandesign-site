@@ -1,0 +1,23 @@
+{
+ "answer": "De pagina noemt geen specifieke scheidingswand voor tussen werkplekken. Ze beschrijft alleen een geperforeerd akoestisch doek (plafond) en 'gespannen wanden' die oude/onregelmatige wanden bedekken en meewerken aan akoestiek, maar niet als geluidsscheiding tussen bureaus.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden / Akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "IT Support Groep, Tilburg",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via info@spandesign.nl of 013 52 11 087",
+ "would_cite": false,
+ "would_cite_reason": "De pagina behandelt akoestische plafonds en wandbekleding, maar geeft geen specifiek antwoord op een scheidingswand die geluid blokkeert tussen werkplekken.",
+ "missing": [
+  "Een specifiek product voor akoestische scheidingswanden tussen werkplekken (bureauschermen)",
+  "Geluidsisolatiewaarden of dB-reductie",
+  "Prijzen voor werkplekscheidingswanden",
+  "Toepassing specifiek voor open kantoorindeling met bureaus"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2357,
+ "out_tokens": 776,
+ "score": 5,
+ "max": 5
+}

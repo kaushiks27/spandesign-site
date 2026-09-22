@@ -1,0 +1,24 @@
+{
+ "answer": "Voor een kantoortuin noemt de pagina geen losse panelen, maar akoestische spanoplossingen: een geperforeerd akoestisch doek/Microsorber-perforatie met absorptie erachter, als plafond of gespannen wand. Dit haalt geluidsreflecties en echo’s weg die communicatie en concentratie hinderen. Voorbeelden: Endemol in Amsterdam en IT Support Groep in Tilburg.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "geperforeerd akoestisch doek met absorptie erachter / Microsorber perforatie",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt specifiek uit welke akoestische oplossing voor kantoorruimtes wordt gebruikt en noemt praktijkvoorbeelden.",
+ "missing": [
+  "exacte absorptiewaarden of akoestische prestaties",
+  "hoeveel oppervlak of welke plaatsing nodig is in een kantoortuin",
+  "vergelijking met losse akoestische panelen",
+  "exacte prijs voor een kantoorproject",
+  "levertijd of montageduur"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1350,
+ "out_tokens": 656,
+ "score": 5,
+ "max": 5
+}

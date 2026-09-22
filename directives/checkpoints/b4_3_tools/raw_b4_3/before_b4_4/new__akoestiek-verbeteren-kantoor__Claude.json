@@ -1,0 +1,22 @@
+{
+ "answer": "Gebruik een geperforeerd akoestisch doek (spanplafond) met absorptiemateriaal erachter om nagalm en geluidsreflecties weg te halen, terwijl het plafond onzichtbaar en demontabel blijft. Ook gespannen wanden kunnen verticaal akoestisch werken en oneffen wanden bedekken.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch doek (Microsorber), spanplafond, gespannen wanden",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via info@spandesign.nl of 013 52 11 087",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft concrete akoestische oplossingen (geperforeerd doek, spanplafond, gespannen wanden) met uitleg over werking en een echt voorbeeldproject.",
+ "missing": [
+  "Exacte technische specificaties van de absorptiematerialen",
+  "Vergelijking met andere akoestische opties zoals losse panelen of plafondeilanden",
+  "Concrete meetbare verbetering in dB of nagalmtijd"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2361,
+ "out_tokens": 538,
+ "score": 5,
+ "max": 5
+}

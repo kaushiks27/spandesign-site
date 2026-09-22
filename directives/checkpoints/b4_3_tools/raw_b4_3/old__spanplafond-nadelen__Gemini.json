@@ -1,0 +1,21 @@
+{
+ "answer": "Deze pagina bevat helaas geen informatie over de nadelen van een spanplafond of in welke situaties je er beter niet aan kunt beginnen. De tekst benoemt enkel de opbouw, mogelijkheden en voordelen van het product.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon of email.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina benoemt enkel de eigenschappen en voordelen van spanplafonds en geeft geen informatie over eventuele nadelen.",
+ "missing": [
+  "wat de nadelen van een spanplafond zijn",
+  "wanneer je beter niet voor een spanplafond kunt kiezen"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1025,
+ "out_tokens": 216,
+ "score": 4,
+ "max": 5
+}

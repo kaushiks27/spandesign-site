@@ -1,0 +1,22 @@
+{
+ "answer": "Deze pagina vermeldt geen prijzen of kostenfactoren voor een spanplafond per vierkante meter. Ze legt alleen uit wat een spanplafond is, welke materialen/afwerkingen mogelijk zijn en welke eigenschappen het heeft.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "Spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon 035 20 82 670 of e-mail info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina bevat geen prijsinformatie of kostenfactoren die relevant zijn voor de zoekvraag.",
+ "missing": [
+  "Prijs per vierkante meter",
+  "Factoren die de prijs beïnvloeden (materiaal, oppervlakte, afwerking, installatie)",
+  "Voorbeeldkosten of prijsrange"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1515,
+ "out_tokens": 364,
+ "score": 4,
+ "max": 5
+}

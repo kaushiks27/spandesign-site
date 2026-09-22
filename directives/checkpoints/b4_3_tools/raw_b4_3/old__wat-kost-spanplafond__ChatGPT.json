@@ -1,0 +1,24 @@
+{
+ "answer": "Deze pagina legt uit wat een spanplafond is en welke mogelijkheden er zijn, maar noemt geen prijs, richtprijs of bedrag per m². Je kunt hier dus niet uit afleiden wat een spanplafond kost.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via tel. 035 20 82 670 of email info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina bevat geen prijsinformatie en beantwoordt de kostenvraag niet.",
+ "missing": [
+  "prijs of richtprijs voor een spanplafond",
+  "bedrag per m²",
+  "voorbeeldprijs voor een ruimte",
+  "welke factoren de prijs bepalen",
+  "kosten voor montage of extra opties zoals verlichting"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 918,
+ "out_tokens": 321,
+ "score": 4,
+ "max": 5
+}

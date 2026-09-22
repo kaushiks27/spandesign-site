@@ -1,0 +1,670 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "2.4827 sec.",
+ "cost": 0.01236,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221342-2591-0381-0000-1cca7c2b9006",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "2.4496 sec.",
+   "cost": 0.01236,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "dataforseo_labs",
+    "google",
+    "ranked_keywords",
+    "live"
+   ],
+   "data": {
+    "api": "dataforseo_labs",
+    "function": "ranked_keywords",
+    "se_type": "google",
+    "target": "spandesign.nl",
+    "location_name": "Netherlands",
+    "language_code": "nl",
+    "limit": 3
+   },
+   "result": [
+    {
+     "se_type": "google",
+     "target": "spandesign.nl",
+     "location_code": 2528,
+     "language_code": "nl",
+     "total_count": 72,
+     "items_count": 3,
+     "metrics": {
+      "organic": {
+       "pos_1": 0,
+       "pos_2_3": 2,
+       "pos_4_10": 1,
+       "pos_11_20": 16,
+       "pos_21_30": 25,
+       "pos_31_40": 16,
+       "pos_41_50": 8,
+       "pos_51_60": 4,
+       "pos_61_70": 0,
+       "pos_71_80": 0,
+       "pos_81_90": 0,
+       "pos_91_100": 0,
+       "etv": 350.3078149803914,
+       "count": 72,
+       "estimated_paid_traffic_cost": 164.22527963109314,
+       "is_new": 26,
+       "is_up": 19,
+       "is_down": 19,
+       "is_lost": 0,
+       "clickstream_etv": null,
+       "clickstream_gender_distribution": null,
+       "clickstream_age_distribution": null
+      },
+      "paid": {
+       "pos_1": 0,
+       "pos_2_3": 0,
+       "pos_4_10": 0,
+       "pos_11_20": 0,
+       "pos_21_30": 0,
+       "pos_31_40": 0,
+       "pos_41_50": 0,
+       "pos_51_60": 0,
+       "pos_61_70": 0,
+       "pos_71_80": 0,
+       "pos_81_90": 0,
+       "pos_91_100": 0,
+       "etv": 0,
+       "count": 0,
+       "estimated_paid_traffic_cost": 0,
+       "is_new": 0,
+       "is_up": 0,
+       "is_down": 0,
+       "is_lost": 0,
+       "clickstream_etv": null,
+       "clickstream_gender_distribution": null,
+       "clickstream_age_distribution": null
+      },
+      "featured_snippet": null,
+      "local_pack": null,
+      "ai_overview_reference": null
+     },
+     "metrics_absolute": null,
+     "items": [
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "slagerij hein hendriks",
+        "location_code": 2528,
+        "language_code": "nl",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-09-14 16:19:53 +00:00",
+         "competition": 0,
+         "competition_level": "LOW",
+         "cpc": null,
+         "search_volume": 210,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          13575
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 170
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 320
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 260
+          },
+          {
+           "year": 2025,
+           "month": 10,
+           "search_volume": 170
+          },
+          {
+           "year": 2025,
+           "month": 9,
+           "search_volume": 210
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 0,
+          "quarterly": 53,
+          "yearly": 0
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": null,
+         "keyword_difficulty": 0,
+         "detected_language": "nl",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=slagerij%20hein%20hendriks&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+         "serp_item_types": [
+          "organic",
+          "images",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews",
+          "third_party_reviews"
+         ],
+         "se_results_count": 106,
+         "last_updated_time": "2026-09-08 09:23:24 +00:00",
+         "previous_updated_time": "2026-07-27 13:59:11 +00:00"
+        },
+        "avg_backlinks_info": null,
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "informational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-05-04 18:21:23 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 3,
+         "rank_absolute": 4,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[10]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+         "domain": "spandesign.nl",
+         "title": "Slagerij Hein Hendriks | Tilburg -",
+         "url": "https://spandesign.nl/slagerij-hein-hendriks-tilburg/",
+         "breadcrumb": "https://spandesign.nl › slagerij-hein-hendriks-tilburg",
+         "website_name": "Spandesign",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "description": "Slagerij Hein Hendriks & Dochter combineert de vakkundigheid van vandaag met de kwaliteit van vroeger. En dat in een onlangs geheel gerenoveerde winkel.",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Slagerij Hein Hendriks & Dochter"
+         ],
+         "links": null,
+         "about_this_result": null,
+         "main_domain": "spandesign.nl",
+         "relative_url": "/slagerij-hein-hendriks-tilburg/",
+         "etv": 6.115646839141846,
+         "estimated_paid_traffic_cost": null,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 4,
+          "is_new": false,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": null,
+         "rank_info": {
+          "page_rank": 0,
+          "main_domain_rank": 100
+         }
+        },
+        "check_url": "https://www.google.com/search?q=slagerij%20hein%20hendriks&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+        "serp_item_types": [
+         "organic",
+         "images",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews",
+         "third_party_reviews"
+        ],
+        "se_results_count": 106,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-09-08 09:23:24 +00:00",
+        "previous_updated_time": "2026-07-27 13:59:11 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "slagerij hendriks tilburg",
+        "location_code": 2528,
+        "language_code": "nl",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-09-14 18:41:34 +00:00",
+         "competition": 0,
+         "competition_level": "LOW",
+         "cpc": null,
+         "search_volume": 70,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          10020,
+          10169,
+          10890
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 90
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 40
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 110
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 50
+          },
+          {
+           "year": 2025,
+           "month": 10,
+           "search_volume": 50
+          },
+          {
+           "year": 2025,
+           "month": 9,
+           "search_volume": 40
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -22,
+          "quarterly": 40,
+          "yearly": 0
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": null,
+         "keyword_difficulty": 0,
+         "detected_language": "nl",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=slagerij%20hendriks%20tilburg&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+         "serp_item_types": [
+          "organic",
+          "images",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews"
+         ],
+         "se_results_count": 108,
+         "last_updated_time": "2026-08-13 19:04:22 +00:00",
+         "previous_updated_time": "2026-05-31 21:35:53 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 4.5,
+         "dofollow": 3.5,
+         "referring_pages": 3.5999999046325684,
+         "referring_domains": 0.800000011920929,
+         "referring_main_domains": 0.800000011920929,
+         "rank": 13.100000381469727,
+         "main_domain_rank": 402.70001220703125,
+         "last_updated_time": "2026-08-13 19:05:48 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-29 22:06:05 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 3,
+         "rank_absolute": 3,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+         "domain": "spandesign.nl",
+         "title": "Slagerij Hein Hendriks | Tilburg -",
+         "url": "https://spandesign.nl/slagerij-hein-hendriks-tilburg/",
+         "breadcrumb": "https://spandesign.nl › slagerij-hein-hendriks-tilburg",
+         "website_name": "Spandesign",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "description": "Slagerij Hein Hendriks & Dochter combineert de vakkundigheid van vandaag met de kwaliteit van vroeger. En dat in een onlangs geheel gerenoveerde winkel.",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Slagerij Hein Hendriks & Dochter"
+         ],
+         "links": null,
+         "about_this_result": null,
+         "main_domain": "spandesign.nl",
+         "relative_url": "/slagerij-hein-hendriks-tilburg/",
+         "etv": 3.0938949584960938,
+         "estimated_paid_traffic_cost": null,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 8,
+          "is_new": false,
+          "is_up": true,
+          "is_down": false
+         },
+         "backlinks_info": null,
+         "rank_info": {
+          "page_rank": 0,
+          "main_domain_rank": 100
+         }
+        },
+        "check_url": "https://www.google.com/search?q=slagerij%20hendriks%20tilburg&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+        "serp_item_types": [
+         "organic",
+         "images",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews"
+        ],
+        "se_results_count": 108,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-08-13 19:04:22 +00:00",
+        "previous_updated_time": "2026-05-31 21:35:53 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "de kuyper schiedam",
+        "location_code": 2528,
+        "language_code": "nl",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-09-13 09:47:34 +00:00",
+         "competition": 0.09000000357627869,
+         "competition_level": "LOW",
+         "cpc": 0.44999998807907104,
+         "search_volume": 140,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          10108,
+          13700
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 90
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 90
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 140
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 140
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 110
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 110
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 170
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 140
+          },
+          {
+           "year": 2025,
+           "month": 10,
+           "search_volume": 110
+          },
+          {
+           "year": 2025,
+           "month": 9,
+           "search_volume": 110
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 0,
+          "quarterly": -36,
+          "yearly": -36
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": null,
+         "keyword_difficulty": 0,
+         "detected_language": "nl",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=de%20kuyper%20schiedam&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+         "serp_item_types": [
+          "organic",
+          "people_also_ask",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews",
+          "images"
+         ],
+         "se_results_count": 166,
+         "last_updated_time": "2026-07-04 09:51:11 +00:00",
+         "previous_updated_time": "2026-05-06 00:10:35 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 32.099998474121094,
+         "dofollow": 6.599999904632568,
+         "referring_pages": 31.399999618530273,
+         "referring_domains": 5,
+         "referring_main_domains": 4.800000190734863,
+         "rank": 24.299999237060547,
+         "main_domain_rank": 396.79998779296875,
+         "last_updated_time": "2026-07-04 09:51:50 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": [
+          "informational"
+         ],
+         "last_updated_time": "2026-04-27 14:56:08 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 8,
+         "rank_absolute": 10,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[12]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+         "domain": "spandesign.nl",
+         "title": "De Kuyper Royal Distillers, Schiedam -",
+         "url": "https://spandesign.nl/de-kuyper-royal-distillers-schiedam/",
+         "breadcrumb": "https://spandesign.nl › de-kuyper-royal-distillers-schied...",
+         "website_name": "Spandesign",
+         "is_image": true,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "description": "De Kuyper is een bedrijf met een lange historie. De twee hedendaagse interieurelementen, de cocktailbar en de expowand, vormen een contrast met het oude ...",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "De Kuyper is een bedrijf met een lange historie"
+         ],
+         "links": null,
+         "about_this_result": null,
+         "main_domain": "spandesign.nl",
+         "relative_url": "/de-kuyper-royal-distillers-schiedam/",
+         "etv": 1.0600290298461914,
+         "estimated_paid_traffic_cost": 0.47701308131217957,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 14,
+          "is_new": false,
+          "is_up": true,
+          "is_down": false
+         },
+         "backlinks_info": null,
+         "rank_info": {
+          "page_rank": 0,
+          "main_domain_rank": 94
+         }
+        },
+        "check_url": "https://www.google.com/search?q=de%20kuyper%20schiedam&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+        "serp_item_types": [
+         "organic",
+         "people_also_ask",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews",
+         "images"
+        ],
+        "se_results_count": 166,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-07-04 09:51:11 +00:00",
+        "previous_updated_time": "2026-05-06 00:10:35 +00:00"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "answer": "Volgens deze pagina nemen de akoestische wanden van Spandesign geluid op: ze zijn ‘zacht’ en bestaan onder andere uit geperforeerd folie. Dat vermindert geluidsreflecties, nagalm en echo. Voor extra geluidsabsorptie kan het folie dubbel worden geplaatst.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "akoestische wanden met geperforeerd akoestisch folie",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via tel. 013 52 11 087 of email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt direct uit welke akoestische wanden geluid absorberen en hoe het geperforeerde folie nagalm vermindert.",
+ "missing": [
+  "absorptiewaarden of meetresultaten",
+  "of de oplossing specifiek geschikt is voor kantoren of zalen",
+  "afmetingen en uitvoeringen van de wandpanelen",
+  "prijzen",
+  "montage- of levertijd",
+  "voorbeelden van projecten of referenties op deze pagina"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 900,
+ "out_tokens": 458,
+ "score": 4,
+ "max": 5
+}

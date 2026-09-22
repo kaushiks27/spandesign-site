@@ -1,0 +1,23 @@
+{
+ "answer": "Spandesign biedt akoestische spanplafonds met geperforeerde folie die geluidsgolven absorberen in plaats van terugkaatsen, waardoor nagalm en echo in een ruimte (zoals een klaslokaal of aula) sterk verminderen. Het folie kan ook dubbel geplaatst worden voor extra absorptie.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond (geperforeerd folie)",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon (013 52 11 087) of e-mail (info@spandesign.nl)",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt duidelijk uit hoe een akoestisch spanplafond galm en echo vermindert, wat direct relevant is voor de vraag, ook al gaat het niet specifiek over scholen.",
+ "missing": [
+  "Specifieke toepassing of ervaring met schoolgebouwen of aula's",
+  "Kosten of prijsindicatie",
+  "Technische specificaties zoals absorptiecoëfficiënt of geluidswaarden",
+  "Installatietijd of praktijkvoorbeelden in onderwijsomgevingen"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1468,
+ "out_tokens": 688,
+ "score": 4,
+ "max": 5
+}

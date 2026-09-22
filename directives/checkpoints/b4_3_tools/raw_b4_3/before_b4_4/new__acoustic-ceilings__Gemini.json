@@ -1,0 +1,22 @@
+{
+ "answer": "The page does not list the general types of acoustic ceilings available. It only describes its own stretch acoustic ceilings, which consist of a soft, perforated sheet with Microsorber perforation and hidden sound absorption behind it, available in horizontal, vertical, curved, angled, or 3D shapes.",
+ "can_answer": false,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Call, email, or let them know what you are working on.",
+ "would_cite": false,
+ "would_cite_reason": "The page promotes its own specific perforated stretch ceiling system rather than providing an objective overview of the different kinds of acoustic ceilings available.",
+ "missing": [
+  "General types of acoustic ceilings available on the market",
+  "Different materials used for acoustic ceilings",
+  "Pros and cons of various acoustic ceiling options"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1340,
+ "out_tokens": 236,
+ "score": 4,
+ "max": 5
+}

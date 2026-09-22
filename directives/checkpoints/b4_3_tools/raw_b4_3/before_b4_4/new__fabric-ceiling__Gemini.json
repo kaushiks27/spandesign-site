@@ -1,0 +1,21 @@
+{
+ "answer": "The page cannot answer this query. It does not mention fabric ceilings, but instead describes \"stretch ceilings\", which are made-to-measure sheets or \"foils\" pulled taut into an aluminium or plastic profile across a room.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Huis Roodenburch",
+ "gives_next_step": "Call, email, or let them know what you are working on",
+ "would_cite": false,
+ "would_cite_reason": "The page discusses stretch ceilings made of foils and sheets but completely lacks any mention of fabric.",
+ "missing": [
+  "What a fabric ceiling is",
+  "What a fabric ceiling is made of"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1517,
+ "out_tokens": 201,
+ "score": 5,
+ "max": 5
+}

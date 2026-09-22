@@ -1,0 +1,22 @@
+{
+ "answer": "A stretch ceiling is a made-to-measure sheet pulled taut into an aluminium or plastic profile across a room using a harpoon system. It hides sagging ceilings or pipework while keeping them accessible. The company SPANdesign installs them, handling projects starting at 20,000 euros.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Call 013 52 11 087, email info@spandesign.nl, or tell them what is going on in your room.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly defines what a stretch ceiling is and clearly identifies SPANdesign as an installer of these systems.",
+ "missing": [
+  "exact cost for a specific room",
+  "lead time for installation",
+  "who installs smaller residential projects under 20,000 euros"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1515,
+ "out_tokens": 258,
+ "score": 5,
+ "max": 5
+}

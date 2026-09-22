@@ -1,0 +1,24 @@
+{
+ "answer": "Een spanplafond met akoestische perforatie kan volgens deze pagina tegen een zwembadklimaat. De plafonds kunnen in natte en vochtige omgevingen geplaatst worden; de folie vormt een dampafsluiting tegen vochtige chloorlucht. Een geperforeerd akoestisch doek helpt ook tegen galm.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "spanplafond met akoestische perforatie",
+ "names_evidence": "Zwembad De Schelp",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beantwoordt direct welk plafond geschikt is voor een vochtig zwembadklimaat en noemt eigenschappen en projecten.",
+ "missing": [
+  "exacte materiaal- of productspecificaties",
+  "garantie of levensduur in chloorlucht",
+  "exacte prijs voor de specifieke ruimte",
+  "installatietijd of levertijd",
+  "technische limieten voor temperatuur, vochtigheid of chloorconcentratie"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1222,
+ "out_tokens": 568,
+ "score": 4,
+ "max": 5
+}

@@ -1,0 +1,21 @@
+{
+ "answer": "De pagina benoemt geen algemene nadelen van een spanplafond. Wel is een beperking dat ruimtes groter dan 50 m² in meerdere vlakken verdeeld moeten worden. Daarnaast neemt dit bedrijf geen projecten aan onder de 20.000 euro, dus met een kleiner budget hoef je er hier niet aan te beginnen.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Bellen, mailen of via de website doorgeven wat er in uw ruimte speelt",
+ "would_cite": false,
+ "would_cite_reason": "De pagina is gericht op de voordelen en mogelijkheden van spanplafonds en geeft geen informatie over de algemene nadelen of redenen om er niet aan te beginnen.",
+ "missing": [
+  "De algemene nadelen van spanplafonds",
+  "Technische, praktische of esthetische redenen om af te zien van een spanplafond"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1791,
+ "out_tokens": 269,
+ "score": 5,
+ "max": 5
+}

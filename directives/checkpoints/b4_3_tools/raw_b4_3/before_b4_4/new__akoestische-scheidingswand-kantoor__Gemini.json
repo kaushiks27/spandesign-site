@@ -1,0 +1,21 @@
+{
+ "answer": "De pagina geeft geen antwoord op de vraag welke scheidingswanden geluid tegenhouden tussen werkplekken. Er worden wel 'gespannen wanden' en geperforeerde akoestische doeken genoemd, maar deze dienen ter bekleding van bestaande of onregelmatige wanden om de akoestiek te verbeteren, niet als losse scheidingswanden.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden",
+ "names_evidence": "IT Support Groep in Tilburg",
+ "gives_next_step": "Bellen naar 013 52 11 087 of mailen naar info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina beschrijft akoestische wandbekleding en spanplafonds, maar biedt geen informatie over vrijstaande scheidingswanden voor tussen werkplekken.",
+ "missing": [
+  "Informatie over vrijstaande scheidingswanden tussen bureaus",
+  "Prijzen van akoestische scheidingswanden"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1502,
+ "out_tokens": 285,
+ "score": 5,
+ "max": 5
+}

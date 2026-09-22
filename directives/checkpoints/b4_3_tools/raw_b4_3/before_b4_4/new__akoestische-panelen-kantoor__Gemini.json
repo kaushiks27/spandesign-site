@@ -1,0 +1,22 @@
+{
+ "answer": "De pagina beantwoordt deze vraag niet direct, omdat er geen akoestische panelen worden genoemd. Wel adviseert het voor open kantoorvloeren een alternatief: geperforeerde akoestische doeken, zoals spanplafonds of gespannen wanden met 'Microsorber' perforatie, om storende geluidsreflecties en nagalm weg te nemen.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch doek, spanplafonds en gespannen wanden",
+ "names_evidence": "Endemol in Amsterdam, IT Support Groep in Tilburg",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of laten weten waar u mee bezig bent",
+ "would_cite": false,
+ "would_cite_reason": "De pagina beschrijft geen akoestische panelen, maar biedt enkel gespannen doeken en plafonds als alternatieve akoestische oplossing voor het kantoor.",
+ "missing": [
+  "Welke specifieke akoestische panelen geschikt zijn voor een kantoortuin",
+  "Of het bedrijf ook losstaande of wandpanelen verkoopt",
+  "Prijzen voor losse panelen of oplossingen onder de 20.000 euro"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1500,
+ "out_tokens": 346,
+ "score": 5,
+ "max": 5
+}

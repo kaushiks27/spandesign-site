@@ -1,0 +1,23 @@
+{
+ "answer": "Spandesign biedt geen traditionele wandpanelen, maar gespannen wanden met een geperforeerde akoestische folie. Deze 'zachte' wandafwerking absorbeert geluid doordat wrijving bij de perforatieranden geluidsenergie omzet in warmte, waardoor echo en nagalm in de ruimte aanzienlijk afnemen.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden met akoestische folie met perforatie",
+ "names_evidence": null,
+ "gives_next_step": "Bellen naar 013 52 11 087 of mailen naar info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft in detail hoe hun wandoplossingen werken om geluid te absorberen en nagalm te verminderen.",
+ "missing": [
+  "Specifieke voorbeelden van toepassingen in een kantoor of zaal",
+  "Prijzen",
+  "Afmetingen",
+  "Beschikbare kleuren of ontwerpen van de folie"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1011,
+ "out_tokens": 295,
+ "score": 4,
+ "max": 5
+}

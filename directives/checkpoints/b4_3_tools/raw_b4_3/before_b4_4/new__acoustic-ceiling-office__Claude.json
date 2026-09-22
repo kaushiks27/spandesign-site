@@ -1,0 +1,23 @@
+{
+ "answer": "A perforated acoustic ceiling sheet (Microsorber perforation) with absorption material behind it removes echoes and sound reflections that hinder communication and concentration in offices, while remaining invisible and staying demountable for access to cables, climate systems, and sprinklers.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Perforated acoustic sheet / Microsorber stretch ceiling",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Call, email, or tell them what you are working on via the contact form; phone 013 52 11 087, email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page directly explains the acoustic mechanism (perforated sheet with absorption) and gives real project examples and cost ranges, making it relevant and credible for the query.",
+ "missing": [
+  "Exact technical specs of the absorption material (NRC rating, thickness)",
+  "Installation time/lead time",
+  "Whether it works for existing/retrofit ceilings only or new builds too",
+  "Detailed cost breakdown specific to offices rather than general project ranges"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1864,
+ "out_tokens": 428,
+ "score": 5,
+ "max": 5
+}

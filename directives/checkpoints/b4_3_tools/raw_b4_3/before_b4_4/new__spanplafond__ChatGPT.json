@@ -1,0 +1,22 @@
+{
+ "answer": "Een spanplafond is een doek op maat dat strak in een profiel over de ruimte wordt gespannen. Het wordt toegepast voor o.a. zichtbare leidingen, akoestiek, verlichting, vochtige ruimtes, zorg en projecten zoals woningen, kantoren en zwembaden. De pagina noemt SPANdesign als leverancier.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Bel 013 52 11 087, mail info@spandesign.nl, of laat weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina definieert het spanplafond, noemt toepassingen en projecten, en geeft SPANdesign met contactgegevens.",
+ "missing": [
+  "Exacte prijs voor de eigen ruimte",
+  "Levertijd of montageduur",
+  "Werkgebied buiten de genoemde plaatsen en projecten"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1608,
+ "out_tokens": 618,
+ "score": 5,
+ "max": 5
+}

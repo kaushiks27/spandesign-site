@@ -1,0 +1,23 @@
+{
+ "answer": "Een akoestische wand krijgt een geperforeerd doek (Microsorber) met absorptiemateriaal erachter, dat geluid opneemt in plaats van terugkaatst. Dit vermindert galm en echo, houdt de wand strak en onzichtbaar akoestisch, en werkt ook op onregelmatige vlakken.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen / Gespannen wanden",
+ "names_evidence": "IJsselland Ziekenhuis, Capelle aan den IJssel",
+ "gives_next_step": "Bel, mail, of laat via het contactformulier weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt duidelijk uit hoe een wand akoestisch gemaakt wordt en wat het resultaat is (minder galm/echo), met concrete productdetails en voorbeeldprojecten.",
+ "missing": [
+  "Specifieke kostenindicatie voor akoestische wanden (alleen spanplafond-prijzen genoemd)",
+  "Meetbare geluidsreductie in dB of absorptiecoëfficiënt",
+  "Materiaalspecificaties van het absorptiemateriaal achter het doek",
+  "Levertijd of installatieproces voor wanden specifiek"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2476,
+ "out_tokens": 868,
+ "score": 4,
+ "max": 5
+}

@@ -1,0 +1,23 @@
+{
+ "answer": "Een akoestisch spanplafond (Microsorber-perforatie) wordt los over het bestaande plafond gespannen; het neemt de nagalm weg zonder dat er iets aan de inrichting hoeft te veranderen. Zie voorbeeld De Huyskamer in Gilze. Kosten liggen doorgaans tussen 20.000-50.000 euro.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met akoestische oplossing (Microsorber perforatie)",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier; telefoon 013 52 11 087, e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt concreet uit hoe een akoestisch spanplafond galm wegneemt zonder de inrichting aan te passen en geeft een voorbeeldproject en prijsrange.",
+ "missing": [
+  "Exacte installatietijd",
+  "Specifieke prijs voor een gemiddeld restaurant",
+  "Hoe het proces (opname, meting, plaatsing) precies verloopt",
+  "Vergelijking met andere akoestische oplossingen zoals wandpanelen of gordijnen"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2253,
+ "out_tokens": 717,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,25 @@
+{
+ "answer": "Deze pagina kan de vraag niet beantwoorden. Ze beschrijft vooral wat een spanplafond is en noemt voordelen/mogelijkheden, zoals demontabel, flexibel, akoestisch en creatieve 3D-oplossingen. Nadelen of situaties waarin je er beter niet aan begint worden niet genoemd.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via CONTACT, tel. 035 20 82 670 of email info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina noemt geen nadelen of afraad-situaties en beantwoordt de kern van de zoekvraag dus niet.",
+ "missing": [
+  "nadelen van een spanplafond",
+  "wanneer je niet aan een spanplafond moet beginnen",
+  "risico's of beperkingen",
+  "kosten of prijsnadelen",
+  "onderhoudsnadelen",
+  "situaties waarin montage ongeschikt is"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 923,
+ "out_tokens": 396,
+ "score": 4,
+ "max": 5
+}

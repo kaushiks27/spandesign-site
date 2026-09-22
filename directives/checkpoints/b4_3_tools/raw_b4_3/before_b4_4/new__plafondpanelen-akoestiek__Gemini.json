@@ -1,0 +1,21 @@
+{
+ "answer": "De tekst noemt geen traditionele plafondpanelen, maar beschrijft akoestische spanplafonds van doek als alternatief. Deze doeken zijn voorzien van een Microsorber-perforatie met absorptiemateriaal erachter. Hierdoor wordt geluid geabsorbeerd in plaats van teruggekaatst, wat storende galm en echo's effectief verwijdert. De akoestische techniek zit onzichtbaar achter het doek verwerkt.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds / Spanplafond met Microsorber perforatie",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Bellen, mailen, of via de site laten weten waar u mee bezig bent",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt duidelijk uit hoe hun specifieke plafondoplossing geluid absorbeert en de akoestiek in een ruimte verbetert.",
+ "missing": [
+  "Welke specifieke harde plafondpanelen (of plafondplaten) de akoestiek verbeteren",
+  "Opties of prijzen voor projecten onder de 20.000 euro"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1598,
+ "out_tokens": 315,
+ "score": 4,
+ "max": 5
+}

@@ -1,0 +1,23 @@
+{
+ "answer": "De pagina beschrijft akoestische spanplafonds/-wanden van Spandesign met geperforeerde folie die geluid absorbeert door omzetting in warmte, waardoor nagalm afneemt. Dubbele folie geeft nog betere absorptie. Concrete geluidsabsorptiewaarden (bijv. NRC/αw-waarden) worden echter niet gegeven.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond (met geperforeerde folie)",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon 013 52 11 087 of e-mail info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina legt het werkingsprincipe uit maar geeft geen concrete geluidsabsorptiecijfers die de vraag direct beantwoorden.",
+ "missing": [
+  "Specifieke geluidsabsorptiecoëfficiënten (NRC, αw) van de panelen",
+  "Vergelijking tussen verschillende soorten akoestische panelen",
+  "Testresultaten of certificeringen",
+  "Prijsinformatie"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1483,
+ "out_tokens": 458,
+ "score": 4,
+ "max": 5
+}

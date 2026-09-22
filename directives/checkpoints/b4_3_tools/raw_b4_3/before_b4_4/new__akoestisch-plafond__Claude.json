@@ -1,0 +1,23 @@
+{
+ "answer": "Een akoestisch plafond is een zacht doek met perforatie en absorptiemateriaal erachter, dat geluid opneemt in plaats van terugkaatst. Je hebt er een nodig in ruimtes waar harde, gladde oppervlakken galm en echo veroorzaken, zoals grote zalen, zwembaden of ruimtes waar spraak en concentratie belangrijk zijn.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen (Microsorber perforatie)",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via info@spandesign.nl of 013 52 11 087",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt duidelijk uit wat een akoestisch plafond is, hoe het werkt en geeft voorbeelden van situaties (zwembaden, zalen) waarin het nodig is.",
+ "missing": [
+  "Concrete NRC/absorptiewaarden",
+  "Specifieke situaties/normen wanneer akoestisch plafond verplicht of aanbevolen is",
+  "Installatieproces en tijdsduur",
+  "Prijs specifiek voor alleen het akoestische plafond"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2479,
+ "out_tokens": 832,
+ "score": 4,
+ "max": 5
+}

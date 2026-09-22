@@ -1,0 +1,20 @@
+{
+ "answer": "Deze pagina bevat helaas geen informatie over de kosten of prijzen van een spanplafond.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "Spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon (035 20 82 670) of e-mail (info@spandesign.nl)",
+ "would_cite": false,
+ "would_cite_reason": "De pagina beantwoordt de zoekvraag niet omdat er geen prijzen of kosten op worden vermeld.",
+ "missing": [
+  "De kosten of prijs van een spanplafond (bijvoorbeeld de prijs per vierkante meter of een totaalprijs)."
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1019,
+ "out_tokens": 203,
+ "score": 4,
+ "max": 5
+}

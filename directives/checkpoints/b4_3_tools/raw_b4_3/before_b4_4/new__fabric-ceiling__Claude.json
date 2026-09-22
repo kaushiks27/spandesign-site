@@ -1,0 +1,22 @@
+{
+ "answer": "This page describes a 'stretch ceiling': a made-to-measure foil sheet pulled taut into an aluminium or plastic profile using a harpoon system. The foil comes in gloss, matt, suede, translucent, or perforated finishes depending on room needs (acoustics, light, hygiene).",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "De Rooi Pannen, Tilburg",
+ "gives_next_step": "Call, email, or fill out a form describing your room; contact details: 013 52 11 087, info@spandesign.nl, Ringbaan Oost 94, 5013 CD Tilburg",
+ "would_cite": true,
+ "would_cite_reason": "It clearly explains the material (foil sheet) and construction method of a stretch/fabric ceiling, closely matching the user's query despite different terminology.",
+ "missing": [
+  "Whether 'fabric ceiling' is the exact term used industry-wide or just 'stretch ceiling'",
+  "Specific fabric composition (e.g., PVC vs polyester) beyond generic 'foil'",
+  "Exact cost breakdown beyond broad price ranges"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2242,
+ "out_tokens": 576,
+ "score": 5,
+ "max": 5
+}

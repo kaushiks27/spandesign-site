@@ -1,0 +1,24 @@
+{
+ "answer": "The page does not give a full list of acoustic ceiling types. It describes one kind: a soft stretch ceiling sheet with Microsorber perforations and hidden absorption behind it. It says these can be horizontal, curved, angled, 3D, and used on irregular ceilings, with different colours, patterns and perforations.",
+ "can_answer": false,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Acoustic solutions",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Call, email, or let us know what you are working on; phone 013 52 11 087 and email info@spandesign.nl are given.",
+ "would_cite": false,
+ "would_cite_reason": "I would not cite it for a general answer about kinds of acoustic ceilings because it only describes this page’s own perforated stretch acoustic solution.",
+ "missing": [
+  "a general taxonomy of acoustic ceiling types",
+  "comparison between ceiling tiles, panels, baffles, rafts, plaster or stretch systems",
+  "which type is best for different rooms",
+  "performance differences between acoustic ceiling types",
+  "price differences between types"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1273,
+ "out_tokens": 790,
+ "score": 4,
+ "max": 5
+}

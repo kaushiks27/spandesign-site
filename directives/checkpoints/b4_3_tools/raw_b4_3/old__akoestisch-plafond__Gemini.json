@@ -1,0 +1,23 @@
+{
+ "answer": "Een akoestisch plafond, zoals een spanplafond met geperforeerde folie, absorbeert geluid in plaats van het te weerkaatsen. Je hebt dit nodig wanneer er door harde oppervlakken een echo of nagalm in een ruimte ontstaat, wat communicatie en concentratie kan verstoren.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Neem contact op via het opgegeven e-mailadres (info@spandesign.nl) of telefoonnummer (013 52 11 087).",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft een heldere uitleg over de werking van hun akoestische plafonds en benoemt expliciet wanneer dit nodig is, namelijk bij nagalm die de concentratie verstoort.",
+ "missing": [
+  "Prijzen",
+  "Installatietijd",
+  "Precieze akoestische dempingswaarden (NRC/aw)",
+  "Beschikbare kleuren of designs"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1007,
+ "out_tokens": 296,
+ "score": 4,
+ "max": 5
+}

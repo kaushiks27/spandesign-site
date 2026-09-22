@@ -1,0 +1,23 @@
+{
+ "answer": "De pagina noemt akoestische plafonds met Microsorber perforatie en absorptie achter het doek; die nemen geluid op en verminderen reflecties/echo. Ze zegt alleen dat de folies ‘hoge akoestische waardes’ halen, maar geeft geen concrete absorptiewaarden of hoeveel geluid ze opnemen.",
+ "can_answer": false,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen met Microsorber perforatie",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina is relevant voor akoestische plafonds, maar mist de gevraagde concrete geluidsabsorptiewaarden.",
+ "missing": [
+  "concrete geluidsabsorptiewaarden",
+  "absorptie per type plafondpaneel of perforatie",
+  "meetnormen of classificaties voor akoestische prestaties",
+  "een lijst met specifieke akoestische plafondpanelen"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1422,
+ "out_tokens": 767,
+ "score": 4,
+ "max": 5
+}

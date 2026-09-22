@@ -1,0 +1,21 @@
+{
+ "answer": "Deze pagina bevat geen informatie over de kosten van een spanplafond per vierkante meter en vermeldt ook niet waar deze prijs van afhangt.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "Spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon of e-mail (info@spandesign.nl).",
+ "would_cite": false,
+ "would_cite_reason": "De pagina geeft enkel algemene informatie over wat een spanplafond is en de mogelijkheden, maar vermeldt geen prijzen of kosten.",
+ "missing": [
+  "kosten per vierkante meter",
+  "factoren die de prijs bepalen"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1023,
+ "out_tokens": 202,
+ "score": 4,
+ "max": 5
+}

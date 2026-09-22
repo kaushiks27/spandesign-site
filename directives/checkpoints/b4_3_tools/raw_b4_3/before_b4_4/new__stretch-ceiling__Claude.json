@@ -1,0 +1,22 @@
+{
+ "answer": "A stretch ceiling is a made-to-measure sheet pulled taut into an aluminium or plastic profile with a harpoon system, used to hide pipework or sagging ceilings while keeping services reachable. SPANdesign (Tilburg) supplies and installs these ceilings.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Call, email, or tell them about your room; phone 013 52 11 087, email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page clearly explains what a stretch ceiling is, how it's installed, and identifies SPANdesign as the company behind it with contact details and real project examples.",
+ "missing": [
+  "Explicit statement that SPANdesign itself performs the installation (as opposed to just supplying design)",
+  "Specific installer credentials or certifications",
+  "Lead time for installation"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2241,
+ "out_tokens": 608,
+ "score": 5,
+ "max": 5
+}

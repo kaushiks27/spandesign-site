@@ -1,0 +1,24 @@
+{
+ "answer": "Concreet: plaats een geperforeerd akoestisch doek of akoestisch plafond met absorptie erachter om geluidsreflecties en echo’s weg te nemen. Een gespannen wand kan verticaal hetzelfde doen. Dit helpt communicatie en concentratie, terwijl installaties boven het demontabele plafond bereikbaar blijven.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "geperforeerd akoestisch doek met absorptie erachter",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft concrete kantooroplossingen voor akoestiek, zoals akoestische plafonds, geperforeerd doek en gespannen wanden.",
+ "missing": [
+  "exacte akoestische prestaties of meetwaarden",
+  "welke oplossing het beste is per type kantoorruimte",
+  "kosten voor een specifiek kantoor",
+  "installatietijd of planning",
+  "hoeveel oppervlak behandeld moet worden"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1352,
+ "out_tokens": 532,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,22 @@
+{
+ "answer": "Je kunt de galm wegnemen met een akoestisch spanplafond of doek met Microsorber perforatie. Dit absorbeert het geluid zonder dat er panelen zichtbaar zijn. Omdat de oplossing onzichtbaar in het plafond wordt geïntegreerd, hoef je de inrichting niet te slopen of aan te passen.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met akoestische perforatie / akoestisch doek",
+ "names_evidence": "De Huyskamer in Gilze",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of via de website doorgeven wat er speelt.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft specifiek hoe een akoestisch spanplafond galm in de horeca verwijdert zonder zichtbare elementen aan het plafond toe te voegen.",
+ "missing": [
+  "Installatietijd van het spanplafond",
+  "Oplossingen voor kleinere budgetten (minimum projectprijs is 20.000 euro)",
+  "Alternatieve oplossingen voor de wand in plaats van het plafond"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1450,
+ "out_tokens": 323,
+ "score": 5,
+ "max": 5
+}

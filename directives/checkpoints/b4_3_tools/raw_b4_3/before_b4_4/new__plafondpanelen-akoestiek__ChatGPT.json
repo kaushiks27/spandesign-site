@@ -1,0 +1,24 @@
+{
+ "answer": "Volgens deze pagina verbeteren akoestische plafonds met een zacht doek en Microsorber perforatie de akoestiek. Achter het geperforeerde doek zit geluidsabsorptie, waardoor geluid wordt opgenomen in plaats van teruggekaatst. De oplossing blijft aan het plafond uit het zicht en werkt ook op gebogen of onregelmatige plafonds.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent: 013 52 11 087 of info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt direct uit welke akoestische plafondoplossing geluid absorbeert en hoe die werkt.",
+ "missing": [
+  "exacte akoestische absorptiewaarden",
+  "specifieke plafondpaneelmodellen of varianten",
+  "afmetingen of diktes van de oplossing",
+  "levertijd",
+  "prijs voor een specifieke ruimte"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1420,
+ "out_tokens": 635,
+ "score": 4,
+ "max": 5
+}

@@ -1,0 +1,23 @@
+{
+ "answer": "In een klaslokaal of aula kun je galm verminderen met een akoestisch plafond: een geperforeerd doek met absorptie erachter/Microsorber perforatie. Dat haalt geluidsreflecties en echo’s weg, zodat één stem beter boven de rest uitkomt zonder harder praten. Montage vraagt weinig inbouwdiepte en belast de bestaande constructie niet extra.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds met Microsorber perforatie; geperforeerd doek met absorptie erachter",
+ "names_evidence": "De Rooi Pannen in Tilburg",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina gaat specifiek over scholen en legt uit hoe een akoestisch plafond galm, reflecties en echo’s in lokalen vermindert.",
+ "missing": [
+  "exacte kosten voor het specifieke klaslokaal of de aula",
+  "akoestische meetwaarden of nagalmtijd vóór en na",
+  "installatieduur of levertijd",
+  "of de specifieke ruimte van de koper technisch geschikt is"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1202,
+ "out_tokens": 695,
+ "score": 5,
+ "max": 5
+}

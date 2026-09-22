@@ -1,0 +1,22 @@
+{
+ "answer": "Geen exacte prijs per m² genoemd. Projecten kosten meestal tussen €20.000 en €50.000, grote zalen/zwembaden €100.000–€250.000. Prijs hangt af van oppervlakte, vorm en wat er in het plafond moet (verlichting, akoestiek etc.). Onder €20.000 worden geen projecten aangenomen.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier; telefoon 013 52 11 087, e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "Geeft indicatieve projectkosten en de factoren die de prijs bepalen, al ontbreekt een concrete prijs per vierkante meter.",
+ "missing": [
+  "Exacte prijs per vierkante meter",
+  "Prijsverschillen tussen doektypes (translucent, geperforeerd, bioproof)",
+  "Kosten voor montage versus materiaal"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2797,
+ "out_tokens": 520,
+ "score": 5,
+ "max": 5
+}

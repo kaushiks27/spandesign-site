@@ -1,0 +1,22 @@
+{
+ "answer": "Geluid in een zwembad kan worden gedempt door een akoestisch spanplafond te plaatsen. Dit is een geperforeerd doek, vaak met Microsorber perforatie en geluidsabsorptie erachter. In plaats van het geluid terug te kaatsen, neemt dit doek de nagalm, reflecties en echo's op die door water en tegels worden veroorzaakt.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met akoestische perforatie / Microsorber perforatie",
+ "names_evidence": "Zwembad De Schelp in Bergen op Zoom",
+ "gives_next_step": "Bel naar 013 52 11 087 of mail naar info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft specifiek hoe geperforeerde spanplafonds werken om de nagalm in zwembaden effectief te absorberen.",
+ "missing": [
+  "exacte levertijd",
+  "installatieduur",
+  "andere oplossingen dan spanplafonds"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1393,
+ "out_tokens": 293,
+ "score": 4,
+ "max": 5
+}

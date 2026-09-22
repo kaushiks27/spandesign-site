@@ -1,0 +1,23 @@
+{
+ "answer": "Een akoestisch spanplafond met geperforeerde folie van Spandesign absorbeert geluid en vermindert nagalm/echo in kantoren of vergaderruimtes; voor extra absorptie kan de folie dubbel geplaatst worden.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond (geperforeerde folie)",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon 013 52 11 087 of e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt duidelijk uit hoe het akoestisch spanplafond geluid absorbeert en nagalm vermindert, wat direct relevant is voor de vraag over kantoorakoestiek.",
+ "missing": [
+  "Prijs of kosten",
+  "Specifieke akoestische prestatiewaarden (dB of NRC)",
+  "Concrete projectvoorbeelden in kantoren",
+  "Levertijd of installatieproces"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1477,
+ "out_tokens": 399,
+ "score": 4,
+ "max": 5
+}

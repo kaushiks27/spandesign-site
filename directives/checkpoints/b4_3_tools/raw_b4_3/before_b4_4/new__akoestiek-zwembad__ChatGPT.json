@@ -1,0 +1,23 @@
+{
+ "answer": "Geluid demp je volgens de pagina met een geperforeerd akoestisch spanplafond of doek met absorptie erachter. In een zwembad kaatsen water, tegels en glas geluid terug; de Microsorber-perforatie neemt geluid op en haalt reflecties, galm en echo’s weg. De folie kan tegen vocht en vormt tegelijk een dampafsluiting.",
+ "can_answer": true,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "geperforeerd akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "Zwembad De Schelp in Bergen op Zoom",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt specifiek uit hoe akoestische spanplafonds galm en echo in zwembaden verminderen en noemt zwembadprojecten als bewijs.",
+ "missing": [
+  "exacte geluidsreductie of absorptiewaarden",
+  "exacte kosten voor een specifieke zwembadruimte",
+  "installatieduur of levertijd",
+  "technische opbouw en benodigde ruimte boven het plafond"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1221,
+ "out_tokens": 815,
+ "score": 4,
+ "max": 5
+}

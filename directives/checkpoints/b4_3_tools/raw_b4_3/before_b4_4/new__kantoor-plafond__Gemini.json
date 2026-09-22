@@ -1,0 +1,22 @@
+{
+ "answer": "Voor een kantoor is een akoestisch spanplafond, zoals een geperforeerd akoestisch doek, een zeer geschikte keuze. Dit neemt geluidsreflecties weg op open vloeren, wat de concentratie verbetert. Bovendien is het systeem demontabel, zodat installaties bereikbaar blijven, en kunnen verlichting en klimaatbeheersing naadloos worden geïntegreerd.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond en geperforeerd akoestisch doek",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of laat via de website weten waar u mee bezig bent",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft specifieke oplossingen en argumenten voor het type plafond dat geschikt is in een kantooromgeving.",
+ "missing": [
+  "de exacte prijs voor de eigen specifieke kantoorruimte",
+  "levertijd",
+  "andere opties dan spanplafonds, zoals traditionele systeemplafonds"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1491,
+ "out_tokens": 290,
+ "score": 5,
+ "max": 5
+}

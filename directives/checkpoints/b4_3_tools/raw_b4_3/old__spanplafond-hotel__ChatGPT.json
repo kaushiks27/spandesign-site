@@ -1,0 +1,25 @@
+{
+ "answer": "Deze pagina noemt Spandesign als aanbieder van spanplafonds, maar zegt niet dat zij specifiek spanplafonds maken voor hotels, restaurants of horeca. De pagina kan die vraag dus niet volledig beantwoorden.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Blaricum",
+ "names_product": "spanplafond",
+ "names_evidence": null,
+ "gives_next_step": "Contact via tel: 035 20 82 670 of email: info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina beschrijft spanplafonds van Spandesign, maar noemt geen hotels, restaurants of horeca.",
+ "missing": [
+  "of Spandesign spanplafonds maakt voor hotels",
+  "of Spandesign spanplafonds maakt voor restaurants",
+  "of Spandesign spanplafonds maakt voor horeca",
+  "voorbeelden of referenties in hotels, restaurants of horeca",
+  "informatie over prijzen",
+  "informatie over levertijd"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 914,
+ "out_tokens": 478,
+ "score": 4,
+ "max": 5
+}

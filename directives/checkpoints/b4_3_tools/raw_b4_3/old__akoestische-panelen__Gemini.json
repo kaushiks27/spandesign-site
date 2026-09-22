@@ -1,0 +1,23 @@
+{
+ "answer": "De pagina noemt geen akoestische panelen en beantwoordt de vraag daardoor niet direct. Wel levert het bedrijf Spandesign een alternatief om galm te verminderen: akoestische spanplafonds en gespannen wanden voorzien van geluidsabsorberende, geperforeerde folie.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond, gespannen wanden, akoestische folie",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon (013 52 11 087), e-mail (info@spandesign.nl) of het adres in Tilburg.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina biedt geen akoestische panelen aan, maar enkel spanplafonds en gespannen wanden als alternatieve oplossing.",
+ "missing": [
+  "Welke specifieke akoestische panelen de galm verminderen",
+  "Wie akoestische panelen levert",
+  "Prijzen",
+  "Levertijd"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1015,
+ "out_tokens": 297,
+ "score": 4,
+ "max": 5
+}

@@ -1,0 +1,544 @@
+{
+ "_pulled": "2026-09-22",
+ "domains": {
+  "spandesign.nl": {
+   "_endpoint": "dataforseo_labs/google/ranked_keywords/live",
+   "_pulled": "2026-09-22",
+   "_cost_usd_measured": 0.02064,
+   "_rebuilt_from": "the cached envelope, no new call",
+   "domain": "spandesign.nl",
+   "why": "Michael's live site. The before.",
+   "location": "Netherlands",
+   "language": "nl",
+   "ranks_for": 72,
+   "total_count_raw": 72,
+   "items_count_raw": 72,
+   "returned": 72
+  },
+  "spandesign-site.fly.dev": {
+   "_endpoint": "dataforseo_labs/google/ranked_keywords/live",
+   "_pulled": "2026-09-22",
+   "_cost_usd_measured": 0.012,
+   "_rebuilt_from": "the cached envelope, no new call",
+   "domain": "spandesign-site.fly.dev",
+   "why": "Our preview. noindex and robots-disallowed by design, so a zero here is the setting working, not a failure.",
+   "location": "Netherlands",
+   "language": "nl",
+   "ranks_for": 0,
+   "total_count_raw": null,
+   "items_count_raw": 0,
+   "returned": 0
+  }
+ },
+ "per_query": [
+  {
+   "id": "akoestische-panelen",
+   "query": "akoestische panelen",
+   "volume": 22200,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestische-wandpanelen",
+   "query": "akoestische wandpanelen",
+   "volume": 22200,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "spanplafond",
+   "query": "spanplafond",
+   "volume": 6600,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestisch-plafond",
+   "query": "akoestisch plafond",
+   "volume": 1600,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "spanplafond-kosten",
+   "query": "spanplafond kosten",
+   "volume": 1600,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestisch-plafond-panelen",
+   "query": "akoestisch plafond panelen",
+   "volume": 1300,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "plafondpanelen-akoestiek",
+   "query": "plafondpanelen akoestiek",
+   "volume": 1300,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestische-wanden",
+   "query": "akoestische wanden",
+   "volume": 590,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "spanplafond-nadelen",
+   "query": "spanplafond nadelen",
+   "volume": 480,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "wat-kost-spanplafond",
+   "query": "wat kost spanplafond",
+   "volume": 480,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-kantoor",
+   "query": "akoestiek kantoor",
+   "volume": 210,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestische-panelen-kantoor",
+   "query": "akoestische panelen kantoor",
+   "volume": 170,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-verbeteren-kantoor",
+   "query": "akoestiek verbeteren kantoor",
+   "volume": 140,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestische-scheidingswand-kantoor",
+   "query": "akoestische scheidingswand kantoor",
+   "volume": 110,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-oplossingen-kantoor",
+   "query": "akoestiek oplossingen kantoor",
+   "volume": 90,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "kantoor-plafond",
+   "query": "kantoor plafond",
+   "volume": 70,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-restaurant-verbeteren",
+   "query": "akoestiek restaurant verbeteren",
+   "volume": 70,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-horeca",
+   "query": "akoestiek horeca",
+   "volume": 50,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-restaurant",
+   "query": "akoestiek restaurant",
+   "volume": 40,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "plafond-zwembad",
+   "query": "plafond zwembad",
+   "volume": 30,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-zwembad",
+   "query": "akoestiek zwembad",
+   "volume": 30,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestiek-verbeteren-horeca",
+   "query": "akoestiek verbeteren horeca",
+   "volume": 30,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "acoustic-panels",
+   "query": "acoustic panels",
+   "volume": 3600,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "stretch-ceiling",
+   "query": "stretch ceiling",
+   "volume": 110,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "stretch-ceilings",
+   "query": "stretch ceilings",
+   "volume": 110,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "acoustic-ceiling",
+   "query": "acoustic ceiling",
+   "volume": 40,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "acoustic-ceilings",
+   "query": "acoustic ceilings",
+   "volume": 40,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "museum-ceiling",
+   "query": "museum ceiling",
+   "volume": 40,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "office-ceiling",
+   "query": "office ceiling",
+   "volume": 30,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "fabric-ceiling",
+   "query": "fabric ceiling",
+   "volume": 20,
+   "block": "target",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "spanplafond-zwembad",
+   "query": "spanplafond zwembad",
+   "volume": null,
+   "block": "continuity",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestisch-kantoor",
+   "query": "akoestisch plafond kantoor",
+   "volume": null,
+   "block": "continuity",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "akoestisch-school",
+   "query": "akoestisch plafond school",
+   "volume": null,
+   "block": "continuity",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "spanplafond-hotel",
+   "query": "spanplafond hotel",
+   "volume": null,
+   "block": "continuity",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "stretch-ceiling-pool",
+   "query": "stretch ceiling swimming pool",
+   "volume": 10,
+   "block": "continuity",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  },
+  {
+   "id": "acoustic-ceiling-office",
+   "query": "acoustic ceiling office",
+   "volume": 0,
+   "block": "continuity",
+   "spandesign.nl": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   },
+   "spandesign-site.fly.dev": {
+    "ranks": false,
+    "basis": "absent from the complete list of every keyword this domain ranks in the top 100 for, pulled 2026-09-22"
+   }
+  }
+ ],
+ "_summary": {
+  "queries_checked": 36,
+  "old_site_ranks_top100_for": 0,
+  "preview_ranks_top100_for": 0
+ }
+}

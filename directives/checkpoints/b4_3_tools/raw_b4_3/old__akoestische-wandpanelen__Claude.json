@@ -1,0 +1,23 @@
+{
+ "answer": "Spandesign biedt akoestische gespannen wanden en spanplafonds met geperforeerd folie die geluidsenergie omzetten in warmte, waardoor nagalm en echo in kantoren of zalen afnemen.",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische gespannen wand / spanplafond met geperforeerd folie",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via telefoon 013 52 11 087 of e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft een akoestische wandoplossing (gespannen wand) die geluid absorbeert, relevant voor de vraag, al gaat het niet om traditionele wandpanelen.",
+ "missing": [
+  "Specifieke prijzen",
+  "Technische geluidsabsorptiewaarden (NRC/alpha)",
+  "Concrete projectvoorbeelden in kantoren of zalen",
+  "Installatieproces of levertijd"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1474,
+ "out_tokens": 550,
+ "score": 4,
+ "max": 5
+}

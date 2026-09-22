@@ -1,0 +1,22 @@
+{
+ "answer": "Een spanplafond met akoestische Microsorber-perforatie is geschikt: de folie vormt een dampafsluiting tegen vocht/chloorlucht, is onderhoudsvrij en absorbeert galm. Toegepast in zwembaden zoals De Schelp (Bergen op Zoom), Aquamar (Katwijk) en Ooghduyne (Julianadorp).",
+ "can_answer": true,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met Microsorber akoestische perforatie",
+ "names_evidence": "Zwembad De Schelp, Bergen op Zoom",
+ "gives_next_step": "Bel, mail of vul het contactformulier in om uw ruimte te bespreken",
+ "would_cite": true,
+ "would_cite_reason": "The page directly names a suitable product (spanplafond with vapor barrier and acoustic perforation) and backs it with real pool project examples.",
+ "missing": [
+  "Specific technical specs (material composition, chemical resistance certifications)",
+  "Exact pricing for a standard-size pool ceiling",
+  "Installation timeline"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2129,
+ "out_tokens": 605,
+ "score": 5,
+ "max": 5
+}

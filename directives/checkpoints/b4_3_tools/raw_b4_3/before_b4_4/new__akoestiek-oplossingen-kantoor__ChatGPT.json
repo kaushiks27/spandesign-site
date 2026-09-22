@@ -1,0 +1,23 @@
+{
+ "answer": "Voor kantoren noemt de pagina akoestische plafonds met Microsorber perforatie: een geperforeerd doek met absorptie erachter dat reflecties en echo’s vermindert. Ook gespannen wanden kunnen verticaal meewerken aan de akoestiek. De oplossingen zijn demontabel en te combineren met verlichting, klimaatbeheersing en sprinklers.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds met Microsorber perforatie en gespannen wanden",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087, e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft expliciet akoestische oplossingen voor kantoren, inclusief plafond- en wandoplossingen en praktijkprojecten.",
+ "missing": [
+  "exacte akoestische prestaties of absorptiewaarden",
+  "kosten specifiek voor een kantoorruimte",
+  "installatieduur of levertijd",
+  "welke oplossing het beste past per type kantoorruimte"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1346,
+ "out_tokens": 539,
+ "score": 5,
+ "max": 5
+}

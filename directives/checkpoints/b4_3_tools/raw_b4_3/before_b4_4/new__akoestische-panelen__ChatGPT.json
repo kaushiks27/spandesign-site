@@ -1,0 +1,24 @@
+{
+ "answer": "De pagina noemt akoestische plafonds en wanden: een zacht doek met Microsorber-perforatie en absorptie erachter, bedoeld om geluidsreflecties, echo en nagalm te verminderen. De leverancier wordt niet expliciet bij naam genoemd; contact kan via Ringbaan Oost 94, Tilburg, 013 52 11 087 of info@spandesign.nl.",
+ "can_answer": false,
+ "names_supplier": null,
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds en wanden met Microsorber perforatie",
+ "names_evidence": "Heilige Adrianus Kerk",
+ "gives_next_step": "Bel 013 52 11 087, mail info@spandesign.nl, of laat weten waar u mee bezig bent.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina legt de akoestische oplossing uit en geeft contactgegevens, maar noemt de leverancier niet expliciet bij naam.",
+ "missing": [
+  "de expliciete naam van de leverancier",
+  "welke exacte paneelmodellen of varianten beschikbaar zijn",
+  "akoestische prestaties per product voor een grote ruimte",
+  "advies welke uitvoering geschikt is voor de specifieke ruimte",
+  "levertijd en installatievoorwaarden"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1426,
+ "out_tokens": 806,
+ "score": 4,
+ "max": 5
+}

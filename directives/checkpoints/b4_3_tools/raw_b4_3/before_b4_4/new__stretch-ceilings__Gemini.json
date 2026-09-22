@@ -1,0 +1,22 @@
+{
+ "answer": "Stretch ceilings are used to cover sagging ceilings or hide exposed pipework and ducts. They can also improve room acoustics, integrate lighting, and act as a vapour barrier in damp environments. Specialized bioproof sheets are available for healthcare settings to prevent bacterial growth.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Call, email, or let them know what you are working on to discuss design and acoustics.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly addresses the user's query by detailing multiple functional and aesthetic uses for stretch ceilings.",
+ "missing": [
+  "Installation timeframe or lead time",
+  "Lifespan or warranty of the ceilings",
+  "Exact cost per square meter (only minimum project costs are given)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1512,
+ "out_tokens": 230,
+ "score": 5,
+ "max": 5
+}

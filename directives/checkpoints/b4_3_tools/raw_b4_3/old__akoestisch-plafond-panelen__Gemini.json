@@ -1,0 +1,20 @@
+{
+ "answer": "De pagina beschrijft de akoestische spanplafonds van Spandesign, die bestaan uit een geperforeerde folie welke geluidsenergie door wrijving omzet in warmte. De pagina kan echter niet beantwoorden hoeveel geluid deze plafonds exact opnemen, omdat specifieke meetwaarden ontbreken.",
+ "can_answer": false,
+ "names_supplier": "Spandesign",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond (folie met perforatie)",
+ "names_evidence": null,
+ "gives_next_step": "Contact opnemen via e-mail of telefoon.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina geeft geen kwantitatieve informatie over de hoeveelheid geluid die geabsorbeerd wordt, wat een belangrijk deel van de vraag is.",
+ "missing": [
+  "Exacte cijfers over de hoeveelheid geluid die de panelen opnemen (bijvoorbeeld in dB of absorptieklasse)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1012,
+ "out_tokens": 248,
+ "score": 4,
+ "max": 5
+}

@@ -1,0 +1,23 @@
+{
+ "answer": "Stretch ceilings are used to cover sagging ceilings or visible pipework, ducts and fittings while keeping services reachable. They can improve acoustics, provide decorative finishes, work in damp rooms, integrate lighting, absorb sound with perforated sheets, transmit light with translucent sheets, and support flat, curved, angled, vertical or 3D designs.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Call, email, or let us know what you are working on.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly explains what stretch ceilings are used for, including covering services, acoustics, damp rooms, lighting and design options.",
+ "missing": [
+  "installation time",
+  "detailed room-by-room recommendations",
+  "price per square metre",
+  "warranty details"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1428,
+ "out_tokens": 398,
+ "score": 5,
+ "max": 5
+}

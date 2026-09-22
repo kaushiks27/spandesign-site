@@ -1,0 +1,24 @@
+{
+ "answer": "Galm los je op met een geperforeerd akoestisch doek of akoestisch plafond: de Microsorber-perforatie werkt als geluidsabsorptie en haalt reflecties en echo’s weg die communicatie en concentratie verstoren. De absorptie zit achter het doek, waardoor de oplossing onzichtbaar kan blijven en demontabel is.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "geperforeerd akoestisch doek met absorptie erachter",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt concreet uit welke akoestische oplossing galm, reflecties en echo’s in kantoorruimtes vermindert.",
+ "missing": [
+  "exacte kosten voor de specifieke kantoor- of vergaderruimte",
+  "benodigde afmetingen of hoeveelheid materiaal",
+  "installatieduur",
+  "meetbare akoestische prestaties of nagalmtijd vóór en na",
+  "of de oplossing specifiek voor een bepaalde vergaderruimte geschikt is"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1350,
+ "out_tokens": 589,
+ "score": 5,
+ "max": 5
+}
