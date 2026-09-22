@@ -9,7 +9,7 @@ this file passed 300 lines (principle 13). That part holds the bootstrap, the de
 the content pages, the references grid, the quiz and lead store, and the SEO/AEO layer with the first full
 deploy. All six are ✅ and none of them is re-litigated here.
 
-## 22-09-2026 — B4-2 competitor benchmark 🟡 (pending Kaushik's verify)
+## 22-09-2026 — B4-2 competitor benchmark ✅ (approved by Kaushik, commit `997ef40`)
 
 **Built.** `checkpoints/b4_tools/`: `bench_targets.py` (the 22 Dutch terms read from B4-1's json, never
 retyped), `bench_select.py` (`serp_competitors`, the endpoint's own order, nothing sorted or filtered but

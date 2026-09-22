@@ -10,7 +10,7 @@
 - **What batch 4 is.** Michael rejected the growth proposal on 21-09-2026, not Kaushik. He rejected a black box. He agreed to one small job conditional on SEO results he can define up front and verify himself. Batch 4 does the keyword research, the competitor benchmark, the re-measurement, the remediation, and then writes the two documents that decision hangs on. See [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md).
 - **The governing rule of both documents:** confession first. Every negative is named before any positive claim, and the documents contain **no money at all** (B4-L9, B4-L20).
 - **B4-1 ✅ keyword research.** [`keyword_research.md`](22092026_2pager/keyword_research.md) + [`.json`](22092026_2pager/keyword_research.json) · [checkpoint](checkpoints/b4_1_keyword_research_checkpoint.md). Its findings are the four bullets below.
-- **B4-2 ✅ the SERP named three competitors and none of them sells stretch ceilings.**
+- **B4-2 ✅ (commit `997ef40`) the SERP named three competitors and none of them sells stretch ceilings.**
   [`22092026_2pager/competitor_benchmark.md`](22092026_2pager/competitor_benchmark.md) +
   [`.json`](22092026_2pager/competitor_benchmark.json). `serp_competitors` over the 22 Dutch terms returned
   `akoestiekwinkel.nl`, `easy-noisecontrol.nl` and `mvkantoor.nl`, all acoustic. Plameco placed 8th.

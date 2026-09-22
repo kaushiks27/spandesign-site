@@ -1,6 +1,6 @@
 # B4-2 checkpoint: competitor benchmark, chosen by the SERP
 
-**Date:** 22-09-2026 · **Slice:** B4-2 · **Status:** done, pending Kaushik's verify.
+**Date:** 22-09-2026 · **Slice:** B4-2 · **Status:** ✅ done, approved by Kaushik, commit `997ef40`.
 
 ## Built
 
