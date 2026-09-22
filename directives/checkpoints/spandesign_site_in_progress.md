@@ -235,3 +235,35 @@ client under `directives/checkpoints/b4_tools/`, prove all four API families wit
 (L14: the tool doing its job, never `--version`), verify the OpenAI and Gemini keys with real completions, write
 the spend ledger against the USD 50 cap, build `.claude/skills/dataforseo-seo/`. Stop rule: if a family will not
 answer, re-plan rather than substituting Apify silently.
+
+## 22-09-2026 — B4-1 keyword research and sector validation ✅ (approved by Kaushik, commit `6c11b65`)
+
+**Built.** `directives/checkpoints/b4_tools/` gained the research pipeline: `seeds.py` (32 Dutch seeds
+over two rounds plus the sector, product, consumer and noise vocabularies and the verdict bands, as data
+that makes no network call), `en_terms.py` (57 English terms supplied by us), `harvest.py` (Labs
+`keyword_suggestions` + `related_keywords`, caching and resumable), `measure_ads.py` (a dated Google Ads
+volume for every harvested term, pricing only what is unpriced), `analyse.py` and `report.py` (both free
+and deterministic). 68 cached responses under `raw/` and `raw_ads/` are committed as the evidence.
+Output: [`22092026_2pager/keyword_research.md`](../22092026_2pager/keyword_research.md) (240 lines) and
+[`.json`](../22092026_2pager/keyword_research.json). Detail in
+[`b4_1_keyword_research_checkpoint.md`](b4_1_keyword_research_checkpoint.md).
+
+**Green.** USD 1.3458 measured and USD 0.0000 estimated over 72 calls, of the USD 6.00 slice cap, with the
+cap tested by behaviour (USD 5.00 refused, USD 1.00 allowed). Report regenerates byte-identical from cache
+for nothing. All 9 `.env.local` values checked against all 88 staged files: no leaks. Copy lint clean:
+zero em dashes, zero banned words. Both-languages check is n/a this slice, and the reason is that nothing
+in `app/` changed.
+
+**What it found.** Four of the six queries locked at P-1 have no measurable volume, which makes every
+before/after number in `p2_before_after.md` a measurement against queries nobody types. Two of six sectors
+carry real demand (offices 840/mo, hotels and restaurants 250/mo); the other four are thin. The biggest
+Dutch demand is `akoestische panelen` at 22,200/mo, a product SPANdesign makes and the site barely names.
+Only 2% of Dutch ceiling demand carries a sector word and 3,530/mo of it is consumer.
+
+**Lessons L38 and L39**, both folded into the `dataforseo-seo` skill the same session: a rejected request
+must never be cached as "no demand" (40 malformed English calls nearly published a false market finding),
+and an absence measured through one seed vocabulary is a fact about the vocabulary, not the market.
+
+**Next step.** B4-2, competitor benchmark. The SERP picks the top three off the re-derived query set in
+`keyword_research.json` under `target_query_set`, not off the dead P-1 six. Expect acoustic-panel
+suppliers rather than stretch-ceiling ones, and expect Plameco to appear. Budget left: USD 48.39 of USD 50.
