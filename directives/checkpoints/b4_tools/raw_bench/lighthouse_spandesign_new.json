@@ -1,0 +1,27 @@
+{
+ "_endpoint": "on_page/lighthouse/live/json",
+ "_pulled": "22-09-2026",
+ "_schema": 2,
+ "_strategy": "mobile",
+ "_lighthouse_version": "13.4.0",
+ "_final_url": "https://spandesign-site.fly.dev/",
+ "_fetch_time": "2026-09-22T13:12:23.972Z",
+ "refused": false,
+ "http_status": null,
+ "seo_failures": [
+  {
+   "id": "is-crawlable",
+   "title": "Page is blocked from indexing"
+  }
+ ],
+ "performance": 98,
+ "accessibility": 100,
+ "best_practices": 100,
+ "seo": 69,
+ "lcp_ms": 2277.172,
+ "fcp_ms": 980.172,
+ "tbt_ms": 42,
+ "cls": 0,
+ "speed_index_ms": 1028.8439788088958,
+ "_cost_usd_measured": 0.005
+}

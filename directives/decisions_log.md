@@ -4,6 +4,28 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 22-09-2026 — B4-2 intent lock (competitor benchmark, the SERP picks)
+
+**Slice.** Let DataForSEO Labs `serp_competitors` name the domains that actually rank for B4-1's
+re-derived Dutch query set, take the top three exactly as returned, then measure those three plus
+both of our sites on one head-to-head table: technical crawl, Lighthouse, schema, content depth,
+backlinks and domain authority. Output `competitor_benchmark.md` + `.json`.
+**Not in this slice.** No remediation (B4-4). No AI-assistant re-measure (B4-3). No copy changes.
+
+**Four questions, one round. All four defaults taken.**
+
+| # | Question | Answer | Why |
+|---|---|---|---|
+| B4-Q40 | Which queries feed the competitor pick | **All 22 Dutch terms** in `target_query_set` (`nl_head` 10 + `nl_sector` 12), unfiltered | B4-L4: the SERP picks, not us. Dropping the consumer and price terms would be our judgment overriding the data. English is excluded because Labs holds no English keyword database for NL (L38), not because we chose to drop it |
+| B4-Q41 | Which of our sites goes in the table | **Both.** `spandesign.nl` live and crawlable, plus the Fly preview via `custom_robots_txt` | Michael's decision is about the new site, so the new site has to be in the table. Backlinks on a `fly.dev` subdomain is meaningless and the row says "not comparable" rather than printing a number |
+| B4-Q42 | Crawl depth per domain | **50 pages** | Enough to reach a real competitor's template variety. Every cell is labelled "first 50 pages crawled", never "the site" (L1) |
+| B4-Q43 | B4-2 slice cap | **USD 8.00**, added to `SLICE_CAPS_USD` | Estimated real spend is under USD 3. The gap is headroom so a pessimistic reservation refuses a runaway loop without refusing honest work. USD 48.39 of the USD 50 batch cap remained at lock |
+
+**Standing constraint carried in.** The four P-1 queries with no measurable volume are dead for this
+purpose and are not used to pick anyone. B4-1 predicts an acoustic-panel competitor rather than a
+stretch-ceiling one, and predicts Plameco. Neither prediction may influence the selection: whatever
+`serp_competitors` returns is what the table lists, including a consumer player we would rather not name.
+
 ## 22-09-2026 — B4-1 intent lock (keyword research and sector validation)
 
 **Slice.** Measure real Dutch and English search demand across the 4 products and 6 sectors using Labs

@@ -1,0 +1,27 @@
+{
+ "_endpoint": "on_page/lighthouse/live/json",
+ "_pulled": "22-09-2026",
+ "_schema": 2,
+ "_strategy": "mobile",
+ "_lighthouse_version": "13.4.0",
+ "_final_url": "https://www.akoestiekwinkel.nl/",
+ "_fetch_time": "2026-09-22T13:03:41.32Z",
+ "refused": true,
+ "http_status": "403",
+ "seo_failures": [
+  {
+   "id": "is-crawlable",
+   "title": "Page is blocked from indexing"
+  },
+  {
+   "id": "meta-description",
+   "title": "Document does not have a meta description"
+  },
+  {
+   "id": "http-status-code",
+   "title": "Page has unsuccessful HTTP status code"
+  }
+ ],
+ "_unmeasured": "the site served HTTP 403 to the Lighthouse client, so every score in this run describes a block page and none of them is reported",
+ "_cost_usd_measured": 0.005
+}

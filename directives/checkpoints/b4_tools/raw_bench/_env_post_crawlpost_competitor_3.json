@@ -1,0 +1,35 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1018 sec.",
+ "cost": 0.0075,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221304-2591-0216-0000-441c210278cc",
+   "status_code": 20100,
+   "status_message": "Task Created.",
+   "time": "0.0072 sec.",
+   "cost": 0.0075,
+   "result_count": 0,
+   "path": [
+    "v3",
+    "on_page",
+    "task_post"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "task_post",
+    "target": "https://www.mvkantoor.nl/",
+    "max_crawl_pages": 50,
+    "load_resources": false,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "tag": "b4-2-competitor_3"
+   },
+   "result": null
+  }
+ ]
+}

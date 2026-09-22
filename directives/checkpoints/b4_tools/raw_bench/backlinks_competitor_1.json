@@ -1,0 +1,17 @@
+{
+ "_endpoint": "backlinks/summary/live",
+ "_pulled": "22-09-2026",
+ "_cost_usd_measured": 0.024036,
+ "target": "akoestiekwinkel.nl",
+ "rank": 285,
+ "backlinks": 4550,
+ "referring_domains": 761,
+ "referring_main_domains": 518,
+ "referring_ips": 356,
+ "first_seen": "2019-01-16 05:24:11 +00:00",
+ "lost_backlinks": null,
+ "broken_backlinks": 19,
+ "referring_links_types": {
+  "anchor": 2629
+ }
+}

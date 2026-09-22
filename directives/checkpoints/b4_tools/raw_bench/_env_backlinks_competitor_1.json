@@ -1,0 +1,84 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1685 sec.",
+ "cost": 0.024036,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221301-2591-0265-0000-b555f717a17b",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.1512 sec.",
+   "cost": 0.024036,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "backlinks",
+    "summary",
+    "live"
+   ],
+   "data": {
+    "api": "backlinks",
+    "function": "summary",
+    "target": "akoestiekwinkel.nl",
+    "internal_list_limit": 1,
+    "backlinks_status_type": "live"
+   },
+   "result": [
+    {
+     "target": "akoestiekwinkel.nl",
+     "first_seen": "2019-01-16 05:24:11 +00:00",
+     "lost_date": null,
+     "rank": 285,
+     "backlinks": 4550,
+     "backlinks_spam_score": 24,
+     "crawled_pages": 2362,
+     "info": {
+      "server": "cloudflare",
+      "cms": null,
+      "platform_type": [
+       "organization"
+      ],
+      "ip_address": "172.67.69.68",
+      "country": "NL",
+      "is_ip": false,
+      "target_spam_score": 23
+     },
+     "internal_links_count": 146640,
+     "external_links_count": 7781,
+     "broken_backlinks": 19,
+     "broken_pages": 70,
+     "referring_domains": 761,
+     "referring_domains_nofollow": 215,
+     "referring_main_domains": 518,
+     "referring_main_domains_nofollow": 143,
+     "referring_ips": 356,
+     "referring_subnets": 321,
+     "referring_pages": 3862,
+     "referring_pages_nofollow": 441,
+     "referring_links_tld": {
+      "be": 2153
+     },
+     "referring_links_types": {
+      "anchor": 2629
+     },
+     "referring_links_attributes": {
+      "nofollow": 441
+     },
+     "referring_links_platform_types": {
+      "organization": 2379
+     },
+     "referring_links_semantic_locations": {
+      "": 1998
+     },
+     "referring_links_countries": {
+      "BE": 1763
+     }
+    }
+   ]
+  }
+ ]
+}

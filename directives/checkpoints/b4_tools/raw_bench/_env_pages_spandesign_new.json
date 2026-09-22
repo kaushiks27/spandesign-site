@@ -1,0 +1,52 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.5976 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221310-2591-0216-0000-b11b1bc4d5b3",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.5640 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "pages"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "pages",
+    "limit": 50,
+    "target": "https://spandesign-site.fly.dev/",
+    "max_crawl_pages": 50,
+    "load_resources": false,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "tag": "b4-2-spandesign_new-override",
+    "custom_robots_txt": "User-agent: *\nAllow: /\n",
+    "robots_txt_merge_mode": "override"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 50,
+      "pages_in_queue": 0,
+      "pages_crawled": 0
+     },
+     "search_after_token": null,
+     "current_offset": 0,
+     "total_items_count": 0,
+     "items_count": 0,
+     "items": null
+    }
+   ]
+  }
+ ]
+}

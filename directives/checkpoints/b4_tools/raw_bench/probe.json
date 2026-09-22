@@ -1,0 +1,294 @@
+{
+ "_what": "What each domain serves to an AI crawler, and what structured data its home page publishes. Free, direct, identical method.",
+ "_pulled": "22-09-2026",
+ "_caveat": "A 403 here proves this client was refused from this IP at this time. It does not prove OpenAI's or Anthropic's own crawler is refused, and no row in the report claims that it does.",
+ "_agents": {
+  "GPTBot": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
+  "ClaudeBot": "Mozilla/5.0 (compatible; ClaudeBot/1.0; +claudebot@anthropic.com)",
+  "PerplexityBot": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot"
+ },
+ "domains": [
+  {
+   "host": "www.akoestiekwinkel.nl",
+   "kind": "competitor",
+   "_pulled": "22-09-2026",
+   "_method": "direct HTTP from this machine, one request per user agent",
+   "baseline": {
+    "status": 403,
+    "bytes": 5775,
+    "final_url": "https://www.akoestiekwinkel.nl/",
+    "error": null,
+    "user_agent": "a current desktop Chrome string"
+   },
+   "ai_agents": {
+    "GPTBot": {
+     "status": 403,
+     "bytes": 5775,
+     "error": null
+    },
+    "ClaudeBot": {
+     "status": 403,
+     "bytes": 5668,
+     "error": null
+    },
+    "PerplexityBot": {
+     "status": 403,
+     "bytes": 5796,
+     "error": null
+    }
+   },
+   "robots_txt": {
+    "fetched": false,
+    "status": 403,
+    "rules": {}
+   },
+   "structured_data": {
+    "_unmeasured": "the home page returned HTTP 403 to this client, so there is no page to parse"
+   }
+  },
+  {
+   "host": "www.easy-noisecontrol.nl",
+   "kind": "competitor",
+   "_pulled": "22-09-2026",
+   "_method": "direct HTTP from this machine, one request per user agent",
+   "baseline": {
+    "status": 200,
+    "bytes": 531440,
+    "final_url": "https://www.easy-noisecontrol.nl/",
+    "error": null,
+    "user_agent": "a current desktop Chrome string"
+   },
+   "ai_agents": {
+    "GPTBot": {
+     "status": 200,
+     "bytes": 531440,
+     "error": null
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 531440,
+     "error": null
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 531440,
+     "error": null
+    }
+   },
+   "robots_txt": {
+    "fetched": true,
+    "status": 200,
+    "rules": {
+     "GPTBot": "no rule of its own",
+     "ClaudeBot": "no rule of its own",
+     "PerplexityBot": "no rule of its own",
+     "*": "allowed"
+    },
+    "bytes": 179
+   },
+   "structured_data": {
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "schema_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "Organization",
+     "WebSite"
+    ],
+    "schema_type_count": 4,
+    "hreflang_values": [
+     "de-at",
+     "de-de",
+     "en-gb",
+     "fr-be",
+     "fr-fr",
+     "nl-be",
+     "nl-nl",
+     "x-default"
+    ],
+    "h1_count": 1,
+    "meta_description": true,
+    "meta_description_length": 123,
+    "canonical": "https://www.easy-noisecontrol.nl",
+    "_read_from": "the home page, HTTP 200"
+   }
+  },
+  {
+   "host": "www.mvkantoor.nl",
+   "kind": "competitor",
+   "_pulled": "22-09-2026",
+   "_method": "direct HTTP from this machine, one request per user agent",
+   "baseline": {
+    "status": 200,
+    "bytes": 183473,
+    "final_url": "https://www.mvkantoor.nl/",
+    "error": null,
+    "user_agent": "a current desktop Chrome string"
+   },
+   "ai_agents": {
+    "GPTBot": {
+     "status": 200,
+     "bytes": 183473,
+     "error": null
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 183473,
+     "error": null
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 183473,
+     "error": null
+    }
+   },
+   "robots_txt": {
+    "fetched": true,
+    "status": 200,
+    "rules": {
+     "GPTBot": "no rule of its own",
+     "ClaudeBot": "no rule of its own",
+     "PerplexityBot": "no rule of its own",
+     "*": "allowed"
+    },
+    "bytes": 569
+   },
+   "structured_data": {
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "schema_types": [
+     "Article",
+     "Organization",
+     "WebPage",
+     "WebSite"
+    ],
+    "schema_type_count": 4,
+    "hreflang_values": [],
+    "h1_count": 1,
+    "meta_description": true,
+    "meta_description_length": 118,
+    "canonical": "https://www.mvkantoor.nl/",
+    "_read_from": "the home page, HTTP 200"
+   }
+  },
+  {
+   "host": "spandesign.nl",
+   "kind": "ours",
+   "_pulled": "22-09-2026",
+   "_method": "direct HTTP from this machine, one request per user agent",
+   "baseline": {
+    "status": 200,
+    "bytes": 186291,
+    "final_url": "https://spandesign.nl/",
+    "error": null,
+    "user_agent": "a current desktop Chrome string"
+   },
+   "ai_agents": {
+    "GPTBot": {
+     "status": 200,
+     "bytes": 186291,
+     "error": null
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 186291,
+     "error": null
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 186291,
+     "error": null
+    }
+   },
+   "robots_txt": {
+    "fetched": true,
+    "status": 200,
+    "rules": {
+     "GPTBot": "no rule of its own",
+     "ClaudeBot": "no rule of its own",
+     "PerplexityBot": "no rule of its own",
+     "*": "allowed"
+    },
+    "bytes": 170
+   },
+   "structured_data": {
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "schema_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "Organization",
+     "WebPage",
+     "WebSite"
+    ],
+    "schema_type_count": 5,
+    "hreflang_values": [],
+    "h1_count": 1,
+    "meta_description": true,
+    "meta_description_length": 146,
+    "canonical": "https://spandesign.nl/",
+    "_read_from": "the home page, HTTP 200"
+   }
+  },
+  {
+   "host": "spandesign-site.fly.dev",
+   "kind": "ours",
+   "_pulled": "22-09-2026",
+   "_method": "direct HTTP from this machine, one request per user agent",
+   "baseline": {
+    "status": 200,
+    "bytes": 154003,
+    "final_url": "https://spandesign-site.fly.dev/",
+    "error": null,
+    "user_agent": "a current desktop Chrome string"
+   },
+   "ai_agents": {
+    "GPTBot": {
+     "status": 200,
+     "bytes": 154003,
+     "error": null
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 154003,
+     "error": null
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 154003,
+     "error": null
+    }
+   },
+   "robots_txt": {
+    "fetched": true,
+    "status": 200,
+    "rules": {
+     "GPTBot": "no rule of its own",
+     "ClaudeBot": "no rule of its own",
+     "PerplexityBot": "no rule of its own",
+     "*": "blocked from the whole site"
+    },
+    "bytes": 27
+   },
+   "structured_data": {
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "schema_types": [
+     "LocalBusiness",
+     "WebSite"
+    ],
+    "schema_type_count": 2,
+    "hreflang_values": [
+     "en",
+     "nl",
+     "x-default"
+    ],
+    "h1_count": 1,
+    "meta_description": true,
+    "meta_description_length": 167,
+    "canonical": "https://spandesign-site.fly.dev/",
+    "_read_from": "the home page, HTTP 200"
+   }
+  }
+ ]
+}

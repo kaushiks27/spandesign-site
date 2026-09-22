@@ -1,0 +1,33 @@
+{
+ "_endpoint": "on_page/instant_pages",
+ "_pulled": "22-09-2026",
+ "_cost_usd_measured": 0.00015,
+ "_scope": "the home page only, not the site",
+ "url": "https://www.mvkantoor.nl/",
+ "status_code": 403,
+ "refused": true,
+ "onpage_score": null,
+ "word_count": null,
+ "title": null,
+ "title_length": null,
+ "description": null,
+ "description_length": null,
+ "h1_count": 0,
+ "h2_count": 0,
+ "internal_links": null,
+ "external_links": null,
+ "images_count": null,
+ "size": 1861,
+ "checks": {
+  "no_content_encoding": false,
+  "high_loading_time": false,
+  "from_sitemap": false,
+  "is_redirect": false,
+  "is_4xx_code": true,
+  "is_5xx_code": false,
+  "is_broken": true,
+  "is_www": true,
+  "is_https": true,
+  "is_http": false
+ }
+}

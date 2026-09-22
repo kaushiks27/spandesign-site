@@ -1,0 +1,84 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.3006 sec.",
+ "cost": 0.024036,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221307-2591-0265-0000-18ea62c8b8d0",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.2087 sec.",
+   "cost": 0.024036,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "backlinks",
+    "summary",
+    "live"
+   ],
+   "data": {
+    "api": "backlinks",
+    "function": "summary",
+    "target": "mvkantoor.nl",
+    "internal_list_limit": 1,
+    "backlinks_status_type": "live"
+   },
+   "result": [
+    {
+     "target": "mvkantoor.nl",
+     "first_seen": "2019-03-20 10:58:50 +00:00",
+     "lost_date": null,
+     "rank": 201,
+     "backlinks": 794,
+     "backlinks_spam_score": 33,
+     "crawled_pages": 796,
+     "info": {
+      "server": "BunnyCDN-DE1-1329",
+      "cms": null,
+      "platform_type": [
+       "organization"
+      ],
+      "ip_address": "178.22.63.101",
+      "country": "NL",
+      "is_ip": false,
+      "target_spam_score": 0
+     },
+     "internal_links_count": 2766,
+     "external_links_count": 143,
+     "broken_backlinks": 301,
+     "broken_pages": 773,
+     "referring_domains": 371,
+     "referring_domains_nofollow": 205,
+     "referring_main_domains": 301,
+     "referring_main_domains_nofollow": 149,
+     "referring_ips": 218,
+     "referring_subnets": 186,
+     "referring_pages": 771,
+     "referring_pages_nofollow": 217,
+     "referring_links_tld": {
+      "web.app": 294
+     },
+     "referring_links_types": {
+      "anchor": 461
+     },
+     "referring_links_attributes": {
+      "nofollow": 217
+     },
+     "referring_links_platform_types": {
+      "unknown": 593
+     },
+     "referring_links_semantic_locations": {
+      "main": 403
+     },
+     "referring_links_countries": {
+      "": 540
+     }
+    }
+   ]
+  }
+ ]
+}

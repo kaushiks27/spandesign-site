@@ -38,6 +38,27 @@ class NotProven(RuntimeError):
     """The call returned, but not with real data. Never treated as a pass."""
 
 
+class EmptyResult(NotProven):
+    """The task succeeded and genuinely found nothing.
+
+    This is a FACT ABOUT THE WORLD and may be cached and reported: this domain has
+    no organic data, this seed has no suggestions. It is the only failure a caller
+    is allowed to write down as an absence.
+    """
+
+
+class ShapeRejected(NotProven):
+    """Rows came back, but not carrying the field we asked for. A BUG IN US.
+
+    L38 was about a malformed request cached as "no demand". The same mistake has
+    a second form: a caller guesses the wrong `require` field, the shape check
+    rejects a perfectly good response, and a broad `except NotProven` writes that
+    down as an absence too. The data was there and we mislabelled it. Splitting
+    the two exceptions is what stops a `try/except` from erasing the difference,
+    because the honest handler for this one is to fix the caller, never to cache.
+    """
+
+
 def client() -> ApiClient:
     env = ledger.load_env()
     user = env.get("DATAFORSEO_USER")
@@ -78,12 +99,12 @@ def unwrap(resp, *, endpoint: str, require: str | None = None) -> tuple[list, fl
         )
     result = getattr(task, "result", None)
     if not result:
-        raise NotProven(f"{endpoint}: task succeeded but result is empty")
+        raise EmptyResult(f"{endpoint}: task succeeded but result is empty")
     if require is not None:
         first = result[0]
         val = getattr(first, require, None)
         if val is None:
-            raise NotProven(
+            raise ShapeRejected(
                 f"{endpoint}: result rows carry no {require!r} — "
                 "a shape we cannot call proven"
             )
@@ -103,7 +124,18 @@ def paid_call(fn, *, endpoint: str, api_name: str, est_usd: float,
     sid = slice_id or SLICE
     ledger.reserve(sid, est_usd)
     resp = fn()
-    result, cost = unwrap(resp, endpoint=endpoint, require=require)
+    try:
+        result, cost = unwrap(resp, endpoint=endpoint, require=require)
+    except NotProven:
+        # THE MONEY LEFT THE ACCOUNT WHETHER OR NOT THE SHAPE WAS WHAT WE EXPECTED.
+        # Recording only on the success path made the ledger under-report real
+        # spend the first time a `require` guess was wrong (L40). The cap is only
+        # a cap if it counts the calls that disappointed us too.
+        ledger.record(sid, api_name, endpoint,
+                      float(getattr(resp, "cost", 0.0) or 0.0),
+                      ledger.MEASURED, f"{note} [REJECTED BY unwrap, still billed]",
+                      rows=0)
+        raise
     ledger.record(sid, api_name, endpoint, cost, ledger.MEASURED, note,
                   rows=len(result))
     return result, cost
@@ -200,9 +232,9 @@ def unwrap_dict(env: dict, *, endpoint: str, require: str | None = None) -> tupl
         )
     result = task.get("result") or []
     if not result:
-        raise NotProven(f"{endpoint}: task succeeded but result is empty")
+        raise EmptyResult(f"{endpoint}: task succeeded but result is empty")
     if require is not None and result[0].get(require) is None:
-        raise NotProven(
+        raise ShapeRejected(
             f"{endpoint}: result rows carry no {require!r} - a shape we cannot call proven"
         )
     return result, cost
@@ -210,11 +242,28 @@ def unwrap_dict(env: dict, *, endpoint: str, require: str | None = None) -> tupl
 
 def paid_raw(path: str, payload: list, *, api_name: str, est_usd: float,
              require: str | None = None, note: str = "",
-             slice_id: str | None = None) -> tuple[list, float]:
-    """`paid_call()` over the raw JSON path: reserve, POST, unwrap_dict, record."""
+             slice_id: str | None = None,
+             on_envelope=None) -> tuple[list, float]:
+    """`paid_call()` over the raw JSON path: reserve, POST, unwrap_dict, record.
+
+    `on_envelope` is handed the parsed envelope BEFORE the shape check. Pass a
+    cache-writer here: an endpoint whose result nests one level deeper than you
+    guessed will raise on `require`, and without this hook the only copy of a
+    response you have already paid for is gone (L40). Caching first makes a wrong
+    guess free to correct.
+    """
     sid = slice_id or SLICE
     ledger.reserve(sid, est_usd)
     env = raw(path, payload)
-    result, cost = unwrap_dict(env, endpoint=path, require=require)
+    if on_envelope is not None:
+        on_envelope(env)
+    try:
+        result, cost = unwrap_dict(env, endpoint=path, require=require)
+    except NotProven:
+        # Billed regardless. See the note in `paid_call` above.
+        ledger.record(sid, api_name, path, float(env.get("cost") or 0.0),
+                      ledger.MEASURED, f"{note} [REJECTED BY unwrap, still billed]",
+                      rows=0)
+        raise
     ledger.record(sid, api_name, path, cost, ledger.MEASURED, note, rows=len(result))
     return result, cost

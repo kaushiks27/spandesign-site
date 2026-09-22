@@ -1,0 +1,7 @@
+{
+ "_endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+ "_pulled": "22-09-2026",
+ "_cost_usd_measured": 0.012,
+ "_no_data_reason": "result row carried an empty items list",
+ "_no_data_kind": "task succeeded, returned nothing"
+}

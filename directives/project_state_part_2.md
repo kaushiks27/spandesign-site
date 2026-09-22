@@ -4,6 +4,15 @@
 > CLAUDE.md principle 15: the session that supersedes an entry moves it here in the same session.
 
 
+## B4-1, superseded as the current slice on 22-09-2026 by B4-2
+
+- **B4-1 ✅ the research is done, and it found our own biggest error.**
+  [`22092026_2pager/keyword_research.md`](22092026_2pager/keyword_research.md) +
+  [`.json`](22092026_2pager/keyword_research.json). 72 calls, USD 1.3458 of the USD 6.00 slice cap.
+  Regenerating the report from cache is free and byte-identical.
+  See [`checkpoints/b4_1_keyword_research_checkpoint.md`](checkpoints/b4_1_keyword_research_checkpoint.md).
+  Its substantive findings stayed in `project_state.md` Current, because B4-3 and B4-5 both build on them.
+
 ## v1.1 — batch 4 B4-0 done (22-09-2026), superseded by B4-1 the same day
 
 ### State at the time

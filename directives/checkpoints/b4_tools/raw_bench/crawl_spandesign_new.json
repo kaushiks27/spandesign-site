@@ -1,0 +1,53 @@
+{
+ "_endpoint": "on_page/task_post + on_page/summary/{id}",
+ "_pulled": "22-09-2026",
+ "_task_id": "09221310-2591-0216-0000-b11b1bc4d5b3",
+ "_max_crawl_pages": 50,
+ "_custom_robots_txt_used": true,
+ "_robots_txt_merge_mode": "override",
+ "_two_attempts": "first attempt (merge mode, the default) stopped at forbidden_robots: a custom robots.txt is MERGED with the live one by default, so Disallow: / still applied. Second attempt with robots_txt_merge_mode=override cleared robots.txt and stopped at forbidden_meta_tag instead: the preview serves <meta name=\"robots\" content=\"noindex, nofollow\"> on purpose, and the crawler honours it. Both attempts are recorded; neither is a site defect.",
+ "pages_crawled": 0,
+ "pages_in_queue": 0,
+ "crawl_progress": "finished",
+ "domain_info": {
+  "name": "spandesign-site.fly.dev",
+  "cms": null,
+  "ip": "66.241.125.22",
+  "server": "Fly/454af3fb (2026-09-21)",
+  "crawl_start": "2026-09-22 13:10:48 +00:00",
+  "crawl_end": "2026-09-22 13:10:53 +00:00",
+  "extended_crawl_status": "forbidden_meta_tag",
+  "ssl_info": {
+   "valid_certificate": true,
+   "certificate_issuer": "CN=YE1, O=Let's Encrypt, C=US",
+   "certificate_subject": "CN=*.fly.dev",
+   "certificate_version": 3,
+   "certificate_hash": "sha384ECDSA",
+   "certificate_expiration_date": "2026-11-19 11:49:32 +00:00"
+  },
+  "checks": {
+   "sitemap": true,
+   "robots_txt": true,
+   "start_page_deny_flag": false,
+   "ssl": true,
+   "http2": true
+  },
+  "total_pages": 0,
+  "total_uncrawlable_resources": 0,
+  "page_not_found_status_code": null,
+  "canonicalization_status_code": null,
+  "directory_browsing_status_code": null,
+  "www_redirect_status_code": null,
+  "main_domain": "spandesign-site.fly.dev"
+ },
+ "onpage_score": null,
+ "links_external": null,
+ "links_internal": null,
+ "duplicate_title": null,
+ "duplicate_description": null,
+ "duplicate_content": null,
+ "broken_links": null,
+ "broken_resources": null,
+ "non_indexable": null,
+ "checks": null
+}

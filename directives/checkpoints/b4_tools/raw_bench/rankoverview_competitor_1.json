@@ -1,0 +1,13 @@
+{
+ "_endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+ "_pulled": "22-09-2026",
+ "_cost_usd_measured": 0.01212,
+ "organic_keywords": 993,
+ "organic_etv": 8280.952830566952,
+ "estimated_paid_traffic_cost": 13609.654900771166,
+ "pos_1": 120,
+ "pos_2_3": 122,
+ "pos_4_10": 244,
+ "pos_11_20": 132,
+ "is_new": 363
+}

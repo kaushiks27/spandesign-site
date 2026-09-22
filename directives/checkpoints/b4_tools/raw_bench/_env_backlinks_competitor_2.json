@@ -1,0 +1,84 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.2036 sec.",
+ "cost": 0.024036,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221306-2591-0265-0000-f643461d2c6f",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.1921 sec.",
+   "cost": 0.024036,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "backlinks",
+    "summary",
+    "live"
+   ],
+   "data": {
+    "api": "backlinks",
+    "function": "summary",
+    "target": "easy-noisecontrol.nl",
+    "internal_list_limit": 1,
+    "backlinks_status_type": "live"
+   },
+   "result": [
+    {
+     "target": "easy-noisecontrol.nl",
+     "first_seen": "2019-01-23 20:57:26 +00:00",
+     "lost_date": null,
+     "rank": 338,
+     "backlinks": 28314,
+     "backlinks_spam_score": 2,
+     "crawled_pages": 2299,
+     "info": {
+      "server": "Vercel",
+      "cms": null,
+      "platform_type": [
+       "organization"
+      ],
+      "ip_address": "76.76.21.93",
+      "country": "NL",
+      "is_ip": false,
+      "target_spam_score": 1
+     },
+     "internal_links_count": 220516,
+     "external_links_count": 38349,
+     "broken_backlinks": 7,
+     "broken_pages": 18,
+     "referring_domains": 910,
+     "referring_domains_nofollow": 152,
+     "referring_main_domains": 809,
+     "referring_main_domains_nofollow": 138,
+     "referring_ips": 501,
+     "referring_subnets": 361,
+     "referring_pages": 12124,
+     "referring_pages_nofollow": 206,
+     "referring_links_tld": {
+      "be": 4325
+     },
+     "referring_links_types": {
+      "alternate": 9502
+     },
+     "referring_links_attributes": {
+      "noopener": 1009
+     },
+     "referring_links_platform_types": {
+      "organization": 10956
+     },
+     "referring_links_semantic_locations": {
+      "": 10080
+     },
+     "referring_links_countries": {
+      "BE": 4325
+     }
+    }
+   ]
+  }
+ ]
+}

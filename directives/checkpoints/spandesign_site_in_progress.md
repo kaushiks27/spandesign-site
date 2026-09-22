@@ -9,6 +9,33 @@ this file passed 300 lines (principle 13). That part holds the bootstrap, the de
 the content pages, the references grid, the quiz and lead store, and the SEO/AEO layer with the first full
 deploy. All six are ✅ and none of them is re-litigated here.
 
+## 22-09-2026 — B4-2 competitor benchmark 🟡 (pending Kaushik's verify)
+
+**Built.** `checkpoints/b4_tools/`: `bench_targets.py` (the 22 Dutch terms read from B4-1's json, never
+retyped), `bench_select.py` (`serp_competitors`, the endpoint's own order, nothing sorted or filtered but
+our own domains), `bench_measure.py` (backlinks, organic footprint, 50-page crawl, page metrics, home page
+audit, Lighthouse), `bench_probe.py` (free: AI-crawler access and JSON-LD, `html.parser` not regex),
+`bench_report.py`, and `raw_bench/` with 69 cached responses plus 5 extracted home page screenshots.
+Output: `22092026_2pager/competitor_benchmark.md` (136 lines) + `.json`. Detail:
+[`b4_2_competitor_benchmark_checkpoint.md`](b4_2_competitor_benchmark_checkpoint.md).
+
+**Green.** USD 0.2704 of the USD 8.00 slice cap, reconciled to the DataForSEO account balance to the cent.
+Report regenerates byte-identical (sha `3189e60a…`) for free. 0 em dashes, 0 banned words.
+
+**The finding.** The SERP returned 50 domains for the 22 Dutch terms with real demand and neither of ours
+is among them. The three it picked are all acoustic companies: `akoestiekwinkel.nl`, `easy-noisecontrol.nl`,
+`mvkantoor.nl`. Plameco placed 8th. spandesign.nl has 38 referring domains against 371 to 910, and 72
+organic keywords against 778 to 993. That is issue #19 and it is mostly not closable by building. Issue #20
+is: our new home page publishes 2 schema types against 4 and 5 elsewhere, and B4-4 owns it.
+
+**What nearly shipped and did not.** Three measurement artefacts about to be printed as facts about other
+people's sites: Lighthouse scoring a Cloudflare 403 challenge page as "SEO 40", a crawl refused with 403
+reported as "onpage_score 0", and a regex that missed an unquoted `type=application/ld+json` and called a
+competitor's four schema types zero. Lessons L40 to L43, all four folded into the `dataforseo-seo` skill.
+
+**Next step.** B4-3, next session: extend `p1_tools/seo_audit.py` to the re-derived query set and
+`aeo_probe.py` to Claude, ChatGPT and Gemini, reported per assistant and never averaged.
+
 ## 02-09-2026 — Batch 3 Gate 1: SEO/AEO proof + home page motion ✅ (plan LOCKED by Kaushik)
 
 **Done.** Probe, batch decisions log, one-round interview, S-5 closed (commit, push, pointer sync, lesson L26, issue #14), `02092026_landing_page/slicing_plan.md` written and locked. No code this session, by Kaushik's instruction.

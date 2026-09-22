@@ -1,0 +1,22 @@
+{
+ "_endpoint": "on_page/lighthouse/live/json",
+ "_pulled": "22-09-2026",
+ "_schema": 2,
+ "_strategy": "mobile",
+ "_lighthouse_version": "13.4.0",
+ "_final_url": "https://www.mvkantoor.nl/",
+ "_fetch_time": "2026-09-22T13:07:22.186Z",
+ "refused": false,
+ "http_status": null,
+ "seo_failures": [],
+ "performance": 51,
+ "accessibility": 85,
+ "best_practices": 92,
+ "seo": 100,
+ "lcp_ms": 9664.99492901764,
+ "fcp_ms": 1629.3681999999997,
+ "tbt_ms": 681.5,
+ "cls": 3.8583162902564444e-05,
+ "speed_index_ms": 7040.046585412967,
+ "_cost_usd_measured": 0.005
+}

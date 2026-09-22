@@ -1,0 +1,17 @@
+{
+ "_endpoint": "backlinks/summary/live",
+ "_pulled": "22-09-2026",
+ "_cost_usd_measured": 0.024036,
+ "target": "mvkantoor.nl",
+ "rank": 201,
+ "backlinks": 794,
+ "referring_domains": 371,
+ "referring_main_domains": 301,
+ "referring_ips": 218,
+ "first_seen": "2019-03-20 10:58:50 +00:00",
+ "lost_backlinks": null,
+ "broken_backlinks": 301,
+ "referring_links_types": {
+  "anchor": 461
+ }
+}

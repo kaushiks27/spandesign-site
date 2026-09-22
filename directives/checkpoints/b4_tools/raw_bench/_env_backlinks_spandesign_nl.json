@@ -1,0 +1,84 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1604 sec.",
+ "cost": 0.024036,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221307-2591-0265-0000-bb0a96ce9301",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.1522 sec.",
+   "cost": 0.024036,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "backlinks",
+    "summary",
+    "live"
+   ],
+   "data": {
+    "api": "backlinks",
+    "function": "summary",
+    "target": "spandesign.nl",
+    "internal_list_limit": 1,
+    "backlinks_status_type": "live"
+   },
+   "result": [
+    {
+     "target": "spandesign.nl",
+     "first_seen": "2023-11-14 05:38:00 +00:00",
+     "lost_date": null,
+     "rank": 100,
+     "backlinks": 65,
+     "backlinks_spam_score": 40,
+     "crawled_pages": 101,
+     "info": {
+      "server": "Apache",
+      "cms": null,
+      "platform_type": [
+       "unknown"
+      ],
+      "ip_address": "92.205.172.11",
+      "country": "NL",
+      "is_ip": false,
+      "target_spam_score": 42
+     },
+     "internal_links_count": 266,
+     "external_links_count": 8,
+     "broken_backlinks": 0,
+     "broken_pages": 0,
+     "referring_domains": 38,
+     "referring_domains_nofollow": 14,
+     "referring_main_domains": 36,
+     "referring_main_domains_nofollow": 14,
+     "referring_ips": 26,
+     "referring_subnets": 26,
+     "referring_pages": 52,
+     "referring_pages_nofollow": 18,
+     "referring_links_tld": {
+      "nl": 12
+     },
+     "referring_links_types": {
+      "anchor": 52
+     },
+     "referring_links_attributes": {
+      "nofollow": 18
+     },
+     "referring_links_platform_types": {
+      "unknown": 50
+     },
+     "referring_links_semantic_locations": {
+      "": 41
+     },
+     "referring_links_countries": {
+      "": 32
+     }
+    }
+   ]
+  }
+ ]
+}

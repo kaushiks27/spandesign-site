@@ -1,0 +1,22 @@
+{
+ "_endpoint": "on_page/lighthouse/live/json",
+ "_pulled": "22-09-2026",
+ "_schema": 2,
+ "_strategy": "mobile",
+ "_lighthouse_version": "13.4.0",
+ "_final_url": "https://www.easy-noisecontrol.nl/",
+ "_fetch_time": "2026-09-22T13:06:46.439Z",
+ "refused": false,
+ "http_status": null,
+ "seo_failures": [],
+ "performance": 41,
+ "accessibility": 97,
+ "best_practices": 77,
+ "seo": 100,
+ "lcp_ms": 9279.455371932985,
+ "fcp_ms": 1561.6169999999997,
+ "tbt_ms": 2721,
+ "cls": 0,
+ "speed_index_ms": 5596.5549478504445,
+ "_cost_usd_measured": 0.005
+}

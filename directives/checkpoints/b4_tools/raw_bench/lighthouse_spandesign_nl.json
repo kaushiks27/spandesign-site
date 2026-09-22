@@ -1,0 +1,22 @@
+{
+ "_endpoint": "on_page/lighthouse/live/json",
+ "_pulled": "22-09-2026",
+ "_schema": 2,
+ "_strategy": "mobile",
+ "_lighthouse_version": "13.4.0",
+ "_final_url": "https://spandesign.nl/",
+ "_fetch_time": "2026-09-22T13:08:01.434Z",
+ "refused": false,
+ "http_status": null,
+ "seo_failures": [],
+ "performance": 68,
+ "accessibility": 94,
+ "best_practices": 92,
+ "seo": 100,
+ "lcp_ms": 7720.467500000001,
+ "fcp_ms": 1687.0010000000002,
+ "tbt_ms": 172.5,
+ "cls": 0.12548814284568038,
+ "speed_index_ms": 2890.5626774825073,
+ "_cost_usd_measured": 0.005
+}

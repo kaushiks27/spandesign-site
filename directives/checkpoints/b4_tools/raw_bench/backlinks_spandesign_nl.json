@@ -1,0 +1,17 @@
+{
+ "_endpoint": "backlinks/summary/live",
+ "_pulled": "22-09-2026",
+ "_cost_usd_measured": 0.024036,
+ "target": "spandesign.nl",
+ "rank": 100,
+ "backlinks": 65,
+ "referring_domains": 38,
+ "referring_main_domains": 36,
+ "referring_ips": 26,
+ "first_seen": "2023-11-14 05:38:00 +00:00",
+ "lost_backlinks": null,
+ "broken_backlinks": 0,
+ "referring_links_types": {
+  "anchor": 52
+ }
+}

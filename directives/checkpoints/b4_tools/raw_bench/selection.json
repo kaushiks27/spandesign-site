@@ -1,0 +1,1402 @@
+{
+ "_what": "B4-2: who the SERP says SPANdesign competes with, and everyone it returned below them. Selection is the endpoint's own order, unsorted and unfiltered except for our own domains.",
+ "_endpoint": "dataforseo_labs/google/serp_competitors/live",
+ "_pulled": "22-09-2026",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_keywords_sent": [
+  "akoestische panelen",
+  "akoestische wandpanelen",
+  "spanplafond",
+  "akoestisch plafond",
+  "spanplafond kosten",
+  "akoestisch plafond panelen",
+  "plafondpanelen akoestiek",
+  "akoestische wanden",
+  "spanplafond nadelen",
+  "wat kost spanplafond",
+  "akoestiek kantoor",
+  "akoestische panelen kantoor",
+  "akoestiek verbeteren kantoor",
+  "akoestische scheidingswand kantoor",
+  "akoestiek oplossingen kantoor",
+  "kantoor plafond",
+  "akoestiek restaurant verbeteren",
+  "akoestiek horeca",
+  "akoestiek restaurant",
+  "plafond zwembad",
+  "akoestiek zwembad",
+  "akoestiek verbeteren horeca"
+ ],
+ "_keyword_count": 22,
+ "_english_terms_not_askable": 8,
+ "_exclusion_rule": "only spandesign.nl / spandesign.pro / the fly.dev preview, because a site cannot be its own competitor",
+ "_predictions_made_before_the_call": [
+  "an acoustic-panel supplier will outrank a stretch-ceiling one, because the demand is at akoestische panelen 22,200/mo against spanplafond 6,600/mo",
+  "Plameco will appear, and it is a consumer brand we would rather not list"
+ ],
+ "_cost_usd_measured": 0.018,
+ "top_n": 3,
+ "benchmark": [
+  {
+   "domain": "www.akoestiekwinkel.nl",
+   "avg_position": 6.4,
+   "median_position": 2,
+   "rating": 936,
+   "etv": 33.94229116024683,
+   "keywords_count": 8,
+   "visibility": 6.900000000000001,
+   "relevant_serp_items": 10,
+   "keywords_positions": {
+    "kantoor plafond": [
+     3
+    ],
+    "akoestische scheidingswand kantoor": [
+     34
+    ],
+    "akoestiek verbeteren kantoor": [
+     2
+    ],
+    "akoestiek kantoor": [
+     2
+    ],
+    "plafondpanelen akoestiek": [
+     2
+    ],
+    "akoestische wandpanelen": [
+     4
+    ],
+    "akoestische panelen": [
+     2
+    ],
+    "akoestisch plafond": [
+     4,
+     9
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.easy-noisecontrol.nl",
+   "avg_position": 6.777777777777778,
+   "median_position": 7,
+   "rating": 839,
+   "etv": 10.529250513290277,
+   "keywords_count": 7,
+   "visibility": 3.8,
+   "relevant_serp_items": 9,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     7
+    ],
+    "akoestiek verbeteren kantoor": [
+     9
+    ],
+    "akoestiek kantoor": [
+     9
+    ],
+    "plafondpanelen akoestiek": [
+     1,
+     5
+    ],
+    "akoestische wandpanelen": [
+     8
+    ],
+    "akoestische panelen": [
+     10
+    ],
+    "akoestisch plafond": [
+     5,
+     7
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.mvkantoor.nl",
+   "avg_position": 8.285714285714286,
+   "median_position": 7,
+   "rating": 642,
+   "etv": 8.791086241036343,
+   "keywords_count": 7,
+   "visibility": 2.25,
+   "relevant_serp_items": 7,
+   "keywords_positions": {
+    "kantoor plafond": [
+     7
+    ],
+    "akoestische scheidingswand kantoor": [
+     5
+    ],
+    "akoestiek verbeteren kantoor": [
+     10
+    ],
+    "akoestiek kantoor": [
+     10
+    ],
+    "plafondpanelen akoestiek": [
+     6
+    ],
+    "akoestische panelen": [
+     14
+    ],
+    "akoestisch plafond": [
+     6
+    ]
+   },
+   "se_type": "google"
+  }
+ ],
+ "our_domains_in_result": [],
+ "all_returned": [
+  {
+   "domain": "www.akoestiekwinkel.nl",
+   "avg_position": 6.4,
+   "median_position": 2,
+   "rating": 936,
+   "etv": 33.94229116024683,
+   "keywords_count": 8,
+   "visibility": 6.900000000000001,
+   "relevant_serp_items": 10,
+   "keywords_positions": {
+    "kantoor plafond": [
+     3
+    ],
+    "akoestische scheidingswand kantoor": [
+     34
+    ],
+    "akoestiek verbeteren kantoor": [
+     2
+    ],
+    "akoestiek kantoor": [
+     2
+    ],
+    "plafondpanelen akoestiek": [
+     2
+    ],
+    "akoestische wandpanelen": [
+     4
+    ],
+    "akoestische panelen": [
+     2
+    ],
+    "akoestisch plafond": [
+     4,
+     9
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.easy-noisecontrol.nl",
+   "avg_position": 6.777777777777778,
+   "median_position": 7,
+   "rating": 839,
+   "etv": 10.529250513290277,
+   "keywords_count": 7,
+   "visibility": 3.8,
+   "relevant_serp_items": 9,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     7
+    ],
+    "akoestiek verbeteren kantoor": [
+     9
+    ],
+    "akoestiek kantoor": [
+     9
+    ],
+    "plafondpanelen akoestiek": [
+     1,
+     5
+    ],
+    "akoestische wandpanelen": [
+     8
+    ],
+    "akoestische panelen": [
+     10
+    ],
+    "akoestisch plafond": [
+     5,
+     7
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.mvkantoor.nl",
+   "avg_position": 8.285714285714286,
+   "median_position": 7,
+   "rating": 642,
+   "etv": 8.791086241036343,
+   "keywords_count": 7,
+   "visibility": 2.25,
+   "relevant_serp_items": 7,
+   "keywords_positions": {
+    "kantoor plafond": [
+     7
+    ],
+    "akoestische scheidingswand kantoor": [
+     5
+    ],
+    "akoestiek verbeteren kantoor": [
+     10
+    ],
+    "akoestiek kantoor": [
+     10
+    ],
+    "plafondpanelen akoestiek": [
+     6
+    ],
+    "akoestische panelen": [
+     14
+    ],
+    "akoestisch plafond": [
+     6
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.youtube.com",
+   "avg_position": 29.77777777777778,
+   "median_position": 23,
+   "rating": 632,
+   "etv": 7.51985746510001,
+   "keywords_count": 9,
+   "visibility": 0.25,
+   "relevant_serp_items": 9,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     52
+    ],
+    "akoestiek kantoor": [
+     86
+    ],
+    "wat kost spanplafond": [
+     13
+    ],
+    "spanplafond kosten": [
+     11
+    ],
+    "spanplafond": [
+     23
+    ],
+    "plafondpanelen akoestiek": [
+     36
+    ],
+    "akoestische wandpanelen": [
+     10
+    ],
+    "akoestische panelen": [
+     13
+    ],
+    "akoestisch plafond": [
+     24
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.akoestiekpartner.nl",
+   "avg_position": 35.22222222222222,
+   "median_position": 27,
+   "rating": 583,
+   "etv": 1.6063208996319933,
+   "keywords_count": 7,
+   "visibility": 0.5,
+   "relevant_serp_items": 9,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     42
+    ],
+    "akoestiek verbeteren kantoor": [
+     12
+    ],
+    "akoestiek kantoor": [
+     9,
+     15
+    ],
+    "plafondpanelen akoestiek": [
+     9,
+     27
+    ],
+    "akoestische wandpanelen": [
+     68
+    ],
+    "akoestische panelen": [
+     69
+    ],
+    "akoestisch plafond": [
+     66
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "akoestiekopwerk.nl",
+   "avg_position": 11.5,
+   "median_position": 1,
+   "rating": 531,
+   "etv": 98.69409750099835,
+   "keywords_count": 4,
+   "visibility": 3.1,
+   "relevant_serp_items": 6,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     16
+    ],
+    "akoestiek kantoor": [
+     1,
+     17
+    ],
+    "plafondpanelen akoestiek": [
+     1
+    ],
+    "akoestisch plafond": [
+     1,
+     33
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.spanplafondtotaal.nl",
+   "avg_position": 18.5,
+   "median_position": 12,
+   "rating": 489,
+   "etv": 63.66287405526931,
+   "keywords_count": 5,
+   "visibility": 1.85,
+   "relevant_serp_items": 6,
+   "keywords_positions": {
+    "kantoor plafond": [
+     35
+    ],
+    "wat kost spanplafond": [
+     2
+    ],
+    "spanplafond kosten": [
+     2
+    ],
+    "spanplafond": [
+     12,
+     25
+    ],
+    "akoestisch plafond": [
+     35
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.plameco.nl",
+   "avg_position": 2.4,
+   "median_position": 3,
+   "rating": 488,
+   "etv": 44.33523557082424,
+   "keywords_count": 4,
+   "visibility": 4.3,
+   "relevant_serp_items": 5,
+   "keywords_positions": {
+    "kantoor plafond": [
+     1
+    ],
+    "wat kost spanplafond": [
+     3
+    ],
+    "spanplafond kosten": [
+     4
+    ],
+    "spanplafond": [
+     1,
+     3
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.tacito.nl",
+   "avg_position": 5,
+   "median_position": 6,
+   "rating": 475,
+   "etv": 3.286843145891447,
+   "keywords_count": 5,
+   "visibility": 3,
+   "relevant_serp_items": 5,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     7
+    ],
+    "akoestiek kantoor": [
+     6
+    ],
+    "plafondpanelen akoestiek": [
+     10
+    ],
+    "akoestische wandpanelen": [
+     1
+    ],
+    "akoestische panelen": [
+     1
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.outletkantoormeubels.nl",
+   "avg_position": 16.2,
+   "median_position": 17,
+   "rating": 419,
+   "etv": 5.275545982876316,
+   "keywords_count": 5,
+   "visibility": 1.15,
+   "relevant_serp_items": 5,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     17
+    ],
+    "akoestiek verbeteren kantoor": [
+     6
+    ],
+    "akoestiek kantoor": [
+     5
+    ],
+    "plafondpanelen akoestiek": [
+     23
+    ],
+    "akoestisch plafond": [
+     30
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.akoesta.com",
+   "avg_position": 25.2,
+   "median_position": 21,
+   "rating": 374,
+   "etv": 1.5800334203518398,
+   "keywords_count": 5,
+   "visibility": 0.1,
+   "relevant_serp_items": 5,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     13
+    ],
+    "akoestiek kantoor": [
+     18
+    ],
+    "plafondpanelen akoestiek": [
+     21
+    ],
+    "akoestische wandpanelen": [
+     24
+    ],
+    "akoestisch plafond": [
+     50
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.dhz-spanplafonds.nl",
+   "avg_position": 9.75,
+   "median_position": 4,
+   "rating": 361,
+   "etv": 4.59831879698041,
+   "keywords_count": 3,
+   "visibility": 1.6,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     16
+    ],
+    "spanplafond kosten": [
+     16
+    ],
+    "spanplafond": [
+     3,
+     4
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.deprojectinrichter.com",
+   "avg_position": 15.5,
+   "median_position": 3,
+   "rating": 338,
+   "etv": 31.43978668901728,
+   "keywords_count": 4,
+   "visibility": 2.5,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "kantoor plafond": [
+     54
+    ],
+    "akoestische scheidingswand kantoor": [
+     4
+    ],
+    "akoestiek verbeteren kantoor": [
+     1
+    ],
+    "akoestiek kantoor": [
+     3
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "hollandplafond.nl",
+   "avg_position": 16,
+   "median_position": 9,
+   "rating": 336,
+   "etv": 28.786356704496146,
+   "keywords_count": 4,
+   "visibility": 0.9,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "kantoor plafond": [
+     40
+    ],
+    "wat kost spanplafond": [
+     9
+    ],
+    "spanplafond kosten": [
+     5
+    ],
+    "spanplafond": [
+     10
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.interieurdesigner.nl",
+   "avg_position": 22.5,
+   "median_position": 7,
+   "rating": 310,
+   "etv": 21.517505207712073,
+   "keywords_count": 4,
+   "visibility": 0.9500000000000001,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     7
+    ],
+    "spanplafond kosten": [
+     6
+    ],
+    "spanplafond": [
+     20
+    ],
+    "akoestisch plafond": [
+     57
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.facebook.com",
+   "avg_position": 48.5,
+   "median_position": 43,
+   "rating": 309,
+   "etv": 0.4246858464907628,
+   "keywords_count": 6,
+   "visibility": 0,
+   "relevant_serp_items": 6,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     59
+    ],
+    "spanplafond kosten": [
+     68
+    ],
+    "spanplafond": [
+     34
+    ],
+    "akoestische wandpanelen": [
+     43
+    ],
+    "akoestische panelen": [
+     39
+    ],
+    "akoestisch plafond": [
+     48
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.geluidsisolatiedeal.nl",
+   "avg_position": 23.75,
+   "median_position": 24,
+   "rating": 305,
+   "etv": 0.9718356138235427,
+   "keywords_count": 4,
+   "visibility": 0.7,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     24
+    ],
+    "akoestiek kantoor": [
+     28
+    ],
+    "plafondpanelen akoestiek": [
+     4
+    ],
+    "akoestisch plafond": [
+     39
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.spanplafond-info.nl",
+   "avg_position": 2.3333333333333335,
+   "median_position": 2,
+   "rating": 293,
+   "etv": 98.02835493503636,
+   "keywords_count": 3,
+   "visibility": 2.6,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     4
+    ],
+    "spanplafond kosten": [
+     1
+    ],
+    "spanplafond": [
+     2
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "bnrkantoor.nl",
+   "avg_position": 5,
+   "median_position": 5,
+   "rating": 285,
+   "etv": 8.72781989604758,
+   "keywords_count": 3,
+   "visibility": 1.8,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "kantoor plafond": [
+     6
+    ],
+    "akoestiek verbeteren kantoor": [
+     5
+    ],
+    "akoestiek kantoor": [
+     4
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.akoestiekcompany.nl",
+   "avg_position": 5.333333333333333,
+   "median_position": 5,
+   "rating": 284,
+   "etv": 1.0766207373205123,
+   "keywords_count": 3,
+   "visibility": 1.7,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestiek kantoor": [
+     5
+    ],
+    "plafondpanelen akoestiek": [
+     3
+    ],
+    "akoestisch plafond": [
+     8
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "slimster.nl",
+   "avg_position": 6,
+   "median_position": 6,
+   "rating": 282,
+   "etv": 16.293571819204914,
+   "keywords_count": 3,
+   "visibility": 1.5,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     6
+    ],
+    "spanplafond kosten": [
+     7
+    ],
+    "spanplafond": [
+     5
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "zoofy.nl",
+   "avg_position": 8,
+   "median_position": 8,
+   "rating": 276,
+   "etv": 12.43525716038842,
+   "keywords_count": 3,
+   "visibility": 1.35,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     1
+    ],
+    "spanplafond kosten": [
+     8
+    ],
+    "spanplafond": [
+     15
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "meinema.nl",
+   "avg_position": 31.75,
+   "median_position": 14,
+   "rating": 273,
+   "etv": 8.7401915208828,
+   "keywords_count": 4,
+   "visibility": 0.9500000000000001,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     14
+    ],
+    "akoestiek kantoor": [
+     2
+    ],
+    "plafondpanelen akoestiek": [
+     55
+    ],
+    "akoestisch plafond": [
+     56
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "akoestiek-direct.nl",
+   "avg_position": 10,
+   "median_position": 8,
+   "rating": 270,
+   "etv": 8.370258792920856,
+   "keywords_count": 2,
+   "visibility": 1.1500000000000001,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     3
+    ],
+    "akoestiek kantoor": [
+     8,
+     19
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.tevcopanelen.nl",
+   "avg_position": 34.75,
+   "median_position": 31,
+   "rating": 261,
+   "etv": 0.38719805449808953,
+   "keywords_count": 4,
+   "visibility": 0.05,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "plafondpanelen akoestiek": [
+     19
+    ],
+    "akoestische wandpanelen": [
+     31
+    ],
+    "akoestische panelen": [
+     51
+    ],
+    "akoestisch plafond": [
+     38
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "dekantoorinrichter.com",
+   "avg_position": 13.333333333333334,
+   "median_position": 7,
+   "rating": 260,
+   "etv": 7.106571821649686,
+   "keywords_count": 3,
+   "visibility": 1.3,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "kantoor plafond": [
+     2
+    ],
+    "akoestiek verbeteren kantoor": [
+     31
+    ],
+    "akoestiek kantoor": [
+     7
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.despanplafond.expert",
+   "avg_position": 13.333333333333334,
+   "median_position": 15,
+   "rating": 260,
+   "etv": 9.642364960269976,
+   "keywords_count": 3,
+   "visibility": 0.3,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     15
+    ],
+    "spanplafond kosten": [
+     9
+    ],
+    "spanplafond": [
+     16
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.hornbach.nl",
+   "avg_position": 13.333333333333334,
+   "median_position": 4,
+   "rating": 260,
+   "etv": 0,
+   "keywords_count": 3,
+   "visibility": 1.6,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "plafondpanelen akoestiek": [
+     34
+    ],
+    "akoestische wandpanelen": [
+     2
+    ],
+    "akoestische panelen": [
+     4
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "spanplafondkopen.nl",
+   "avg_position": 13.666666666666666,
+   "median_position": 14,
+   "rating": 259,
+   "etv": 3.723407387020803,
+   "keywords_count": 3,
+   "visibility": 0.30000000000000004,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     14
+    ],
+    "spanplafond kosten": [
+     18
+    ],
+    "spanplafond": [
+     9
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.vtwonen.nl",
+   "avg_position": 15.333333333333334,
+   "median_position": 19,
+   "rating": 254,
+   "etv": 3.628455779698842,
+   "keywords_count": 3,
+   "visibility": 0.5,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     20
+    ],
+    "spanplafond kosten": [
+     19
+    ],
+    "spanplafond": [
+     7
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "stretchplafond.nl",
+   "avg_position": 15.666666666666666,
+   "median_position": 14,
+   "rating": 253,
+   "etv": 5.430792360393057,
+   "keywords_count": 3,
+   "visibility": 0.65,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     5
+    ],
+    "spanplafond kosten": [
+     14
+    ],
+    "spanplafond": [
+     28
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.marktplaats.nl",
+   "avg_position": 57.833333333333336,
+   "median_position": 53,
+   "rating": 253,
+   "etv": 0.28620437747364347,
+   "keywords_count": 6,
+   "visibility": 0,
+   "relevant_serp_items": 6,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     74
+    ],
+    "spanplafond kosten": [
+     65
+    ],
+    "plafondpanelen akoestiek": [
+     37
+    ],
+    "akoestische wandpanelen": [
+     53
+    ],
+    "akoestische panelen": [
+     50
+    ],
+    "akoestisch plafond": [
+     68
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.kantoormeubelencenter.nl",
+   "avg_position": 16.333333333333332,
+   "median_position": 15,
+   "rating": 251,
+   "etv": 1.3620155917235133,
+   "keywords_count": 3,
+   "visibility": 0.15000000000000002,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     15
+    ],
+    "akoestiek verbeteren kantoor": [
+     14
+    ],
+    "akoestiek kantoor": [
+     20
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "allkoestiek.nl",
+   "avg_position": 37.5,
+   "median_position": 22,
+   "rating": 250,
+   "etv": 0.9965686458393759,
+   "keywords_count": 4,
+   "visibility": 0.2,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     34
+    ],
+    "akoestiek kantoor": [
+     85
+    ],
+    "plafondpanelen akoestiek": [
+     9
+    ],
+    "akoestisch plafond": [
+     22
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.kantoorinrichtingkopen.nl",
+   "avg_position": 17.666666666666668,
+   "median_position": 14,
+   "rating": 247,
+   "etv": 0.5754121627730855,
+   "keywords_count": 3,
+   "visibility": 0.1,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     12
+    ],
+    "plafondpanelen akoestiek": [
+     14
+    ],
+    "akoestisch plafond": [
+     27
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.span-plafond.be",
+   "avg_position": 18.333333333333332,
+   "median_position": 21,
+   "rating": 245,
+   "etv": 1.924081503512554,
+   "keywords_count": 3,
+   "visibility": 0.3,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     21
+    ],
+    "spanplafond kosten": [
+     26
+    ],
+    "spanplafond": [
+     8
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.akoestiek.tech",
+   "avg_position": 19.666666666666668,
+   "median_position": 19,
+   "rating": 241,
+   "etv": 0.855089528095182,
+   "keywords_count": 3,
+   "visibility": 0.1,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     19
+    ],
+    "akoestiek kantoor": [
+     29
+    ],
+    "akoestisch plafond": [
+     11
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "prooffice.nl",
+   "avg_position": 20,
+   "median_position": 25,
+   "rating": 240,
+   "etv": 0.3272427600272727,
+   "keywords_count": 3,
+   "visibility": 0.5,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     6
+    ],
+    "akoestiek kantoor": [
+     25
+    ],
+    "plafondpanelen akoestiek": [
+     29
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.planeka.nl",
+   "avg_position": 40.5,
+   "median_position": 46,
+   "rating": 238,
+   "etv": 0.8629322796694315,
+   "keywords_count": 4,
+   "visibility": 0.05,
+   "relevant_serp_items": 4,
+   "keywords_positions": {
+    "kantoor plafond": [
+     13
+    ],
+    "akoestische scheidingswand kantoor": [
+     51
+    ],
+    "akoestiek kantoor": [
+     52
+    ],
+    "akoestisch plafond": [
+     46
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "adeqo.eu",
+   "avg_position": 20.666666666666668,
+   "median_position": 23,
+   "rating": 238,
+   "etv": 1.411747553752758,
+   "keywords_count": 3,
+   "visibility": 0.05,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestische wandpanelen": [
+     23
+    ],
+    "akoestische panelen": [
+     25
+    ],
+    "akoestisch plafond": [
+     14
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "gathering.tweakers.net",
+   "avg_position": 22,
+   "median_position": 8,
+   "rating": 234,
+   "etv": 47.60147182449479,
+   "keywords_count": 3,
+   "visibility": 1.1,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     8
+    ],
+    "spanplafond kosten": [
+     3
+    ],
+    "spanplafond": [
+     55
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.incatro.nl",
+   "avg_position": 24.333333333333332,
+   "median_position": 21,
+   "rating": 227,
+   "etv": 1.9353408890750643,
+   "keywords_count": 3,
+   "visibility": 0.05,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     21
+    ],
+    "plafondpanelen akoestiek": [
+     39
+    ],
+    "akoestisch plafond": [
+     13
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.solvari.nl",
+   "avg_position": 26.333333333333332,
+   "median_position": 25,
+   "rating": 221,
+   "etv": 1.9526315991738152,
+   "keywords_count": 3,
+   "visibility": 0,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     23
+    ],
+    "spanplafond kosten": [
+     25
+    ],
+    "spanplafond": [
+     31
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "trifurno.nl",
+   "avg_position": 28,
+   "median_position": 22,
+   "rating": 216,
+   "etv": 0.9907999484049852,
+   "keywords_count": 3,
+   "visibility": 0.05,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestische scheidingswand kantoor": [
+     46
+    ],
+    "akoestiek verbeteren kantoor": [
+     22
+    ],
+    "akoestiek kantoor": [
+     16
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.renovatiegids.nl",
+   "avg_position": 29.333333333333332,
+   "median_position": 18,
+   "rating": 212,
+   "etv": 4.3751629543164645,
+   "keywords_count": 3,
+   "visibility": 0.1,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     18
+    ],
+    "spanplafond kosten": [
+     17
+    ],
+    "spanplafond": [
+     53
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.praxis.nl",
+   "avg_position": 30,
+   "median_position": 17,
+   "rating": 210,
+   "etv": 0.01846576042691339,
+   "keywords_count": 3,
+   "visibility": 0.1,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "kantoor plafond": [
+     59
+    ],
+    "akoestische wandpanelen": [
+     14
+    ],
+    "akoestische panelen": [
+     17
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.enplafonds.nl",
+   "avg_position": 30.333333333333332,
+   "median_position": 40,
+   "rating": 209,
+   "etv": 0.5195723336931016,
+   "keywords_count": 3,
+   "visibility": 0.5,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "wat kost spanplafond": [
+     40
+    ],
+    "spanplafond kosten": [
+     45
+    ],
+    "spanplafond": [
+     6
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "isodeco.nl",
+   "avg_position": 30.666666666666668,
+   "median_position": 26,
+   "rating": 208,
+   "etv": 0.07788597249713301,
+   "keywords_count": 3,
+   "visibility": 0,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "akoestiek verbeteren kantoor": [
+     45
+    ],
+    "akoestische wandpanelen": [
+     21
+    ],
+    "akoestische panelen": [
+     26
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.mondea.nl",
+   "avg_position": 30.666666666666668,
+   "median_position": 26,
+   "rating": 208,
+   "etv": 0.9904708451000555,
+   "keywords_count": 3,
+   "visibility": 0.05,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "spanplafond kosten": [
+     53
+    ],
+    "spanplafond": [
+     13
+    ],
+    "akoestisch plafond": [
+     26
+    ]
+   },
+   "se_type": "google"
+  },
+  {
+   "domain": "www.systeemplafondplaat.nl",
+   "avg_position": 31.666666666666668,
+   "median_position": 17,
+   "rating": 205,
+   "etv": 1.7202054563799227,
+   "keywords_count": 3,
+   "visibility": 0.1,
+   "relevant_serp_items": 3,
+   "keywords_positions": {
+    "kantoor plafond": [
+     14
+    ],
+    "plafondpanelen akoestiek": [
+     64
+    ],
+    "akoestisch plafond": [
+     17
+    ]
+   },
+   "se_type": "google"
+  }
+ ]
+}

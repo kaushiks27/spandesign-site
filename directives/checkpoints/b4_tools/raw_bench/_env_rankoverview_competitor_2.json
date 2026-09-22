@@ -1,0 +1,101 @@
+{
+ "version": "0.1.20260917",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1344 sec.",
+ "cost": 0.01212,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "09221306-2591-0388-0000-df76afc7ffca",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0899 sec.",
+   "cost": 0.01212,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "dataforseo_labs",
+    "google",
+    "domain_rank_overview",
+    "live"
+   ],
+   "data": {
+    "api": "dataforseo_labs",
+    "function": "domain_rank_overview",
+    "se_type": "google",
+    "target": "easy-noisecontrol.nl",
+    "location_name": "Netherlands",
+    "language_code": "nl"
+   },
+   "result": [
+    {
+     "se_type": "google",
+     "target": "easy-noisecontrol.nl",
+     "location_code": 2528,
+     "language_code": "nl",
+     "total_count": 1,
+     "items_count": 1,
+     "items": [
+      {
+       "se_type": "google",
+       "location_code": 2528,
+       "language_code": "nl",
+       "metrics": {
+        "organic": {
+         "pos_1": 17,
+         "pos_2_3": 70,
+         "pos_4_10": 229,
+         "pos_11_20": 134,
+         "pos_21_30": 76,
+         "pos_31_40": 84,
+         "pos_41_50": 67,
+         "pos_51_60": 49,
+         "pos_61_70": 35,
+         "pos_71_80": 14,
+         "pos_81_90": 3,
+         "pos_91_100": 0,
+         "etv": 2934.233545590294,
+         "count": 778,
+         "estimated_paid_traffic_cost": 5864.227961402568,
+         "is_new": 256,
+         "is_up": 230,
+         "is_down": 230,
+         "is_lost": 218,
+         "clickstream_etv": null,
+         "clickstream_gender_distribution": null,
+         "clickstream_age_distribution": null
+        },
+        "paid": {
+         "pos_1": 0,
+         "pos_2_3": 0,
+         "pos_4_10": 0,
+         "pos_11_20": 0,
+         "pos_21_30": 0,
+         "pos_31_40": 0,
+         "pos_41_50": 0,
+         "pos_51_60": 0,
+         "pos_61_70": 0,
+         "pos_71_80": 0,
+         "pos_81_90": 0,
+         "pos_91_100": 0,
+         "etv": 0,
+         "count": 0,
+         "estimated_paid_traffic_cost": 0,
+         "is_new": 0,
+         "is_up": 0,
+         "is_down": 0,
+         "is_lost": 0,
+         "clickstream_etv": null,
+         "clickstream_gender_distribution": null,
+         "clickstream_age_distribution": null
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "_endpoint": "on_page/pages",
+ "_pulled": "22-09-2026",
+ "_task_id": "09221304-2591-0216-0000-441c210278cc",
+ "_cost_usd_measured": 0.0,
+ "_sample": "first 1 pages crawled, cap 50",
+ "pages": [
+  {
+   "url": "https://www.mvkantoor.nl/",
+   "status_code": 403,
+   "onpage_score": null,
+   "word_count": null,
+   "readability_flesch_kincaid": null,
+   "title": null,
+   "title_length": null,
+   "description": null,
+   "description_length": null,
+   "h1_count": 0,
+   "h2_count": 0,
+   "h3_count": 0,
+   "internal_links": null,
+   "images_count": null,
+   "images_size": null,
+   "size": 1861,
+   "checks": {
+    "no_content_encoding": false,
+    "high_loading_time": false,
+    "from_sitemap": false,
+    "is_redirect": false,
+    "is_4xx_code": true,
+    "is_5xx_code": false,
+    "is_broken": true,
+    "is_www": true,
+    "is_https": true,
+    "is_http": false,
+    "recursive_canonical": false,
+    "canonical_chain": false,
+    "canonical_to_redirect": false,
+    "canonical_to_broken": false,
+    "has_links_to_redirects": false,
+    "is_orphan_page": false,
+    "is_link_relation_conflict": false,
+    "redirect_chain": false
+   }
+  }
+ ]
+}
