@@ -1,6 +1,6 @@
 # B4-3 checkpoint: our site re-measured, across three assistants
 
-**Date:** 22-09-2026 · **Slice:** B4-3 · **Status:** 🟡 built and self-audited, **verify pending with Kaushik**, not committed.
+**Date:** 22-09-2026 · **Slice:** B4-3 · **Status:** ✅ built, self-audited, verified and committed as `9928302`.
 
 ## Built
 
@@ -56,6 +56,15 @@
 framed against the finished document layout.
 
 ## Next step
+
+**Done: B4-4 closed both of the gaps that were ours, commit `cf281b0`.** The four pages now name the
+company and the home page publishes 6 schema types. The re-run moved 32 cells up and 0 down.
+**One correction to this checkpoint's finding 6:** the per-assistant would-cite totals above carry
+run-to-run noise. B4-4 measured the same question three times against an unchanged page and got
+cite=true 1 of 3 on Claude and 1 of 3 on ChatGPT, with the score 5 of 5 every time. See known issue
+ #22; B4-5 must lead with the score.
+
+Original next step:
 
 B4-4: remediation. The company-name sentence on four pages is ours and cheap. The schema gap B4-2
 found on the home page is ours. Price, lead time and the acoustic value are Michael's and are named

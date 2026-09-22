@@ -1,0 +1,1 @@
+I have an added scope for PDF in slice : I want you to add a short note as an additional page in pdf in B4-5 based on what's possible with /Users/kaushiksayeemohan/Desktop/Local_Stuff/18_clients/03_walter

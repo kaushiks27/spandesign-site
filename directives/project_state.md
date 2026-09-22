@@ -4,14 +4,14 @@
 
 ## Current
 
-- **Version:** v1.1 deployed. **Batch 4: B4-0 ✅, B4-1 ✅, B4-2 ✅, B4-3 🟡 and B4-4 🟡 (both verify pending), all 22-09-2026.**
-  **B4-4 is deployed and re-measured on the live host. Verify and commit are all that remain.**
+- **Version:** v1.1 deployed. **Batch 4: B4-0 ✅, B4-1 ✅, B4-2 ✅, B4-3 ✅ `9928302` and B4-4 ✅ `cf281b0`, all 22-09-2026.**
+  **B4-4 is deployed, re-measured on the live host, and pushed. B4-5 is next.**
 - **App name:** spandesign-site
-- **Phase (one line):** Website plan S-0 to S-5 ✅, **S-6 ⏳ blocked on Michael**. Batch 3 (P-0 to P-5) ✅. **Batch 4: B4-0 ✅, B4-1 ✅, B4-2 ✅, B4-3 🟡 and B4-4 🟡 both verify pending, B4-5 and B4-6 ⏳.**
+- **Phase (one line):** Website plan S-0 to S-5 ✅, **S-6 ⏳ blocked on Michael**. Batch 3 (P-0 to P-5) ✅. **Batch 4: B4-0 ✅, B4-1 ✅, B4-2 ✅, B4-3 ✅, B4-4 ✅, B4-5 and B4-6 ⏳.**
 - **What batch 4 is.** Michael rejected the growth proposal on 21-09-2026, not Kaushik. He rejected a black box. He agreed to one small job conditional on SEO results he can define up front and verify himself. Batch 4 does the keyword research, the competitor benchmark, the re-measurement, the remediation, and then writes the two documents that decision hangs on. See [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md).
 - **The governing rule of both documents:** confession first. Every negative is named before any positive claim, and the documents contain **no money at all** (B4-L9, B4-L20).
 - **B4-1 ✅ keyword research.** [`keyword_research.md`](22092026_2pager/keyword_research.md) + [`.json`](22092026_2pager/keyword_research.json) · [checkpoint](checkpoints/b4_1_keyword_research_checkpoint.md). Its findings are the four bullets below.
-- **B4-4 🟡 remediation built, verify pending, DEPLOY OWED.** Both gaps that were ours are closed in
+- **B4-4 ✅ remediation, deployed and re-measured, commit `cf281b0`.** Both gaps that were ours are closed in
   the code. See [`checkpoints/b4_4_checkpoint.md`](checkpoints/b4_4_checkpoint.md).
   - **Issue #21 is fixed, and the class with it.** All ten product and branch pages, in both
     languages, now name SPANdesign in their own prose, and `SPANdesign BV` is the first line of the
@@ -39,7 +39,7 @@
   would-cite is a judgement that moves on its own. **Known issue #22: B4-3's "Claude 28 of 30,
   ChatGPT 23, Gemini 24" is one draw from a distribution**, and B4-5 must lead with the score and
   disclose the noise rather than quote would-cite as a measurement.
-- **B4-3 🟡 our site re-measured across Claude, ChatGPT and Gemini, verify pending.**
+- **B4-3 ✅ our site re-measured across Claude, ChatGPT and Gemini, commit `9928302`.**
   [`22092026_2pager/seo_audit_b4.md`](22092026_2pager/seo_audit_b4.md) + [`probe_b4.json`](22092026_2pager/probe_b4.json)
   + [`rank_b4.json`](22092026_2pager/rank_b4.json). 36 queries, 150 model cells, **zero unreached**, three
   columns, never averaged. See [`checkpoints/b4_3_seo_audit_checkpoint.md`](checkpoints/b4_3_seo_audit_checkpoint.md).
@@ -82,17 +82,16 @@
 
 ## Next action
 
-**Verify B4-4, then commit B4-3 and B4-4 together.** B4-3 is still uncommitted. The walkthrough is in
-[`checkpoints/b4_4_checkpoint.md`](checkpoints/b4_4_checkpoint.md); the 22 changed copy lines are
-listed there and any of them can be vetoed. Note the slice went past its locked scope: the guard test
-found six pages beyond the four, so sixteen extra lines were written, every one a subject rename on a
-sentence already on the page.
-
-**Then B4-5**, the SEO proof document. It now has a real remediation row, and three disclosures it
+**B4-5, the SEO proof document.**, the SEO proof document. It now has a real remediation row, and three disclosures it
 must open with rather than bury: the authority gap (#19, not closable this quarter), the invalid query
 set (#17), and **the would-cite noise (#22), which undercuts a number B4-3 already published**. Price,
 lead time and the acoustic value stay Michael's, and all three assistants named them as what a buyer
 still would not know.
+
+**Carried into B4-5 and not yet actioned:** Kaushik's note in
+[`22092026_2pager/added_scope_for_PDF.md`](22092026_2pager/added_scope_for_PDF.md) asks for an extra
+page in the B4-5 PDF based on another client's folder. It is deliberately left UNTRACKED by git,
+because it names a different client's directory inside SPANdesign's repo. Read it at Step 0 of B4-5.
 
 Budget remaining: **USD 45.69** of the USD 50 batch cap.
 

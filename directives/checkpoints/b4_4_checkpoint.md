@@ -1,7 +1,7 @@
 # B4-4 checkpoint: the two gaps that were ours to close
 
-**Date:** 22-09-2026 · **Slice:** B4-4 · **Status:** 🟡 built, deployed, re-measured on the live host,
-**verify pending with Kaushik**, not committed.
+**Date:** 22-09-2026 · **Slice:** B4-4 · **Status:** ✅ built, deployed, re-measured on the live host,
+verified and committed as `cf281b0`, pushed to `main`.
 
 ## What B4-3 handed this slice, and what happened to each
 
@@ -102,9 +102,11 @@ verify and can veto any line.
 figure (L35). No DataForSEO call was made, so no balance reconciliation is owed this slice.
 **Batch total USD 4.31 of USD 50. USD 45.69 remains.**
 
-## Owed before this slice closes
+## Closed
 
-**Kaushik's verify, then the commit.** B4-3 is still uncommitted and ships with this.
+Verified against the live host in both languages, committed as `cf281b0` and pushed. B4-3 shipped
+alongside it as `9928302`. **The 22 changed copy lines are not yet signed off by Michael**; they join
+the S-2 copy sign-off he still owes, and any of them can be reverted on his word.
 
 ### Continuation prompt
 
