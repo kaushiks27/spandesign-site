@@ -1,0 +1,1212 @@
+{
+ "_pulled_at": "2026-09-22T12:32:19+00:00",
+ "_endpoint": "dataforseo_labs/google/related_keywords/live",
+ "_market": "nl-NL",
+ "_seed": "akoestisch plafond",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01308,
+ "_items_returned": 9,
+ "_total_count": 9,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestisch plafond",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-17 21:04:34 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 3.65,
+     "search_volume": 1600,
+     "low_top_of_page_bid": 1.18,
+     "high_top_of_page_bid": 4.63,
+     "categories": [
+      10004,
+      10004,
+      10282,
+      10306,
+      11390,
+      13464,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 720
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 880
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 880
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 1600
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 1300
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 1600
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 1300
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 1600
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 1900
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 2900
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": -18,
+      "quarterly": -18,
+      "yearly": -28
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestisch%20plafond&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "images",
+      "people_also_ask",
+      "organic",
+      "popular_products",
+      "local_pack",
+      "related_searches"
+     ],
+     "se_results_count": 175,
+     "last_updated_time": "2026-08-26 02:58:40 +00:00",
+     "previous_updated_time": "2026-06-05 02:01:24 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 40.5,
+     "dofollow": 34.7,
+     "referring_pages": 38,
+     "referring_domains": 29.5,
+     "referring_main_domains": 25.3,
+     "rank": 86.7,
+     "main_domain_rank": 195.8,
+     "last_updated_time": "2026-08-26 02:58:41 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 00:50:51 +00:00"
+    }
+   },
+   "depth": 0,
+   "related_keywords": [
+    "akoestisch plafond stucwerk",
+    "akoestisch plafond paneel",
+    "akoestisch plafond woning",
+    "akoestisch plafond woonkamer",
+    "akoestisch plafond schuim",
+    "wat is een akoestisch plafond",
+    "akoestisch plafond hout",
+    "kosten akoestisch plafond"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestisch plafond paneel",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-17 14:54:51 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 2.72,
+     "search_volume": 170,
+     "low_top_of_page_bid": 1.13,
+     "high_top_of_page_bid": 5.13,
+     "categories": [
+      10004,
+      10004,
+      10282,
+      10306,
+      11390,
+      13464,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 110
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 110
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 170
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 210
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 210
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 260
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 320
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 56,
+      "quarterly": 27,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestische plafond panelen",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestisch%20plafond%20paneel&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "popular_products",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 270000,
+     "last_updated_time": "2026-03-16 13:58:56 +00:00",
+     "previous_updated_time": "2026-02-03 02:47:36 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 7.9,
+     "dofollow": 6.4,
+     "referring_pages": 6.4,
+     "referring_domains": 3.6,
+     "referring_main_domains": 3.6,
+     "rank": 38,
+     "main_domain_rank": 245.4,
+     "last_updated_time": "2026-03-16 13:58:58 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-25 11:31:01 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestische panelen plafond woonkamer",
+    "akoestische plafond",
+    "akoestische panelen plafond zelf maken",
+    "akoestisch plafond stucwerk",
+    "akoestische panelen plafond wit",
+    "akoestische panelen hornbach"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestisch plafond woonkamer",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 20:43:41 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 3.72,
+     "search_volume": 140,
+     "low_top_of_page_bid": 1.14,
+     "high_top_of_page_bid": 4.35,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 110
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 170
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 170
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 170
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 170
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 170
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 390
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 29,
+      "quarterly": 80,
+      "yearly": -36
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": 8,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestisch%20plafond%20woonkamer&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "images",
+      "people_also_ask",
+      "related_searches"
+     ],
+     "se_results_count": 167,
+     "last_updated_time": "2026-09-18 09:06:11 +00:00",
+     "previous_updated_time": "2026-06-30 17:15:07 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 16,
+     "dofollow": 11.7,
+     "referring_pages": 14.7,
+     "referring_domains": 12.4,
+     "referring_main_domains": 9.3,
+     "rank": 86.5,
+     "main_domain_rank": 232.2,
+     "last_updated_time": "2026-09-18 09:06:11 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 03:35:16 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestisch plafond stucwerk",
+    "akoestische plafond panelen",
+    "akoestische panelen plafond zelf maken",
+    "akoestische plafondpanelen wit",
+    "akoestisch plafond woning",
+    "akoestische plafondpanelen hornbach",
+    "akoestische panelen hornbach",
+    "wat kost een akoestisch plafond"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestisch plafond stucwerk",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-15 20:31:56 +00:00",
+     "competition": 0.95,
+     "competition_level": "HIGH",
+     "cpc": 2.82,
+     "search_volume": 70,
+     "low_top_of_page_bid": 0.92,
+     "high_top_of_page_bid": 2.96,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 50
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 170
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": -33,
+      "quarterly": 0,
+      "yearly": -33
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestische plafonds stucwerk",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 11,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestisch%20plafond%20stucwerk&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "images",
+      "organic",
+      "people_also_ask",
+      "related_searches"
+     ],
+     "se_results_count": 8260,
+     "last_updated_time": "2026-04-24 02:52:40 +00:00",
+     "previous_updated_time": "2026-03-03 17:12:12 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 5.8,
+     "dofollow": 5.1,
+     "referring_pages": 5.1,
+     "referring_domains": 3.2,
+     "referring_main_domains": 2.5,
+     "rank": 27.5,
+     "main_domain_rank": 201.3,
+     "last_updated_time": "2026-04-24 02:53:58 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 05:23:12 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestische pleister knauf",
+    "akoestisch pleisterwerk",
+    "akoestisch stucwerk dikte",
+    "akoestisch vlokken plafond",
+    "akoestische vlokken plafond prijs",
+    "sprayplan-plafond",
+    "akoestisch behang",
+    "akoestische panelen"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestisch plafond woning",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-13 18:55:08 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 2.71,
+     "search_volume": 70,
+     "low_top_of_page_bid": 0.95,
+     "high_top_of_page_bid": 3.52,
+     "categories": [
+      10004,
+      10004,
+      10282,
+      10306,
+      11390,
+      13464,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 260
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 50,
+      "quarterly": 0,
+      "yearly": -40
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestisch%20plafond%20woning&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 37900,
+     "last_updated_time": "2026-03-09 01:11:10 +00:00",
+     "previous_updated_time": "2026-01-25 08:33:12 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 16,
+     "dofollow": 11.7,
+     "referring_pages": 13.2,
+     "referring_domains": 6.8,
+     "referring_main_domains": 5.9,
+     "rank": 72,
+     "main_domain_rank": 238.5,
+     "last_updated_time": "2026-03-09 01:11:11 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 00:10:44 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestisch plafond stucwerk",
+    "akoestisch plafond woonkamer",
+    "akoestisch plafond paneel",
+    "akoestische panelen hornbach",
+    "akoestische panelen plafond zelf maken",
+    "akoestische panelen plafond wit",
+    "wat kost een akoestisch plafond",
+    "akoestische panelen decoratief"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestisch plafond schuim",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-12 03:44:02 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 5.46,
+     "search_volume": 30,
+     "low_top_of_page_bid": 1.02,
+     "high_top_of_page_bid": 5.32,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 50
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 0
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 33,
+      "quarterly": 33,
+      "yearly": null
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-05-07 12:48:20 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestisch plafond hout",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-12 23:43:41 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 2.28,
+     "search_volume": 20,
+     "low_top_of_page_bid": null,
+     "high_top_of_page_bid": null,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 30
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 20
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": -50
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 44,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.nl/search?q=akoestisch%20plafond%20hout&num=100&hl=nl&gl=NL&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "images",
+      "organic",
+      "related_searches"
+     ],
+     "se_results_count": 287000,
+     "last_updated_time": "2021-08-22 17:49:42 +00:00",
+     "previous_updated_time": "2021-07-17 12:16:10 +00:00"
+    },
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 00:34:20 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "kosten akoestisch plafond",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 03:12:53 +00:00",
+     "competition": 0.86,
+     "competition_level": "HIGH",
+     "cpc": 2.59,
+     "search_volume": 10,
+     "low_top_of_page_bid": 1.06,
+     "high_top_of_page_bid": 3.78,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 20
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestisch plafond kosten",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "commercial",
+     "foreign_intent": [
+      "informational"
+     ],
+     "last_updated_time": "2026-04-28 08:51:37 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "wat is een akoestisch plafond",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-06-16 16:09:42 +00:00",
+     "competition": null,
+     "competition_level": null,
+     "cpc": null,
+     "search_volume": null,
+     "low_top_of_page_bid": null,
+     "high_top_of_page_bid": null,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 8,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 7,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 6,
+       "search_volume": 0
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "wat is akoestisch plafond",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-30 03:52:53 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  }
+ ]
+}

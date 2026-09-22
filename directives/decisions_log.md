@@ -4,6 +4,33 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 22-09-2026 — B4-1 intent lock (keyword research and sector validation)
+
+**Slice.** Measure real Dutch and English search demand across the 4 products and 6 sectors using Labs
+`keyword_suggestions` and `related_keywords` plus a Google Ads volume pass, then write `keyword_research.md`
+and `keyword_research.json` where every number names its endpoint and its pull date. Give each of the six
+sectors a demand verdict against a stated threshold. Re-derive the target query set and state the delta from
+the six queries locked at P-1, including the case where the data confirms them.
+
+**Not in scope:** competitor discovery or the head-to-head (B4-2), re-measuring our own pages or the three
+assistants (B4-3), any remediation (B4-4), any document prose (B4-5), any change to `app/`.
+
+**Visible end-state:** a markdown table per sector with a summed volume and a verdict, a target query set with
+the P-1 delta marked, and a ledger total for the slice.
+
+**Four questions, one round, every default taken.**
+
+| # | Question | Answer | Why it matters |
+|---|---|---|---|
+| B4-A40 | B4-1's share of the USD 50 | **USD 6.00, enforced in `ledger.py` `SLICE_CAPS_USD`** | Room for 10 seeds across two Labs endpoints in two languages plus a volume pass on the shortlist, with headroom for one re-run. Leaves roughly USD 43.70 for B4-2 to B4-4 and the go-live re-measure that B4-L24 reserves credit for |
+| B4-A41 | Which markets do we measure English volumes in | **Netherlands and Belgium, English. Not UK, not Germany, not US** | It matches who actually buys: Dutch and Flemish companies, some of whom search in English. Measuring UK or US demand would produce larger numbers that describe buyers a Tilburg installer does not serve, and B4-L20 will not carry a flattering number that is not about this market |
+| B4-A42 | What threshold makes a sector's demand "real" | **Three named bands: ≥100/mo real, 10–99 thin, <10 none.** The band and the number both print in the verdict table | B4-L18 asks for a verdict, not raw data. A forgiving threshold would let every sector pass, which would defeat the one thing sector validation exists to do — the plan's own risk list says the validation may embarrass the build, and that is the point |
+| B4-A43 | How wide is the seed set | **10 seeds: the 4 products and the 6 sectors, each its own seed, both Labs endpoints, NL and EN** | L1: a sector's demand number must be a count over the exact terms that describe it, never a sample generalised upward. Seeding only the four products and inferring sectors from them is exactly that banned move |
+
+**Carried from B4-0, not re-decided:** `keyword_ideas` is banned for this slice and `keyword_suggestions` plus
+`related_keywords` replace it; the first ten rows of any set are eyeballed before a query set is built on them;
+`spanplafond zwembad`'s null volume is confirmed or refuted early, and if it holds it is disclosed first, not last.
+
 ## 22-09-2026 — Batch 4 slicing plan LOCKED; B4-0 intent lock (Gate 2)
 
 **Gate 1 signed off.** Kaushik: "Lock the slicing plan, then run B4-0." [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md)

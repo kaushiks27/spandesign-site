@@ -4,44 +4,50 @@
 
 ## Current
 
-- **Version:** v1.1 deployed. **Batch 4 slicing plan LOCKED 22-09-2026. B4-0 ✅ DONE the same day.**
+- **Version:** v1.1 deployed. **Batch 4: B4-0 ✅ and B4-1 ✅, both 22-09-2026. B4-2 next.**
 - **App name:** spandesign-site
-- **Phase (one line):** Website plan S-0 to S-5 ✅, **S-6 ⏳ blocked on Michael**. Batch 3 (P-0 to P-5) ✅. **Batch 4: B4-0 ✅, **B4-1 next**, B4-2 to B4-6 ⏳.**
+- **Phase (one line):** Website plan S-0 to S-5 ✅, **S-6 ⏳ blocked on Michael**. Batch 3 (P-0 to P-5) ✅. **Batch 4: B4-0 ✅, B4-1 ✅, B4-2 next, B4-3 to B4-6 ⏳.**
 - **What batch 4 is.** Michael rejected the growth proposal on 21-09-2026, not Kaushik. He rejected a black box. He agreed to one small job conditional on SEO results he can define up front and verify himself. Batch 4 does the keyword research, the competitor benchmark, the re-measurement, the remediation, and then writes the two documents that decision hangs on. See [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md).
 - **The governing rule of both documents:** confession first. Every negative is named before any positive claim, and the documents contain **no money at all** (B4-L9, B4-L20).
-- **B4-0 ✅ all six proofs green.** `prove_dataforseo.py` exit 0 in one run: Keywords Data, Labs, On-Page instant, On-Page crawl (10 pages of spandesign.nl, onpage_score 92.98) and Backlinks. OpenAI `gpt-5.5` and Gemini `gemini-3.1-pro-preview` both answered a real prompt. Account verification (known issue #16) resolved by Kaushik the same day. See [`checkpoints/b4_0_gate2_checkpoint.md`](checkpoints/b4_0_gate2_checkpoint.md).
-- **Spend so far: USD 0.2675 of the USD 50 batch cap** (USD 0.2608 measured + USD 0.0067 estimated), all inside B4-0's USD 2.00 slice cap. `checkpoints/b4_tools/spend_ledger.jsonl` is the record.
-- **First real numbers, and one of them is uncomfortable.** `spanplafond` **6600/mo**, `akoestisch plafond` **1600/mo** in the Netherlands. But `spanplafond zwembad`, one of the six queries locked at P-1, returned a **null volume**. If B4-1 confirms it, a locked target query has no measurable demand and B4-L20 says we disclose that first, not last.
+- **B4-1 ✅ the research is done, and it found our own biggest error.** [`22092026_2pager/keyword_research.md`](22092026_2pager/keyword_research.md) + [`.json`](22092026_2pager/keyword_research.json). 72 calls, USD 1.3458 of the USD 6.00 slice cap. Regenerating the report from cache is free and byte-identical. See [`checkpoints/b4_1_keyword_research_checkpoint.md`](checkpoints/b4_1_keyword_research_checkpoint.md).
+- **FOUR OF THE SIX QUERIES LOCKED AT P-1 HAVE NO MEASURABLE SEARCH VOLUME.** `spanplafond zwembad` (B4-0's null, confirmed), `akoestisch plafond kantoor`, `akoestisch plafond school`, `spanplafond hotel`. The two English ones measure 10/mo and 0/mo. Dutch buyers do not type the product and the building together. **Every before/after number in [`02092026_landing_page/p2_before_after.md`](02092026_landing_page/p2_before_after.md) is measured against these six**, so B4-3 re-measures on the new set and B4-5 discloses this first, not last (B4-L20, B4-L22).
+- **Two of the six sectors have real search demand.** Offices **840/mo** and hotels/restaurants **250/mo**. Swimming pools 70, schools 20, museums 20, healthcare 20, all thin. Thin is not empty: it means search is not the channel that reaches those four, not that the market is absent. Bands: ≥100 real, 10-99 thin, <10 none.
+- **The biggest Dutch demand is acoustic panels, not stretch ceilings.** `akoestische panelen` and `akoestische wandpanelen` each **22,200/mo** against `spanplafond` 6,600. SPANdesign makes this product and the site barely names it. The one real gap B4-1 found, and it is content, not code.
+- **Only 2% of Dutch ceiling demand carries a sector word**, and 3,530/mo is consumer demand (bathrooms, DIY chains, Plameco) that Michael cannot sell to. The branch grid earns its place as proof of work done before, not as the traffic route.
+- **English is small and should not be justified on volume.** 4,310/mo in NL and 1,310/mo in BE across 57 terms, of which `acoustic panels` is 3,600. Keep `/en` for international buyers and AI answers.
+- **DataForSEO Labs holds no English keyword database for NL or BE** (NL is Dutch only; BE is French, Dutch, German). English volume is measurable via Google Ads but English terms cannot be discovered, so that half of the set was written by us. B4-2 onward must not treat the two halves as the same kind of evidence.
+- **Spend so far: USD 1.6133 of the USD 50 batch cap** (USD 1.6066 measured + USD 0.0067 estimated). `checkpoints/b4_tools/spend_ledger.jsonl` is the record. **USD 48.39 remains.**
 - **spandesign.nl already holds 38 referring domains and domain rank 100, first seen 2023-11-14.** A real asset on the OLD site, which strengthens the case for the 301 map (site job 5) and is a number Michael can check himself.
-- **B4-1 must not use Labs `keyword_ideas`.** Seeded with `spanplafond` it returned a DIY chain's product range (`kunststof`, `spotjes`, `gamma verf`, `schimmel`). Use `keyword_suggestions` and `related_keywords`, and eyeball the first ten rows before building a query set.
-- **Reusable skill:** `~/.claude/skills/dataforseo-seo/`, symlinked to `.claude/skills/dataforseo-seo`. Listed and invocable. Carries the 40104 trap and the reference modules.
-- **Env keys** in the gitignored root `.env.local`: `OPENAI_KEY`, `GEMINI_KEY`, `DATAFORSEO_USER`, `DATAFORSEO_API_PASS` (**the DATAFORSRO typo was renamed in B4-0**). DataForSEO funded with USD 50.
+- **Reusable skill:** `~/.claude/skills/dataforseo-seo/`, symlinked to `.claude/skills/dataforseo-seo`. Carries the 40104 trap, the `keyword_ideas` trap, and B4-1's two: the location/language check (L38) and seed vocabulary (L39).
+- **Env keys** in the gitignored root `.env.local`: `OPENAI_KEY`, `GEMINI_KEY`, `DATAFORSEO_USER`, `DATAFORSEO_API_PASS`. DataForSEO funded with USD 50; balance USD 50.74 at B4-1 start.
 - **`gemini-2.5-pro` is closed to new keys** and 404s. B4-3's Gemini leg runs on `gemini-3.1-pro-preview` by necessity. The model id is recorded beside every score.
 - **Live:** https://spandesign-site.fly.dev, `noindex` + `Disallow: /` by design. Lighthouse warm: mobile 94 / desktop 88, accessibility 100 both. Old site https://spandesign.nl still live. **`spandesign.pro` never examined** - backlog X-7.
-- **Measured proof already held** (`p1_tools/seo_audit.py`): Lighthouse SEO 100 on 7 page types x 2 widths; accessibility 100; performance 97 on Fly; structured data 14/14; extractability 48/48; AI answers 30/30 cited 6 of 6 against spandesign.nl's 16/20 cited 2 of 4. Reports in [`02092026_landing_page/p2_before_after.md`](02092026_landing_page/p2_before_after.md). **All of it measured against Michael's own old site, never a competitor** - the gap batch 4 closes.
 - **The price is published, and gated.** `app/content/pricing.json`, `michael_confirmed: false`, a test blocks any non-preview host. **Known issue #15 stays OPEN and still blocks S-6.**
-- **Waiting on Michael:** confirm the price band, a lead time, an acoustic absorption value ([`02092026_landing_page/vragen_voor_michael_prijs.md`](02092026_landing_page/vragen_voor_michael_prijs.md)), the S-2 copy sign-off, the tag CSV, known issue #11, his mobile number, and his own photographs. **Two AI models independently named the absorption value as the single field that decides whether an acoustic page is worth citing** - it is an SEO gap, not a nicety.
-- **Active slicing plan:** [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md) (LOCKED, B4-0 🟡). Batch 3: [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) ✅. Website: [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md), S-6 ⏳.
-- **Active checkpoint:** [`checkpoints/b4_0_gate2_checkpoint.md`](checkpoints/b4_0_gate2_checkpoint.md) · site work: [`checkpoints/spandesign_site_in_progress.md`](checkpoints/spandesign_site_in_progress.md)
-- **Verification tooling:** [`checkpoints/p1_tools/`](checkpoints/p1_tools/) is the one B4-3 extends. New: [`checkpoints/b4_tools/`](checkpoints/b4_tools/), run with its own `.venv/bin/python`. Others: `p3b_tools/`, `p5_tools/`, `s5_tools/` ... `s1_tools/`.
+- **Waiting on Michael:** confirm the price band, a lead time, an acoustic absorption value ([`02092026_landing_page/vragen_voor_michael_prijs.md`](02092026_landing_page/vragen_voor_michael_prijs.md)), the S-2 copy sign-off, the tag CSV, known issue #11, his mobile number, and his own photographs. **Two AI models independently named the absorption value as the single field that decides whether an acoustic page is worth citing** - and B4-1 now shows acoustics is where the demand is, so it is the highest-value unanswered question on his list.
+- **Active slicing plan:** [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md) (LOCKED, B4-2 next). Batch 3: [`02092026_landing_page/slicing_plan.md`](02092026_landing_page/slicing_plan.md) ✅. Website: [`01092026_spandesign_site/slicing_plan.md`](01092026_spandesign_site/slicing_plan.md), S-6 ⏳.
+- **Active checkpoint:** [`checkpoints/b4_1_keyword_research_checkpoint.md`](checkpoints/b4_1_keyword_research_checkpoint.md) · site work: [`checkpoints/spandesign_site_in_progress.md`](checkpoints/spandesign_site_in_progress.md)
+- **Verification tooling:** [`checkpoints/b4_tools/`](checkpoints/b4_tools/) now holds the full B4-1 pipeline (`seeds.py`, `en_terms.py`, `harvest.py`, `measure_ads.py`, `analyse.py`, `report.py`) plus 64 cached responses under `raw/` and `raw_ads/`. [`checkpoints/p1_tools/`](checkpoints/p1_tools/) is the one B4-3 extends. Others: `p3b_tools/`, `p5_tools/`, `s5_tools/` ... `s1_tools/`.
 - **Stack (as built):** Next.js 16.3.3 · React 19.2.8 · TypeScript 5.9.3 · Tailwind 4.3.3 · `next-intl` 4.14.1 · `pg` 8.23 · Inter via `next/font` · Node 24.18 · pnpm 11.9
 - **Git:** `main` pushed to https://github.com/kaushiks27/spandesign-site.
 - **App server:** `cd app && pnpm dev` -> http://localhost:3000. Prod: `flyctl deploy --remote-only --ha=false` from `app/`.
 
 ## Next action
 
-**B4-1: keyword research and sector validation.** Real Dutch and English volumes, intent and
-keyword ideas across the six sectors and four products; answer whether each of the six sectors has
-real search demand and whether one is missing; re-derive the target query set and state the delta
-from the six locked at P-1.
+**B4-2: competitor benchmark.** Labs finds the domains that actually rank for the **re-derived**
+query set (not the P-1 six, which are dead); the top three become the benchmark, chosen by the
+SERP and not by us, including any consumer player we would rather not list. On-Page runs the
+technical audit and Lighthouse against those three plus spandesign.nl. Backlinks measures domain
+authority and referring domains for all of them. One head-to-head table, every cell a number.
 
-Two things B4-0 hands it, both load-bearing:
-- **Use `keyword_suggestions` and `related_keywords`, never `keyword_ideas`** (which returned a DIY
-  chain's catalogue on a `spanplafond` seed). Eyeball the first ten rows before trusting a set.
-- **`spanplafond zwembad` came back with a null volume.** Confirm or refute it early. If it holds,
-  a locked P-1 query has no measurable demand and that goes in the document first, not last.
+Three things B4-1 hands it:
+- **Use the re-derived query set** in [`22092026_2pager/keyword_research.json`](22092026_2pager/keyword_research.json)
+  under `target_query_set`. Benchmarking on the P-1 six would pick competitors for queries nobody types.
+- **Expect an acoustic-panel competitor, not a stretch-ceiling one.** The demand is at
+  `akoestische panelen` 22,200/mo, so the SERP will likely return acoustic suppliers we have never listed.
+- **Plameco will probably appear.** It is a consumer brand at 880/mo on its own name inside our demand,
+  and B4-L4 says the SERP picks the list even when it is unflattering.
 
-Budget remaining: **USD 49.73** of the USD 50 batch cap.
+Budget remaining: **USD 48.39** of the USD 50 batch cap.
 
 Carried, unchanged: hero video not generated; `ALERT_PHONE_TO` is Kaushik's number; Twilio auth
 token not rotated (issue #12); `flyctl postgres connect` broken (issue #13); project texts missing

@@ -1,0 +1,132 @@
+{
+ "_pulled_at": "2026-09-22T12:38:25+00:00",
+ "_endpoint": "dataforseo_labs/google/keyword_suggestions/live",
+ "_market": "nl-NL",
+ "_seed": "akoestische panelen kantoor",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01212,
+ "_items_returned": 1,
+ "_total_count": 1,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword": "akoestische panelen kantoor",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-16 00:32:28 +00:00",
+    "competition": 1,
+    "competition_level": "HIGH",
+    "cpc": 9.39,
+    "search_volume": 170,
+    "low_top_of_page_bid": 5.15,
+    "high_top_of_page_bid": 14.6,
+    "categories": [
+     10004,
+     10306,
+     11390,
+     13464
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 8,
+      "search_volume": 70
+     },
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 50
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 90
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 90
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 110
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 170
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 140
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 140
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 110
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 140
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 210
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 720
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 40,
+     "quarterly": -22,
+     "yearly": -22
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": "text_processing",
+    "keyword_difficulty": 0,
+    "detected_language": "nl",
+    "is_another_language": false,
+    "words_count": 3
+   },
+   "serp_info": null,
+   "avg_backlinks_info": {
+    "se_type": "google",
+    "backlinks": 28.5,
+    "dofollow": 24,
+    "referring_pages": 26.5,
+    "referring_domains": 22.2,
+    "referring_main_domains": 18.6,
+    "rank": 54.4,
+    "main_domain_rank": 261.8,
+    "last_updated_time": "2026-06-18 13:01:57 +00:00"
+   },
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "transactional",
+    "foreign_intent": null,
+    "last_updated_time": "2026-04-24 22:14:20 +00:00"
+   }
+  }
+ ]
+}

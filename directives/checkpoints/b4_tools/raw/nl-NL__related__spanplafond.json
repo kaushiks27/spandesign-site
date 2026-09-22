@@ -1,0 +1,1265 @@
+{
+ "_pulled_at": "2026-09-22T12:32:16+00:00",
+ "_endpoint": "dataforseo_labs/google/related_keywords/live",
+ "_market": "nl-NL",
+ "_seed": "spanplafond",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01308,
+ "_items_returned": 9,
+ "_total_count": 9,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 04:44:35 +00:00",
+     "competition": 0.54,
+     "competition_level": "MEDIUM",
+     "cpc": 3.08,
+     "search_volume": 6600,
+     "low_top_of_page_bid": 0.67,
+     "high_top_of_page_bid": 2.99,
+     "categories": [
+      10004,
+      10004,
+      10009,
+      10282,
+      10404,
+      13797,
+      13804,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 8100
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 5400
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 5400
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 5400
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 5400
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 8100
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 8100
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 8100
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 6600
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 8100
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 9900
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 6600
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 50,
+      "quarterly": 50,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 4,
+     "detected_language": "fr",
+     "is_another_language": true
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=spanplafond&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "people_also_ask",
+      "video",
+      "local_pack",
+      "short_videos",
+      "related_searches",
+      "knowledge_graph",
+      "images"
+     ],
+     "se_results_count": 132,
+     "last_updated_time": "2026-07-13 10:28:40 +00:00",
+     "previous_updated_time": "2026-05-15 18:24:07 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 27.2,
+     "dofollow": 22.5,
+     "referring_pages": 23.8,
+     "referring_domains": 3.8,
+     "referring_main_domains": 3.7,
+     "rank": 100.8,
+     "main_domain_rank": 253.6,
+     "last_updated_time": "2026-07-13 10:28:41 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-30 02:02:50 +00:00"
+    }
+   },
+   "depth": 0,
+   "related_keywords": [
+    "spanplafond kosten",
+    "spanplafond nadelen",
+    "spanplafond badkamer",
+    "spanplafond hornbach",
+    "spanplafond zelf plaatsen",
+    "spanplafond wat is dat",
+    "spanplafond plameco",
+    "spanplafond materiaal"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond kosten",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 00:31:02 +00:00",
+     "competition": 0.48,
+     "competition_level": "MEDIUM",
+     "cpc": 2.58,
+     "search_volume": 1600,
+     "low_top_of_page_bid": 0.52,
+     "high_top_of_page_bid": 2.24,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 1900
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 1900
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 1600
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 1600
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 1300
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 1600
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 2400
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 1600
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 90,
+      "quarterly": 90,
+      "yearly": 19
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "de",
+     "is_another_language": true
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=spanplafond%20kosten&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask",
+      "related_searches",
+      "images"
+     ],
+     "se_results_count": 105,
+     "last_updated_time": "2026-08-25 23:36:04 +00:00",
+     "previous_updated_time": "2026-06-04 16:00:51 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 11.9,
+     "dofollow": 10.7,
+     "referring_pages": 10.8,
+     "referring_domains": 0.9,
+     "referring_main_domains": 0.9,
+     "rank": 63.5,
+     "main_domain_rank": 258.1,
+     "last_updated_time": "2026-08-25 23:36:05 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "commercial",
+     "foreign_intent": [
+      "informational"
+     ],
+     "last_updated_time": "2026-04-29 23:47:49 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "spanplafond kosten per m2",
+    "spanplafond kosten zelf maken",
+    "kosten spanplafond met spotjes",
+    "spanplafond hornbach",
+    "kosten spanplafond badkamer",
+    "spanplafond nadelen",
+    "kosten plameco spanplafond",
+    "spanplafond met verlichting"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond badkamer",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 05:49:42 +00:00",
+     "competition": 0.57,
+     "competition_level": "MEDIUM",
+     "cpc": 3.06,
+     "search_volume": 880,
+     "low_top_of_page_bid": 0.71,
+     "high_top_of_page_bid": 2.97,
+     "categories": [
+      10009,
+      10404
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 720
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 590
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 590
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 720
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 720
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 880
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 1000
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 880
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 1000
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 1300
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 1000
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 22,
+      "quarterly": 22,
+      "yearly": -18
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "fr",
+     "is_another_language": true
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=spanplafond%20badkamer&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "local_pack",
+      "people_also_ask",
+      "organic",
+      "people_also_search",
+      "popular_products",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 187,
+     "last_updated_time": "2026-07-15 21:15:37 +00:00",
+     "previous_updated_time": "2026-05-17 23:13:24 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 0.3,
+     "dofollow": 0.3,
+     "referring_pages": 0.3,
+     "referring_domains": 0.3,
+     "referring_main_domains": 0.3,
+     "rank": 29.1,
+     "main_domain_rank": 300.6,
+     "last_updated_time": "2026-07-15 21:15:37 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-28 21:55:41 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "spanplafond badkamer kosten",
+    "spanplafond badkamer zelf maken",
+    "spanplafond badkamer hornbach",
+    "spanplafond badkamer met verlichting",
+    "spanplafond badkamer schimmel",
+    "spanplafond badkamer kosten per m2",
+    "badkamer plafond",
+    "kosten spanplafond"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond nadelen",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-14 22:39:29 +00:00",
+     "competition": 0.2,
+     "competition_level": "LOW",
+     "cpc": 1.26,
+     "search_volume": 480,
+     "low_top_of_page_bid": 0.34,
+     "high_top_of_page_bid": 1.26,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 880
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 390
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 390
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 590
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 480
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 390
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 480
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 720
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 390
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 126,
+      "quarterly": 126,
+      "yearly": 126
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "fr",
+     "is_another_language": true
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=spanplafond%20nadelen&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask",
+      "video",
+      "related_searches",
+      "images"
+     ],
+     "se_results_count": 2030,
+     "last_updated_time": "2026-04-28 03:09:35 +00:00",
+     "previous_updated_time": "2026-02-25 20:40:19 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 20.9,
+     "dofollow": 20.1,
+     "referring_pages": 20.1,
+     "referring_domains": 0.3,
+     "referring_main_domains": 0.3,
+     "rank": 37.9,
+     "main_domain_rank": 304.7,
+     "last_updated_time": "2026-04-28 03:09:36 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 21:46:27 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "spanplafond ervaringen",
+    "spanplafond voordelen",
+    "spanplafond kosten",
+    "spanplafond badkamer",
+    "spanplafond gamma",
+    "spanplafond praxis",
+    "spanplafond hornbach",
+    "wat is een spanplafond"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond hornbach",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-13 13:12:44 +00:00",
+     "competition": 0.95,
+     "competition_level": "HIGH",
+     "cpc": 0.66,
+     "search_volume": 260,
+     "low_top_of_page_bid": 0.61,
+     "high_top_of_page_bid": 2.07,
+     "categories": [
+      10004,
+      13804
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 210
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 170
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 110
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 210
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 320
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 260
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 320
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 480
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 390
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 24,
+      "quarterly": 91,
+      "yearly": -46
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "fr",
+     "is_another_language": true
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=spanplafond%20hornbach&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "images",
+      "people_also_ask",
+      "related_searches"
+     ],
+     "se_results_count": 172,
+     "last_updated_time": "2026-09-05 12:44:00 +00:00",
+     "previous_updated_time": "2026-07-20 00:30:52 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 3.4,
+     "dofollow": 2.7,
+     "referring_pages": 3.1,
+     "referring_domains": 2.2,
+     "referring_main_domains": 2.2,
+     "rank": 43.2,
+     "main_domain_rank": 466.8,
+     "last_updated_time": "2026-09-05 12:44:02 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "navigational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-28 22:04:31 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "plafondplaten hornbach",
+    "kunststof plafond badkamer hornbach",
+    "hornbach plafondplaten badkamer",
+    "kunststof plafond hornbach",
+    "plafondplaten 60x60 hornbach",
+    "hornbach plafondplaten buiten",
+    "plafondplaten 60x120 hornbach",
+    "coverboard plafondplaat stucco wit 1290 x 620 x 10 mm"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond zelf plaatsen",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-17 11:15:00 +00:00",
+     "competition": 0.37,
+     "competition_level": "MEDIUM",
+     "cpc": 1.13,
+     "search_volume": 210,
+     "low_top_of_page_bid": 0.25,
+     "high_top_of_page_bid": 1.57,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 210
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 170
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 170
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 260
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 320
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 210
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 320
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 260
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 210
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 50,
+      "quarterly": 50,
+      "yearly": 24
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "zelf spanplafond plaatsen",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=spanplafond%20zelf%20plaatsen&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "video",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 101,
+     "last_updated_time": "2026-09-08 08:07:58 +00:00",
+     "previous_updated_time": "2026-07-27 13:42:45 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 0.5,
+     "dofollow": 0.5,
+     "referring_pages": 0.5,
+     "referring_domains": 0.5,
+     "referring_main_domains": 0.5,
+     "rank": 7.5,
+     "main_domain_rank": 171,
+     "last_updated_time": "2026-09-08 08:08:00 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": [
+      "commercial",
+      "informational"
+     ],
+     "last_updated_time": "2026-04-29 22:37:11 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "cando spanplafond",
+    "spanplafond hornbach",
+    "spanplafond kopen",
+    "cando spanplafond kopen",
+    "spanplafond gamma",
+    "spanplafond praxis",
+    "dhz spanplafond",
+    "spanplafond kosten"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond plameco",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 11:05:46 +00:00",
+     "competition": 0.35,
+     "competition_level": "MEDIUM",
+     "cpc": 1.43,
+     "search_volume": 50,
+     "low_top_of_page_bid": 0.53,
+     "high_top_of_page_bid": 2.18,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 40
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 30
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 67,
+      "quarterly": 67,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "plameco spanplafond",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 17,
+     "detected_language": "fr",
+     "is_another_language": true
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=spanplafond%20plameco&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "local_pack",
+      "people_also_ask",
+      "people_also_search",
+      "images",
+      "related_searches",
+      "google_reviews"
+     ],
+     "se_results_count": 3230,
+     "last_updated_time": "2026-01-30 15:09:15 +00:00",
+     "previous_updated_time": "2025-12-20 12:55:08 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 257.8,
+     "dofollow": 141.4,
+     "referring_pages": 147.2,
+     "referring_domains": 22.3,
+     "referring_main_domains": 19.5,
+     "rank": 132.5,
+     "main_domain_rank": 390.8,
+     "last_updated_time": "2026-01-30 15:09:16 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-30 02:02:50 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "spanplafond kosten",
+    "plameco dealers",
+    "plameco klachten",
+    "spanplafond hornbach",
+    "spanplafond badkamer",
+    "wat is een spanplafond",
+    "spanplafond showroom",
+    "spanplafond keuken"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond wat is dat",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 07:35:11 +00:00",
+     "competition": 0.17,
+     "competition_level": "LOW",
+     "cpc": 7.18,
+     "search_volume": 20,
+     "low_top_of_page_bid": 0.12,
+     "high_top_of_page_bid": 1.2,
+     "categories": [
+      10004,
+      10282,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 30
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 10
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 67,
+      "quarterly": 150,
+      "yearly": 150
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": null,
+     "detected_language": "nds",
+     "is_another_language": true
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-28 22:21:38 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond materiaal",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-12 23:56:45 +00:00",
+     "competition": 0.65,
+     "competition_level": "MEDIUM",
+     "cpc": 0.87,
+     "search_volume": 20,
+     "low_top_of_page_bid": 0.31,
+     "high_top_of_page_bid": 1.7,
+     "categories": [
+      10009,
+      10404
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 50
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 30
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 20
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 100,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": null,
+     "detected_language": "af",
+     "is_another_language": true
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 21:00:19 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  }
+ ]
+}

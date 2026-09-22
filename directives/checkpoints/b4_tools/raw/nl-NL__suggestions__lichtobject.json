@@ -1,0 +1,352 @@
+{
+ "_pulled_at": "2026-09-22T12:32:21+00:00",
+ "_endpoint": "dataforseo_labs/google/keyword_suggestions/live",
+ "_market": "nl-NL",
+ "_seed": "lichtobject",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01236,
+ "_items_returned": 3,
+ "_total_count": 3,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword": "lichtobject",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-15 08:50:04 +00:00",
+    "competition": 0.77,
+    "competition_level": "HIGH",
+    "cpc": 0.69,
+    "search_volume": 30,
+    "low_top_of_page_bid": null,
+    "high_top_of_page_bid": null,
+    "categories": [
+     10004,
+     10282,
+     11293
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 8,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 30
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 50
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 20
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 40
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": -50,
+     "quarterly": -50,
+     "yearly": -50
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": "text_processing",
+    "keyword_difficulty": 0,
+    "detected_language": "en",
+    "is_another_language": true,
+    "words_count": 1
+   },
+   "serp_info": null,
+   "avg_backlinks_info": {
+    "se_type": "google",
+    "backlinks": 0.8,
+    "dofollow": 0.8,
+    "referring_pages": 0.8,
+    "referring_domains": 0.6,
+    "referring_main_domains": 0.6,
+    "rank": 6.2,
+    "main_domain_rank": 276,
+    "last_updated_time": "2024-02-15 01:34:31 +00:00"
+   },
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "transactional",
+    "foreign_intent": [
+     "informational"
+    ],
+    "last_updated_time": "2026-04-28 19:53:44 +00:00"
+   }
+  },
+  {
+   "se_type": "google",
+   "keyword": "lichtobject wand",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-17 05:10:18 +00:00",
+    "competition": 1,
+    "competition_level": "HIGH",
+    "cpc": 0.62,
+    "search_volume": 10,
+    "low_top_of_page_bid": null,
+    "high_top_of_page_bid": null,
+    "categories": [
+     10004,
+     10282,
+     11293
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 8,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 10
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 10
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 10
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 0,
+     "quarterly": 0,
+     "yearly": -50
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": null,
+    "keyword_difficulty": null,
+    "detected_language": "en",
+    "is_another_language": true,
+    "words_count": 2
+   },
+   "serp_info": null,
+   "avg_backlinks_info": null,
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "transactional",
+    "foreign_intent": null,
+    "last_updated_time": "2026-04-28 19:53:44 +00:00"
+   }
+  },
+  {
+   "se_type": "google",
+   "keyword": "ber mengels lichtobject",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-17 07:25:24 +00:00",
+    "competition": null,
+    "competition_level": null,
+    "cpc": null,
+    "search_volume": 0,
+    "low_top_of_page_bid": null,
+    "high_top_of_page_bid": null,
+    "categories": [
+     10004,
+     10282,
+     11293
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 8,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 0
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 0,
+     "quarterly": 0,
+     "yearly": 0
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": null,
+    "keyword_difficulty": null,
+    "detected_language": "fr",
+    "is_another_language": true,
+    "words_count": 3
+   },
+   "serp_info": null,
+   "avg_backlinks_info": null,
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "informational",
+    "foreign_intent": [
+     "navigational",
+     "transactional"
+    ],
+    "last_updated_time": "2026-04-29 02:22:31 +00:00"
+   }
+  }
+ ]
+}

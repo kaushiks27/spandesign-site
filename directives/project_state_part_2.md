@@ -4,6 +4,23 @@
 > CLAUDE.md principle 15: the session that supersedes an entry moves it here in the same session.
 
 
+## v1.1 — batch 4 B4-0 done (22-09-2026), superseded by B4-1 the same day
+
+### State at the time
+
+- **Version:** v1.1 deployed. Batch 4 slicing plan LOCKED 22-09-2026. B4-0 done the same day.
+- **B4-0: all six proofs green.** `prove_dataforseo.py` exit 0 in one run: Keywords Data, Labs,
+  On-Page instant, On-Page crawl (10 pages of spandesign.nl, onpage_score 92.98) and Backlinks.
+  OpenAI `gpt-5.5` and Gemini `gemini-3.1-pro-preview` both answered a real prompt. Account
+  verification (known issue #16) resolved by Kaushik the same day.
+  See [`checkpoints/b4_0_gate2_checkpoint.md`](checkpoints/b4_0_gate2_checkpoint.md).
+- **Spend at the time: USD 0.2675 of the USD 50 batch cap**, all inside B4-0's USD 2.00 slice cap.
+- **First real numbers.** `spanplafond` 6600/mo, `akoestisch plafond` 1600/mo in the Netherlands.
+  `spanplafond zwembad`, one of the six queries locked at P-1, returned a null volume.
+  **B4-1 confirmed it, and found three more of the six are also null.**
+- **B4-1 must not use Labs `keyword_ideas`.** Seeded with `spanplafond` it returned a DIY chain's
+  product range. Superseded: B4-1 used `keyword_suggestions` and `related_keywords` as instructed.
+
 ## v0.8 — batch 3 P-1 shipped (02-09-2026), superseded by P-2 the same day
 
 ### State at the time

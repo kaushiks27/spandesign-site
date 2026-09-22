@@ -38,7 +38,7 @@ LEDGER = HERE / "spend_ledger.jsonl"
 # B4-L24: the batch is funded with USD 50.
 BATCH_CAP_USD = 50.00
 # B4-A37: B4-0's own share, enforced in code, not in intent.
-SLICE_CAPS_USD = {"B4-0": 2.00}
+SLICE_CAPS_USD = {"B4-0": 2.00, "B4-1": 6.00}
 
 MEASURED = "measured"
 ESTIMATED = "estimated"

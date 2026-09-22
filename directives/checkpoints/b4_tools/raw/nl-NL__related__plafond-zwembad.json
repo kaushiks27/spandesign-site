@@ -1,0 +1,125 @@
+{
+ "_pulled_at": "2026-09-22T12:32:23+00:00",
+ "_endpoint": "dataforseo_labs/google/related_keywords/live",
+ "_market": "nl-NL",
+ "_seed": "plafond zwembad",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01212,
+ "_items_returned": 1,
+ "_total_count": 1,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "plafond zwembad",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-13 09:54:42 +00:00",
+     "competition": 0.27,
+     "competition_level": "LOW",
+     "cpc": 8.64,
+     "search_volume": 30,
+     "low_top_of_page_bid": null,
+     "high_top_of_page_bid": null,
+     "categories": [
+      10009,
+      10406,
+      11538
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 170
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "zwembad plafond",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 18:09:28 +00:00"
+    }
+   },
+   "depth": 0,
+   "related_keywords": null
+  }
+ ]
+}

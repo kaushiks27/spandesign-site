@@ -1,0 +1,350 @@
+{
+ "_pulled_at": "2026-09-22T12:32:26+00:00",
+ "_endpoint": "dataforseo_labs/google/keyword_suggestions/live",
+ "_market": "nl-NL",
+ "_seed": "plafond hotel",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01236,
+ "_items_returned": 3,
+ "_total_count": 3,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword": "slaapkamer lamp plafond hotel chique",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-16 18:51:02 +00:00",
+    "competition": 1,
+    "competition_level": "HIGH",
+    "cpc": 2.38,
+    "search_volume": 40,
+    "low_top_of_page_bid": 0.29,
+    "high_top_of_page_bid": 1.01,
+    "categories": [
+     10009,
+     10009,
+     10419,
+     10419,
+     11587,
+     11587,
+     12820,
+     12820,
+     13264
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 8,
+      "search_volume": 70
+     },
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 40
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 50
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 40
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 50
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 50
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 40
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 40
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 40
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 75,
+     "quarterly": 40,
+     "yearly": null
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": null,
+    "keyword_difficulty": null,
+    "detected_language": "fr",
+    "is_another_language": true,
+    "words_count": 5
+   },
+   "serp_info": null,
+   "avg_backlinks_info": null,
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "informational",
+    "foreign_intent": null,
+    "last_updated_time": "2026-05-08 02:17:20 +00:00"
+   }
+  },
+  {
+   "se_type": "google",
+   "keyword": "hotel chique plafond",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-04 04:39:45 +00:00",
+    "competition": null,
+    "competition_level": null,
+    "cpc": null,
+    "search_volume": null,
+    "low_top_of_page_bid": null,
+    "high_top_of_page_bid": null,
+    "categories": [
+     10017,
+     10142,
+     10151,
+     10769,
+     12067
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 8,
+      "search_volume": 0
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 0,
+     "quarterly": 0,
+     "yearly": 0
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": null,
+    "keyword_difficulty": null,
+    "detected_language": "fr",
+    "is_another_language": true,
+    "words_count": 3
+   },
+   "serp_info": null,
+   "avg_backlinks_info": null,
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "commercial",
+    "foreign_intent": null,
+    "last_updated_time": "2026-09-04 04:41:03 +00:00"
+   }
+  },
+  {
+   "se_type": "google",
+   "keyword": "hotel chique lamp plafond",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-04 07:22:14 +00:00",
+    "competition": null,
+    "competition_level": null,
+    "cpc": null,
+    "search_volume": null,
+    "low_top_of_page_bid": null,
+    "high_top_of_page_bid": null,
+    "categories": [
+     10009,
+     10419,
+     11587,
+     12820,
+     13264
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 8,
+      "search_volume": 0
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 0,
+     "quarterly": 0,
+     "yearly": 0
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": null,
+    "keyword_difficulty": null,
+    "detected_language": "fr",
+    "is_another_language": true,
+    "words_count": 4
+   },
+   "serp_info": null,
+   "avg_backlinks_info": null,
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "informational",
+    "foreign_intent": [
+     "navigational",
+     "commercial"
+    ],
+    "last_updated_time": "2026-09-04 07:23:24 +00:00"
+   }
+  }
+ ]
+}

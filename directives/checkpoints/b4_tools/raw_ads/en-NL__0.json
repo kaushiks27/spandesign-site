@@ -1,0 +1,3250 @@
+{
+ "_pulled_at": "2026-09-22T12:37:01+00:00",
+ "_endpoint": "keywords_data/google_ads/search_volume/live",
+ "_location": "Netherlands",
+ "_language": "en",
+ "_tag": "en-NL",
+ "_requested": 57,
+ "_returned": 57,
+ "_cost_usd": 0.09,
+ "items": [
+  {
+   "keyword": "stretch ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 82,
+   "search_volume": 110,
+   "low_top_of_page_bid": 0.88,
+   "high_top_of_page_bid": 3.27,
+   "cpc": 2.19,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 110
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 140
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 110
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceilings",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 82,
+   "search_volume": 110,
+   "low_top_of_page_bid": 0.88,
+   "high_top_of_page_bid": 3.27,
+   "cpc": 2.19,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 110
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 140
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 110
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 40,
+   "low_top_of_page_bid": 1.41,
+   "high_top_of_page_bid": 6.12,
+   "cpc": 4,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 40
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceilings",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 40,
+   "low_top_of_page_bid": 1.41,
+   "high_top_of_page_bid": 6.12,
+   "cpc": 4,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 40
+    }
+   ]
+  },
+  {
+   "keyword": "stretched wall",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretched walls",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "light object",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "MEDIUM",
+   "competition_index": 41,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "luminous ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 0.81,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "backlit ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "MEDIUM",
+   "competition_index": 57,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "printed ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "tensioned ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 14,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "membrane ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "fabric ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 93,
+   "search_volume": 20,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 30
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic panels",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 3600,
+   "low_top_of_page_bid": 0.65,
+   "high_top_of_page_bid": 2.52,
+   "cpc": 1.24,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 2900
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 2400
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 2900
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 2900
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 2900
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 3600
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 3600
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 4400
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 3600
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 4400
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 4400
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 3600
+    }
+   ]
+  },
+  {
+   "keyword": "sound absorbing ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling swimming pool",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 0,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling swimming pool",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "swimming pool ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 0,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "pool ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 0,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling office",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 0,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling office",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "office ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 99,
+   "search_volume": 30,
+   "low_top_of_page_bid": 3.02,
+   "high_top_of_page_bid": 11.52,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 20
+    }
+   ]
+  },
+  {
+   "keyword": "office acoustics",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic panels office",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 20,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 0.27,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling school",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "stretch ceiling school",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "school ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "classroom acoustics",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling classroom",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "stretch ceiling hotel",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "acoustic ceiling hotel",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "hotel ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 0,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling restaurant",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "restaurant acoustics",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling museum",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "acoustic ceiling museum",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "museum ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 21,
+   "search_volume": 40,
+   "low_top_of_page_bid": 0.32,
+   "high_top_of_page_bid": 1.45,
+   "cpc": 0.57,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 30
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling hospital",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "acoustic ceiling hospital",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "hospital ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 0,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "healthcare acoustics",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 0,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling cost",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "MEDIUM",
+   "competition_index": 57,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 0.85,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling price",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "MEDIUM",
+   "competition_index": 57,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 0.85,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling installation",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 80,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 2.47,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling installer",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 80,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 2.47,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling supplier",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling company",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling cost",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling price",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling supplier",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 0,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "acoustic ceiling installation",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "reverberation time",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 2,
+   "search_volume": 30,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 30
+    }
+   ]
+  },
+  {
+   "keyword": "sound absorption ceiling",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "stretch ceiling netherlands",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "acoustic ceiling netherlands",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "stretch ceiling belgium",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "acoustic ceiling belgium",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "en",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "_pulled_at": "2026-09-22T12:38:22+00:00",
+ "_endpoint": "dataforseo_labs/google/keyword_suggestions/live",
+ "_market": "nl-NL",
+ "_seed": "geluidsdemping kantoor",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01224,
+ "_items_returned": 2,
+ "_total_count": 2,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword": "geluidsdemping kantoor",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-15 18:04:03 +00:00",
+    "competition": 0.62,
+    "competition_level": "MEDIUM",
+    "cpc": 12.12,
+    "search_volume": 50,
+    "low_top_of_page_bid": 3.82,
+    "high_top_of_page_bid": 10.49,
+    "categories": [
+     10004,
+     10306,
+     11390,
+     13464
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 8,
+      "search_volume": 30
+     },
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 30
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 30
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 30
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 70
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 40
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 50
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 30
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 70
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 170
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 50,
+     "quarterly": 0,
+     "yearly": -57
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": "text_processing",
+    "keyword_difficulty": 0,
+    "detected_language": "nl",
+    "is_another_language": false,
+    "words_count": 2
+   },
+   "serp_info": null,
+   "avg_backlinks_info": {
+    "se_type": "google",
+    "backlinks": 4.9,
+    "dofollow": 2.5,
+    "referring_pages": 2.5,
+    "referring_domains": 1.2,
+    "referring_main_domains": 1.2,
+    "rank": 12.7,
+    "main_domain_rank": 317.1,
+    "last_updated_time": "2025-12-09 19:08:00 +00:00"
+   },
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "transactional",
+    "foreign_intent": null,
+    "last_updated_time": "2026-04-27 20:21:47 +00:00"
+   }
+  },
+  {
+   "se_type": "google",
+   "keyword": "geluidsdemping op kantoor",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-04 12:32:11 +00:00",
+    "competition": null,
+    "competition_level": null,
+    "cpc": null,
+    "search_volume": null,
+    "low_top_of_page_bid": null,
+    "high_top_of_page_bid": null,
+    "categories": [
+     10004,
+     10276,
+     10306,
+     11390,
+     13464
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 0
+     },
+     {
+      "year": 2025,
+      "month": 8,
+      "search_volume": 0
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 0,
+     "quarterly": 0,
+     "yearly": 0
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": "geluidsdemping kantoor",
+    "synonym_clustering_algorithm": "text_processing",
+    "keyword_difficulty": null,
+    "detected_language": "nl",
+    "is_another_language": false,
+    "words_count": 3
+   },
+   "serp_info": null,
+   "avg_backlinks_info": null,
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "informational",
+    "foreign_intent": [
+     "commercial"
+    ],
+    "last_updated_time": "2026-09-04 12:34:14 +00:00"
+   }
+  }
+ ]
+}

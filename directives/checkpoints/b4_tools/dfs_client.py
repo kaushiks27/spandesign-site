@@ -91,12 +91,20 @@ def unwrap(resp, *, endpoint: str, require: str | None = None) -> tuple[list, fl
 
 
 def paid_call(fn, *, endpoint: str, api_name: str, est_usd: float,
-              require: str | None = None, note: str = ""):
-    """Reserve against the cap, call, unwrap, record the cost DataForSEO reported."""
-    ledger.reserve(SLICE, est_usd)
+              require: str | None = None, note: str = "",
+              slice_id: str | None = None):
+    """Reserve against the cap, call, unwrap, record the cost DataForSEO reported.
+
+    `slice_id` names the slice the spend belongs to, and therefore WHICH CAP is
+    enforced. It defaulted to B4-0 when this module was written for one slice; a
+    caller in another slice then silently billed its calls to B4-0's cap, which
+    is both the wrong ledger row and the wrong ceiling. Callers pass their own.
+    """
+    sid = slice_id or SLICE
+    ledger.reserve(sid, est_usd)
     resp = fn()
     result, cost = unwrap(resp, endpoint=endpoint, require=require)
-    ledger.record(SLICE, api_name, endpoint, cost, ledger.MEASURED, note,
+    ledger.record(sid, api_name, endpoint, cost, ledger.MEASURED, note,
                   rows=len(result))
     return result, cost
 
@@ -164,3 +172,49 @@ def raw(path: str, payload: list | None = None, *, attempts: int = 8,
                       "account verification still propagating, retrying")
             time.sleep(backoff_s)
     raise NotProven(f"{path}: {last}")
+
+
+def unwrap_dict(env: dict, *, endpoint: str, require: str | None = None) -> tuple[list, float]:
+    """`unwrap()` for the raw/JSON path: same three checks, on plain dicts.
+
+    The typed client parses responses into pydantic models whose numeric types are
+    sometimes wrong (L36: `onpage_score` typed int, API returns 92.98). Keyword
+    results carry far more numeric fields than On-Page does, so the harvest reads
+    plain JSON instead and this is where its envelope, task and result are checked.
+    Identical bar to `unwrap()`: rows exist AND carry the field the caller asked for.
+    """
+    env_status = env.get("status_code")
+    if env_status != 20000:
+        raise NotProven(
+            f"{endpoint}: envelope status {env_status} {env.get('status_message', '')}"
+        )
+    cost = float(env.get("cost") or 0.0)
+    tasks = env.get("tasks") or []
+    if not tasks:
+        raise NotProven(f"{endpoint}: envelope ok but no tasks")
+    task = tasks[0]
+    if task.get("status_code") != 20000:
+        raise NotProven(
+            f"{endpoint}: task status {task.get('status_code')} "
+            f"{task.get('status_message', '')}"
+        )
+    result = task.get("result") or []
+    if not result:
+        raise NotProven(f"{endpoint}: task succeeded but result is empty")
+    if require is not None and result[0].get(require) is None:
+        raise NotProven(
+            f"{endpoint}: result rows carry no {require!r} - a shape we cannot call proven"
+        )
+    return result, cost
+
+
+def paid_raw(path: str, payload: list, *, api_name: str, est_usd: float,
+             require: str | None = None, note: str = "",
+             slice_id: str | None = None) -> tuple[list, float]:
+    """`paid_call()` over the raw JSON path: reserve, POST, unwrap_dict, record."""
+    sid = slice_id or SLICE
+    ledger.reserve(sid, est_usd)
+    env = raw(path, payload)
+    result, cost = unwrap_dict(env, endpoint=path, require=require)
+    ledger.record(sid, api_name, path, cost, ledger.MEASURED, note, rows=len(result))
+    return result, cost

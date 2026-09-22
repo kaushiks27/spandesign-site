@@ -1,0 +1,3836 @@
+{
+ "_pulled_at": "2026-09-22T12:39:02+00:00",
+ "_endpoint": "keywords_data/google_ads/search_volume/live",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_tag": "nl-NL",
+ "_requested": 64,
+ "_returned": 64,
+ "_cost_usd": 0.09,
+ "items": [
+  {
+   "keyword": "akoestische panelen",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 22200,
+   "low_top_of_page_bid": 0.71,
+   "high_top_of_page_bid": 2.64,
+   "cpc": 1.6,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 18100
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 14800
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 14800
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 18100
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 18100
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 22200
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 22200
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 33100
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 27100
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 33100
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 33100
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 27100
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische wandpanelen",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 22200,
+   "low_top_of_page_bid": 0.68,
+   "high_top_of_page_bid": 2.48,
+   "cpc": 1.77,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 14800
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 14800
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 12100
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 14800
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 14800
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 22200
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 22200
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 27100
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 22200
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 27100
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 27100
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 22200
+    }
+   ]
+  },
+  {
+   "keyword": "oplossing akoestiek",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 99,
+   "search_volume": 320,
+   "low_top_of_page_bid": 0.9,
+   "high_top_of_page_bid": 4.03,
+   "cpc": 2.16,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 140
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 210
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 170
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 170
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 210
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 1600
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek horeca",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 83,
+   "search_volume": 50,
+   "low_top_of_page_bid": 3.26,
+   "high_top_of_page_bid": 12.73,
+   "cpc": 20.4,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 260
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische schutting",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 40,
+   "low_top_of_page_bid": 0.37,
+   "high_top_of_page_bid": 1.3,
+   "cpc": 0.5,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 30
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische producten",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 91,
+   "search_volume": 30,
+   "low_top_of_page_bid": 0.75,
+   "high_top_of_page_bid": 5.21,
+   "cpc": 11.69,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 110
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische apparatuur",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "decoratieve geluidsisolatie",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": 0.67,
+   "high_top_of_page_bid": 1.5,
+   "cpc": 0.52,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek gorinchem",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "plafondpanelen akoestiek",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 1300,
+   "low_top_of_page_bid": 1.1,
+   "high_top_of_page_bid": 4.04,
+   "cpc": 2.98,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 880
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 720
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 880
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 880
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 1000
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 1300
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 1300
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 1600
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 1300
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 1600
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 1900
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 2900
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische wanden",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 590,
+   "low_top_of_page_bid": 0.84,
+   "high_top_of_page_bid": 3.33,
+   "cpc": 1.64,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 1600
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek platen",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 480,
+   "low_top_of_page_bid": 0.73,
+   "high_top_of_page_bid": 2.91,
+   "cpc": 1.42,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 590
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 1000
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 210,
+   "low_top_of_page_bid": 4.67,
+   "high_top_of_page_bid": 14.47,
+   "cpc": 31.74,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 210
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 1300
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek nl",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "MEDIUM",
+   "competition_index": 37,
+   "search_volume": 20,
+   "low_top_of_page_bid": 1.49,
+   "high_top_of_page_bid": 3.47,
+   "cpc": 4.83,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek verbeteren doe het zelf",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 0.76,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische panelen audio",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "geluidsabsorberend wandpaneel",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "akoestiek klaslokaal",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 20,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 110
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek restaurant",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 71,
+   "search_volume": 40,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 210
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek theater",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 86,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek ziekenhuis",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek zwembad",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 96,
+   "search_volume": 30,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 1.59,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 260
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische panelen kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 170,
+   "low_top_of_page_bid": 5.15,
+   "high_top_of_page_bid": 14.6,
+   "cpc": 9.39,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 110
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 140
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 210
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 720
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische scheidingswand kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 99,
+   "search_volume": 110,
+   "low_top_of_page_bid": 2.66,
+   "high_top_of_page_bid": 10.28,
+   "cpc": 6.13,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 140
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 110
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 320
+    }
+   ]
+  },
+  {
+   "keyword": "akoestisch scherm bureau",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 90,
+   "low_top_of_page_bid": 2.53,
+   "high_top_of_page_bid": 6.25,
+   "cpc": 3.14,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 390
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische scheidingswand ikea",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 40,
+   "low_top_of_page_bid": 1.02,
+   "high_top_of_page_bid": 2.18,
+   "cpc": 0.94,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "scheidingswand kantoor tweedehands",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 99,
+   "search_volume": 20,
+   "low_top_of_page_bid": 0.82,
+   "high_top_of_page_bid": 2.4,
+   "cpc": 0.96,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 20
+    }
+   ]
+  },
+  {
+   "keyword": "akoestisch scherm ikea",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "verrijdbare akoestische scheidingswand",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": 1.66,
+   "high_top_of_page_bid": 3.68,
+   "cpc": 2.64,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische scheidingswand maken",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 1.21,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestische scheidingswand gebruikt",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 1.71,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "geluids demping",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 480,
+   "low_top_of_page_bid": 0.77,
+   "high_top_of_page_bid": 3.02,
+   "cpc": 0.9,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 590
+    }
+   ]
+  },
+  {
+   "keyword": "geluiddempende materialen",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 390,
+   "low_top_of_page_bid": 0.64,
+   "high_top_of_page_bid": 1.8,
+   "cpc": 1,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 210
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 320
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 720
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek kantoor verbeteren",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 95,
+   "search_volume": 110,
+   "low_top_of_page_bid": 3.22,
+   "high_top_of_page_bid": 9.07,
+   "cpc": 5.71,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 590
+    }
+   ]
+  },
+  {
+   "keyword": "geluidsdemping woonkamer",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 90,
+   "low_top_of_page_bid": 0.65,
+   "high_top_of_page_bid": 1.36,
+   "cpc": 0.69,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 110
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 260
+    }
+   ]
+  },
+  {
+   "keyword": "geluidsabsorberende platen",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 90,
+   "low_top_of_page_bid": 0.73,
+   "high_top_of_page_bid": 2.17,
+   "cpc": 1.03,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 90
+    }
+   ]
+  },
+  {
+   "keyword": "geluidswerende wandpanelen",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 70,
+   "low_top_of_page_bid": 0.75,
+   "high_top_of_page_bid": 1.88,
+   "cpc": 1.78,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 170
+    }
+   ]
+  },
+  {
+   "keyword": "geluidsdemping kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "MEDIUM",
+   "competition_index": 62,
+   "search_volume": 50,
+   "low_top_of_page_bid": 3.82,
+   "high_top_of_page_bid": 10.49,
+   "cpc": 12.12,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 70
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 170
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek verbeteren horeca",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 96,
+   "search_volume": 30,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 58.32,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 170
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek oplossingen horeca",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek in horeca",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 71,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek op kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 210,
+   "low_top_of_page_bid": 4.67,
+   "high_top_of_page_bid": 14.47,
+   "cpc": 31.74,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 210
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 1300
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek verbeteren kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 140,
+   "low_top_of_page_bid": 1.74,
+   "high_top_of_page_bid": 11.49,
+   "cpc": 14.34,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 90
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 170
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 720
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek oplossingen kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 100,
+   "search_volume": 90,
+   "low_top_of_page_bid": 5.79,
+   "high_top_of_page_bid": 14.6,
+   "cpc": 7.12,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 110
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 50
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 590
+    }
+   ]
+  },
+  {
+   "keyword": "kantoor akoestiek",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 96,
+   "search_volume": 30,
+   "low_top_of_page_bid": 4.77,
+   "high_top_of_page_bid": 15,
+   "cpc": 5.48,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 50
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek verbeteren op kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 14,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "slechte akoestiek kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 29,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 0
+    }
+   ]
+  },
+  {
+   "keyword": "betere akoestiek kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "kantoor akoestiek verbeteren",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "akoestiek restaurant verbeteren",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 76,
+   "search_volume": 70,
+   "low_top_of_page_bid": 4.92,
+   "high_top_of_page_bid": 16.9,
+   "cpc": 14.11,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 480
+    }
+   ]
+  },
+  {
+   "keyword": "akoestiek verbeteren restaurant",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 76,
+   "search_volume": 70,
+   "low_top_of_page_bid": 4.92,
+   "high_top_of_page_bid": 16.9,
+   "cpc": 14.11,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 90
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 480
+    }
+   ]
+  },
+  {
+   "keyword": "restaurant akoestiek",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "HIGH",
+   "competition_index": 76,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": 21.4,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "geluidsdemping op kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "plafond zwembad akoestisch",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "spanplafond kantoor",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "akoestiek school",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "geluidsdemping school",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "plafond klaslokaal",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "akoestische panelen school",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "geluidsdemping restaurant",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "akoestiek museum",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "plafond theater",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": "LOW",
+   "competition_index": 0,
+   "search_volume": 10,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": [
+    {
+     "year": 2026,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 7,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 0
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 0
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 10
+    }
+   ]
+  },
+  {
+   "keyword": "geluidsdemping zorg",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  },
+  {
+   "keyword": "plafond ziekenhuis akoestisch",
+   "spell": null,
+   "location_code": 2528,
+   "language_code": "nl",
+   "search_partners": false,
+   "competition": null,
+   "competition_index": null,
+   "search_volume": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "cpc": null,
+   "monthly_searches": null
+  }
+ ]
+}

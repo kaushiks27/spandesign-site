@@ -1,0 +1,1197 @@
+{
+ "_pulled_at": "2026-09-22T12:38:21+00:00",
+ "_endpoint": "dataforseo_labs/google/related_keywords/live",
+ "_market": "nl-NL",
+ "_seed": "akoestiek kantoor",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01308,
+ "_items_returned": 9,
+ "_total_count": 9,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "plafondpanelen akoestiek",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-14 03:16:51 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 2.98,
+     "search_volume": 1300,
+     "low_top_of_page_bid": 1.1,
+     "high_top_of_page_bid": 4.04,
+     "categories": [
+      10004,
+      10004,
+      10282,
+      10306,
+      11390,
+      13464,
+      13797,
+      13867
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 880
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 720
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 880
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 880
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 1000
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 1300
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 1300
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 1600
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 1300
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 1600
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 1900
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 2900
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 22,
+      "quarterly": 0,
+      "yearly": -12
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestiek plafondpaneel",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=plafondpanelen%20akoestiek&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "people_also_ask",
+      "images",
+      "related_searches",
+      "local_pack"
+     ],
+     "se_results_count": 165,
+     "last_updated_time": "2026-07-14 18:38:26 +00:00",
+     "previous_updated_time": "2026-04-25 12:48:34 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 14.1,
+     "dofollow": 9.8,
+     "referring_pages": 12.3,
+     "referring_domains": 8.7,
+     "referring_main_domains": 5.6,
+     "rank": 46.2,
+     "main_domain_rank": 222.1,
+     "last_updated_time": "2026-07-14 18:38:31 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 18:29:02 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestische panelen plafond woonkamer",
+    "akoestische plafondpanelen wit",
+    "akoestische panelen plafond zelf maken",
+    "akoestische plafondpanelen hornbach",
+    "akoestisch plafond stucwerk",
+    "akoestische panelen hornbach",
+    "akoestische plafondplaten systeemplafond",
+    "wat kost een akoestisch plafond"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestische wanden",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-17 01:42:12 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 1.64,
+     "search_volume": 590,
+     "low_top_of_page_bid": 0.84,
+     "high_top_of_page_bid": 3.33,
+     "categories": [
+      10004,
+      13804
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 260
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 260
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 390
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 480
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 480
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 480
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 720
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 1600
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": -19,
+      "yearly": -33
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestische wand",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 7,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.nl/search?q=akoestische%20wanden&num=100&hl=nl&gl=NL&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 245000,
+     "last_updated_time": "2024-01-03 08:39:29 +00:00",
+     "previous_updated_time": "2023-11-30 20:58:48 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 50.5,
+     "dofollow": 38.1,
+     "referring_pages": 39.3,
+     "referring_domains": 16,
+     "referring_main_domains": 16,
+     "rank": 111.1,
+     "main_domain_rank": 281.2,
+     "last_updated_time": "2024-01-03 08:39:30 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": [
+      "transactional"
+     ],
+     "last_updated_time": "2026-04-29 00:46:52 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "ikea akoestische panelen",
+    "akoestische panelen hornbach",
+    "akoestische panelen gamma",
+    "akoestische panelen aanbieding",
+    "akoestische panelen vilt",
+    "akoestische panelen slaapkamer",
+    "geluidsabsorberende panelen",
+    "akoestische panelen: plafond woonkamer"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestiek platen",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-13 15:48:31 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 1.42,
+     "search_volume": 480,
+     "low_top_of_page_bid": 0.73,
+     "high_top_of_page_bid": 2.91,
+     "categories": [
+      10013,
+      10109,
+      10592
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 260
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 260
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 390
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 480
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 590
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 480
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 720
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 1000
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 23,
+      "quarterly": 23,
+      "yearly": -33
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": 27,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.nl/search?q=akoestiek%20platen&num=100&hl=nl&gl=NL&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "popular_products",
+      "organic",
+      "images",
+      "local_pack",
+      "related_searches",
+      "google_reviews"
+     ],
+     "se_results_count": 516000,
+     "last_updated_time": "2024-09-28 19:03:08 +00:00",
+     "previous_updated_time": "2024-08-18 23:22:25 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 1501.4,
+     "dofollow": 789.7,
+     "referring_pages": 789.9,
+     "referring_domains": 8,
+     "referring_main_domains": 7.4,
+     "rank": 86.4,
+     "main_domain_rank": 350.5,
+     "last_updated_time": "2024-09-28 19:03:08 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 00:09:17 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestische platen hornbach",
+    "akoestische panelen gamma",
+    "ikea akoestische panelen",
+    "akoestische panelen decoratief",
+    "akoestische wandpanelen",
+    "akoestische platen plafond",
+    "akoestische panelen: plafond woonkamer",
+    "akoestisch plafond"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestiek kantoor",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-13 08:36:55 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 31.74,
+     "search_volume": 210,
+     "low_top_of_page_bid": 4.67,
+     "high_top_of_page_bid": 14.47,
+     "categories": [
+      10013,
+      10109,
+      10592,
+      13537
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 170
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 210
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 260
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 1300
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": -80,
+      "quarterly": -89,
+      "yearly": -89
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestiek%20kantoor&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "local_pack",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 108,
+     "last_updated_time": "2026-09-10 19:59:36 +00:00",
+     "previous_updated_time": "2026-06-15 00:42:43 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 3.5,
+     "dofollow": 2.5,
+     "referring_pages": 2.5,
+     "referring_domains": 1.8,
+     "referring_main_domains": 1.8,
+     "rank": 40.9,
+     "main_domain_rank": 224.8,
+     "last_updated_time": "2026-09-10 19:59:36 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "navigational",
+     "foreign_intent": [
+      "informational",
+      "commercial"
+     ],
+     "last_updated_time": "2026-04-25 14:14:28 +00:00"
+    }
+   },
+   "depth": 0,
+   "related_keywords": [
+    "akoestiek platen",
+    "plafondpanelen akoestiek",
+    "akoestiek nl",
+    "akoestiek verbeteren doe het zelf",
+    "akoestische producten",
+    "akoestische wanden",
+    "akoestische panelen audio",
+    "geluidsabsorberend wandpaneel"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestische producten",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-15 23:08:30 +00:00",
+     "competition": 0.91,
+     "competition_level": "HIGH",
+     "cpc": 11.69,
+     "search_volume": 30,
+     "low_top_of_page_bid": 0.75,
+     "high_top_of_page_bid": 5.21,
+     "categories": [
+      10004,
+      13804
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 40
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 40
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 110
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": -50
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": [
+      "commercial"
+     ],
+     "last_updated_time": "2026-04-29 02:22:13 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestiek nl",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-17 01:31:23 +00:00",
+     "competition": 0.37,
+     "competition_level": "MEDIUM",
+     "cpc": 4.83,
+     "search_volume": 20,
+     "low_top_of_page_bid": 1.49,
+     "high_top_of_page_bid": 3.47,
+     "categories": [
+      10019,
+      10167,
+      10873,
+      12138
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 50
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 10
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 100
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestiek.nl",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": [
+      "navigational"
+     ],
+     "last_updated_time": "2026-04-29 00:30:30 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestiek verbeteren doe het zelf",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 14:20:05 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 0.76,
+     "search_volume": 10,
+     "low_top_of_page_bid": null,
+     "high_top_of_page_bid": null,
+     "categories": [
+      10004,
+      10306,
+      11390,
+      13464
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 10
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 20
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 10
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestiek verbeteren doe-het zelf",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 44,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.nl/search?q=akoestiek%20verbeteren%20doe%20het%20zelf&num=100&hl=nl&gl=NL&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "featured_snippet",
+      "people_also_ask",
+      "video",
+      "organic",
+      "related_searches"
+     ],
+     "se_results_count": 37100,
+     "last_updated_time": "2022-05-15 19:42:38 +00:00",
+     "previous_updated_time": "2022-03-14 23:26:29 +00:00"
+    },
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 05:52:48 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestiek verbeteren onder tafel",
+    "ikea akoestische panelen",
+    "zelf akoestische panelen maken",
+    "akoestische panelen gamma",
+    "akoestiek verbeteren keuken",
+    "akoestische schilderijen",
+    "akoestiek kinderkamer",
+    "akoestiek vide"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestische panelen audio",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-06-16 22:01:41 +00:00",
+     "competition": null,
+     "competition_level": null,
+     "cpc": null,
+     "search_volume": null,
+     "low_top_of_page_bid": null,
+     "high_top_of_page_bid": null,
+     "categories": [
+      10019,
+      10167,
+      10873,
+      12138
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 8,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 7,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 6,
+       "search_volume": 0
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 00:46:51 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "geluidsabsorberend wandpaneel",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-06-17 04:49:08 +00:00",
+     "competition": null,
+     "competition_level": null,
+     "cpc": null,
+     "search_volume": null,
+     "low_top_of_page_bid": null,
+     "high_top_of_page_bid": null,
+     "categories": [
+      10004,
+      10282,
+      11283,
+      13797
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 8,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 7,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 6,
+       "search_volume": 0
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "geluidsabsorberende wandpanelen",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 40,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": null,
+     "serp_item_types": null,
+     "se_results_count": null,
+     "last_updated_time": "0001-01-01 00:00:00 +00:00",
+     "previous_updated_time": null
+    },
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": [
+      "informational"
+     ],
+     "last_updated_time": "2026-05-06 10:07:28 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": null
+  }
+ ]
+}

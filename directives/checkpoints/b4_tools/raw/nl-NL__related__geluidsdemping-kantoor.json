@@ -1,0 +1,1329 @@
+{
+ "_pulled_at": "2026-09-22T12:38:23+00:00",
+ "_endpoint": "dataforseo_labs/google/related_keywords/live",
+ "_market": "nl-NL",
+ "_seed": "geluidsdemping kantoor",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01308,
+ "_items_returned": 9,
+ "_total_count": 9,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "geluids demping",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 23:46:03 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 0.9,
+     "search_volume": 480,
+     "low_top_of_page_bid": 0.77,
+     "high_top_of_page_bid": 3.02,
+     "categories": [
+      10004,
+      10004,
+      10306,
+      11390,
+      13464,
+      13804
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 260
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 390
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 390
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 480
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 480
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 480
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 590
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 590
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 23,
+      "quarterly": 0,
+      "yearly": -18
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "geluid demping",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 8,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=geluids%20demping&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "popular_products",
+      "people_also_ask",
+      "related_searches",
+      "images"
+     ],
+     "se_results_count": 186,
+     "last_updated_time": "2026-08-31 21:41:06 +00:00",
+     "previous_updated_time": "2026-07-18 07:27:15 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 142.2,
+     "dofollow": 135.4,
+     "referring_pages": 136.2,
+     "referring_domains": 6.8,
+     "referring_main_domains": 6.5,
+     "rank": 100.5,
+     "main_domain_rank": 277.4,
+     "last_updated_time": "2026-08-31 21:42:15 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-27 21:53:56 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "geluidsdemping woonkamer",
+    "geluid dempen gamma",
+    "geluidsdemping oordoppen",
+    "geluidsdemping muur",
+    "geluidsdemping hornbach",
+    "geluidsdemping panelen",
+    "geluidsdemping auto",
+    "geluid dempen in huis"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "geluiddempende materialen",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-17 07:29:36 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 1,
+     "search_volume": 390,
+     "low_top_of_page_bid": 0.64,
+     "high_top_of_page_bid": 1.8,
+     "categories": [
+      10004,
+      10282,
+      11283,
+      13797
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 260
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 210
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 390
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 320
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 480
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 320
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 390
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 480
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 720
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 23,
+      "quarterly": 52,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": 4,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=geluiddempende%20materialen&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "popular_products",
+      "people_also_ask",
+      "organic",
+      "local_pack",
+      "related_searches",
+      "google_reviews"
+     ],
+     "se_results_count": 128000,
+     "last_updated_time": "2025-10-16 04:57:34 +00:00",
+     "previous_updated_time": "2025-10-16 02:41:22 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 19.1,
+     "dofollow": 11.3,
+     "referring_pages": 12.3,
+     "referring_domains": 6.4,
+     "referring_main_domains": 6.4,
+     "rank": 84.8,
+     "main_domain_rank": 280.1,
+     "last_updated_time": "2025-10-16 04:58:57 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": [
+      "commercial"
+     ],
+     "last_updated_time": "2026-04-27 21:22:05 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "geluidsabsorberende materialen woonkamer",
+    "geluidsabsorberend materiaal buiten",
+    "geluidsabsorberend materiaal gamma",
+    "geluiddempend materiaal praxis",
+    "akoestische panelen",
+    "geluidsabsorberend materiaal onder tafel",
+    "geluiddempend materiaal hornbach",
+    "akoestische platen hornbach"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestische panelen kantoor",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 00:32:28 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 9.39,
+     "search_volume": 170,
+     "low_top_of_page_bid": 5.15,
+     "high_top_of_page_bid": 14.6,
+     "categories": [
+      10004,
+      10306,
+      11390,
+      13464
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 110
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 170
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 210
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 720
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 40,
+      "quarterly": -22,
+      "yearly": -22
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestische%20panelen%20kantoor&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "popular_products",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 182,
+     "last_updated_time": "2026-06-18 13:01:56 +00:00",
+     "previous_updated_time": "2026-04-16 17:57:12 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 28.5,
+     "dofollow": 24,
+     "referring_pages": 26.5,
+     "referring_domains": 22.2,
+     "referring_main_domains": 18.6,
+     "rank": 54.4,
+     "main_domain_rank": 261.8,
+     "last_updated_time": "2026-06-18 13:01:57 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-24 22:14:20 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestisch scherm ikea",
+    "akoestische scheidingswand kantoor",
+    "verrijdbare akoestische scheidingswand",
+    "akoestische scheidingswand ikea",
+    "akoestische scheidingswand maken",
+    "akoestisch scherm bureau",
+    "scheidingswand kantoor tweedehands",
+    "akoestische scheidingswand gebruikt"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestiek kantoor verbeteren",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 22:30:33 +00:00",
+     "competition": 0.95,
+     "competition_level": "HIGH",
+     "cpc": 5.71,
+     "search_volume": 110,
+     "low_top_of_page_bid": 3.22,
+     "high_top_of_page_bid": 9.07,
+     "categories": [
+      10013,
+      10109,
+      10592,
+      13537
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 10
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 40
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 590
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": -50,
+      "quarterly": -50,
+      "yearly": -80
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "akoestiek verbeteren kantoor",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestiek%20kantoor%20verbeteren&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask",
+      "related_searches",
+      "images"
+     ],
+     "se_results_count": 191000,
+     "last_updated_time": "2026-02-02 16:56:38 +00:00",
+     "previous_updated_time": "2025-09-02 03:05:00 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 7.2,
+     "dofollow": 5.9,
+     "referring_pages": 5.9,
+     "referring_domains": 2,
+     "referring_main_domains": 2,
+     "rank": 39.2,
+     "main_domain_rank": 221.7,
+     "last_updated_time": "2026-02-02 16:56:40 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "commercial",
+     "foreign_intent": [
+      "informational",
+      "transactional"
+     ],
+     "last_updated_time": "2026-04-29 00:54:00 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestiek verbeteren plafond",
+    "akoestiek verbeteren in huis",
+    "akoestiek woonkamer verbeteren",
+    "akoestiek panelen",
+    "akoestiek verbeteren onder tafel",
+    "akoestische panelen kantoor",
+    "akoestiek betekenis",
+    "akoestiek verbeteren goedkoop"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "akoestische scheidingswand kantoor",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-14 09:42:24 +00:00",
+     "competition": 0.99,
+     "competition_level": "HIGH",
+     "cpc": 6.13,
+     "search_volume": 110,
+     "low_top_of_page_bid": 2.66,
+     "high_top_of_page_bid": 10.28,
+     "categories": [
+      10004,
+      10300,
+      11323,
+      12630
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 140
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 110
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 320
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 25,
+      "yearly": -29
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 17,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=akoestische%20scheidingswand%20kantoor&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "images",
+      "organic",
+      "popular_products",
+      "people_also_ask",
+      "related_searches"
+     ],
+     "se_results_count": 167,
+     "last_updated_time": "2026-07-09 02:10:30 +00:00",
+     "previous_updated_time": "2026-05-06 15:38:36 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 11.1,
+     "dofollow": 9.7,
+     "referring_pages": 9.9,
+     "referring_domains": 6.2,
+     "referring_main_domains": 6,
+     "rank": 100.9,
+     "main_domain_rank": 323.1,
+     "last_updated_time": "2026-07-09 02:10:31 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 05:52:48 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "akoestische scheidingswand ikea",
+    "scheidingswand kantoor tweedehands",
+    "akoestische scheidingswand maken",
+    "scheidingswand bureau",
+    "scheidingswand bureau ikea",
+    "akoestische schermen kantoor"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "geluidsdemping woonkamer",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-13 04:24:49 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 0.69,
+     "search_volume": 90,
+     "low_top_of_page_bid": 0.65,
+     "high_top_of_page_bid": 1.36,
+     "categories": [
+      10004,
+      10306,
+      11390,
+      13464
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 50
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 110
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 260
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": -25,
+      "yearly": -67
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=geluidsdemping%20woonkamer&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "organic",
+      "popular_products",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 170,
+     "last_updated_time": "2026-07-07 17:13:05 +00:00",
+     "previous_updated_time": "2026-05-08 13:48:27 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 21.3,
+     "dofollow": 9.8,
+     "referring_pages": 20.3,
+     "referring_domains": 19.1,
+     "referring_main_domains": 9.3,
+     "rank": 54.5,
+     "main_domain_rank": 271.6,
+     "last_updated_time": "2026-07-07 17:13:06 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-27 21:38:58 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "geluid dempen gamma",
+    "geluid dempen muur",
+    "geluid buren dempen tuin",
+    "geluid dempen van buiten",
+    "geluid dempen buren",
+    "geluid demper",
+    "gaat geluid naar boven of beneden",
+    "geluidsdemping kantoor"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "geluidsabsorberende platen",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-13 18:43:44 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 1.03,
+     "search_volume": 90,
+     "low_top_of_page_bid": 0.73,
+     "high_top_of_page_bid": 2.17,
+     "categories": [
+      10004,
+      10004,
+      10282,
+      10306,
+      11283,
+      11390,
+      13464,
+      13797
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 90
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 110
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 140
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 90
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 29,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": "geluidsabsorberende plaat",
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 2,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=geluidsabsorberende%20platen&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "compare_sites",
+      "popular_products",
+      "organic",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 186,
+     "last_updated_time": "2026-08-04 00:26:13 +00:00",
+     "previous_updated_time": "2026-05-11 17:03:19 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 15,
+     "dofollow": 10.2,
+     "referring_pages": 12,
+     "referring_domains": 6.4,
+     "referring_main_domains": 6.3,
+     "rank": 85.2,
+     "main_domain_rank": 329.9,
+     "last_updated_time": "2026-08-04 00:26:14 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-27 21:15:45 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "geluidsabsorberende plaat hornbach",
+    "geluidsabsorberende plaat praxis",
+    "akoestische platen hornbach",
+    "geluidsabsorberende materialen woonkamer",
+    "geluidsabsorptie materialen",
+    "geluidsabsorberend materiaal buiten",
+    "geluidsabsorberend materiaal gamma",
+    "geluidsabsorberende panelen"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "geluidswerende wandpanelen",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-16 02:47:19 +00:00",
+     "competition": 1,
+     "competition_level": "HIGH",
+     "cpc": 1.78,
+     "search_volume": 70,
+     "low_top_of_page_bid": 0.75,
+     "high_top_of_page_bid": 1.88,
+     "categories": [
+      10004,
+      10306,
+      11390,
+      13464
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 90
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 170
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": -25,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": 27,
+     "detected_language": "en",
+     "is_another_language": true
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=geluidswerende%20wandpanelen&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "popular_products",
+      "people_also_ask",
+      "organic",
+      "related_searches",
+      "images"
+     ],
+     "se_results_count": 3110,
+     "last_updated_time": "2026-03-08 19:45:30 +00:00",
+     "previous_updated_time": "2026-01-24 23:53:59 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 30.8,
+     "dofollow": 28.6,
+     "referring_pages": 28.6,
+     "referring_domains": 21.6,
+     "referring_main_domains": 20.9,
+     "rank": 113.3,
+     "main_domain_rank": 284.8,
+     "last_updated_time": "2026-03-08 19:45:36 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-27 20:45:32 +00:00"
+    }
+   },
+   "depth": 1,
+   "related_keywords": [
+    "geluidswerende panelen binnen",
+    "ikea akoestische panelen",
+    "akoestische panelen gamma",
+    "akoestische panelen decoratief",
+    "akoestische panelen hornbach",
+    "geluidswerende panelen buiten",
+    "akoestische wandpanelen woonkamer",
+    "akoestische panelen zelf maken"
+   ]
+  },
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "geluidsdemping kantoor",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-09-15 18:04:03 +00:00",
+     "competition": 0.62,
+     "competition_level": "MEDIUM",
+     "cpc": 12.12,
+     "search_volume": 50,
+     "low_top_of_page_bid": 3.82,
+     "high_top_of_page_bid": 10.49,
+     "categories": [
+      10004,
+      10306,
+      11390,
+      13464
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 8,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "search_volume": 20
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 30
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 70
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 40
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 30
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 50
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 30
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 70
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 170
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 50,
+      "quarterly": 0,
+      "yearly": -57
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "text_processing",
+     "keyword_difficulty": 0,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": {
+     "se_type": "google",
+     "check_url": "https://www.google.com/search?q=geluidsdemping%20kantoor&hl=nl&gl=NL&ie=UTF-8&uule=w+CAIQIFISCbvkh9vDCcZHEZ8Kvf_OdaGz",
+     "serp_item_types": [
+      "popular_products",
+      "organic",
+      "people_also_ask",
+      "images",
+      "related_searches"
+     ],
+     "se_results_count": 494000,
+     "last_updated_time": "2025-12-09 19:07:58 +00:00",
+     "previous_updated_time": "2025-10-29 03:08:59 +00:00"
+    },
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 4.9,
+     "dofollow": 2.5,
+     "referring_pages": 2.5,
+     "referring_domains": 1.2,
+     "referring_main_domains": 1.2,
+     "rank": 12.7,
+     "main_domain_rank": 317.1,
+     "last_updated_time": "2025-12-09 19:08:00 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-27 20:21:47 +00:00"
+    }
+   },
+   "depth": 0,
+   "related_keywords": [
+    "akoestiek kantoor verbeteren",
+    "akoestische panelen kantoor",
+    "geluidsdemping woonkamer",
+    "akoestische scheidingswand kantoor",
+    "geluids demping",
+    "geluidsabsorberende platen",
+    "geluidswerende wandpanelen",
+    "geluiddempende materialen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "_pulled_at": "2026-09-22T12:38:16+00:00",
+ "_endpoint": "dataforseo_labs/google/keyword_suggestions/live",
+ "_market": "nl-NL",
+ "_seed": "akoestiek zwembad",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01212,
+ "_items_returned": 1,
+ "_total_count": 1,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword": "akoestiek zwembad",
+   "location_code": 2528,
+   "language_code": "nl",
+   "keyword_info": {
+    "se_type": "google",
+    "last_updated_time": "2026-09-12 11:30:40 +00:00",
+    "competition": 0.96,
+    "competition_level": "HIGH",
+    "cpc": 1.59,
+    "search_volume": 30,
+    "low_top_of_page_bid": null,
+    "high_top_of_page_bid": null,
+    "categories": [
+     10009,
+     10406,
+     11538
+    ],
+    "monthly_searches": [
+     {
+      "year": 2026,
+      "month": 8,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 7,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 6,
+      "search_volume": 10
+     },
+     {
+      "year": 2026,
+      "month": 5,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 4,
+      "search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 3,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 2,
+      "search_volume": 20
+     },
+     {
+      "year": 2026,
+      "month": 1,
+      "search_volume": 10
+     },
+     {
+      "year": 2025,
+      "month": 12,
+      "search_volume": 10
+     },
+     {
+      "year": 2025,
+      "month": 11,
+      "search_volume": 10
+     },
+     {
+      "year": 2025,
+      "month": 10,
+      "search_volume": 10
+     },
+     {
+      "year": 2025,
+      "month": 9,
+      "search_volume": 260
+     }
+    ],
+    "search_volume_trend": {
+     "monthly": 0,
+     "quarterly": 0,
+     "yearly": 0
+    }
+   },
+   "keyword_info_normalized_with_bing": null,
+   "keyword_info_normalized_with_clickstream": null,
+   "clickstream_keyword_info": null,
+   "keyword_properties": {
+    "se_type": "google",
+    "core_keyword": null,
+    "synonym_clustering_algorithm": null,
+    "keyword_difficulty": null,
+    "detected_language": "nl",
+    "is_another_language": false,
+    "words_count": 2
+   },
+   "serp_info": null,
+   "avg_backlinks_info": null,
+   "search_intent_info": {
+    "se_type": "google",
+    "main_intent": "transactional",
+    "foreign_intent": [
+     "informational"
+    ],
+    "last_updated_time": "2026-04-29 00:57:57 +00:00"
+   }
+  }
+ ]
+}

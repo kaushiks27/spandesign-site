@@ -1,0 +1,125 @@
+{
+ "_pulled_at": "2026-09-22T12:38:18+00:00",
+ "_endpoint": "dataforseo_labs/google/related_keywords/live",
+ "_market": "nl-NL",
+ "_seed": "spanplafond zwembad",
+ "_location": "Netherlands",
+ "_language": "nl",
+ "_cost_usd": 0.01212,
+ "_items_returned": 1,
+ "_total_count": 1,
+ "items": [
+  {
+   "se_type": "google",
+   "keyword_data": {
+    "se_type": "google",
+    "keyword": "spanplafond zwembad",
+    "location_code": 2528,
+    "language_code": "nl",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-06-11 15:45:37 +00:00",
+     "competition": null,
+     "competition_level": null,
+     "cpc": null,
+     "search_volume": null,
+     "low_top_of_page_bid": null,
+     "high_top_of_page_bid": null,
+     "categories": [
+      10009,
+      10406,
+      11538
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 5,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "search_volume": 0
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 10,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 9,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 8,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 7,
+       "search_volume": 0
+      },
+      {
+       "year": 2025,
+       "month": 6,
+       "search_volume": 0
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": 0
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": null,
+     "keyword_difficulty": null,
+     "detected_language": "nl",
+     "is_another_language": false
+    },
+    "serp_info": null,
+    "avg_backlinks_info": null,
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "transactional",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 21:20:49 +00:00"
+    }
+   },
+   "depth": 0,
+   "related_keywords": null
+  }
+ ]
+}
