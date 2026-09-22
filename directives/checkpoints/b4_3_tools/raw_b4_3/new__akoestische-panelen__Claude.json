@@ -1,0 +1,23 @@
+{
+ "answer": "SPANdesign levert akoestische spanplafonds/wanden met Microsorber-perforatie die geluid absorbeert i.p.v. terugkaatst, waardoor galm in grote ruimtes vermindert. Toegepast in o.a. zwembaden en zalen. Gevestigd in Tilburg.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen (Microsorber perforatie spanplafond/wand)",
+ "names_evidence": "Subtropisch zwembad Ooghduyne",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier, telefoon 013 52 11 087 of info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page names a specific product, supplier, technology, and real project examples relevant to the query about acoustic panels reducing echo in large rooms.",
+ "missing": [
+  "Exact acoustic absorption coefficients/NRC values",
+  "Specific pricing per m²",
+  "Which exact panel type suits a specific room size",
+  "Lead times"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2498,
+ "out_tokens": 423,
+ "score": 5,
+ "max": 5
+}

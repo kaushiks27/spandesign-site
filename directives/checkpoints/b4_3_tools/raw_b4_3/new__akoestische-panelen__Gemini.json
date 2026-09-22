@@ -1,0 +1,22 @@
+{
+ "answer": "SPANdesign levert geen losse akoestische panelen, maar akoestische plafonds en gespannen wanden met 'Microsorber' perforatie. De geluidsabsorptie zit onzichtbaar achter het gespannen doek. Dit systeem haalt effectief galm en echo's uit grote ruimtes. U kunt hiervoor terecht bij SPANdesign BV in Tilburg.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds en gespannen wanden (doek met Microsorber perforatie)",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen, mailen of het contactformulier invullen over de ruimte",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft een relevante akoestische oplossing voor het verminderen van galm en noemt expliciet de leverancier hiervan.",
+ "missing": [
+  "Of zij ook traditionele of losse akoestische panelen verkopen in plaats van spanplafonds",
+  "Precieze levertijden",
+  "Exacte technische geluidsabsorptiewaarden"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1610,
+ "out_tokens": 304,
+ "score": 5,
+ "max": 5
+}

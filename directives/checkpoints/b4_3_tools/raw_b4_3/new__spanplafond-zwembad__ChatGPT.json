@@ -1,0 +1,24 @@
+{
+ "answer": "SPANdesign BV in Tilburg levert spanplafonds voor zwembaden, waaronder akoestische spanplafonds. De pagina zegt dat de afwerking onderhoudsvrij, makkelijk schoon te maken en antistatisch/stofvrij is, maar noemt geen onderhoudskosten.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond, Akoestische oplossingen",
+ "names_evidence": "Zwembad De Schelp",
+ "gives_next_step": "Bel 013 52 11 087, mail info@spandesign.nl, of laat weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina noemt een leverancier, zwembadprojecten en onderhoudseigenschappen, maar geen concrete onderhoudskosten.",
+ "missing": [
+  "concrete onderhoudskosten",
+  "of onderhoud werkelijk gratis is",
+  "frequentie van schoonmaak of inspectie",
+  "voorwaarden of garanties rond onderhoud",
+  "volledige dekking/levering in heel Nederland"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1238,
+ "out_tokens": 765,
+ "score": 5,
+ "max": 5
+}

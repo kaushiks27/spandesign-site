@@ -1,0 +1,21 @@
+{
+ "answer": "SPANdesign levert geen losse wandpanelen, maar 'gespannen wanden'. Dit zijn op maat gemaakte, zachte doeken voorzien van Microsorber perforatie met geluidsabsorptie erachter. Deze wanden nemen het geluid in een zaal op in plaats van het terug te kaatsen, waardoor storende echo's en nagalm verdwijnen.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden (met Microsorber perforatie)",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of via de site laten weten wat er speelt in de ruimte.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt duidelijk uit welke akoestische wandoplossing het bedrijf biedt om geluid in een zaal te absorberen.",
+ "missing": [
+  "Opties voor losse, kant-en-klare wandpanelen",
+  "Voorbeelden van kleinere kantooroplossingen (projecten onder de 20.000 euro worden niet aangenomen)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1606,
+ "out_tokens": 316,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,23 @@
+{
+ "answer": "A stretch ceiling is a made-to-measure sheet pulled taut in an aluminium or plastic profile across a room, using a harpoon system; it is demountable so services above remain reachable. The page names SPANdesign BV in Tilburg as the company to contact for projects.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Call 013 52 11 087, email info@spandesign.nl, or tell them what you are working on.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly defines a stretch ceiling and gives SPANdesign BV contact details for stretch ceiling projects.",
+ "missing": [
+  "Whether SPANdesign installs in the buyer's specific location",
+  "Exact cost for the buyer's room",
+  "Installation lead time or duration",
+  "Whether another installer is recommended"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1437,
+ "out_tokens": 665,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,24 @@
+{
+ "answer": "Verbeter kantoorakoestiek door geluidsreflecties te verminderen met een geperforeerd akoestisch doek met absorptie erachter, als akoestisch spanplafond met Microsorber-perforatie. Verticaal kan een gespannen wand meewerken aan de akoestiek. Het systeem is demontabel, zodat kabelgoten, klimaatinstallatie en sprinklers bereikbaar blijven.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "geperforeerd akoestisch doek met absorptie erachter, akoestisch spanplafond met Microsorber perforatie, gespannen wanden",
+ "names_evidence": "Endemol in Amsterdam",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft concrete kantooroplossingen voor akoestiek, zoals geperforeerd doek, absorptie, akoestische plafonds en gespannen wanden.",
+ "missing": [
+  "welke nagalmtijd of meetbare geluidsverbetering haalbaar is",
+  "welke oplossing het beste past bij een specifiek kantoor",
+  "exacte kosten voor de eigen ruimte",
+  "montageduur of levertijd",
+  "hoeveel oppervlakte of welke plaatsing nodig is"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1364,
+ "out_tokens": 787,
+ "score": 5,
+ "max": 5
+}

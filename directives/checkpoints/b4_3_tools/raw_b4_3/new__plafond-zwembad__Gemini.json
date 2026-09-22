@@ -1,0 +1,21 @@
+{
+ "answer": "Een spanplafond is uitstekend bestand tegen een zwembadklimaat vol vocht en chloorlucht. De folie fungeert als dampafsluiting, zodat het vocht niet in de bovenliggende constructie trekt. Daarnaast is het plafond onderhoudsvrij, makkelijk schoon te maken en kan het worden voorzien van akoestische perforatie om galm tegen te gaan.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad De Schelp",
+ "gives_next_step": "Bel of mail naar info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft direct en concreet antwoord op de vraag welk type plafond geschikt is voor een zwembadklimaat en legt uit waarom.",
+ "missing": [
+  "Uit welk exact materiaal de folie bestaat",
+  "Hoe lang de installatie of levertijd van het spanplafond is"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1397,
+ "out_tokens": 267,
+ "score": 5,
+ "max": 5
+}

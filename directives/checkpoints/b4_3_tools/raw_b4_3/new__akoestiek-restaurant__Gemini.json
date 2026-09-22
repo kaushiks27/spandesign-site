@@ -1,0 +1,21 @@
+{
+ "answer": "Restaurants zijn vaak luid door nagalm, veroorzaakt door harde vloeren en kale wanden. Een akoestisch spanplafond of akoestisch doek met absorptie (zoals een onzichtbare Microsorber perforatie) helpt hiertegen. Het neemt geluidsreflecties en echo's weg, zodat gasten weer op normaal volume kunnen praten zonder het design aan te tasten.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch doek en spanplafond met akoestische perforatie (Microsorber)",
+ "names_evidence": "De Huyskamer in Gilze",
+ "gives_next_step": "Bellen of mailen, of via de website vertellen over uw ruimte",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft een heldere oorzaak voor lawaai in restaurants en beschrijft concreet hoe akoestische spanplafonds dit probleem oplossen.",
+ "missing": [
+  "Kosten per vierkante meter",
+  "Hoe lang de installatie van een akoestisch plafond duurt"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1456,
+ "out_tokens": 290,
+ "score": 5,
+ "max": 5
+}

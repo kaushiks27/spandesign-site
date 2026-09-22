@@ -224,4 +224,18 @@ substituting Apify silently.
 Carried, unchanged: hero video not generated; `ALERT_PHONE_TO` is Kaushik's number; Twilio auth token not rotated
 (issue #12); `flyctl postgres connect` broken (issue #13); project texts missing from Michael's copy sign-off doc.
 
+## Superseded on 22-09-2026 by B4-3 (was the "Current" block's B4-2 detail)
 
+- **B4-2 ✅ (commit `997ef40`) the SERP named three competitors and none of them sells stretch ceilings.**
+  [`22092026_2pager/competitor_benchmark.md`](22092026_2pager/competitor_benchmark.md) +
+  [`.json`](22092026_2pager/competitor_benchmark.json). `serp_competitors` over the 22 Dutch terms returned
+  `akoestiekwinkel.nl`, `easy-noisecontrol.nl` and `mvkantoor.nl`, all acoustic. Plameco placed 8th.
+  USD 0.2704 of the USD 8.00 slice cap. See [`checkpoints/b4_2_competitor_benchmark_checkpoint.md`](checkpoints/b4_2_competitor_benchmark_checkpoint.md).
+- **NEITHER OF OUR DOMAINS APPEARS ANYWHERE IN THE 50 DOMAINS THE SERP RETURNED.** We were not
+  outranked, we were absent. spandesign.nl holds 38 referring domains and 72 organic keywords against
+  371 to 910 and 778 to 993 for the three. That gap is authority, not code, and no build closes it
+  this quarter. It is the first thing B4-5 has to say.
+- **The new site publishes the fewest schema types of anyone measured**: 2 on the home page against 4
+  for two competitors and 5 for our own old site. `Organization`, `WebPage` and `BreadcrumbList` are
+  missing. Cheap, ours, and it goes to B4-4. Where we win is speed: Lighthouse mobile 98/100/100
+  against 41 and 51, which does not outrank 761 referring domains and is reported after the losses.

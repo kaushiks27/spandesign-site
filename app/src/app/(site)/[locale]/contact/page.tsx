@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageLd } from "@/components/PageLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { PageHero } from "@/components/PageHero";
 import { Quiz } from "@/components/Quiz";
@@ -51,10 +52,13 @@ export default function ContactPage({
 
 function ContactPageBody() {
   const tq = useTranslations("quizForm");
+  const tm = useTranslations("contactPage");
   const tn = useTranslations("nav");
 
   return (
     <>
+      <PageLd href="/contact" title={tm("metaTitle")} description={tm("metaDescription")} />
+
       <Breadcrumbs
         label={tn("breadcrumb")}
         trail={[{ href: "/", label: tn("homeShort") }]}

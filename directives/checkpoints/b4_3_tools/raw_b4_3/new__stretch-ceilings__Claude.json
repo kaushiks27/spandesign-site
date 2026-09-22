@@ -1,0 +1,22 @@
+{
+ "answer": "Stretch ceilings cover sagging ceilings or exposed pipework, improve room acoustics, integrate lighting behind translucent sheets, work in damp/humid spaces (pools, healthcare with bacteria-resistant sheets), and offer flat, curved, angled or 3D decorative finishes while keeping services above reachable.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Call, email, or tell them about your room via the contact form; phone 013 52 11 087, email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page clearly explains the functional uses (concealing pipework, acoustics, lighting, damp resistance, healthcare use) and gives real project examples.",
+ "missing": [
+  "Specific material composition beyond foil types",
+  "Exact price for a given room size",
+  "Warranty or lifespan details"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2250,
+ "out_tokens": 448,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,24 @@
+{
+ "answer": "The page does not give a general list of kinds of acoustic ceilings. It only describes SPANdesign acoustic stretch ceilings: a soft perforated sheet with hidden absorption, available in horizontal, vertical, curved, angled and 3D shapes, with different perforations, colours and patterns.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Acoustic solutions",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Call, email, or let us know what you are working on.",
+ "would_cite": false,
+ "would_cite_reason": "I would not cite it for a general answer because it describes only SPANdesign's own acoustic solution, not the range of acoustic ceiling types.",
+ "missing": [
+  "a general list of acoustic ceiling types",
+  "comparison between different acoustic ceiling systems",
+  "which type is best for different room uses",
+  "acoustic performance ratings for each kind",
+  "materials beyond the perforated stretch sheet system"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1281,
+ "out_tokens": 761,
+ "score": 5,
+ "max": 5
+}

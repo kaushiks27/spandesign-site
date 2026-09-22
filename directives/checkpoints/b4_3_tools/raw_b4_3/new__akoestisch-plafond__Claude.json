@@ -1,0 +1,22 @@
+{
+ "answer": "Een akoestisch plafond heeft een geperforeerd doek (Microsorber) met absorptie erachter, dat geluid opneemt in plaats van terugkaatst. Je hebt er een nodig in ruimtes met galm/echo door harde, gladde vlakken, zoals volle zalen, waar praten en concentreren daardoor moeilijk wordt.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen (Microsorber perforatie)",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via contactformulier, telefoon 013 52 11 087 of e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page explains the cause of echo and how the acoustic ceiling solves it, giving enough context on when it's needed, even though it doesn't explicitly list room types requiring it.",
+ "missing": [
+  "Specifieke ruimtetypes of situaties waarin een akoestisch plafond verplicht/aanbevolen is (bijv. kantoren, scholen, restaurants)",
+  "Concrete meetwaarden of normen voor galm/nagalmtijd die aangeven wanneer ingrijpen nodig is",
+  "Installatie- of levertijd van het product"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2493,
+ "out_tokens": 621,
+ "score": 5,
+ "max": 5
+}

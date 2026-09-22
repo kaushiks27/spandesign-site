@@ -1,0 +1,34 @@
+{
+ "_what": "fabric-ceiling asked 3 extra times per model, page unchanged between asks",
+ "_page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+ "runs": {
+  "Claude": [
+   {
+    "score": 5,
+    "would_cite": true
+   },
+   {
+    "score": 5,
+    "would_cite": false
+   },
+   {
+    "score": 5,
+    "would_cite": false
+   }
+  ],
+  "ChatGPT": [
+   {
+    "score": 5,
+    "would_cite": false
+   },
+   {
+    "score": 5,
+    "would_cite": true
+   },
+   {
+    "score": 5,
+    "would_cite": false
+   }
+  ]
+ }
+}

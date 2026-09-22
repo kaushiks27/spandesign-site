@@ -1,0 +1,21 @@
+{
+ "answer": "De kosten voor een spanplafond bij deze aanbieder liggen voor de meeste projecten tussen de €20.000 en €50.000. Voor grote zalen en zwembaden loopt dit op tot €100.000 à €250.000. De prijs is afhankelijk van oppervlakte, vorm en inbouw. Projecten onder de €20.000 worden niet aangenomen.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of laten weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft duidelijk antwoord op de vraag door concrete prijsranges en een minimumbedrag voor projecten met spanplafonds te noemen.",
+ "missing": [
+  "Prijs per vierkante meter",
+  "Prijzen van andere leveranciers (die mogelijk wel projecten onder de €20.000 aannemen)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1791,
+ "out_tokens": 308,
+ "score": 5,
+ "max": 5
+}

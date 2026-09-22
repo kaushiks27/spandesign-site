@@ -1,0 +1,21 @@
+{
+ "answer": "Stretch ceilings are used to hide sagging ceilings or exposed pipework while keeping the services accessible. They can also improve room acoustics, provide a vapour barrier in wet or humid environments, and integrate lighting to serve as a light source.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Huis Roodenburch",
+ "gives_next_step": "Call, email, or let us know what you are working on.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly addresses the purpose of stretch ceilings by outlining their practical applications like hiding pipes, improving acoustics, and handling damp environments.",
+ "missing": [
+  "exact installation time",
+  "the exact materials used to make the sheet"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1518,
+ "out_tokens": 209,
+ "score": 5,
+ "max": 5
+}

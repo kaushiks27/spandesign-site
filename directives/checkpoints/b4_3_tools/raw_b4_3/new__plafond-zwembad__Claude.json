@@ -1,0 +1,23 @@
+{
+ "answer": "Een spanplafond met akoestische perforatie (Microsorber) kan tegen een zwembadklimaat. De folie vormt een dampafsluiting tegen vocht en chloorlucht, is onderhoudsvrij, makkelijk schoon te maken en absorbeert galm zonder het ontwerp te beïnvloeden.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met akoestische perforatie (Microsorber)",
+ "names_evidence": "Zwembad De Schelp, Bergen op Zoom",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier; telefoon 013 52 11 087, e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina benoemt specifiek een product (spanplafond met akoestische perforatie) dat bestand is tegen vocht en chloorlucht in een zwembadomgeving, met concrete projectvoorbeelden.",
+ "missing": [
+  "Exacte materiaalsamenstelling van de folie",
+  "Specifieke bestendigheid tegen chloor op lange termijn",
+  "Garantietermijn",
+  "Levertijd"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2141,
+ "out_tokens": 517,
+ "score": 5,
+ "max": 5
+}

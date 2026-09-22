@@ -38,7 +38,11 @@ LEDGER = HERE / "spend_ledger.jsonl"
 # B4-L24: the batch is funded with USD 50.
 BATCH_CAP_USD = 50.00
 # B4-A37: B4-0's own share, enforced in code, not in intent.
-SLICE_CAPS_USD = {"B4-0": 2.00, "B4-1": 6.00, "B4-2": 8.00}
+# B4-4 re-buys the 36 new-site cells (108 model calls) to prove the fix and to
+# show no page regressed. B4-3 paid USD 0.0087 a cell, so the expected bill is
+# about USD 0.94; the cap is three times that so a retry or a longer page cannot
+# stop the run, and still nothing like the USD 46.73 left in the batch.
+SLICE_CAPS_USD = {"B4-0": 2.00, "B4-1": 6.00, "B4-2": 8.00, "B4-3": 6.00, "B4-4": 3.00}
 
 MEASURED = "measured"
 ESTIMATED = "estimated"

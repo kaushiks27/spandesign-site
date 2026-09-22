@@ -1,0 +1,22 @@
+{
+ "answer": "SPANdesign biedt een geperforeerd akoestisch spandoek (Microsorber) voor plafonds, dat geluidsreflecties in open kantoorruimtes wegneemt terwijl het plafond demontabel blijft. Ook gespannen wanden verticaal kunnen akoestisch werken. Voorbeeldproject: open hal bij Endemol Amsterdam.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch spandoek (Microsorber), gespannen wanden",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft specifiek akoestische spanplafond- en wandoplossingen voor kantooromgevingen met een concreet praktijkvoorbeeld.",
+ "missing": [
+  "Specifieke geschiktheid voor een kantoortuin-opstelling met werkplekken (i.p.v. hallen/recepties)",
+  "Exacte akoestische prestaties (dB-reductie, NRC-waarde)",
+  "Prijs per paneel of m2 specifiek voor kantoortuinen"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2370,
+ "out_tokens": 649,
+ "score": 5,
+ "max": 5
+}

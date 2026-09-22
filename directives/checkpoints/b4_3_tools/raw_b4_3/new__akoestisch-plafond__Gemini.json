@@ -1,0 +1,20 @@
+{
+ "answer": "Een akoestisch plafond neemt geluid op in plaats van het te weerkaatsen, bijvoorbeeld via een geperforeerd doek met absorptiemateriaal erachter. Je hebt dit nodig wanneer een ruimte galmt door harde of gladde vlakken. Deze geluidsreflecties veroorzaken een echo die praten en concentreren moeilijk maakt.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Bellen, mailen of hen laten weten wat er speelt in uw ruimte",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft een duidelijke uitleg over hoe hun akoestisch plafond werkt en welk probleem (galm en echo's) het oplost.",
+ "missing": [
+  "hoe andere soorten akoestische plafonds (anders dan spanplafonds) werken"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1602,
+ "out_tokens": 254,
+ "score": 5,
+ "max": 5
+}

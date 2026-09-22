@@ -1,0 +1,22 @@
+{
+ "answer": "The page does not define a “fabric ceiling.” It describes a stretch ceiling: a made-to-measure sheet or foil pulled taut across a room into an aluminium or plastic profile with a harpoon system. It mentions translucent, perforated and bioproof sheet variants, but not the exact material composition.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Call, email, or let them know what you are working on.",
+ "would_cite": false,
+ "would_cite_reason": "I would not cite it as a direct answer because it describes stretch ceilings but does not define a fabric ceiling or state the exact material composition.",
+ "missing": [
+  "whether a fabric ceiling is the same as the stretch ceiling described",
+  "the exact material or fiber composition of the sheet or foil",
+  "whether the sheet is actually fabric"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1439,
+ "out_tokens": 750,
+ "score": 5,
+ "max": 5
+}

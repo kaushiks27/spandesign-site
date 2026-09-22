@@ -1,0 +1,23 @@
+{
+ "answer": "SPANdesign BV maakt spanplafonds voor hotel en horeca. De pagina noemt spanplafonds, akoestische oplossingen en verlichting achter het doek, met projecten zoals De Huyskamer van Gilze, Robert van Beckhoven en At Sea. Contact kan via telefoon 013 52 11 087 of info@spandesign.nl.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond, akoestische oplossingen, lichtarmaturen en objecten",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel 013 52 11 087, mail info@spandesign.nl, of laat weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina gaat specifiek over hotel en horeca en noemt SPANdesign BV, producten, projecten en contactgegevens.",
+ "missing": [
+  "Exacte prijs voor een specifieke hotel- of horecaruimte",
+  "Beschikbaarheid of levertijd",
+  "Werkgebied buiten de genoemde plaatsen",
+  "Gedetailleerde productspecificaties per project"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1304,
+ "out_tokens": 428,
+ "score": 5,
+ "max": 5
+}

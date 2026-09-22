@@ -1,0 +1,22 @@
+{
+ "answer": "The page describes one type: a perforated stretch-ceiling sheet (Microsorber perforation) with sound absorption hidden behind it. It doesn't list other categories of acoustic ceilings, but notes it can be curved, irregular, or combined with lighting/climate/sprinkler systems.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Acoustic solutions (Microsorber perforated stretch ceiling)",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Call, email, or tell them about your room via contact form; phone 013 52 11 087, email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "It explains one specific acoustic ceiling solution in detail, though it doesn't cover a broader range of acoustic ceiling types.",
+ "missing": [
+  "Other types or brands of acoustic ceilings besides this Microsorber stretch ceiling",
+  "Comparison of absorption ratings or performance differences between types",
+  "Whether tile-based or panel-based acoustic ceiling systems are covered"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 1986,
+ "out_tokens": 593,
+ "score": 5,
+ "max": 5
+}

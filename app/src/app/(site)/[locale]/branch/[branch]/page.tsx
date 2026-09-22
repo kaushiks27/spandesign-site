@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageLd } from "@/components/PageLd";
 import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { FaqList } from "@/components/FaqList";
@@ -115,6 +116,13 @@ function BranchPageBody({ branch }: { branch: Branch }) {
 
   return (
     <>
+      <PageLd
+        href={`/branch/${branch}` as AppPathname}
+        title={t("metaTitle")}
+        description={t("metaDescription")}
+        image={image?.file}
+      />
+
       {/* The branch hub is the top of its cluster (technique 5). Typed Service
           rather than CollectionPage: the page is about the work SPANdesign does
           for this kind of building, and the projects under it are the proof. */}

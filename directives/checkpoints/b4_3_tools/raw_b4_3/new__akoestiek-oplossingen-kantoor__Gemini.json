@@ -1,0 +1,22 @@
+{
+ "answer": "Voor een kantoor biedt SPANdesign oplossingen zoals een geperforeerd akoestisch doek (spanplafond) met geluidsabsorptie (Microsorber perforatie) erachter. Daarnaast zijn er akoestische gespannen wanden en grote kappen van gespannen materiaal. Deze demontabele en naadloze oplossingen verminderen nagalm en reflecties zonder het design te beperken.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch doek, spanplafond, gespannen wanden",
+ "names_evidence": "Endemol Shine Nederland, IT Support Groep, Interpolis / Achmea",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of een bericht achterlaten via de website",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft specifiek welke akoestische span- en wandoplossingen er zijn voor kantooromgevingen.",
+ "missing": [
+  "Specifieke prijzen voor kantoortoepassingen (er is alleen een minimale projectwaarde van 20.000 euro genoemd)",
+  "Lever- en installatietijden",
+  "Geluidsabsorptiewaarden of exacte akoestische prestaties (bijv. NRC- of AW-waarden)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1513,
+ "out_tokens": 365,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,24 @@
+{
+ "answer": "Volgens deze pagina verbeteren akoestische plafonds van SPANdesign de akoestiek: een zacht doek met Microsorber-perforatie en geluidsabsorptie erachter neemt geluid op in plaats van het terug te kaatsen. De oplossing blijft aan het plafond uit het zicht en werkt ook op gebogen of onregelmatige plafonds.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische oplossingen met Microsorber perforatie",
+ "names_evidence": "IJsselland Ziekenhuis",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt direct uit welke akoestische plafondoplossing geluid absorbeert en echo of nagalm vermindert.",
+ "missing": [
+  "concrete geluidsabsorptiewaarden",
+  "specifieke plafondpaneelmodellen",
+  "exacte prijs voor akoestische plafonds",
+  "installatietijd",
+  "vergelijking met andere plafondpanelen"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1428,
+ "out_tokens": 527,
+ "score": 5,
+ "max": 5
+}

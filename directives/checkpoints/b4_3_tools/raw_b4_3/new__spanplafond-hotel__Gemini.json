@@ -1,0 +1,21 @@
+{
+ "answer": "SPANdesign BV ontwerpt en maakt spanplafonds voor hotels, restaurants en de horeca. Ze bieden oplossingen zoals akoestische doeken en lichtplafonds. Bekende afgeronde projecten in deze branche zijn De Huyskamer in Gilze en de kookstudio van Robert van Beckhoven in Oisterwijk.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond en akoestische oplossingen",
+ "names_evidence": "De Huyskamer in Gilze, kookstudio van Robert van Beckhoven in Oisterwijk",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of langskomen aan de Ringbaan Oost 94 in Tilburg.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina noemt expliciet SPANdesign als aanbieder van spanplafonds voor de hotel- en horecabranche, inclusief referentieprojecten.",
+ "missing": [
+  "exacte levertijd",
+  "prijzen per vierkante meter of voor projecten onder de 20.000 euro"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1451,
+ "out_tokens": 310,
+ "score": 5,
+ "max": 5
+}

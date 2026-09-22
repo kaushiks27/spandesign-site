@@ -1,0 +1,22 @@
+{
+ "answer": "SPANdesign offers acoustic stretch ceilings designed to absorb sound in large rooms like halls or swimming pools. The ceilings use a soft sheet with Microsorber perforations and hidden sound-absorbing materials behind it. A single sheet covers up to 50 m², and larger rooms are divided into panels.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Acoustic solutions",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Call, email, or contact them with details about your room.",
+ "would_cite": true,
+ "would_cite_reason": "The page explicitly answers the prompt by detailing how their perforated acoustic stretch ceilings absorb sound in large halls.",
+ "missing": [
+  "exact pricing for the user's specific room size",
+  "manufacturing or installation lead times",
+  "specific colors or patterns available"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1349,
+ "out_tokens": 230,
+ "score": 5,
+ "max": 5
+}

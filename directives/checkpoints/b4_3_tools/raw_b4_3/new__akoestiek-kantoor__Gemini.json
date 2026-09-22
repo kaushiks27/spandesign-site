@@ -1,0 +1,21 @@
+{
+ "answer": "Je lost galm op door het plaatsen van een geperforeerd akoestisch doek met geluidsabsorptie erachter, zoals een spanplafond of gespannen wand. Een 'Microsorber' perforatie neemt storende geluidsreflecties en echo's weg, terwijl het akoestische materiaal zelf netjes verborgen blijft voor een strak design.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch doek (spanplafond en gespannen wand)",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl, of contact opnemen via de website.",
+ "would_cite": true,
+ "would_cite_reason": "De tekst verklaart concreet hoe akoestische spanplafonds en gespannen wanden galm en geluidsreflecties tegengaan in een open kantoor.",
+ "missing": [
+  "Oplossingen voor individuele, kleine vergaderruimtes (de leverancier neemt pas projecten aan vanaf 20.000 euro)",
+  "Alternatieve oplossingen naast spanplafonds en gespannen wanden, zoals losse akoestische panelen"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1511,
+ "out_tokens": 341,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,23 @@
+{
+ "answer": "Verbeter de akoestiek in horeca met een akoestisch spanplafond met Microsorber-perforatie: het doek absorbeert geluidsreflecties en echo's, blijft onzichtbaar en tast het design niet aan. SPANdesign paste dit toe in restaurant De Huyskamer (Gilze) met een geperforeerd doek en absorptie erachter.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail of vertel via het contactformulier over uw ruimte; telefoon 013 52 11 087, e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt een concrete akoestische oplossing (geperforeerd spanplafond) en werkingsprincipe uit, met een echt project als bewijs.",
+ "missing": [
+  "Exacte technische specificaties van de Microsorber perforatie",
+  "Vergelijking met andere akoestische materialen",
+  "Concrete stappenplan of installatieproces",
+  "Specifieke kosten voor een gemiddelde horecaruimte"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2262,
+ "out_tokens": 469,
+ "score": 5,
+ "max": 5
+}

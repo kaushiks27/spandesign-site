@@ -1,0 +1,24 @@
+{
+ "answer": "Deze pagina noemt geen nadelen of situaties waarin je er beter niet aan begint. Ze noemt alleen grenzen: één doek tot ca. 50 m², grotere ruimtes in vlakken, en SPANdesign neemt projecten onder €20.000 niet aan. De keuze voor doek hangt af van wat er in de ruimte speelt.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl.",
+ "would_cite": false,
+ "would_cite_reason": "Ik zou deze pagina niet citeren voor nadelen, omdat de pagina vooral voordelen en enkele grenzen noemt maar geen echte nadelen of afraadsituaties geeft.",
+ "missing": [
+  "concrete nadelen van een spanplafond",
+  "technische situaties waarin een spanplafond ongeschikt is",
+  "wanneer je er beter niet aan begint behalve bij projecten onder 20.000 euro",
+  "vergelijking met alternatieven",
+  "risico's, levensduur of reparatiegevoeligheid"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1620,
+ "out_tokens": 757,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,243 @@
+{
+ "host": "https://spandesign-site.fly.dev",
+ "pages": [
+  {
+   "path": "/akoestische-oplossingen/",
+   "status": 200,
+   "name_in_prose": 2,
+   "name_including_email": 3,
+   "schema_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "Question",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 9,
+   "schema_types_graph_only": [
+    "BreadcrumbList",
+    "FAQPage",
+    "LocalBusiness",
+    "Organization",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 7,
+   "jsonld_blocks": 4,
+   "unparseable_ld_blocks": 0,
+   "words": 648
+  },
+  {
+   "path": "/en/acoustic-solutions/",
+   "status": 200,
+   "name_in_prose": 2,
+   "name_including_email": 3,
+   "schema_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "Question",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 9,
+   "schema_types_graph_only": [
+    "BreadcrumbList",
+    "FAQPage",
+    "LocalBusiness",
+    "Organization",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 7,
+   "jsonld_blocks": 4,
+   "unparseable_ld_blocks": 0,
+   "words": 683
+  },
+  {
+   "path": "/branches/zwembad/",
+   "status": 200,
+   "name_in_prose": 2,
+   "name_including_email": 3,
+   "schema_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "Question",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 9,
+   "schema_types_graph_only": [
+    "BreadcrumbList",
+    "FAQPage",
+    "LocalBusiness",
+    "Organization",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 7,
+   "jsonld_blocks": 4,
+   "unparseable_ld_blocks": 0,
+   "words": 560
+  },
+  {
+   "path": "/en/sectors/swimming-pool/",
+   "status": 200,
+   "name_in_prose": 2,
+   "name_including_email": 3,
+   "schema_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "Question",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 9,
+   "schema_types_graph_only": [
+    "BreadcrumbList",
+    "FAQPage",
+    "LocalBusiness",
+    "Organization",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 7,
+   "jsonld_blocks": 4,
+   "unparseable_ld_blocks": 0,
+   "words": 581
+  },
+  {
+   "path": "/spanplafond/",
+   "status": 200,
+   "name_in_prose": 5,
+   "name_including_email": 6,
+   "schema_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "Question",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 9,
+   "schema_types_graph_only": [
+    "BreadcrumbList",
+    "FAQPage",
+    "LocalBusiness",
+    "Organization",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 7,
+   "jsonld_blocks": 4,
+   "unparseable_ld_blocks": 0,
+   "words": 730
+  },
+  {
+   "path": "/branches/kantoor/",
+   "status": 200,
+   "name_in_prose": 5,
+   "name_including_email": 6,
+   "schema_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "Question",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 9,
+   "schema_types_graph_only": [
+    "BreadcrumbList",
+    "FAQPage",
+    "LocalBusiness",
+    "Organization",
+    "Service",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 7,
+   "jsonld_blocks": 4,
+   "unparseable_ld_blocks": 0,
+   "words": 615
+  },
+  {
+   "path": "/",
+   "status": 200,
+   "name_in_prose": 1,
+   "name_including_email": 2,
+   "schema_types": [
+    "ItemList",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 6,
+   "schema_types_graph_only": [
+    "ItemList",
+    "LocalBusiness",
+    "Organization",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 5,
+   "jsonld_blocks": 3,
+   "unparseable_ld_blocks": 0,
+   "words": 455
+  },
+  {
+   "path": "/en/",
+   "status": 200,
+   "name_in_prose": 1,
+   "name_including_email": 2,
+   "schema_types": [
+    "ItemList",
+    "ListItem",
+    "LocalBusiness",
+    "Organization",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count": 6,
+   "schema_types_graph_only": [
+    "ItemList",
+    "LocalBusiness",
+    "Organization",
+    "WebPage",
+    "WebSite"
+   ],
+   "schema_type_count_graph_only": 5,
+   "jsonld_blocks": 3,
+   "unparseable_ld_blocks": 0,
+   "words": 490
+  }
+ ]
+}

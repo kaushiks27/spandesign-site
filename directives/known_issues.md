@@ -3,11 +3,19 @@
 > Open issues, newest first. Format: `#N | found DD-MM-YYYY | severity | one-line description | status`. Move resolved items to the bottom section with the fix reference.
 >
 > This tracks *product* bugs. How-we-build mistakes go in [`engineering_lessons.md`](engineering_lessons.md) instead.
+>
+> **Renumbered 22-09-2026 (B4-4):** the company-name gap B4-3 raised was filed as #19, which B4-2 had
+> already used for the SERP authority gap two slices earlier. It is now **#21**. B4-2's pair (#19, #20)
+> cross-reference each other, so the later duplicate moved. Anything written before 22-09-2026 that says
+> "issue #19" and describes four pages means #21.
 
 ## Open
 
+- **#22 | found 22-09-2026 | medium | `would_cite` is a judgement that moves on its own, and B4-3's headline numbers are built on it | OPEN, owned by B4-5.** B4-4's re-run flipped two cells from cite to no-cite, both `fabric-ceiling` against `/en/stretch-ceiling/`, with the models' written reasons almost word for word unchanged and the five-fact score 5 of 5 before and after. `b4_4_tools/recheck_flip.py` then asked the identical question three more times per model against a page nobody had touched: **Claude answered cite=true 1 of 3, ChatGPT 1 of 3, and the score was 5 of 5 on all six asks.** So the five-fact score is a count and is stable; would-cite is a judgement call that lands either side of the line on a borderline query. The consequence: B4-3's "would-cite: Claude 28 of 30, ChatGPT 23, Gemini 24" is a single draw from a distribution, not a measurement, and B4-5 must either re-ask each cell N times and report the spread, or state plainly that the number carries run-to-run noise and lead with the score instead. Evidence: `checkpoints/b4_4_tools/flipcheck.json` and `before_after.json`.
+
 - **#19 | found 22-09-2026 | high | we do not appear on any SERP that matters, and the gap is authority | OPEN, owned by B4-5, only partly closable.** B4-2 asked `serp_competitors` for the 50 domains that rank for the 22 Dutch terms with real demand. Neither `spandesign.nl` nor the new site is one of them. spandesign.nl holds 38 referring domains and ranks for 72 Dutch keywords; the weakest of the three competitors the SERP picked holds 371 and 845, the strongest 761 and 993. No amount of code closes a link gap this size this quarter, so B4-5 states it first and plainly rather than letting Michael find it. What IS closable is in #20. Evidence: [`22092026_2pager/competitor_benchmark.md`](22092026_2pager/competitor_benchmark.md).
-- **#20 | found 22-09-2026 | medium | the new site publishes the fewest schema types of any domain measured | OPEN, owned by B4-4.** Its home page emits `WebSite` and `LocalBusiness`, two types. `easy-noisecontrol.nl` and `mvkantoor.nl` emit four each, and our own old WordPress emits five. `Organization`, `WebPage` and `BreadcrumbList` are the three we do not publish on the home page. This is the one head-to-head row we lose that is entirely ours to fix, it is a change to what the page emits rather than a rebuild, and B4-L17 makes fixing it the bar for the phrase "best in class". Measured free, same method on all five domains, in `checkpoints/b4_tools/bench_probe.py`.
+- **#20 | found 22-09-2026 | medium | the new site publishes the fewest schema types of any domain measured | RESOLVED 22-09-2026 (B4-4), verify pending.** Fixed on the live Fly host: **the home page now publishes 6 types against the 2 measured here**, past our own old WordPress's 5 and the best competitor's 4. `Organization` was added to the existing node's type array rather than as a duplicate node, `WebPage` is emitted per page, and the home page adds an `ItemList` of the four products it really renders. **A one-item `BreadcrumbList` was deliberately NOT added** although this issue names it and `easy-noisecontrol.nl` ships one: a trail with one stop states nothing true. Measured on Fly with this issue's own parser in `b4_4_tools/measure_b4_4.py`. Original finding follows.
+  Original: Its home page emits `WebSite` and `LocalBusiness`, two types. `easy-noisecontrol.nl` and `mvkantoor.nl` emit four each, and our own old WordPress emits five. `Organization`, `WebPage` and `BreadcrumbList` are the three we do not publish on the home page. This is the one head-to-head row we lose that is entirely ours to fix, it is a change to what the page emits rather than a rebuild, and B4-L17 makes fixing it the bar for the phrase "best in class". Measured free, same method on all five domains, in `checkpoints/b4_tools/bench_probe.py`.
 
 - **#17 | found 22-09-2026 | high | the site's target query set is invalid, and a shipped document measures against it | OPEN, owned by B4-3 and B4-5.** B4-1 measured the six queries locked at P-1 and four of them have no search volume at all: `spanplafond zwembad`, `akoestisch plafond kantoor`, `akoestisch plafond school`, `spanplafond hotel`. The two English ones return 10/mo and 0/mo. Dutch buyers do not type the product and the building together. The consequence is not the pages, which are still the proof a buyer wants, but the claims: every before/after number in [`02092026_landing_page/p2_before_after.md`](02092026_landing_page/p2_before_after.md) and both `seo_audit_before.md` and `seo_audit_after.md` are measured against queries nobody searches, so "cited 6 of 6" describes a test we set ourselves. Close it by re-measuring on `target_query_set` in [`22092026_2pager/keyword_research.json`](22092026_2pager/keyword_research.json) at B4-3, and by disclosing it in the B4-5 document before any positive claim (B4-L20, B4-L22). Do not quietly restate the old numbers.
 - **#18 | found 22-09-2026 | medium | the site is organised around ceilings, and the demand is around acoustic panels | OPEN, content decision for Michael.** `akoestische panelen` and `akoestische wandpanelen` each measure 22,200/mo in the Netherlands against 6,600 for `spanplafond`, and `acoustic panels` is 3,600/mo in English. SPANdesign makes this product. The site treats it as a sub-feature of ceilings, so the largest single block of Dutch demand has no page built to answer it. This is copy and information architecture, not code, and it needs Michael's input on what he actually sells and installs before anything is written. It also raises the value of the unanswered acoustic absorption value (alpha-w or NRC), which two AI models independently named as the field that decides whether an acoustic page is worth citing.
@@ -28,6 +36,33 @@
 - **#7 | found 01-09-2026 | medium | the Postgres superuser password for `spandesign-site-db` was printed into an agent transcript on 01-09-2026 | MITIGATED, watch before go-live.** `flyctl postgres create` prints the connection string once and it was not redacted. **Rotated the same session** (`ALTER ROLE` confirmed) and the old value deleted from the scratchpad. Blast radius was small: the cluster has only a private ingress IP (`fdaa:…`), no public route, and the app authenticates as a separate attached user, not `postgres`. Re-check at S-6 that no copy of the old value survives anywhere.
 - **#6 | found 01-09-2026 | low | the bundle README's open-design install command does not install anything | OPEN (documented, not yet corrected in the bundle).** `od mcp install claude-code` fails twice over: `od` is `/usr/bin/od`, and the agent name is `claude`, not `claude-code`. The hosted `https://open-design.ai/install.sh` is a 75-line wrapper that exits unless `od` is already on PATH, and `@open-design/cli` is a 404 on npm. The real macOS route is the DMG. Fixed on this machine with a `~/.local/bin/opendesign` shim; the bundle README still carries the wrong line.
 - **#3 | found 01-09-2026 | medium | the live spandesign.nl serves `<html lang="en">` on Dutch pages | RESOLVED 01-09-2026 for the new site.** `src/app/[locale]/layout.tsx` derives `lang` from the route param, so the bug cannot be reintroduced by editing copy. Verified live: `/` serves `lang="nl"`, `/en` serves `lang="en"`. The old site keeps the bug until S-6 retires it.
+## #21 - four pages never wrote the company's name (RESOLVED 22-09-2026 by B4-4, verify pending)
+
+**Fixed, and the class closed with it.** On the live Fly host all four pages now carry the name twice
+in the text an extractor reads, against once before, and that once was inside an email address. The
+re-run bought all 108 new-site cells again: **32 moved up, 0 moved down, and all 32 are on these four
+pages and no others.** The five-fact score is now 5 of 5 on every query for all three assistants, 36
+of 36 each, against Claude 30, ChatGPT 23 and Gemini 23 before.
+
+Two fixes, because one would not have held. `SPANdesign BV` is the first line of the ContactBlock
+address, which is inside `<main>` on every page, and each page names the company in its own prose.
+`app/src/lib/attribution.test.ts` fails the build if either stops being true. Writing that test BEFORE
+fixing the four pages is what found **six more pages** that had been scoring 5 of 5 only because a
+shared FAQ answer, or a project row that happens to be SPANdesign's own office, carried the name
+(lesson L46).
+
+Original finding follows.
+
+
+`/akoestische-oplossingen/`, `/en/acoustic-solutions/`, `/branches/zwembad/` and
+`/en/sectors/swimming-pool/` contain the string "SPANdesign" exactly once each, inside the address
+`info@spandesign.nl`, and nowhere in their text. All three assistants scored these pages 4 of 5 and
+several declined to cite them, with the reason given as "noemt de leverancier niet expliciet bij
+naam". Every other page names the company in a sentence and scores 5 of 5, so this is not a template
+fault, it is four pages of copy. Measured across 150 model answers in
+[`22092026_2pager/seo_audit_b4.md`](22092026_2pager/seo_audit_b4.md); it is the ONLY one of the five
+facts failing anywhere on our site. **Fix in B4-4: one sentence per page, in that page's language.**
+
 ## Resolved
 
 - **#1 | found 01-09-2026 | high | `context/` holds Michael's revenue, margin and the raw transcript, and `directives/` is not gitignored | RESOLVED 01-09-2026.** Kaushik's call at the S-0 intent lock: the repo is a **private** GitHub repo (`kaushiks27/spandesign-site`, verified `isPrivate=true` after the first push), and that is accepted as sufficient protection for `context/`. The bundle README and principle 8 are reconciled by the repo being private, not by moving the folder. `data/` and secrets stay gitignored regardless — this decision covers `context/` only. **If the repo is ever made public, this reopens.**

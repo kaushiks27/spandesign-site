@@ -1,0 +1,21 @@
+{
+ "answer": "De pagina kan uw vraag niet beantwoorden. SPANdesign levert geen plafondpanelen, maar spanplafonds zonder plafondplaten. Er wordt ook niet vermeld hoeveel geluid deze exact opnemen, alleen dat ze door een 'Microsorber perforatie' hoge akoestische waardes behalen.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met Microsorber perforatie",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bellen naar 013 52 11 087 of mailen naar info@spandesign.nl",
+ "would_cite": false,
+ "would_cite_reason": "De pagina geeft geen informatie over plafondpanelen of exacte cijfers over de geluidsabsorptie.",
+ "missing": [
+  "Welke merken of soorten plafondpanelen akoestisch zijn",
+  "Concrete cijfers, percentages of waarden over hoeveel geluid er exact wordt opgenomen"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1607,
+ "out_tokens": 264,
+ "score": 5,
+ "max": 5
+}

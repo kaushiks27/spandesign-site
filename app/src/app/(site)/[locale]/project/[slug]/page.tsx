@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageLd } from "@/components/PageLd";
 import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { ProjectGallery } from "@/components/ProjectGallery";
@@ -141,6 +142,19 @@ function ProjectBody({ project }: { project: Project }) {
 
   return (
     <>
+      {/* Title and description are built from the SAME two message variants
+          `generateMetadata` uses, so the <title> and the WebPage node cannot
+          describe the project differently. A project with no city gets the
+          no-city variant, never a sentence with an empty gap in it. */}
+      <PageLd
+        href={{ pathname: "/project/[slug]", params: { slug: project.slug } }}
+        title={city ? t("metaTitle", { name, city }) : t("metaTitleNoCity", { name })}
+        description={
+          city ? t("metaDescription", { name, city }) : t("metaDescriptionNoCity", { name })
+        }
+        image={photos[0]?.file}
+      />
+
       {/* One completed job. `description` is the project's own first paragraph
           when the source page had one, and is omitted when it did not: there is
           no generated summary here, because a sentence nobody wrote is exactly

@@ -48,14 +48,22 @@ export function splitPostcode(value: string): { postalCode: string; locality: st
 }
 
 /**
- * The organisation. Typed `LocalBusiness` (a subtype of Organization) because
- * SPANdesign has one address in Tilburg that customers visit, which is exactly
- * what that type means.
+ * The organisation. Typed `LocalBusiness` because SPANdesign has one address in
+ * Tilburg that customers visit, which is exactly what that type means, and
+ * `Organization` alongside it so a consumer looking for that word finds it.
  */
 export function organizationLd(facts: OrgFacts): Json {
   const address = splitPostcode(facts.postcode);
   return {
-    "@type": "LocalBusiness",
+    // TWO NAMES, ONE ENTITY. `LocalBusiness` is a subtype of `Organization`, so
+    // a consumer that walks the schema.org hierarchy already knows SPANdesign is
+    // an organisation. Plenty do not: they look for the literal string
+    // `Organization` and find nothing, which is how B4-2 measured this page at
+    // two schema types against a competitor's four. Declaring both is what JSON-LD
+    // multi-typing is for, and it is the honest version of closing that gap. The
+    // alternative on the table was a SECOND node typed `Organization` describing
+    // the same company, which would have published two entities where one exists.
+    "@type": ["Organization", "LocalBusiness"],
     "@id": ORG_ID,
     name: "SPANdesign",
     legalName: "SPANdesign BV",
@@ -204,11 +212,84 @@ export function breadcrumbLd(items: Array<{ name: string; pathname?: string }>):
 }
 
 /**
- * Wrap the page's nodes in one `@graph`.
+ * The page itself.
  *
- * One script tag per page rather than four. The `@id` references above only
- * resolve for a consumer if the nodes they point at travel in the same graph,
- * and a single block is also one fewer thing to get wrong per page.
+ * Every page had a canonical, an hreflang pair and an Open Graph block, and then
+ * said nothing machine-readable about what it IS. `WebPage` is the node that ties
+ * the three together: this url, in this language, belongs to that WebSite and is
+ * about that company. It is also what disambiguates the Dutch page from the
+ * English one for a consumer that reads the graph rather than the head.
+ *
+ * `@id` is the url plus `#webpage` so it can never collide with the `Service`,
+ * `FAQPage` or `CreativeWork` node the same page emits.
+ */
+export function webPageLd(input: {
+  pathname: string;
+  locale: string;
+  title: string;
+  description: string;
+  image?: string;
+}): Json {
+  const url = absoluteUrl(input.pathname);
+  return {
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: input.title,
+    description: input.description,
+    inLanguage: input.locale,
+    isPartOf: { "@id": WEBSITE_ID },
+    about: { "@id": ORG_ID },
+    ...(input.image
+      ? { primaryImageOfPage: { "@type": "ImageObject", url: `${SITE_URL}${input.image}` } }
+      : {}),
+  };
+}
+
+/**
+ * A list of things this page actually links to.
+ *
+ * THE RULE THIS OBEYS. An `ItemList` is a claim that the page presents these
+ * items, in this order. So it is built from the same array the page renders, and
+ * it is emitted only by a page that renders one. A list of products on a page
+ * that does not show them would be a machine-readable lie, which is the cardinal
+ * sin with a `@type` on it.
+ *
+ * On the home page that is the four product tiles, which is also the answer an
+ * assistant needs when a buyer asks what SPANdesign makes.
+ */
+export function itemListLd(input: {
+  id: string;
+  name: string;
+  items: Array<{ name: string; pathname: string; description?: string }>;
+}): Json {
+  return {
+    "@type": "ItemList",
+    "@id": `${SITE_URL}/#${input.id}`,
+    name: input.name,
+    numberOfItems: input.items.length,
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    itemListElement: input.items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      ...(item.description ? { description: item.description } : {}),
+      url: absoluteUrl(item.pathname),
+    })),
+  };
+}
+
+/**
+ * Wrap a component's nodes in one `@graph`.
+ *
+ * NOT one script tag per page, and the comment here used to claim it was. A page
+ * emits one block from the layout, one from `<PageLd>`, one from `<Breadcrumbs>`
+ * and one from its own body: four blocks on a product page, three on the home
+ * page. That has been true since S-5 gave `Breadcrumbs` its own node and B4-4
+ * only added to it. It is fine, because a consumer merges every JSON-LD block on
+ * a page into one dataset before resolving `@id`, which is what makes
+ * `{ "@id": ORG_ID }` work from a block that does not contain the organisation.
+ * What it is NOT is a single graph, so do not write that down again.
  *
  * `<` is escaped because this string goes into a `<script>` element, and a
  * project name or an FAQ answer containing `</script>` would otherwise close

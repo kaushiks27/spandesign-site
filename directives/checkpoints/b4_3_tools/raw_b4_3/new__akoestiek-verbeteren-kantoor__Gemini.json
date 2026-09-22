@@ -1,0 +1,22 @@
+{
+ "answer": "Om de kantoorakoestiek te verbeteren, kun je geperforeerde akoestische spanplafonds of gespannen wanden installeren. Deze op maat gemaakte doeken bevatten een 'Microsorber' perforatie met geluidsabsorptie erachter. Dit haalt de scherpte uit het geluid en neemt hinderlijke reflecties en nagalm weg, waardoor communicatie en concentratie op de werkvloer verbeteren.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch doek, spanplafonds en gespannen wanden",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen of mailen",
+ "would_cite": true,
+ "would_cite_reason": "De pagina benoemt zeer concrete, direct toepasbare maatregelen, namelijk het plaatsen van akoestische spanplafonds en gespannen wanden.",
+ "missing": [
+  "Oplossingen anders dan spanplafonds en -wanden, zoals vloerbedekking of akoestisch meubilair",
+  "Exacte levertijden voor een project",
+  "De exacte mate van geluidsreductie (bijv. in decibel)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1516,
+ "out_tokens": 322,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,24 @@
+{
+ "answer": "Volgens deze pagina kan dat met een akoestisch spanplafond: een geperforeerd doek met absorptie erachter dat nagalm, geluidsreflecties en echo’s vermindert. Het hangt niet als zichtbare panelen aan het plafond en de akoestische oplossing blijft onzichtbaar, zodat het design vrij blijft.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "akoestisch spanplafond met Microsorber perforatie en absorptie erachter",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent: 013 52 11 087 of info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt specifiek uit hoe een akoestisch doek of spanplafond nagalm in horeca vermindert zonder zichtbare panelen.",
+ "missing": [
+  "of bestaande inrichting daadwerkelijk niet verwijderd hoeft te worden",
+  "exacte prijs voor dit restaurant",
+  "montageduur of doorlooptijd",
+  "hoeveel geluidsreductie in meetwaarden wordt gehaald",
+  "welke voorbereiding in de ruimte nodig is"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1307,
+ "out_tokens": 670,
+ "score": 5,
+ "max": 5
+}

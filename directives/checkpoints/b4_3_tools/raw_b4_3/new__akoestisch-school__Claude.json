@@ -1,0 +1,22 @@
+{
+ "answer": "Plaats een akoestisch (span)plafond: een geperforeerd doek (Microsorber) met absorptie erachter neemt galm weg, ook bij bestaande/gebogen plafonds, zonder extra belasting op de constructie. Onzichtbare oplossing, tot 50 m² per doek.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "De Rooi Pannen, Tilburg",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via de website; telefoon 013 52 11 087 of info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "Legt concreet uit hoe akoestische plafonds galm in klaslokalen/aula's tegengaan en geeft een schoolvoorbeeld plus contactmogelijkheid.",
+ "missing": [
+  "Specifieke nagalmtijd-eisen voor klaslokalen",
+  "Exacte prijsindicatie voor een gemiddeld klaslokaal",
+  "Levertijd van installatie"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2121,
+ "out_tokens": 437,
+ "score": 5,
+ "max": 5
+}

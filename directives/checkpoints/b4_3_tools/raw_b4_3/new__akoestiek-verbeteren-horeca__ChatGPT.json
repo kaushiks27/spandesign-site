@@ -1,0 +1,23 @@
+{
+ "answer": "Verbeter de akoestiek met een spanplafond met akoestische perforatie/Microsorber en absorptie erachter. Dat vermindert nagalm, geluidsreflecties en echo’s, zodat gasten weer normaal kunnen praten. De oplossing blijft onzichtbaar en kan gecombineerd worden met designkeuzes en verlichting achter het doek.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "spanplafond met akoestische perforatie / Microsorber perforatie met absorptie erachter",
+ "names_evidence": "De Huyskamer in Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt specifiek uit hoe akoestische spanplafonds nagalm en echo in horeca verminderen en noemt een horecaproject als voorbeeld.",
+ "missing": [
+  "exacte akoestische prestaties of decibelreductie",
+  "exacte prijs voor de specifieke horecaruimte",
+  "installatietijd of levertijd",
+  "of de oplossing past bij de exacte ruimte van de koper"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1305,
+ "out_tokens": 715,
+ "score": 5,
+ "max": 5
+}

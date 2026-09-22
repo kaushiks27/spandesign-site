@@ -1,0 +1,23 @@
+{
+ "answer": "Restaurants worden luid door volle zalen, harde vloeren en kale wanden: die zorgen voor nagalm, geluidsreflecties en echo’s, waardoor gasten gaan schreeuwen. Volgens de pagina helpt een spanplafond met akoestische perforatie/Microsorber en absorptie erachter: dat tempert geluid en maakt gesprekken aan tafel weer normaler.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "spanplafond met akoestische perforatie / Microsorber perforatie",
+ "names_evidence": "De Huyskamer in Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087, e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt direct uit waarom restaurants lawaaiig zijn en noemt een concrete akoestische oplossing met projectvoorbeeld.",
+ "missing": [
+  "hoeveel geluidsreductie in dB wordt bereikt",
+  "welke oplossing precies past bij een specifiek restaurant",
+  "exacte prijs voor de eigen ruimte",
+  "installatieduur of levertijd"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1304,
+ "out_tokens": 604,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,23 @@
+{
+ "answer": "SPANdesign BV uit Tilburg maakt spanplafonds (met akoestische perforatie en verlichting) voor hotels, restaurants en horeca, zoals te zien bij projecten als De Huyskamer van Gilze en Robert van Beckhoven in Oisterwijk.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond, Akoestische oplossingen",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier. Telefoon: 013 52 11 087, E-mail: info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina noemt duidelijk de leverancier, locatie, producten en concrete horecaprojecten die relevant zijn voor de zoekopdracht.",
+ "missing": [
+  "Exacte levertijden",
+  "Specifieke prijsopgave per project type",
+  "Contactpersoon naam",
+  "Volledige lijst van alle horecaklanten"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2260,
+ "out_tokens": 414,
+ "score": 5,
+ "max": 5
+}

@@ -1,0 +1,22 @@
+{
+ "answer": "Een spanplafond is een op maat gemaakt doek dat strak in een aluminium of kunststof profiel wordt gespannen, ideaal bij verzakte plafonds of zichtbaar leidingwerk. Toegepast in woningen, kantoren, zorg en zwembaden. Geleverd door SPANdesign BV, Tilburg.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Bel, mail, of laat ons weten waar u mee bezig bent (telefoon 013 52 11 087, e-mail info@spandesign.nl)",
+ "would_cite": true,
+ "would_cite_reason": "The page clearly explains what a spanplafond is, how it works, where it's applied (with named projects), and who supplies it with contact details.",
+ "missing": [
+  "Exact pricing per m² (only rough project totals given)",
+  "Delivery/lead times",
+  "Specific installation timeframes"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2805,
+ "out_tokens": 395,
+ "score": 5,
+ "max": 5
+}

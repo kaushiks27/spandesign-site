@@ -1,0 +1,20 @@
+{
+ "answer": "Bij SPANdesign liggen de meeste projecten tussen €20.000 en €50.000; grote zalen en zwembaden kosten €100.000-€250.000. Onder €20.000 nemen ze geen project aan. Kosten hangen af van oppervlakte, vorm en inbouw (verlichting, akoestiek).",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier, telefoon 013 52 11 087 of info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "Geeft concrete prijsranges en uitleg over kostenfactoren, direct relevant voor de vraag.",
+ "missing": [
+  "Prijs per m², exacte kosten voor kleine/particuliere ruimtes onder 20.000 euro, gedetailleerde prijsopbouw per type doek"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2811,
+ "out_tokens": 402,
+ "score": 5,
+ "max": 5
+}

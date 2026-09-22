@@ -1,0 +1,20 @@
+{
+ "answer": "De pagina noemt geen prijs per vierkante meter, maar geeft wel totale projectprijzen: projecten starten vanaf €20.000 en liggen meestal tussen €20.000 en €50.000. De uiteindelijke prijs hangt af van de oppervlakte, de vorm en wat er in het plafond verwerkt moet worden.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Bellen, mailen of laten weten waar u mee bezig bent",
+ "would_cite": true,
+ "would_cite_reason": "De pagina bevat nuttige informatie over de prijsbepalende factoren en de minimale projectkosten, hoewel de exacte vierkantemeterprijs ontbreekt.",
+ "missing": [
+  "De exacte prijs per vierkante meter"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1795,
+ "out_tokens": 248,
+ "score": 5,
+ "max": 5
+}

@@ -3,6 +3,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageLd } from "@/components/PageLd";
 import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { FaqList } from "@/components/FaqList";
@@ -63,6 +64,8 @@ function FaqPageBody() {
 
   return (
     <>
+      <PageLd href="/faq" title={t("metaTitle")} description={t("metaDescription")} />
+
       {/* Technique 1 in seo_aeo_research.md, over exactly the eleven questions
           rendered below. The markup and the page read the same array, so it is
           not possible to mark up a question the page does not answer, which is

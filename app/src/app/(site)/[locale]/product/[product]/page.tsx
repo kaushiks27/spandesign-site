@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageLd } from "@/components/PageLd";
 import { JsonLd } from "@/components/JsonLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { FaqList } from "@/components/FaqList";
@@ -116,6 +117,13 @@ function ProductPageBody({ product }: { product: Product }) {
 
   return (
     <>
+      <PageLd
+        href={`/product/${product}` as AppPathname}
+        title={t("metaTitle")}
+        description={t("metaDescription")}
+        image={image?.file}
+      />
+
       {/* What SPANdesign will come and do for you, as a machine-readable claim.
           `provider` is an @id reference to the LocalBusiness node the layout
           emits, so the company's address is not restated here. */}

@@ -1,0 +1,24 @@
+{
+ "answer": "SPANdesign levert akoestische plafonds en wanden met Microsorber perforatie en absorptie achter het doek. Die nemen geluid op in plaats van het terug te kaatsen en halen reflecties, echo’s en nagalm weg. Leverancier: SPANdesign BV in Tilburg.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds en wanden met Microsorber perforatie",
+ "names_evidence": "Heilige Adrianus Kerk",
+ "gives_next_step": "Bel 013 52 11 087, mail info@spandesign.nl, of laat weten waar u mee bezig bent.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina noemt expliciet de akoestische oplossing, het effect op galm/reflecties en de leverancier met contactgegevens.",
+ "missing": [
+  "exacte akoestische absorptiewaarden per uitvoering",
+  "welke uitvoering het best past bij de specifieke grote ruimte",
+  "exacte prijs voor de betreffende ruimte",
+  "levertijd en installatieduur",
+  "of losse akoestische panelen worden geleverd in plaats van plafonds of wanden"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1434,
+ "out_tokens": 479,
+ "score": 5,
+ "max": 5
+}

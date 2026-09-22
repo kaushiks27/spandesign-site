@@ -1,0 +1,980 @@
+{
+ "_what": "B4-3 against B4-4, per query and per assistant, never averaged",
+ "_cells": 108,
+ "_up": 32,
+ "_down": 0,
+ "rows": [
+  {
+   "query": "akoestische-panelen",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-panelen",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-panelen",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-wandpanelen",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-wandpanelen",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-wandpanelen",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-plafond",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-plafond",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-plafond",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-kosten",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-kosten",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "spanplafond-kosten",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-plafond-panelen",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-plafond-panelen",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-plafond-panelen",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "plafondpanelen-akoestiek",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "plafondpanelen-akoestiek",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "plafondpanelen-akoestiek",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-wanden",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-wanden",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-wanden",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/akoestische-oplossingen/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-nadelen",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "spanplafond-nadelen",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "spanplafond-nadelen",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "wat-kost-spanplafond",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "wat-kost-spanplafond",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "wat-kost-spanplafond",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/spanplafond/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-kantoor",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-kantoor",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-kantoor",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-panelen-kantoor",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-panelen-kantoor",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-panelen-kantoor",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-verbeteren-kantoor",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-verbeteren-kantoor",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-verbeteren-kantoor",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestische-scheidingswand-kantoor",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "akoestische-scheidingswand-kantoor",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "akoestische-scheidingswand-kantoor",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "akoestiek-oplossingen-kantoor",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-oplossingen-kantoor",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-oplossingen-kantoor",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "kantoor-plafond",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "kantoor-plafond",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "kantoor-plafond",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-restaurant-verbeteren",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-restaurant-verbeteren",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-restaurant-verbeteren",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-horeca",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-horeca",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-horeca",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-restaurant",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-restaurant",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-restaurant",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "plafond-zwembad",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "plafond-zwembad",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "plafond-zwembad",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-zwembad",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-zwembad",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-zwembad",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-verbeteren-horeca",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-verbeteren-horeca",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestiek-verbeteren-horeca",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-panels",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-panels",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-panels",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceiling",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceiling",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceiling",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceilings",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceilings",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceilings",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceiling",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceiling",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceiling",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceilings",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceilings",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "acoustic-ceilings",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/acoustic-solutions/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "museum-ceiling",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/sectors/museum-culture/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "museum-ceiling",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/sectors/museum-culture/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "museum-ceiling",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/sectors/museum-culture/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "office-ceiling",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/sectors/office/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "office-ceiling",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/sectors/office/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "office-ceiling",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/sectors/office/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "fabric-ceiling",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": false
+  },
+  {
+   "query": "fabric-ceiling",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": false
+  },
+  {
+   "query": "fabric-ceiling",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/stretch-ceiling/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": false
+  },
+  {
+   "query": "spanplafond-zwembad",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-zwembad",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-zwembad",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/zwembad/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-kantoor",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-kantoor",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-kantoor",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/kantoor/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-school",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/school/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-school",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/school/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "akoestisch-school",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/school/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-hotel",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-hotel",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "spanplafond-hotel",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/branches/hotel-horeca/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceiling-pool",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/sectors/swimming-pool/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceiling-pool",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/sectors/swimming-pool/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": false,
+   "after_cite": true
+  },
+  {
+   "query": "stretch-ceiling-pool",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/sectors/swimming-pool/",
+   "before_score": 4,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceiling-office",
+   "assistant": "Claude",
+   "page": "https://spandesign-site.fly.dev/en/sectors/office/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceiling-office",
+   "assistant": "ChatGPT",
+   "page": "https://spandesign-site.fly.dev/en/sectors/office/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  },
+  {
+   "query": "acoustic-ceiling-office",
+   "assistant": "Gemini",
+   "page": "https://spandesign-site.fly.dev/en/sectors/office/",
+   "before_score": 5,
+   "after_score": 5,
+   "before_cite": true,
+   "after_cite": true
+  }
+ ]
+}

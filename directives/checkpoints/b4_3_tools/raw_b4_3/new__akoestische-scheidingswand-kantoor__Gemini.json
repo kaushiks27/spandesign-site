@@ -1,0 +1,22 @@
+{
+ "answer": "De pagina geeft geen direct antwoord op de vraag. Er worden geen specifieke scheidingswanden voor tussen werkplekken genoemd. Wel biedt SPANdesign 'gespannen wanden' aan; dit zijn akoestische doeken die over een oude of onregelmatige wand worden gespannen om de akoestiek in het kantoor te verbeteren.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden",
+ "names_evidence": "IT Support Groep in Tilburg",
+ "gives_next_step": "Bellen naar 013 52 11 087, mailen naar info@spandesign.nl of het contactformulier invullen.",
+ "would_cite": false,
+ "would_cite_reason": "De tekst gaat over akoestische spanwanden tegen bestaande muren en spanplafonds, maar geeft geen informatie over vrijstaande scheidingswanden tussen bureaus of werkplekken.",
+ "missing": [
+  "Welke specifieke scheidingswanden geluid tegenhouden tussen werkplekken",
+  "Of er vrijstaande akoestische schermen beschikbaar zijn",
+  "Prijzen voor scheidingswanden"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1514,
+ "out_tokens": 311,
+ "score": 5,
+ "max": 5
+}

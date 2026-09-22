@@ -1,0 +1,21 @@
+{
+ "answer": "Restaurants zijn luid door volle zalen, harde vloeren en kale wanden die geluid weerkaatsen. Een spanplafond met akoestische (Microsorber) perforatie en absorptie erachter neemt de nagalm weg, zonder zichtbare panelen, waardoor gesprekken weer normaal verlopen.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "De Huyskamer in Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier, telefoon 013 52 11 087 of info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt zowel de oorzaak (harde oppervlakken, volle zaal) als de oplossing (akoestisch spanplafond) helder uit met een concreet voorbeeldproject.",
+ "missing": [
+  "Geen specifieke meetwaarden (dB of nagalmtijd) van vóór en na de oplossing",
+  "Geen vergelijking met andere akoestische oplossingen zoals vilt panelen of gordijnen"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2261,
+ "out_tokens": 539,
+ "score": 5,
+ "max": 5
+}

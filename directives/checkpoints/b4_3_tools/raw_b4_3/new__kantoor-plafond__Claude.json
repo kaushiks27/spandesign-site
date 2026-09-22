@@ -1,0 +1,23 @@
+{
+ "answer": "Voor een kantoor kies je een demontabel akoestisch spanplafond met geperforeerd doek (Microsorber) dat geluidsreflecties absorbeert, verlichting kan integreren en kabelgoten/klimaat/sprinklers bereikbaar houdt. Kosten meestal €20.000-€50.000.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond (Microsorber perforatie), gespannen wanden",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier, telefoon 013 52 11 087 of e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft concrete productinformatie, akoestische onderbouwing, prijsindicatie en referentieprojecten specifiek voor kantoren.",
+ "missing": [
+  "Vergelijking met andere plafondtypes (bijv. systeemplafonds, gipsplaten)",
+  "Specifieke materialen/merken buiten SPANdesign",
+  "Installatietijd",
+  "Onderhoudskosten op lange termijn"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2362,
+ "out_tokens": 472,
+ "score": 5,
+ "max": 5
+}

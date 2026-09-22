@@ -1,0 +1,22 @@
+{
+ "answer": "Een spanplafond met akoestische perforatie (Microsorber) en absorptie erachter haalt de nagalm weg zonder zichtbare panelen; de inrichting blijft intact en het design blijft vrij, met eventueel geïntegreerde verlichting.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond met akoestische perforatie (Microsorber)",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier; telefoon 013 52 11 087 of info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt concreet uit welk product (akoestisch spanplafond) de galm oplost zonder de inrichting aan te tasten, met een praktijkvoorbeeld en contactmogelijkheid.",
+ "missing": [
+  "Exacte kosten en tijdlijn voor een specifiek restaurantproject",
+  "Technische details zoals absorptiecoëfficiënt of dB-reductie",
+  "Of het geschikt is voor kleinere ruimtes onder de 20.000 euro grens"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2270,
+ "out_tokens": 457,
+ "score": 5,
+ "max": 5
+}

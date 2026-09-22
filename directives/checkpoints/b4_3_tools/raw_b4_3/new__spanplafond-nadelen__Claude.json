@@ -1,0 +1,23 @@
+{
+ "answer": "Deze pagina beschrijft alleen voordelen van een spanplafond (akoestiek, brandveiligheid, onderhoudsvrij, vochtbestendig, demontabel) en noemt geen nadelen of situaties waarin je er niet aan moet beginnen.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Spanplafond",
+ "names_evidence": "Zwembad Aquamar, Katwijk",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via de contactgegevens (telefoon 013 52 11 087, e-mail info@spandesign.nl)",
+ "would_cite": false,
+ "would_cite_reason": "De pagina is puur promotioneel en bevat geen enkele informatie over nadelen of beperkingen van spanplafonds.",
+ "missing": [
+  "Nadelen van spanplafonds",
+  "Situaties waarin een spanplafond niet geschikt is",
+  "Beperkingen qua temperatuur, levensduur of schade-risico",
+  "Vergelijking met andere plafondtypes qua nadelen"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2818,
+ "out_tokens": 485,
+ "score": 5,
+ "max": 5
+}

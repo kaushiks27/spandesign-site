@@ -1,0 +1,24 @@
+{
+ "answer": "For an office, the page recommends an acoustic stretch ceiling: a perforated acoustic sheet with absorption behind it to reduce reflections, echoes, and noise that harm communication and concentration. It is demountable, made to measure, can integrate lighting, and keeps cable trays, climate systems, and sprinklers reachable.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "acoustic stretch ceiling with Microsorber perforation",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Call, email, or tell them what you are working on; phone 013 52 11 087, email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page directly explains which ceiling solution works in offices and why, including acoustics, access, lighting integration, and examples.",
+ "missing": [
+  "exact cost for a specific office",
+  "installation lead time",
+  "technical acoustic performance values",
+  "available colours or finishes for a specific project",
+  "warranty details"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1228,
+ "out_tokens": 519,
+ "score": 5,
+ "max": 5
+}

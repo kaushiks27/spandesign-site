@@ -1,0 +1,21 @@
+{
+ "answer": "A stretch ceiling is a made-to-measure sheet pulled taut into an aluminium or plastic profile across a room. It hides sagging ceilings or pipework while remaining demountable for access. SPANdesign installs them, handling projects starting at 20,000 euros and dividing rooms over 50 m² into panels.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Stretch ceiling",
+ "names_evidence": "Zwembad Aquamar",
+ "gives_next_step": "Call, email, or submit project details online.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly defines what a stretch ceiling is and clearly identifies SPANdesign as the company that installs them.",
+ "missing": [
+  "How long it takes to install a stretch ceiling",
+  "Specific lead times for an installation"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1521,
+ "out_tokens": 227,
+ "score": 5,
+ "max": 5
+}

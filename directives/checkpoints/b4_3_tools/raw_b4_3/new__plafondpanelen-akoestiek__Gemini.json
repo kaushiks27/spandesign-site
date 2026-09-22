@@ -1,0 +1,20 @@
+{
+ "answer": "De pagina noemt geen specifieke plafondpanelen, omdat SPANdesign juist een alternatief zonder platen aanbiedt: akoestische spanplafonds. Dit zijn op maat gemaakte doeken met Microsorber-perforatie en absorptiemateriaal erachter. Deze zachte afwerking neemt geluidsgolven op in plaats van ze te weerkaatsen, wat nagalm tegengaat.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestische plafonds / Spanplafond met Microsorber perforatie",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen, mailen, of laten weten waar u mee bezig bent",
+ "would_cite": true,
+ "would_cite_reason": "Hoewel de pagina geen traditionele panelen noemt, biedt het wel een duidelijke plafondoplossing (spanplafonds) die de akoestiek in een ruimte verbetert.",
+ "missing": [
+  "Welke merken of soorten traditionele plafondpanelen/platen de akoestiek verbeteren"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1605,
+ "out_tokens": 284,
+ "score": 5,
+ "max": 5
+}

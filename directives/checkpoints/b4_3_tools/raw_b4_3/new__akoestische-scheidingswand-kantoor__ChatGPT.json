@@ -1,0 +1,25 @@
+{
+ "answer": "Deze pagina noemt geen scheidingswand die geluid tussen werkplekken tegenhoudt. Ze beschrijft wel akoestische oplossingen zoals een geperforeerd doek met absorptie erachter en gespannen wanden, die geluidsreflecties en echo’s verminderen en zo communicatie en concentratie verbeteren.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Geperforeerd akoestisch doek met absorptie erachter; gespannen wanden",
+ "names_evidence": "Endemol Shine Nederland in Amsterdam",
+ "gives_next_step": "Bel 013 52 11 087, mail info@spandesign.nl, of laat weten waar u mee bezig bent.",
+ "would_cite": false,
+ "would_cite_reason": "De pagina gaat over absorptie van reflecties en echo’s, maar noemt geen scheidingswand die geluid tussen werkplekken tegenhoudt.",
+ "missing": [
+  "welke scheidingswand geschikt is tussen werkplekken",
+  "of de oplossing geluid blokkeert of alleen absorbeert",
+  "geluidsisolatiewaarden of akoestische prestaties",
+  "afmetingen of plaatsing tussen bureaus",
+  "prijs voor een scheidingswand",
+  "levertijd"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1361,
+ "out_tokens": 815,
+ "score": 5,
+ "max": 5
+}

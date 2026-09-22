@@ -1,0 +1,23 @@
+{
+ "answer": "An acoustic ceiling with a soft, perforated sheet and absorption behind it absorbs sound in a big room. The page says SPANdesign’s acoustic ceilings use Microsorber perforation so sound is taken in rather than reflected, reducing echoes and reverberation.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Acoustic solutions",
+ "names_evidence": "Heilige Adrianus Kerk",
+ "gives_next_step": "Call 013 52 11 087, email info@spandesign.nl, or tell them what you are working on.",
+ "would_cite": true,
+ "would_cite_reason": "The page directly explains that its acoustic ceilings absorb sound and reduce reflections in large or reverberant rooms.",
+ "missing": [
+  "exact acoustic absorption values",
+  "which ceiling type is best for the user's specific room size",
+  "exact cost for the user's room",
+  "installation lead time"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1282,
+ "out_tokens": 365,
+ "score": 5,
+ "max": 5
+}

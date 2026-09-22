@@ -1,0 +1,22 @@
+{
+ "answer": "Een akoestisch spanplafond met geperforeerd doek (Microsorber-perforatie) en absorptiemateriaal erachter haalt de galm uit een kantoor of vergaderruimte, zonder dat je de akoestische oplossing ziet. Het blijft demontabel, zodat installaties erboven bereikbaar blijven.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond (Microsorber perforatie)",
+ "names_evidence": "Endemol Shine Nederland, Amsterdam",
+ "gives_next_step": "Bel, mail, of laat via het contactformulier weten waar u mee bezig bent (013 52 11 087 / info@spandesign.nl)",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft specifiek een akoestisch plafondproduct met werking, materiaal, voorbeeldproject en contactmogelijkheid, wat direct aansluit op de vraag naar galmreductie in kantoren.",
+ "missing": [
+  "Exacte geluidsabsorptiewaarden (bijv. NRC of alpha-waarde) van het plafond",
+  "Levertijd van het plafond",
+  "Prijs specifiek voor een gemiddeld kantoor of vergaderruimte"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2378,
+ "out_tokens": 487,
+ "score": 5,
+ "max": 5
+}

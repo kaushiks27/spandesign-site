@@ -1,0 +1,23 @@
+{
+ "answer": "Plaats een spanplafond met akoestische perforatie (Microsorber) en absorptie erachter. Dit vermindert nagalm en scherpte in het geluid zonder zichtbare panelen, zodat gasten weer normaal kunnen praten. Toegepast bij De Huyskamer in Gilze met verschillende doeken per ruimte.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Akoestisch spanplafond met Microsorber perforatie",
+ "names_evidence": "De Huyskamer van Gilze",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent via het contactformulier",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt specifiek uit welke akoestische oplossing (geperforeerd spanplafond met absorptie) wordt gebruikt in horeca en geeft een concreet voorbeeldproject.",
+ "missing": [
+  "Concrete geluidswaarden of dB-reductie",
+  "Vergelijking met andere akoestische oplossingen (panelen, gordijnen etc.)",
+  "Installatietijd",
+  "Specifieke prijs voor een horecazaak"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2252,
+ "out_tokens": 449,
+ "score": 5,
+ "max": 5
+}

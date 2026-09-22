@@ -1,0 +1,23 @@
+{
+ "answer": "De pagina noemt geen specifieke scheidingswand tussen werkplekken. Ze beschrijft wel 'gespannen wanden' (verticale gespannen doeken die oude/onregelmatige wanden bedekken en meewerken aan akoestiek) en akoestisch geperforeerd doek voor plafonds, maar niet als werkplek-scheidingswand.",
+ "can_answer": false,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden / akoestisch geperforeerd doek",
+ "names_evidence": "IT Support Groep, Tilburg",
+ "gives_next_step": "Bel, mail of vertel via het contactformulier wat er speelt in uw ruimte",
+ "would_cite": false,
+ "would_cite_reason": "De pagina behandelt algemene akoestische wand- en plafondoplossingen voor kantoren, maar noemt geen specifiek product bedoeld als geluiddichte scheidingswand tussen werkplekken.",
+ "missing": [
+  "Of er een specifiek product is voor geluidsscheiding tussen individuele werkplekken/bureaus",
+  "Geluidsisolatiewaarden (dB) van de gespannen wanden",
+  "Afmetingen of hoogte van een scheidingswand voor bureaus",
+  "Prijs van een specifieke werkplek-scheidingswand"
+ ],
+ "assistant": "Claude",
+ "model": "claude-sonnet-5",
+ "in_tokens": 2379,
+ "out_tokens": 890,
+ "score": 5,
+ "max": 5
+}

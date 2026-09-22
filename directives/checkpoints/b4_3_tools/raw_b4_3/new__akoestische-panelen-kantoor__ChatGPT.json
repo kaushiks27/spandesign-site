@@ -1,0 +1,24 @@
+{
+ "answer": "Voor een kantoortuin noemt de pagina een geperforeerd akoestisch doek met absorptie erachter, of akoestische plafonds met Microsorber-perforatie. Dit haalt geluidsreflecties en echo’s weg die communicatie en concentratie storen. Ook gespannen wanden kunnen verticaal meewerken aan de akoestiek.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "geperforeerd akoestisch doek met absorptie erachter / akoestische plafonds met Microsorber perforatie",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 en e-mail info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "De pagina beschrijft expliciet welke akoestische oplossing voor kantoorruimtes wordt gebruikt en welk probleem die oplost.",
+ "missing": [
+  "concrete absorptiewaarden of akoestische prestaties",
+  "welke oplossing het beste is per type kantoortuin",
+  "afmetingen of paneelmodules",
+  "exacte prijs voor een kantoorproject",
+  "installatietijd of levertijd"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1362,
+ "out_tokens": 497,
+ "score": 5,
+ "max": 5
+}

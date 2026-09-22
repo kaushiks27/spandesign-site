@@ -1,0 +1,21 @@
+{
+ "answer": "Je maakt een wand akoestisch door een zachte afwerking te gebruiken, zoals een gespannen doek met perforaties (Microsorber) en absorptiemateriaal erachter. Dit neemt het geluid op in plaats van het te reflecteren. Hierdoor verdwijnen echo's en nagalm, wat praten en concentreren veel makkelijker maakt, terwijl de akoestiek onzichtbaar blijft.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Gespannen wanden en plafonds met Microsorber perforatie",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bellen, mailen of vertellen wat er in uw ruimte speelt",
+ "would_cite": true,
+ "would_cite_reason": "De pagina geeft een duidelijke uitleg over de techniek achter de gespannen akoestische doeken en wat het effect op de ruimte is.",
+ "missing": [
+  "De exacte dikte of opbouw van de wand",
+  "Prijzen voor een specifieke wand (de pagina noemt enkel minimale projectprijzen vanaf 20.000 euro)"
+ ],
+ "assistant": "Gemini",
+ "model": "gemini-3.1-pro-preview",
+ "in_tokens": 1604,
+ "out_tokens": 300,
+ "score": 5,
+ "max": 5
+}

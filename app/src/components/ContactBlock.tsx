@@ -2,9 +2,20 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 
 /**
- * Contact. Address, phone and email are the only hard facts on this page, and
- * all three come from `site_text/home.md` and `site_text/contact.md`.
+ * Contact. The company name, address, phone and email are the only hard facts
+ * on this page, and all four come from `site_text/home.md` and
+ * `site_text/contact.md` (the legal name is line 80 of the latter).
  * No price, no lead time, no founding year (CLAUDE.md principle 6, lesson L5).
+ *
+ * WHY THE NAME IS HERE AND NOT ONLY IN THE FOOTER. B4-3 read every page as an AI
+ * assistant does, from the `<main>` element alone, and found four pages where the
+ * only occurrence of "SPANdesign" inside `<main>` was the local part of
+ * `info@spandesign.nl`. All three assistants declined to cite them, giving the
+ * reason that the page never names the supplier. The pages that passed did so by
+ * luck: a shared FAQ answer or a project row happened to carry the name. This
+ * block is inside `<main>` on every page, and an address block naming the
+ * company it belongs to is what an address block is, so the fix belongs here
+ * rather than in four copies of one sentence (lesson L33). Known issue #21.
  */
 export function ContactBlock({ showCta = true }: { showCta?: boolean } = {}) {
   const t = useTranslations("contact");
@@ -55,6 +66,8 @@ export function ContactBlock({ showCta = true }: { showCta?: boolean } = {}) {
                 {t("addressLabel")}
               </dt>
               <dd className="mt-2 text-lg text-ink">
+                {t("company")}
+                <br />
                 {t("street")}
                 <br />
                 {t("postcode")}

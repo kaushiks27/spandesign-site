@@ -1,0 +1,24 @@
+{
+ "answer": "A perforated acoustic sheet or acoustic stretch ceiling with absorption behind it fixes office echo by removing reflections and echoes that interfere with communication and concentration. The page says the acoustic solution stays invisible at the ceiling and can be demounted for access above.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "Microsorber perforated acoustic ceiling with absorption behind it",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Call, email, or tell them what you are working on; phone 013 52 11 087 or email info@spandesign.nl",
+ "would_cite": true,
+ "would_cite_reason": "The page directly explains that perforated acoustic ceilings with absorption remove reflections and echoes in offices.",
+ "missing": [
+  "exact cost for a specific office",
+  "installation lead time",
+  "measured acoustic performance for the buyer's room",
+  "available ceiling system dimensions",
+  "whether the solution suits the buyer's existing ceiling"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1231,
+ "out_tokens": 428,
+ "score": 5,
+ "max": 5
+}

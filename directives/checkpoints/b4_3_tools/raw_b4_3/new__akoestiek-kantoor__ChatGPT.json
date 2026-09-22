@@ -1,0 +1,24 @@
+{
+ "answer": "Galm in een kantoor los je volgens deze pagina op met een geperforeerd akoestisch doek met absorptie erachter. Dit haalt geluidsreflecties en echo’s weg die communicatie en concentratie verstoren. Het kan als akoestisch plafond of gespannen wand worden toegepast, terwijl installaties erboven bereikbaar blijven.",
+ "can_answer": true,
+ "names_supplier": "SPANdesign BV",
+ "names_location": "Tilburg",
+ "names_product": "geperforeerd akoestisch doek met absorptie erachter",
+ "names_evidence": "Endemol Shine Nederland",
+ "gives_next_step": "Bel, mail, of laat weten waar u mee bezig bent; telefoon 013 52 11 087 of e-mail info@spandesign.nl.",
+ "would_cite": true,
+ "would_cite_reason": "De pagina legt concreet uit dat akoestische plafonds met Microsorber perforatie reflecties en echo’s verminderen in kantoorruimtes.",
+ "missing": [
+  "exacte akoestische prestaties of meetwaarden",
+  "specifieke aanpak voor een vergaderruimte",
+  "exacte prijs voor een eigen kantoor",
+  "installatietijd of planning",
+  "hoeveel materiaal nodig is per ruimte"
+ ],
+ "assistant": "ChatGPT",
+ "model": "gpt-5.5",
+ "in_tokens": 1362,
+ "out_tokens": 473,
+ "score": 5,
+ "max": 5
+}

@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageLd } from "@/components/PageLd";
 import { ContactBlock } from "@/components/ContactBlock";
 import { DownloadList } from "@/components/DownloadList";
 import { PageHero } from "@/components/PageHero";
@@ -59,6 +60,8 @@ function DownloadsPageBody({ locale }: { locale: Locale }) {
 
   return (
     <>
+      <PageLd href="/downloads" title={t("metaTitle")} description={t("metaDescription")} />
+
       <Breadcrumbs
         label={tn("breadcrumb")}
         trail={[{ href: "/", label: tn("homeShort") }]}
