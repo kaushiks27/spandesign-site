@@ -73,3 +73,5 @@ Issued; no host redirect or IndexNow file in code; `faq.test.ts` blocks a non-fl
   Done: Fly secret `ALERT_CHANNEL=off` (one restart, site 200), local `.env.local` the same. Backlog X-9.
 - **Verify 19-10-2026:** Kaushik "apprved" (walkthrough + image + text). Asked for a 50-word version for Michael;
   written, humanizer rules applied, saved to `19102026_launch/whatsapp_golive_michael.md`.
+- **19-10-2026 ~13:56 UTC, Kaushik: "root cause for spandesign pro not on Google, ASAP".** Root cause logged as known issue #27 (no discovery path, crawlable < 1 h). IndexNow ping brought forward from L-3 (HTTP 202, 106 urls, 13:57 UTC). Search Console needs Kaushik's Google login + a GoDaddy TXT row: reopens X-5 / L-A9.
+- **19-10-2026 ~14:30 UTC:** Kaushik set up Search Console himself (domain property verified, sitemap submitted, indexing requested). This takes the Search Console part of X-5 out of the backlog; GA4, the consent banner and Bing stay in X-5.

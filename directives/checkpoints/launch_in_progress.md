@@ -115,3 +115,6 @@ www/fly.dev 308 one hop (POST kept), `http://www` 2 hops (Fly https upgrade firs
 (L-1 block moved to part 2), `file_map.md`, tracker ✅, 50-word text for Michael added to `whatsapp_golive_michael.md`.
 
 **Next step:** L-3 Step 0, ideally 20-10-2026 or later: IndexNow ping, day-after checks, #25. Kaushik sends Michael the text.
+
+**Post-close 19-10-2026 13:57 UTC:** #27 opened (not on Google: no discovery path). IndexNow sent early, HTTP 202, 106 urls; L-3 must NOT resend. Search Console steps given to Kaushik.
+**Search Console 14:30 UTC:** verified by Kaushik, sitemap submitted, indexing requested (#27). dns_check.sh: never-touch rows ok; www CNAME now correct (#25 likely fixed). L-3: check `site:spandesign.pro`, sitemap status, the missing verification TXT.

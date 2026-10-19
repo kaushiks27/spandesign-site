@@ -25,9 +25,9 @@
 
 ## Next action
 
-**L-3, ideally 24 h after go-live (20-10-2026 or later):** send the IndexNow ping (key file already live), re-check
+**L-3, ideally 24 h after go-live (20-10-2026 or later):** IndexNow already SENT (19-10 13:57 UTC, 202; do not resend). Check Search Console (sitemap Success, ~106 pages; `site:spandesign.pro`), re-check
 certificates, redirects, robots, uptime; pointer sync per the plan (S-6 superseded, duplicate-content issue for R-2).
-Recheck #25 (www CNAME edit on GoDaddy: use the pencil on the existing row, not Add). Kaushik sends Michael the go-live
+#25 looks fixed (www CNAME now `jpp8mzg.spandesign-site.fly.dev`): confirm and close. Kaushik sends Michael the go-live
 text + image ([`19102026_launch/whatsapp_golive_michael.md`](19102026_launch/whatsapp_golive_michael.md)).
 
 Carried: B4-5 and B4-5b wait at their gates (history in `project_state_part_2.md`); hero video not generated;
@@ -41,7 +41,7 @@ Carried from the slicing plans, not re-litigated here:
 - **X-2** Grid-wide AI upscale of the 281 photos.
 - **X-3** "Upload your room, see it with a ceiling" (meeting 52:04).
 - **X-4** CRM sync of quiz leads, after a CRM exists.
-- **X-5** Search Console, GA4 behind a consent banner, and Bing Webmaster Tools for spandesign.pro. Widened 19-10-2026 (L-A9): launch goes ahead without them.
+- **X-5** GA4 behind a consent banner, and Bing Webmaster Tools for spandesign.pro. **Search Console part DONE 19-10-2026** (issue #27: verified, sitemap submitted, indexing requested). Bing can import from Search Console.
 - **X-7** RESOLVED 19-10-2026 by decision: spandesign.nl stays as it is, the site launches on spandesign.pro.
 - **X-8** Rotate the leaked Twilio auth token across all four Fly apps that share it (L0-A1).
 - **X-9** SMS lead alerts, switched OFF at L-2 (L2-A3, 19-10-2026). To restore: enable the Netherlands in Twilio's SMS geo permissions (error 21408 on Michael's +31 number), send one test, set `ALERT_CHANNEL=sms`. Pairs with X-8. Email alerts are live.
