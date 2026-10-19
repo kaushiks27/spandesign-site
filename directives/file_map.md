@@ -100,6 +100,8 @@ Plus 13 **taste-skill** skills installed at S-1 at Kaushik's request (`taste-ski
 
 **`dataforseo-seo`** (built B4-0, 22-09-2026) - real SEO and competitor research through the DataForSEO API under a spend ledger that refuses a call before it crosses a cap. Lives at `~/.claude/skills/dataforseo-seo/` and is **symlinked** to `.claude/skills/dataforseo-seo` so every future client repo gets it (B4-A36); a fresh clone will not resolve the symlink, which is the accepted cost. Carries the 40104 unverified-account trap, the three-level 200-is-not-an-answer rule, the async crawl pattern, and `ledger.py` / `dfs_client.py` / `model_rates.py` copied verbatim as a reference implementation.
 
+**`seo-aeo-website`** (built 12-10-2026 from batches 3 and 4) - the whole SEO + AEO method for a new website, end to end: research first with the SERP picking targets and competitors, the technical layer from one origin constant (hreflang, sitemap, robots, llms.txt, redirects, JSON-LD builders), answer-first content with the five facts, the one-instrument before/after audit, the confession-first client document, and every measurement trap hit on this client. Lives at `~/.claude/skills/seo-aeo-website/` (SKILL.md + `reference/01..06` + `tools/` with `targets.py`, `measure.py`, `page_text.py`, `aeo_probe.py`, `assistants.py`, `seo_sweep.py`, `legacy_urls.py`, `lighthouse_run.py`, `copy_lint.py`, `doc_lint.py`, `psi_shot.py` generalised from `checkpoints/*_tools/`), **symlinked** to `.claude/skills/seo-aeo-website`. Pairs with `dataforseo-seo` for volumes, competitors and backlinks.
+
 Per CLAUDE.md principle 14, any further repeatable procedure gets built once as `.claude/skills/<name>/SKILL.md` and indexed here.
 
 ## S-4 (quiz, leads, alerts) — added 01-09-2026
@@ -247,9 +249,34 @@ Per CLAUDE.md principle 14, any further repeatable procedure gets built once as 
 | `directives/22092026_2pager/slicing_plan.md` | **The Gate 1 output.** B4-0 to B4-6, 27 locked defaults, order logic on three axes, a decision-to-slice coverage table, and the four risks the plan carries deliberately. |
 | `directives/22092026_2pager/decisions_log_b4_2pager.md` | Part 1: why the batch exists, and interview rounds 6 to 9 — the three-assistant probe, the remediation bar, sector validation, evidence depth, the confession-first architecture, the self-disclosure list, the close, and the DataForSEO scope. |
 | `directives/22092026_2pager/decisions_log_b4_2pager_part_2.md` | Part 2, the older tranche: the state-of-disk probe table taken before the first question, and rounds 1 to 5 (deadline, batch scope, two-stage verification, competitor selection, volumes, the acceptance table, no forecast, the ownership page, page budget, query set, tool transparency, language, writing rules). |
+| `directives/22092026_2pager/seo_proof_document.md` | **The B4-5 deliverable, and the document Michael's decision hangs on.** Ten sections, confession first: it opens on the authority gap (#19), the invalid query set (#17) and the would-cite noise (#22) before any positive claim. Carries the numbered acceptance table he is invited to strike, the two-stage verification steps, three real screenshots, and one page on capability with the other client unnamed. No money anywhere in it. |
+| `directives/22092026_2pager/seo_proof_document.pdf` | The same document, 14 pages, built with `make-pdf --strict`. The `--strict` flag is why the screenshots live in `shots/` beside it rather than under `checkpoints/`. |
+| `directives/22092026_2pager/shots/` | The three images the PDF ships: the live Lighthouse panel, the schema.org validator, and one real AI answer. The raw JSON behind each is in `checkpoints/b4_5_tools/shots/`. |
+| `directives/checkpoints/b4_5_tools/doc_lint.py` | The three checks B4-5 may not self-stamp: banned words (imported from `s2_tools/copy_lint.py`, never copied), a money scan for B4-L9, and a measured Flesch-Kincaid over prose only, with tables, headings, code spans and URLs stripped first. Prints named exceptions apart from failures. |
+| `directives/checkpoints/b4_5_tools/ai_answer_shot.py` | One real prose answer from a live page, captured for the document. Writes the response to disk BEFORE costing it, which is L50 written into the control flow. |
+| `directives/checkpoints/b4_5_tools/layout_check.py` | Tables and images measured over CDP against the document's **own** content column, not against an assumed print box (L51). |
+| `directives/checkpoints/b4_5_checkpoint.md` | B4-5: what was built, the three errors caught before the PDF, the Rich Results refusal that is not claimed, and the 14-page deviation. |
+| `directives/22092026_2pager/growth_report.md` | **The four-page report Michael reads first** (B4-5b, added scope). His business as we understand it, the approach and why it makes the site findable, a short limits block, the measured results, and four checks he runs himself. Fifth-grade language, measured at 3.97. **No business or money figure anywhere.** It never refers to `seo_proof_document.md`, because that one may not be sent. |
+| `directives/22092026_2pager/growth_report_appendix.md` | **Generated, never hand written.** Every search term B4-1 measured: 438 Dutch intent groups and 57 English terms, in six sections, with the reason each group is on the list and the reason the excluded ones are not. Rebuild with `b4_5b_tools/build_pdf.sh`. |
+| `directives/22092026_2pager/growth_report.pdf` | Report plus appendix, 31 pages. Built at 0.9in margins, which is what keeps the body at the four-page cap; the reasoning is in the B4-5b checkpoint. |
+| `directives/22092026_2pager/shots2/` | The two PageSpeed Insights screenshots the growth report ships, both Mobile, both taken 24-09-2026. Captured by `b4_5b_tools/psi_shot.py`, which waits for the run to finish, reads only visible gauges, and refuses to write a file if the report does not confirm the form factor that was asked for. |
+| `directives/checkpoints/b4_5b_tools/build_appendix.py` | Builds the appendix from `keyword_research.json`. Drops `cpc` because it is money (B4-L9), and **asserts exhaustiveness**: if any source term is missing from the output, it writes nothing and exits. |
+| `directives/checkpoints/b4_5b_tools/build_pdf.sh` | One command to regenerate the appendix and rebuild the PDF. Carries the margin reasoning in its header. |
+| `directives/checkpoints/b4_5b_checkpoint.md` | B4-5b: what was asked and where it landed, the margin decision with its measurement, and the two errors caught before the PDF. |
 | `directives/checkpoints/spandesign_site_in_progress_part_2.md` | The rolling checkpoint's older tranche, S-0 to S-5, split off on 22-09-2026 at the 300-line cap. Part 1 stays the file to read first. |
 
-**Planned by this batch, not yet built:** `directives/checkpoints/b4_tools/` (the DataForSEO client, the spend ledger,
-the extended AEO probe), `.claude/skills/dataforseo-seo/` (the reusable house skill, principle 14), and in
-`directives/22092026_2pager/`: `seo_audit_b4.md`, and the two
-documents themselves with their PDFs.
+**Still to build in this batch:** `22092026_2pager/ownership_onepager.md` and its PDF (B4-6). Everything else the
+plan named is on disk: `checkpoints/b4_tools/`, `.claude/skills/dataforseo-seo/`, `keyword_research.md`,
+`competitor_benchmark.md`, `seo_audit_b4.md` and `seo_proof_document.md`.
+
+## Launch batch on spandesign.pro (`19102026_launch`, batch 5)
+
+| File | What it is |
+|---|---|
+| `directives/19102026_launch/19102026_launch.md` | Kaushik's one-line directive: go live on spandesign.pro, open it to Google, with fifth-grade GoDaddy steps. |
+| `directives/19102026_launch/slicing_plan.md` | **The Gate 1 output, LOCKED 19-10-2026.** L-0 to L-3, the order logic (DNS before the redirect build, or the site goes down), locked defaults LD1 to LD11, backlog R-1, R-2, X-5, X-8. |
+| `directives/19102026_launch/decisions_log_launch.md` | The 13-question interview, the probe table taken before it, and the price-rule conflict flagged before it was encoded. |
+| `directives/19102026_launch/rollback_spandesign_pro_dns.md` | Every spandesign.pro record before L-1, split into the 4 that change and the 10 Microsoft 365 records that must never change. The undo for L-1. |
+| `directives/25092026_span_rebrand_web/image.png` | The WhatsApp screenshot behind the whole batch: Michael splits .nl and .pro. **Not committed** (client chat). |
+| `directives/checkpoints/l0_tools/fix_db_operator.sh` | `probe` / `fix`: rotates the DB operator password without printing it, and refuses to touch the role unless an in-machine fingerprint proves the secret changed. |
+| `directives/checkpoints/launch_in_progress.md` | Rolling checkpoint for the launch batch. Read first when resuming it. |

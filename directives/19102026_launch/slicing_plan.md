@@ -18,7 +18,7 @@ site to "SPANdesign PRO", change the homepage photo, rewrite copy, or set up any
 
 | # | Slice | Source | Status | Gate / Evidence |
 |---|---|---|---|---|
-| L-0 | Pre-flight: restore database access, measure the image, save the rollback (Twilio moved to X-8 by L0-A1) | L-A10 | 🟡 | Rollback ✅ [`rollback_spandesign_pro_dns.md`](rollback_spandesign_pro_dns.md). Image ✅ 152.7 MB compressed, 11 layers. DB fix ❌ blocked by the permission guard on production shells; script ready at `checkpoints/l0_tools/fix_db_operator.sh` |
+| L-0 | Pre-flight: restore database access, measure the image, save the rollback (Twilio moved to X-8 by L0-A1) | L-A10 | ✅ | Commit `73f7474`. #13 fixed (operator login fails → `ok`, fingerprint `932c49c7` → `8553391e`), #7 retired, #10 152.7 MB, [`rollback_spandesign_pro_dns.md`](rollback_spandesign_pro_dns.md). Verified by Kaushik 19-10-2026 |
 | L-1 | Point spandesign.pro at the site: Fly certificates + Kaushik's GoDaddy steps. Site still hidden from Google | L-A6, L-A11 | ⏳ | |
 | L-2 | The go-live build: address, price approval, redirects, crawlers open. Deploy | L-A3, L-A5, L-A10, L-A13 | ⏳ | |
 | L-3 | Day-after: IndexNow ping, live checks, pointer sync, Michael told | L-A10, L-A12 | ⏳ | |

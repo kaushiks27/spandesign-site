@@ -3,7 +3,7 @@
 > Rolling checkpoint. Plan: [`../19102026_launch/slicing_plan.md`](../19102026_launch/slicing_plan.md) (LOCKED 19-10-2026).
 > Decisions: [`../19102026_launch/decisions_log_launch.md`](../19102026_launch/decisions_log_launch.md) + `decisions_log.md` 19-10-2026.
 
-## L-0 pre-flight, 19-10-2026, 🟡
+## L-0 pre-flight, 19-10-2026, ✅ (commit `73f7474`, verified by Kaushik)
 
 **Built**
 - `19102026_launch/rollback_spandesign_pro_dns.md`: every record `dig` can see on spandesign.pro, split into "L-1
@@ -28,4 +28,6 @@ and refused a self-written permission rule, correctly; lesson L56).
 
 **Not done by decision:** Twilio rotation (L0-A1 → backlog X-8).
 
-**Next step:** Kaushik's Step 4 verify of L-0, then commit, pointer sync (#13, #7, #10 close; #12 note; project_state).
+**Close-out done:** #13, #7, #10 resolved in `known_issues.md`, #12 annotated; `project_state.md` Current now the launch batch, old B4-5/B4-5b block moved whole to part 2; file map and tracker updated.
+
+**Next step:** Step 0 for L-1. Probe `flyctl certs` first, and name every production action in the one question round (L56).
