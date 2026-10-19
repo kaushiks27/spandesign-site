@@ -8,7 +8,7 @@
 - **App name:** spandesign-site
 - **Phase (one line):** **Launch batch (batch 5) on spandesign.pro: L-0 ✅, L-1 ✅, L-2 ✅ (site live), L-3 ⏳ next.** Website S-0 to S-5 ✅, S-6 superseded. Batch 3 ✅. Batch 4: B4-0 to B4-4 ✅, **B4-5 and B4-5b 🟡 still at their verify gates, uncommitted**, B4-6 ⏳.
 - **Why the target moved.** On 25-09-2026 Michael split the business: spandesign.nl stays exactly as it is, spandesign.pro is big projects. The new site goes live on spandesign.pro and becomes SPANdesign PRO later (R-1). Evidence: `25092026_span_rebrand_web/image.png` (a WhatsApp screenshot, deliberately not committed).
-- **L-2 ✅ (verified by Kaushik 19-10-2026).** spandesign.pro is LIVE and indexable: robots Allow, `index, follow`,
+- **L-2 ✅ (commit `9101107`, verified by Kaushik 19-10-2026).** spandesign.pro is LIVE and indexable: robots Allow, `index, follow`,
   canonical/hreflang/sitemap on .pro; www and fly.dev 308 to it in one hop; price published on Kaushik's dated approval
   (#15 open for Michael's own word); IndexNow key in place. PSI medians: .pro mobile 94/100/100/100, Agentic 3/3; .nl
   mobile 49/94/69/100, 0/2 ([`19102026_launch/pagespeed_19102026.png`](19102026_launch/pagespeed_19102026.png)).

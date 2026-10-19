@@ -83,7 +83,7 @@ one English WhatsApp go-live text; Kaushik sends. L-3 keeps checks only.
 issued → Kaushik does Part B → `dns_check.sh` + https both hosts, NL/EN, 375/desktop, robots still `Disallow` → audit
 table → walkthrough → commit L-1 only.
 
-## L-2 go-live build, 19-10-2026, ✅ (verified by Kaushik: "apprved")
+## L-2 go-live build, 19-10-2026, ✅ (commit `9101107`, verified by Kaushik: "apprved")
 
 **Built**
 - Intent locked (`decisions_log.md` 19-10-2026): L2-A1 "Approve all" production actions, L2-A2 test lead to Michael.
