@@ -154,3 +154,25 @@ asset on the OLD site and an argument for the 301 map.
 300-line hard cap. The contiguous 01-09-2026 tranche (S-0 through S-5) moved whole and unedited to
 [`decisions_log_part_2.md`](decisions_log_part_2.md). Part 1 is now 197 lines plus this entry.
 
+
+## 19-10-2026 — Launch batch, L-0 pre-flight: intent locked
+
+Plan [`19102026_launch/slicing_plan.md`](19102026_launch/slicing_plan.md) LOCKED by Kaushik ("Kaushik locks the plan, then run Step 0 on L-0").
+
+**Slice:** restore the operator route into the production database (#13, and with it the leaked first password from #7
+stops being the cluster's operator password), measure the deploy image (#10), save the spandesign.pro DNS rollback.
+**Not built:** Twilio rotation, no app code, no DNS change, nothing a visitor sees.
+**Visible end-state:** `flyctl postgres connect` answers `select current_user` with `postgres`; image size printed;
+`19102026_launch/rollback_spandesign_pro_dns.md` on disk.
+
+Probe that shaped the round (19-10-2026): the leaked Twilio auth token is shared, digest `fd18ac7f264904c1`, by **four
+live Fly apps** (spandesign-site, dental-voice-ops-api, ud-dialer, aura-hq) and **five local env files**. A first
+recursive grep reported zero files and was wrong (it missed `app/.env.local`, the control); the per-file search found
+them. Twilio's own spec (`twilio-oai`, accounts v1) has `POST /AuthTokens/Secondary` + `POST /AuthTokens/Promote`, so a
+zero-downtime rotation exists.
+
+- **L0-Q1. Twilio key scope?** `Default: rotate everywhere with secondary-then-promote.` **L0-A1. OVERRIDDEN: skip for now.**
+  Logged as a BuLoop-wide backlog item (it touches three other clients' apps). Launch carries the risk that caused the
+  September suspension, accepted by Kaushik.
+- **L0-Q2. Verify the other apps before retiring the old key?** **L0-A2. Moot** (answered "health check is enough", no rotation).
+- **L0-Q3. Restart the database now (~1 min offline, site not public)?** `Default: yes.` **L0-A3. Default taken.**
