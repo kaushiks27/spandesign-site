@@ -20,8 +20,8 @@ site to "SPANdesign PRO", change the homepage photo, rewrite copy, or set up any
 |---|---|---|---|---|
 | L-0 | Pre-flight: restore database access, measure the image, save the rollback (Twilio moved to X-8 by L0-A1) | L-A10 | ✅ | Commit `73f7474`. #13 fixed (operator login fails → `ok`, fingerprint `932c49c7` → `8553391e`), #7 retired, #10 152.7 MB, [`rollback_spandesign_pro_dns.md`](rollback_spandesign_pro_dns.md). Verified by Kaushik 19-10-2026 |
 | L-1 | Point spandesign.pro at the site: Fly certificates + Kaushik's GoDaddy steps. Site still hidden from Google | L-A6, L-A11 | ✅ | Commit `c33f528`. Both certs Issued (Let's Encrypt, to 17-01-2027); A/AAAA on Fly; 12/12 mail rows identical (`dns_check.sh`); both hosts 200 NL+EN, true-375 no overflow; still `noindex`. www CNAME edit not yet published (#25). Verified by Kaushik 19-10-2026 |
-| L-2 | The go-live build: address, price approval, redirects, crawlers open. Deploy | L-A3, L-A5, L-A10, L-A13 | ⏳ | |
-| L-3 | Day-after: IndexNow ping, live checks, pointer sync, Michael told | L-A10, L-A12 | ⏳ | |
+| L-2 | The go-live build: address, price approval, redirects, crawlers open. Deploy. Then the PageSpeed before/after + one go-live message for Michael | L-A3, L-A5, L-A10, L-A13, L-A14 to L-A22 | ⏳ | |
+| L-3 | Day-after: IndexNow ping, live checks, pointer sync (Michael's message moved to L-2 by L-A21) | L-A10 | ⏳ | |
 | R-1 | SPANdesign PRO rebrand + new homepage photo (Michael's ask, 25-09) | L-A1 | 🗄️ | own Gate 1, next batch |
 | R-2 | Rewrite the 36 project texts so .pro is not a copy of .nl | L-A2 | 🗄️ | new known issue |
 | X-5 | Search Console + GA4 + consent banner + Bing Webmaster Tools | L-A9 | 🗄️ | widened, not duplicated |
@@ -62,16 +62,21 @@ EN; MX/TXT byte-identical to the rollback; robots still `Disallow: /`.
 **Goals:** `NEXT_PUBLIC_SITE_URL=https://spandesign.pro` as a build argument (Dockerfile + `fly.toml`). Price:
 `pricing.json` records Kaushik's dated approval on Michael's behalf, `michael_confirmed` stays false, the test
 accepts a named, dated approval rather than being deleted. Host redirects: `www` and `fly.dev` → `spandesign.pro`,
-permanent, path kept. `ADMIN_BASE_URL` → spandesign.pro. IndexNow key file. `pnpm verify` green. Deploy.
+permanent, path kept. `ADMIN_BASE_URL` → spandesign.pro. IndexNow key file. `pnpm verify` green. Deploy. **Added 19-10-2026 (L-A14 to
+L-A22):** after the deploy, PageSpeed on `spandesign.nl/` and `spandesign.pro/`, mobile + desktop, median of 3 runs each
+in one hour; one PNG (mobile circles for both sites, then one table: 4 scores + Agentic Browsing, Mobile and Desktop
+rows); numbers as measured, Kaushik told first if any is worse than 24-09; one English WhatsApp text: live, the
+before/after, next is R-1. Kaushik sends it.
 **Verify:** live robots allows crawlers, sitemap lists every page, canonical + hreflang read .pro, no `noindex`,
 Lighthouse mobile SEO 100, fly.dev and www redirect in one hop, quiz test lead reaches Michael. Both languages.
+The PNG's every number matches its PSI run (median shown); Kaushik approves image + text before sending.
 **Depends on:** L-1 ✅.
 
 ### L-3 — Day after
 
 **Goals:** Send the IndexNow ping. Re-check certificates, uptime, redirects, robots. Sync pointer files (S-6
-superseded, X-7 resolved, #15 and alert-recipient notes corrected, new duplicate-content issue). A short plain
-message Kaushik can send Michael saying it is live and what comes next (R-1).
+superseded, X-7 resolved, #15 and alert-recipient notes corrected, new duplicate-content issue). (The message to Michael
+moved to L-2, L-A21.)
 **Verify:** IndexNow returns 200/202; all checks green; pointer files agree with each other.
 **Depends on:** L-2 ✅, ideally 24 hours later.
 
@@ -114,5 +119,6 @@ message Kaushik can send Michael saying it is live and what comes next (R-1).
 | L-A8 alerts | L-2 (test lead), L-3 (doc fix) |
 | L-A10 extras | L-0 (#12, #13, #10, rollback), L-2 (redirects, IndexNow file), L-3 (ping) |
 | L-A11 main address | L-1, L-2 |
-| L-A12 timing | L-3 (message to Michael) |
+| L-A12 timing | L-2 (message to Michael, moved by L-A21) |
+| L-A14 to L-A22 PageSpeed before/after for Michael | L-2 |
 | L-A13 open to crawlers | L-2 |

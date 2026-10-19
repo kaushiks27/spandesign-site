@@ -24,8 +24,9 @@
 ## Next action
 
 **L-2: the go-live build.** `NEXT_PUBLIC_SITE_URL=https://spandesign.pro` as a build argument, price approval
-recorded (#15 test widened, never deleted), www + fly.dev → spandesign.pro redirects, IndexNow key, deploy. L-1 is the
-hard dependency and is done. Name the deploy and the test lead in the Step 0 round (L56).
+recorded (#15 test widened, never deleted), www + fly.dev → spandesign.pro redirects, IndexNow key, deploy. **Then (added 19-10-2026, L-A14 to
+L-A22):** PageSpeed .nl vs .pro, mobile + desktop, median of 3, one PNG + one English go-live WhatsApp text for
+Kaushik to send. L-1 is the hard dependency and is done. Name the deploy and the test lead in the Step 0 round (L56).
 
 Carried: B4-5 and B4-5b wait at their gates (history in `project_state_part_2.md`); hero video not generated;
 issue #23 open by design.

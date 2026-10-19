@@ -107,3 +107,21 @@ Kaushik told Michael on WhatsApp. IndexNow (L-A10, conditional) is therefore IN.
 ## Interview closed
 
 13 questions, 4 rounds. Plan written to [`slicing_plan.md`](slicing_plan.md), awaiting Kaushik's lock.
+
+### Round 5 (19-10-2026, after L-1 ✅): a PageSpeed before/after for Michael, added to L-2
+
+Source: Kaushik's [`test1.jpeg`](test1.jpeg), the PSI mobile comparison from the B4-5b growth report (24-09-2026:
+old .nl 59/94/92/100, Agentic 0/2; new fly.dev 94/100/100/69, Agentic 2/3; the 69 is the deliberate `noindex`).
+Ask, verbatim: "Can you add this test to the scope to give to micheal now? after we deployed all chanegs today?"
+
+- **L-Q14. What does Michael receive?** `Default: fresh comparison only.` **L-A14. Default taken.** Not the full growth report.
+- **L-Q15. When?** `Default: right after the L-2 deploy.` **L-A15. Default taken.** Part of L-2, same day as go-live.
+- **L-Q16. Contents?** **L-A16: mobile scores + Agentic Browsing row + desktop scores.** No "then vs now" column.
+- **L-Q17. Delivery and language?** `Default: image + WhatsApp text, Dutch.` **L-A17. OVERRIDDEN: English.** Kaushik sends it.
+- **L-Q18. Run-to-run noise?** `Default: median of 3.` **L-A18. Default taken.** 3 runs per site per device, same hour.
+- **L-Q19. A new-site score worse than 24-09?** `Default: show as measured.` **L-A19. Default taken.** Kaushik told first, with cause.
+- **L-Q20. Layout with desktop?** `Default: mobile circles + one table.` **L-A20. Default taken.**
+- **L-Q21. Versus L-3's "it is live" message?** `Default: one message.` **L-A21. Default taken.** Sent after L-2; L-3 keeps checks only.
+- **L-Q22. Confirm the summary.** **L-A22. "Yes, lock it."** Agent defaults inside it: an Agentic cell PSI does not show
+  reads "not shown by PageSpeed"; pages compared are the two home pages (`spandesign.nl/`, `spandesign.pro/`).
+  Instrument rule (L45, L52, L54): both sites on the same PSI instrument, same hour, Mobile tab read from the visible report.
