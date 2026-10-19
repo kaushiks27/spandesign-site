@@ -4,6 +4,13 @@
 > CLAUDE.md principle 15: the session that supersedes an entry moves it here in the same session.
 
 
+## L-1, superseded as the current entry on 19-10-2026 by L-2
+
+- **L-1 ✅ (commit `c33f528`).** spandesign.pro and www.spandesign.pro serve the site on Fly certificates (Let's Encrypt,
+  validated before the switch, renew via the two `_acme-challenge` rows, which must stay). Still `noindex`, robots
+  `Disallow: /`, canonical fly.dev. All 12 mail/Microsoft rows identical ([`checkpoints/l1_tools/dns_check.sh`](checkpoints/l1_tools/dns_check.sh)).
+  Open: the www CNAME still reads `spandesign.pro.` on GoDaddy (#25), harmless. L-0 history in `project_state_part_2.md`.
+
 ## L-0, superseded as the current entry on 19-10-2026 by L-1
 
 - **L-0 ✅ (commit `73f7474`).** Emergency database access restored (#13, and #7's leaked value retired); image measured at 152.7 MB (#10); every spandesign.pro DNS record saved in [`19102026_launch/rollback_spandesign_pro_dns.md`](19102026_launch/rollback_spandesign_pro_dns.md), including 10 Microsoft 365 records L-1 must never touch.

@@ -77,8 +77,41 @@ deploy, PageSpeed `spandesign.nl/` vs `spandesign.pro/`, mobile + desktop, media
 `b4_5b_tools/psi_shot.py`, mind L54's hidden-tab trap); one PNG (mobile circles + one table incl. Agentic Browsing);
 one English WhatsApp go-live text; Kaushik sends. L-3 keeps checks only.
 
-**Next step:** Step 0 for L-2 (go-live build + deploy + the PageSpeed piece). Recheck #25 at L-3.
+**Next step (superseded):** Step 0 for L-2, done below.
 
 **Superseded next step:** Kaushik phone walkthrough + www row fix → commit L-1 only (part 2 without B4-5 lines). Earlier plan: Kaushik does Part A → save the zone export into `19102026_launch/` → `flyctl certs check` both until
 issued → Kaushik does Part B → `dns_check.sh` + https both hosts, NL/EN, 375/desktop, robots still `Disallow` → audit
 table → walkthrough → commit L-1 only.
+
+## L-2 go-live build, 19-10-2026, ✅ (verified by Kaushik: "apprved")
+
+**Built**
+- Intent locked (`decisions_log.md` 19-10-2026): L2-A1 "Approve all" production actions, L2-A2 test lead to Michael.
+- `app/src/lib/host-redirects.ts` (+ test): www and *.fly.dev → `NEXT_PUBLIC_SITE_URL`, 308, three shapes (root, files,
+  pages with slash) so every redirect is ONE hop; preview build returns no rules. Wired first in `next.config.ts`.
+- Price: `pricing.json` `approved_by` "Kaushik, on Michael's behalf", `approved_on` 2026-10-19; `faq.ts priceMayGoPublic()`
+  + fixture test (blank name, no date, bad format, 30 Feb, future date all refused). The guard blocked the first
+  pricing edit ("security test removal"); Kaushik re-confirmed in-session, then it went in. Dockerfile now runs `pnpm test`.
+- `Dockerfile` ARG + `fly.toml [build.args] NEXT_PUBLIC_SITE_URL=https://spandesign.pro`. IndexNow key file
+  `app/public/739a1dab6e09e45ece0e892af3da14ef.txt` (ping is L-3). `ADMIN_BASE_URL` staged, picked up by the deploy.
+- Deploy: image `deployment-01M5A5DZPFFQ02B6XTD7RY0SV8`, 153 MB, healthy. Rollback = redeploy v13 image
+  `deployment-01M34S3Z6JXD23C2S18VN9G9NA`.
+- Test lead id 3 (13:30 UTC): email `sent` to both; SMS Kaushik queued; **SMS Michael failed, Twilio 21408 (NL geo
+  permission off)**. Marked cold, note "test". Kaushik then: SMS off (`ALERT_CHANNEL=off`, prod + local), backlog X-9.
+- PSI: `l2_tools/psi_run.py` (copy of psi_shot + Agentic badge + desktop assert + jsonl log + normal UA, L59),
+  `psi_batch.sh`, 12/12 runs 13:41 to 13:47 UTC, `psi/runs.jsonl` + `medians.json`; `build_png.py` →
+  `19102026_launch/pagespeed_19102026.png`. Medians: .nl mobile 49/94/69/100 0/2, .pro mobile 94/100/100/100 3/3,
+  .nl desktop 99/84/100/100 1/2, .pro desktop 100/100/100/100 3/3. No .pro score below 24-09 (L-A19 n/a).
+- `19102026_launch/whatsapp_golive_michael.md` (English, humanizer pass, 0 dashes).
+- Doc fixes: known issue #15 updated; duplicate #15 (hero scrim) renumbered #26 (L47); lessons L59 to L61.
+
+**Green checks:** `pnpm verify` green on preview AND go-live address; 75/75 tests; live: robots Allow + sitemap .pro,
+`index, follow`, canonical + hreflang .pro both languages, 106 sitemap urls 0 fly.dev, JSON-LD .pro, price NL+EN,
+www/fly.dev 308 one hop (POST kept), `http://www` 2 hops (Fly https upgrade first, accepted).
+
+**Not done:** Lighthouse SEO 100 is from PSI (mobile + desktop, all 6 runs). Commit, pointer sync after verify.
+
+**Close-out done:** committed (lessons staged as HEAD + Launch section only; B4-5 files left out), `project_state.md`
+(L-1 block moved to part 2), `file_map.md`, tracker ✅, 50-word text for Michael added to `whatsapp_golive_michael.md`.
+
+**Next step:** L-3 Step 0, ideally 20-10-2026 or later: IndexNow ping, day-after checks, #25. Kaushik sends Michael the text.

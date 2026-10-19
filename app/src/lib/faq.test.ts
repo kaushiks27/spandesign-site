@@ -1,7 +1,7 @@
 import { strict as assert } from "node:assert";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { priceFaq, selectFaq, type FaqItem, type PricingData } from "./faq.ts";
+import { priceFaq, priceMayGoPublic, selectFaq, type FaqItem, type PricingData } from "./faq.ts";
 
 /**
  * Fixtures come in through `fs`, matching `jsonld.test.ts`, so this module's
@@ -73,11 +73,28 @@ test("a price the client has not confirmed never ships to a public host", () => 
   // The real gate. S-6 points NEXT_PUBLIC_SITE_URL at spandesign.nl, and that is
   // the moment an unconfirmed number stops being a draft Michael can correct and
   // starts being a claim on his own website. Principle 6 and lesson L5.
+  //
+  // Widened at L-2 (launch decision L-A5, 19-10-2026), not removed: a NAMED,
+  // DATED approval on Michael's behalf now also passes. `priceMayGoPublic` is
+  // the rule; the fixtures below prove it still refuses an anonymous one.
   const site = process.env.NEXT_PUBLIC_SITE_URL ?? "";
   const isPreview = site === "" || /(^|\.)fly\.dev$/i.test(new URL(site || "http://localhost").hostname);
-  if (pricing.confirmed && !pricing.michael_confirmed) {
-    assert.ok(isPreview,
-      `content/pricing.json publishes a price Michael has not confirmed, and this build targets ${site}. ` +
-      `Get his written yes and set michael_confirmed, or set confirmed back to false.`);
-  }
+  assert.ok(isPreview || priceMayGoPublic(pricing),
+    `content/pricing.json publishes a price nobody has signed for, and this build targets ${site}. ` +
+    `Get Michael's written yes (michael_confirmed), record a named, dated approval (approved_by + approved_on), ` +
+    `or set confirmed back to false.`);
+});
+
+test("the public-price rule refuses an approval without a name or a real date", () => {
+  const base: PricingData = { confirmed: true, michael_confirmed: false, proposed: {} };
+  const today = new Date("2026-10-19T12:00:00Z");
+  assert.equal(priceMayGoPublic({ ...base, confirmed: false }, today), true, "switched off: nothing to publish");
+  assert.equal(priceMayGoPublic({ ...base, michael_confirmed: true }, today), true, "Michael's own yes");
+  assert.equal(priceMayGoPublic({ ...base, approved_by: "Kaushik, on Michael's behalf", approved_on: "2026-10-19" }, today), true);
+  assert.equal(priceMayGoPublic(base, today), false, "no approval at all");
+  assert.equal(priceMayGoPublic({ ...base, approved_by: "  ", approved_on: "2026-10-19" }, today), false, "blank name");
+  assert.equal(priceMayGoPublic({ ...base, approved_by: "Kaushik" }, today), false, "no date");
+  assert.equal(priceMayGoPublic({ ...base, approved_by: "Kaushik", approved_on: "19-10-2026" }, today), false, "wrong format");
+  assert.equal(priceMayGoPublic({ ...base, approved_by: "Kaushik", approved_on: "2026-02-30" }, today), false, "no such day");
+  assert.equal(priceMayGoPublic({ ...base, approved_by: "Kaushik", approved_on: "2026-12-01" }, today), false, "future date");
 });

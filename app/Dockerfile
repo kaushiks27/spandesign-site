@@ -16,7 +16,14 @@ RUN pnpm install --frozen-lockfile
 FROM base AS build
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-ENV NEXT_TELEMETRY_DISABLED=1
+# The site's public address. Every canonical, hreflang, sitemap entry and the
+# index/noindex switch derive from it (src/lib/seo.ts). NEXT_PUBLIC_ values are
+# baked in at build time, so it is a build argument, set in fly.toml.
+ARG NEXT_PUBLIC_SITE_URL
+ENV NEXT_PUBLIC_SITE_URL=${NEXT_PUBLIC_SITE_URL} NEXT_TELEMETRY_DISABLED=1
+# Tests run against the same address the build targets, so the price gate in
+# faq.test.ts actually blocks a deploy instead of only a local check.
+RUN pnpm test
 RUN pnpm build
 
 FROM base AS runtime

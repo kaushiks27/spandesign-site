@@ -8,6 +8,11 @@ primary_region = "ams"
 [build]
   dockerfile = "Dockerfile"
 
+# The main address since L-2 (19-10-2026). Setting this to a non-fly.dev host is
+# what opens the site to crawlers and turns on the www/fly.dev redirects.
+[build.args]
+  NEXT_PUBLIC_SITE_URL = "https://spandesign.pro"
+
 [http_service]
   internal_port = 3000
   force_https = true

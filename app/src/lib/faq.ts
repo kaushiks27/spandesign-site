@@ -22,8 +22,34 @@ export type PricingData = {
    * price from reaching a public host at S-6.
    */
   michael_confirmed?: boolean;
+  /**
+   * A named, dated approval given on Michael's behalf (launch decision L-A5,
+   * 19-10-2026). It is the ONLY alternative to `michael_confirmed`, and it does
+   * not set it: the site still knows Michael himself has not said yes.
+   */
+  approved_by?: string;
+  /** ISO date `YYYY-MM-DD` of that approval. */
+  approved_on?: string;
   proposed: Record<string, { question: string; answer: string }>;
 };
+
+/**
+ * May this price answer appear on a public (non-preview) host?
+ *
+ * Yes when it is switched off (nothing to publish), when Michael confirmed it,
+ * or when a person is NAMED and a real DATE is recorded. An empty name, a
+ * missing date or a date that does not parse is refused, so the rule from
+ * CLAUDE.md principle 6 is widened, never removed: someone always owns the number.
+ */
+export function priceMayGoPublic(pricing: PricingData, today: Date = new Date()): boolean {
+  if (!pricing.confirmed || pricing.michael_confirmed) return true;
+  const name = (pricing.approved_by ?? "").trim();
+  const date = pricing.approved_on ?? "";
+  if (name.length < 3 || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
+  const when = new Date(`${date}T00:00:00Z`);
+  if (Number.isNaN(when.getTime()) || when.toISOString().slice(0, 10) !== date) return false;
+  return when.getTime() <= today.getTime();
+}
 
 /**
  * WHY IDS AND NOT COPIES. Every answer is SPANdesign's own answer and it lives

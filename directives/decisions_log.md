@@ -45,3 +45,31 @@ serial unchanged `2026060800`; fly.dev robots `Disallow: /`.
 - **L1-Q2 (not asked, agent default, stated in chat).** Validate the certificates BEFORE the switch via two
   `_acme-challenge` CNAMEs, so spandesign.pro never serves a certificate error. Costs two extra GoDaddy rows.
 - **L1-Q3 (not asked, agent default).** Kaushik clicks in GoDaddy when it suits him; live verification follows.
+
+## 19-10-2026 — Launch batch, L-2: the go-live build: intent locked
+
+**Slice.** One deploy that makes spandesign.pro the live, indexable site: `NEXT_PUBLIC_SITE_URL=https://spandesign.pro`
+as a build argument, price published on Kaushik's dated approval (#15 test widened, never deleted), www and fly.dev
+308 to spandesign.pro with the path kept, IndexNow key file, `ADMIN_BASE_URL` secret to spandesign.pro. Then one
+test lead, then the PageSpeed before/after PNG (.nl vs .pro, mobile + desktop, median of 3) and one English WhatsApp text.
+**Not built:** rebrand (R-1), IndexNow ping (L-3), Google accounts (X-5), Twilio (X-8), the www CNAME edit (#25).
+**Visible end-state:** spandesign.pro open to crawlers, canonical/hreflang/sitemap on .pro, fly.dev and www redirect in
+one hop, test lead alert delivered, PNG + text approved by Kaushik.
+
+Probe (19-10-2026): live v13 (22-09, image `deployment-01M34S3Z6JXD23C2S18VN9G9NA`) is the rollback; both certs
+Issued; no host redirect or IndexNow file in code; `faq.test.ts` blocks a non-fly.dev build while
+`michael_confirmed` is false; `image.png` / `image copy.png` in the launch folder are #25 (GoDaddy refuses an Add).
+
+- **L2-Q1. Production actions, named per L56:** set `ADMIN_BASE_URL` (one restart), deploy the go-live build, a
+  read-only shell to read the test lead's alert result, redeploy v13 if anything breaks. **L2-A1. "Approve all".**
+- **L2-Q2. Test lead:** one quiz entry on spandesign.pro/contact named "TEST L-2 Kaushik, please ignore", real SMS +
+  email to Michael, then marked cold with note "test". **L2-A2. "Send it, labelled TEST".**
+- Agent defaults (stated, not asked): deploy today (LD9); 308 path-preserving redirects on every path including
+  `/api` and `/admin`; PSI via `b4_5b_tools/psi_shot.py`, 12 runs in one hour.
+- **Finding (test lead id 3, 13:30 UTC):** email `sent` (Resend) to both recipients; SMS to Kaushik `queued`; SMS to
+  Michael's +31 number **failed, Twilio 400 (21408)**: SMS to the Netherlands is not enabled in the Twilio account's
+  geo permissions. Michael has never received an SMS alert. Lead marked cold, note "test".
+- **L2-A3 (Kaushik, unprompted, 19-10-2026): "turn off sms feature for now and add that to backlog. just email is fine."**
+  Done: Fly secret `ALERT_CHANNEL=off` (one restart, site 200), local `.env.local` the same. Backlog X-9.
+- **Verify 19-10-2026:** Kaushik "apprved" (walkthrough + image + text). Asked for a 50-word version for Michael;
+  written, humanizer rules applied, saved to `19102026_launch/whatsapp_golive_michael.md`.

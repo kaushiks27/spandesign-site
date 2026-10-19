@@ -282,4 +282,9 @@ plan named is on disk: `checkpoints/b4_tools/`, `.claude/skills/dataforseo-seo/`
 | `directives/19102026_launch/godaddy_steps.md` | L-1's click-by-click GoDaddy steps (Part A check records, Part B switch), the never-touch list and the undo table. |
 | `directives/19102026_launch/backup/spandesign.pro.txt` | GoDaddy's own zone export, taken 19-10-2026 before any L-1 change. The full truth for a rollback. |
 | `directives/checkpoints/l1_tools/dns_check.sh` | Read-only. Asks GoDaddy's nameserver; exit 1 if any of the 12 mail/Microsoft rows changed; prints the L-1 rows. |
+| `app/src/lib/host-redirects.ts` | L-2: www and *.fly.dev → the site address, 308, one hop (root, files, pages-with-slash shapes). Empty on a preview build. Wired first in `next.config.ts`. |
+| `app/public/739a1dab6e09e45ece0e892af3da14ef.txt` | IndexNow key file for spandesign.pro (public by design). The ping is L-3. |
+| `directives/checkpoints/l2_tools/` | `psi_run.py` (PSI capture + Agentic badge + run log, normal UA per L59), `psi_batch.sh` (12 runs), `build_png.py` (medians → image), `psi/runs.jsonl` + `medians.json` (every number with its report url). |
+| `directives/19102026_launch/pagespeed_19102026.png` | Michael's PageSpeed image, .nl vs .pro, medians of 3, 19-10-2026. |
+| `directives/19102026_launch/whatsapp_golive_michael.md` | The go-live WhatsApp texts for Michael (long + 50-word), humanizer-passed. |
 | `directives/checkpoints/launch_in_progress.md` | Rolling checkpoint for the launch batch. Read first when resuming it. |

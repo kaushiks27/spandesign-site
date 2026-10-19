@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { hostRedirects } from "./src/lib/host-redirects.ts";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
@@ -51,6 +52,8 @@ const nextConfig: NextConfig = {
    */
   async redirects() {
     return [
+      // First, so an old host goes straight to the main address (L-2, LD8).
+      ...hostRedirects(process.env.NEXT_PUBLIC_SITE_URL || "https://spandesign-site.fly.dev"),
       { source: "/producten", destination: "/spanplafond/", permanent: true },
       { source: "/spanplafond-voor-bedrijfsruimtes", destination: "/spanplafond/", permanent: true },
       { source: "/particulieren", destination: "/contact/", permanent: true },

@@ -19,5 +19,8 @@
     "note": "Not known. spandesign_facts.md section 5 lists lead time, quote turnaround and slots per month as unknown. The site says only 'in enkele dagen afgewerkt' for the fitting itself, which is the fitting and not the lead time."
   },
   "michael_confirmed": false,
-  "go_live_gate": "BLOCKS S-6. Kaushik published this on 02-09-2026 so Michael can read it on the preview and correct it. The preview host is noindex with Disallow: / , so no stranger sees it. Michael has NOT confirmed the wording. Before DNS moves to spandesign.nl, either he confirms it or `confirmed` goes back to false. A price no one confirmed must not become public."
+  "approved_by": "Kaushik, on Michael's behalf",
+  "approved_on": "2026-10-19",
+  "approval_source": "directives/19102026_launch/decisions_log_launch.md L-A3 + L-A5 ('i approve it, if michael needs change he will tell me'), re-confirmed in the L-2 session 19-10-2026. michael_confirmed stays false until Michael says yes himself.",
+  "go_live_gate": "Published on spandesign.pro at L-2 (19-10-2026) on Kaushik's named, dated approval. faq.test.ts accepts michael_confirmed OR approved_by + approved_on, never neither, and the Docker build runs it. Known issue #15: awaiting Michael's own word. If he changes the wording, edit `proposed`; if he withdraws it, set `confirmed` to false."
 }
