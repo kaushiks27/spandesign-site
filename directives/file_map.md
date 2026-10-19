@@ -8,7 +8,7 @@
 |---|---|
 | `../CLAUDE.md` | Agent instructions. Protocol, gates, operating principles. |
 | `project_state.md` | CURRENT state SSOT. Session-start read. |
-| `decisions_log.md` | Intent-locks + cross-cutting decisions, newest first. |
+| `decisions_log.md` | Intent-locks + cross-cutting decisions, launch batch onward. Older: `_part_2` batch 4, `_part_3` batch 3, `_part_4` website build (split 19-10-2026). |
 | `known_issues.md` | Open product bugs. |
 | `engineering_lessons.md` | Self-annealing anti-repeat log (how we build). |
 | `templates/plan_change_request_template.md` | Gate 1 planning procedure. |
@@ -276,7 +276,10 @@ plan named is on disk: `checkpoints/b4_tools/`, `.claude/skills/dataforseo-seo/`
 | `directives/19102026_launch/19102026_launch.md` | Kaushik's one-line directive: go live on spandesign.pro, open it to Google, with fifth-grade GoDaddy steps. |
 | `directives/19102026_launch/slicing_plan.md` | **The Gate 1 output, LOCKED 19-10-2026.** L-0 to L-3, the order logic (DNS before the redirect build, or the site goes down), locked defaults LD1 to LD11, backlog R-1, R-2, X-5, X-8. |
 | `directives/19102026_launch/decisions_log_launch.md` | The 13-question interview, the probe table taken before it, and the price-rule conflict flagged before it was encoded. |
-| `directives/19102026_launch/rollback_spandesign_pro_dns.md` | Every spandesign.pro record before L-1, split into the 4 that change and the 10 Microsoft 365 records that must never change. The undo for L-1. |
+| `directives/19102026_launch/rollback_spandesign_pro_dns.md` | Every spandesign.pro record before L-1, split into the 4 that change and the 12 Microsoft 365 records that must never change (2 added at L-1, L58). The undo for L-1. |
 | `directives/25092026_span_rebrand_web/image.png` | The WhatsApp screenshot behind the whole batch: Michael splits .nl and .pro. **Not committed** (client chat). |
 | `directives/checkpoints/l0_tools/fix_db_operator.sh` | `probe` / `fix`: rotates the DB operator password without printing it, and refuses to touch the role unless an in-machine fingerprint proves the secret changed. |
+| `directives/19102026_launch/godaddy_steps.md` | L-1's click-by-click GoDaddy steps (Part A check records, Part B switch), the never-touch list and the undo table. |
+| `directives/19102026_launch/backup/spandesign.pro.txt` | GoDaddy's own zone export, taken 19-10-2026 before any L-1 change. The full truth for a rollback. |
+| `directives/checkpoints/l1_tools/dns_check.sh` | Read-only. Asks GoDaddy's nameserver; exit 1 if any of the 12 mail/Microsoft rows changed; prints the L-1 rows. |
 | `directives/checkpoints/launch_in_progress.md` | Rolling checkpoint for the launch batch. Read first when resuming it. |

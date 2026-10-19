@@ -69,6 +69,11 @@ and refused a self-written permission rule, correctly; lesson L56).
 Instrument note: `--headless=new --window-size=375` lays out at innerWidth 500 and crops; use `s1_tools/cdp2.py` via
 `uv run --no-project --with websockets`.
 
-**Next step:** Kaushik phone walkthrough + www row fix → commit L-1 only (part 2 without B4-5 lines). Earlier plan: Kaushik does Part A → save the zone export into `19102026_launch/` → `flyctl certs check` both until
+**L-1 ✅ 19-10-2026, commit `c33f528`, pushed.** Kaushik: "both website approved". Staged without B4-5 text
+(part 2 cut at the B4-5 heading, lessons = HEAD + L58), heading diff: 22 → 23, only L-1 added.
+
+**Next step:** Step 0 for L-2 (go-live build + deploy). Recheck #25 at L-3.
+
+**Superseded next step:** Kaushik phone walkthrough + www row fix → commit L-1 only (part 2 without B4-5 lines). Earlier plan: Kaushik does Part A → save the zone export into `19102026_launch/` → `flyctl certs check` both until
 issued → Kaushik does Part B → `dns_check.sh` + https both hosts, NL/EN, 375/desktop, robots still `Disallow` → audit
 table → walkthrough → commit L-1 only.

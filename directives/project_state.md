@@ -6,9 +6,12 @@
 
 - **Version:** v1.1 deployed on `spandesign-site.fly.dev`, still `noindex` by design.
 - **App name:** spandesign-site
-- **Phase (one line):** **Launch batch (batch 5) on spandesign.pro: L-0 ✅, L-1 ⏳ next.** Website S-0 to S-5 ✅, S-6 superseded. Batch 3 ✅. Batch 4: B4-0 to B4-4 ✅, **B4-5 and B4-5b 🟡 still at their verify gates, uncommitted**, B4-6 ⏳.
+- **Phase (one line):** **Launch batch (batch 5) on spandesign.pro: L-0 ✅, L-1 ✅, L-2 ⏳ next.** Website S-0 to S-5 ✅, S-6 superseded. Batch 3 ✅. Batch 4: B4-0 to B4-4 ✅, **B4-5 and B4-5b 🟡 still at their verify gates, uncommitted**, B4-6 ⏳.
 - **Why the target moved.** On 25-09-2026 Michael split the business: spandesign.nl stays exactly as it is, spandesign.pro is big projects. The new site goes live on spandesign.pro and becomes SPANdesign PRO later (R-1). Evidence: `25092026_span_rebrand_web/image.png` (a WhatsApp screenshot, deliberately not committed).
-- **L-0 ✅ (commit `73f7474`).** Emergency database access restored (#13, and #7's leaked value retired); image measured at 152.7 MB (#10); every spandesign.pro DNS record saved in [`19102026_launch/rollback_spandesign_pro_dns.md`](19102026_launch/rollback_spandesign_pro_dns.md), including 10 Microsoft 365 records L-1 must never touch.
+- **L-1 ✅ (commit `c33f528`).** spandesign.pro and www.spandesign.pro serve the site on Fly certificates (Let's Encrypt,
+  validated before the switch, renew via the two `_acme-challenge` rows, which must stay). Still `noindex`, robots
+  `Disallow: /`, canonical fly.dev. All 12 mail/Microsoft rows identical ([`checkpoints/l1_tools/dns_check.sh`](checkpoints/l1_tools/dns_check.sh)).
+  Open: the www CNAME still reads `spandesign.pro.` on GoDaddy (#25), harmless. L-0 history in `project_state_part_2.md`.
 - **Decisions that bind the next three slices** ([`19102026_launch/decisions_log_launch.md`](19102026_launch/decisions_log_launch.md)): launch as-is, no rebrand first; duplicate text with .nl accepted for now; **price published on Kaushik's dated approval** (#15 test widened, never deleted, at L-2); same company details; no Google accounts yet, but the site opens to crawlers; spandesign.pro is the main address; Michael's 25-09 "Perfect" is the go-live OK.
 - **Lead alerts:** Kaushik says production already sends them to Michael (19-10-2026). Not verified by us; the L-2 test lead proves it.
 - **Twilio token still leaked, shared by four Fly apps.** Rotation deferred by Kaushik: backlog X-8.
@@ -20,9 +23,9 @@
 
 ## Next action
 
-**L-1: point spandesign.pro at the site, still hidden from Google.** Add the Fly certificates for
-`spandesign.pro` and `www`, then write Kaushik's click-by-click GoDaddy steps (first step: export the zone file).
-Name every production action in the Step 0 round (lesson L56).
+**L-2: the go-live build.** `NEXT_PUBLIC_SITE_URL=https://spandesign.pro` as a build argument, price approval
+recorded (#15 test widened, never deleted), www + fly.dev → spandesign.pro redirects, IndexNow key, deploy. L-1 is the
+hard dependency and is done. Name the deploy and the test lead in the Step 0 round (L56).
 
 Carried: B4-5 and B4-5b wait at their gates (history in `project_state_part_2.md`); hero video not generated;
 issue #23 open by design.

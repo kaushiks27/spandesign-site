@@ -4,6 +4,11 @@
 > CLAUDE.md principle 15: the session that supersedes an entry moves it here in the same session.
 
 
+## L-0, superseded as the current entry on 19-10-2026 by L-1
+
+- **L-0 ✅ (commit `73f7474`).** Emergency database access restored (#13, and #7's leaked value retired); image measured at 152.7 MB (#10); every spandesign.pro DNS record saved in [`19102026_launch/rollback_spandesign_pro_dns.md`](19102026_launch/rollback_spandesign_pro_dns.md), including 10 Microsoft 365 records L-1 must never touch.
+
+
 ## B4-5 and B4-5b, superseded as the current block on 19-10-2026 by the launch batch
 
 > Moved whole. Both slices are still 🟡 at their verify gates and still uncommitted; nothing below
