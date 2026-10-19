@@ -31,8 +31,11 @@ GoDaddy's parking page, which is all the domain served before.
 | `_sip._tls` | SRV | `100 1 443 sipdir.online.lync.com.` |
 | `_sipfederationtls._tcp` | SRV | `100 1 5061 sipfed.online.lync.com.` |
 | `_domainconnect` | CNAME | `_domainconnect.gd.domaincontrol.com.` (GoDaddy internal) |
+| `lyncdiscover` | CNAME | `webdir.online.lync.com.` (added 19-10-2026 at L-1, found in the zone export) |
+| `sip` | CNAME | `sipdir.online.lync.com.` (added 19-10-2026 at L-1, found in the zone export) |
 
-Checked and absent: `selector1/2._domainkey`, `enterpriseregistration`, `enterpriseenrollment`, `lyncdiscover`, `sip`,
+**Correction 19-10-2026 (L-1):** `lyncdiscover` and `sip` were listed here as absent and are NOT; GoDaddy's zone
+export ([`backup/spandesign.pro.txt`](backup/spandesign.pro.txt)) shows both, and `dig` confirms them now. Still checked and absent: `selector1/2._domainkey`, `enterpriseregistration`, `enterpriseenrollment`,
 `mail`, `ftp`, `_autodiscover._tcp`.
 
 **Post-change check (L-1 Verify):** re-run the same `dig` loop and diff against this table. Every row in the

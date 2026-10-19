@@ -30,4 +30,45 @@ and refused a self-written permission rule, correctly; lesson L56).
 
 **Close-out done:** #13, #7, #10 resolved in `known_issues.md`, #12 annotated; `project_state.md` Current now the launch batch, old B4-5/B4-5b block moved whole to part 2; file map and tracker updated.
 
-**Next step:** Step 0 for L-1. Probe `flyctl certs` first, and name every production action in the one question round (L56).
+**Next step (superseded):** Step 0 for L-1, done below.
+
+## L-1 spandesign.pro answers, still hidden, 19-10-2026, 🟡 (waiting on Kaushik's GoDaddy clicks)
+
+**Done**
+- Intent locked (`decisions_log.md` 19-10-2026). One question: production actions, "Approve all". Defaults stated:
+  certificates validated before the switch via `_acme-challenge`, Kaushik clicks when it suits him.
+- `decisions_log.md` was 283/300 lines: batch 4 split to `decisions_log_part_2.md`, old parts renumbered 2→3, 3→4,
+  every cross-link fixed. The uncommitted B4-5/B4-5b entries (old lines 158-262) now sit in part 2: **at commit,
+  stage part 2 WITHOUT them** (hash-object), they belong to B4-5's own commit.
+- `flyctl certs add spandesign.pro` + `www.spandesign.pro` on `spandesign-site`: both created, `Not verified`.
+  Fly's validation targets: `_acme-challenge` → `spandesign.pro.jpp8mzg.flydns.net`, `_acme-challenge.www` →
+  `www.spandesign.pro.jpp8mzg.flydns.net`. **Deviation from plan:** www CNAME target is Fly's own
+  `jpp8mzg.spandesign-site.fly.dev`, not `spandesign-site.fly.dev` (one edit of the existing row).
+- `19102026_launch/godaddy_steps.md`: Part A (zone export + 2 check records, invisible), Part B (A, delete A,
+  AAAA, www CNAME, forwarding check), never-touch list, undo table. Menu names from GoDaddy help pages.
+- `checkpoints/l1_tools/dns_check.sh` (read-only, asks ns49 directly, exit 1 on any mail-row drift). Baseline
+  19-10-2026: 10/10 never-touch rows ok, L-1 rows still parking.
+
+**Part A + B done by Kaushik 19-10-2026.** Zone export saved: `19102026_launch/backup/spandesign.pro.txt` (it showed
+`lyncdiscover` + `sip`, missed by L-0's dig: rollback, steps and `dns_check.sh` corrected, lesson L58). The
+`_acme-challenge.www` row failed to save once and was re-added. First www edit was an "Add" (conflict) instead of Edit.
+
+**Intent-vs-delivered audit, 19-10-2026 ~13:00 UTC**
+
+| # | Locked intent | Delivered | Status |
+|---|---|---|---|
+| 1 | Both certificates Ready | `certs list`: both `Issued`, Let's Encrypt, expire 17-01-2027 | pass |
+| 2 | Apex A/AAAA on Fly | ns49: A `66.241.125.22` only, AAAA `2a09:8280:1::180:9645:0`; 1.1.1.1 + 8.8.8.8 agree | pass |
+| 3 | www CNAME → `jpp8mzg.spandesign-site.fly.dev` | still `spandesign.pro.` on ns49 (serial 2026101902). www works via `@` | deviation: edit not published |
+| 4 | Mail/Microsoft rows untouched | `dns_check.sh` 12/12 ok, exit 0 | pass |
+| 5 | Both hosts serve the site, NL + EN | `/`, `/en/`, `/contact/`, `/en/contact/`, `/robots.txt`, `/llms.txt`: 12 × 200, ssl ok; `lang` nl/en; http→https 301 | pass |
+| 6 | 375px + desktop | CDP 375: scrollWidth 375 on 4 pages; 1280 shots viewed; 14/14 images 200 on both hosts | pass (Kaushik's phone pending) |
+| 7 | Still hidden | robots `Disallow: /`; meta robots `noindex, nofollow`; canonical fly.dev | pass |
+| 8 | Parking gone, no forwarding | 0 `lander` hits; answers from Fly server | pass |
+
+Instrument note: `--headless=new --window-size=375` lays out at innerWidth 500 and crops; use `s1_tools/cdp2.py` via
+`uv run --no-project --with websockets`.
+
+**Next step:** Kaushik phone walkthrough + www row fix → commit L-1 only (part 2 without B4-5 lines). Earlier plan: Kaushik does Part A → save the zone export into `19102026_launch/` → `flyctl certs check` both until
+issued → Kaushik does Part B → `dns_check.sh` + https both hosts, NL/EN, 375/desktop, robots still `Disallow` → audit
+table → walkthrough → commit L-1 only.
