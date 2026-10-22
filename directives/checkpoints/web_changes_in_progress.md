@@ -36,3 +36,8 @@
 "test" in /admin/leads if it bothers him.
 
 **Next step:** L-3 (launch day-after checks) or W-2 once Michael sends his picture list.
+
+## Paused, 22-10-2026
+
+Kaushik: "close this project for now". Site live on v16, alerts on, local dev server stopped. Resume list lives in
+`project_state.md` "Next action". No code in flight.

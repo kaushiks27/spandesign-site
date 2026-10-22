@@ -6,7 +6,7 @@
 
 - **Version:** v1.2 LIVE on https://spandesign.pro (19-10-2026), open to crawlers; fly.dev and www redirect to it.
 - **App name:** spandesign-site
-- **Phase (one line):** **Launch batch (batch 5) on spandesign.pro: L-0 ✅, L-1 ✅, L-2 ✅ (site live), L-3 ⏳ next.** Website S-0 to S-5 ✅, S-6 superseded. Batch 3 ✅. Batch 4: B4-0 to B4-4 ✅, **B4-5 and B4-5b 🟡 still at their verify gates, uncommitted**, B4-6 ⏳.
+- **Phase (one line):** **PAUSED 22-10-2026, site live.** **Launch batch (batch 5) on spandesign.pro: L-0 ✅, L-1 ✅, L-2 ✅ (site live), L-3 ⏳ next.** Website S-0 to S-5 ✅, S-6 superseded. Batch 3 ✅. Batch 4: B4-0 to B4-4 ✅, **B4-5 and B4-5b 🟡 still at their verify gates, uncommitted**, B4-6 ⏳.
 - **Why the target moved.** On 25-09-2026 Michael split the business: spandesign.nl stays exactly as it is, spandesign.pro is big projects. The new site goes live on spandesign.pro and becomes SPANdesign PRO later (R-1). Evidence: `25092026_span_rebrand_web/image.png` (a WhatsApp screenshot, deliberately not committed).
 - **W-1 ✅ (22-10-2026, Fly release v16, self-verified on Kaushik's W-A8).** Michael's new company details are live on
   every page, NL + EN: SPANdesign PRO BV, Mendes Da Costalaan 26, 1251 NP Laren, 06 41 07 23 76 (EN +31 6 41 07 23 76),
@@ -25,7 +25,14 @@
 
 ## Next action
 
-**L-3, ideally 24 h after go-live (20-10-2026 or later):** IndexNow already SENT (19-10 13:57 UTC, 202; do not resend). Check Search Console (sitemap Success, ~106 pages; `site:spandesign.pro`), re-check
+**PROJECT PAUSED by Kaushik on 22-10-2026 ("close this project for now").** spandesign.pro stays LIVE (Fly release v16),
+lead email alerts stay on. Nothing is being built. On resume, in this order:
+1. Ask Michael whether the "KOUD lead: TEST" email (lead id 5) reached michael@spandesign.pro; mark lead 5 "test" in /admin/leads.
+2. Optional: request indexing of `/contact/` in Search Console (needs Kaushik's Google login).
+3. L-3 below, then W-2 once Michael sends his picture list.
+4. Uncommitted batch 4 work in the working tree (B4-5/B4-5b files, growth_report, shots) was left as it was, not staged.
+
+**L-3 (was next before the pause):** IndexNow re-sent 22-10-2026 11:07 UTC for W-1 (202, 106 urls). Check Search Console (sitemap Success, ~106 pages; `site:spandesign.pro`), re-check
 certificates, redirects, robots, uptime; pointer sync per the plan (S-6 superseded, duplicate-content issue for R-2).
 #25 looks fixed (www CNAME now `jpp8mzg.spandesign-site.fly.dev`): confirm and close. Kaushik sends Michael the go-live
 text + image ([`19102026_launch/whatsapp_golive_michael.md`](19102026_launch/whatsapp_golive_michael.md)).
