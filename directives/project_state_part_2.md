@@ -4,6 +4,14 @@
 > CLAUDE.md principle 15: the session that supersedes an entry moves it here in the same session.
 
 
+## L-2, superseded as the current entry on 22-10-2026 by W-1
+
+- **L-2 ✅ (commit `9101107`, verified by Kaushik 19-10-2026).** spandesign.pro is LIVE and indexable: robots Allow, `index, follow`,
+  canonical/hreflang/sitemap on .pro; www and fly.dev 308 to it in one hop; price published on Kaushik's dated approval
+  (#15 open for Michael's own word); IndexNow key in place. PSI medians: .pro mobile 94/100/100/100, Agentic 3/3; .nl
+  mobile 49/94/69/100, 0/2 ([`19102026_launch/pagespeed_19102026.png`](19102026_launch/pagespeed_19102026.png)).
+  Rollback: redeploy image `deployment-01M34S3Z6JXD23C2S18VN9G9NA`. L-1 and L-0 history in `project_state_part_2.md`.
+
 ## L-1, superseded as the current entry on 19-10-2026 by L-2
 
 - **L-1 ✅ (commit `c33f528`).** spandesign.pro and www.spandesign.pro serve the site on Fly certificates (Let's Encrypt,

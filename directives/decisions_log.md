@@ -4,6 +4,30 @@
 
 <!-- Newest entries go directly below this line -->
 
+## 22-10-2026 — W-1 company details: intent locked
+
+Source: Michael's WhatsApp 22-10-2026 2:40 PM ([`22102026_web_changes/image.png`](22102026_web_changes/image.png), not
+committed) and Kaushik's notes ([`22102026_web_changes/changes.md`](22102026_web_changes/changes.md)). Plan:
+[`22102026_web_changes/slicing_plan.md`](22102026_web_changes/slicing_plan.md). Supersedes L-A4 ("same details for now").
+
+- **W-Q1 Email.** Michael never answered "email is michael@spandesign.pro?" in WhatsApp. **W-A1:** Kaushik: "Already
+  confirmed" (22-10-2026). Source of the address is Kaushik's dated confirmation.
+- **W-Q2 Name. W-A2:** legal name "SPANdesign PRO BV" (contact block, footer, privacy, JSON-LD legalName, llms.txt).
+  Brand, logo, headings stay "SPANdesign" until R-1.
+- **W-Q3 City. W-A3:** Tilburg → Laren only where it means "where the company is" (footer, titles, meta, llms.txt).
+  Project cities, the old Tilburg office project and the Wuijts showroom line stay.
+- **W-Q4 Phone. W-A4:** landline 013 52 11 087 removed. NL "06 41 07 23 76", EN "+31 6 41 07 23 76", link +31641072376.
+- **W-Q5 Alerts.** Audit 22-10: local `.env.local` emails kaushiksm7@gmail.com + michael@spandesign.nl, SMS list
+  +917338933122 + +31641072376, `ALERT_CHANNEL=off`. Live values not read (guard refused the production read).
+  **W-A5 (Kaushik approved the proposal):** email alerts to Kaushik + michael@spandesign.pro, .nl dropped, by
+  overwriting `ALERT_EMAIL_TO` on Fly at deploy; SMS list unchanged (Michael's number already on it), SMS stays off (X-9).
+  One test lead proves the new inbox.
+- **W-Q6 PDFs. W-A6:** all 16 downloads untouched (5 carry old details, incl. the terms), nothing said to Michael.
+- **W-Q7 Scope. W-A7:** company details only. Pictures and polish wait for Michael's list; inbox/dashboard is X-1.
+- **Lock:** "Intent locked", with deploy + IndexNow + Search Console re-index after Kaushik's localhost check.
+- **W-A8 (Kaushik, mid-build, 22-10-2026):** "you build it and self verify and also auto deploy and notify me when deploy
+  is completed... since this is a simple change". Step 4 becomes self-verified; deploy without a localhost gate.
+
 ## 19-10-2026 — Launch batch, L-0 pre-flight: intent locked
 
 Plan [`19102026_launch/slicing_plan.md`](19102026_launch/slicing_plan.md) LOCKED by Kaushik ("Kaushik locks the plan, then run Step 0 on L-0").

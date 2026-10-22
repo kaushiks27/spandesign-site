@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Spanplafonds en akoestiek voor grote ruimtes | SPANdesign",
-    "description": "Spanplafonds, akoestische plafonds, gespannen wanden en lichtobjecten voor zwembaden, kantoren, scholen, hotels, musea en zorggebouwen. Uit Tilburg, in heel Nederland."
+    "description": "Spanplafonds, akoestische plafonds, gespannen wanden en lichtobjecten voor zwembaden, kantoren, scholen, hotels, musea en zorggebouwen. Uit Laren, in heel Nederland."
   },
   "nav": {
     "languageLabel": "Taal",
@@ -193,16 +193,16 @@
     "addressLabel": "Adres",
     "phoneLabel": "Telefoon",
     "emailLabel": "E-mail",
-    "company": "SPANdesign BV",
-    "street": "Ringbaan Oost 94",
-    "postcode": "5013 CD Tilburg",
-    "phone": "013 52 11 087",
-    "phoneHref": "tel:+31135211087",
-    "email": "info@spandesign.nl",
+    "company": "SPANdesign PRO BV",
+    "street": "Mendes Da Costalaan 26",
+    "postcode": "1251 NP Laren",
+    "phone": "06 41 07 23 76",
+    "phoneHref": "tel:+31641072376",
+    "email": "michael@spandesign.pro",
     "cta": "Vertel ons over uw ruimte"
   },
   "footer": {
-    "rights": "SPANdesign BV, Tilburg",
+    "rights": "SPANdesign PRO BV, Laren",
     "companyHeading": "Bedrijf",
     "sitemapLabel": "Overzicht van de site",
     "consumerLine": "Een spanplafond bij u thuis? Wij werken voor bedrijven, maar u kunt plafonds en wanden in het echt zien in de showroom van Wuijts Wooncomfort aan de woonboulevard AaBe-fabriek in Tilburg:",
@@ -606,8 +606,8 @@
     "faqHeading": "Veelgestelde vragen over deze ruimte"
   },
   "aboutPage": {
-    "metaTitle": "Over SPANdesign, Tilburg | SPANdesign",
-    "metaDescription": "SPANdesign maakt plafonds, wanden en lichtobjecten van gespannen doek, van ontwerpfase tot projectbegeleiding. Uit Tilburg, in heel Nederland.",
+    "metaTitle": "Over SPANdesign, Laren | SPANdesign",
+    "metaDescription": "SPANdesign maakt plafonds, wanden en lichtobjecten van gespannen doek, van ontwerpfase tot projectbegeleiding. Uit Laren, in heel Nederland.",
     "eyebrow": "Over ons",
     "heading": "Van ontwerpfase tot projectbegeleiding",
     "lead": "SPANdesign maakt plafonds, wanden en lichtobjecten van gespannen doek. Wij denken mee over het materiaal, de maatvoering en het ontwerp, en blijven aan boord tot het hangt.",
@@ -710,8 +710,8 @@
     }
   },
   "contactPage": {
-    "metaTitle": "Contact | SPANdesign, Tilburg",
-    "metaDescription": "SPANdesign, Ringbaan Oost 94, 5013 CD Tilburg. Bel 013 52 11 087 of mail info@spandesign.nl.",
+    "metaTitle": "Contact | SPANdesign, Laren",
+    "metaDescription": "SPANdesign, Mendes Da Costalaan 26, 1251 NP Laren. Bel 06 41 07 23 76 of mail michael@spandesign.pro.",
     "eyebrow": "Contact",
     "heading": "Even overleggen over uw ruimte",
     "lead": "Vertel ons wat er speelt: de galm, het vocht, een plafond dat op is, of een ontwerp waar u een uitvoerder bij zoekt. Wij denken mee over het materiaal en de akoestiek."
@@ -761,7 +761,7 @@
       {
         "heading": "Wie wij zijn",
         "body": [
-          "SPANdesign BV, Ringbaan Oost 94, 5013 CD Tilburg. Telefoon 013 52 11 087, e-mail info@spandesign.nl.",
+          "SPANdesign PRO BV, Mendes Da Costalaan 26, 1251 NP Laren. Telefoon 06 41 07 23 76, e-mail michael@spandesign.pro.",
           "Wij bepalen wat er met de gegevens gebeurt die via deze site binnenkomen, en u kunt ons daarop aanspreken."
         ]
       },
@@ -814,7 +814,7 @@
       {
         "heading": "Wat u kunt vragen",
         "body": [
-          "Stuur een mail naar info@spandesign.nl en wij reageren binnen een maand. U kunt ons vragen om:"
+          "Stuur een mail naar michael@spandesign.pro en wij reageren binnen een maand. U kunt ons vragen om:"
         ],
         "items": [
           "te laten zien welke gegevens wij van u hebben,",

@@ -20,6 +20,7 @@ const projects = JSON.parse(readFileSync(new URL("../../content/projects.json", 
   .items as Array<{ slug: string; city: string | null; display_name: string }>;
 
 const FACTS = {
+  company: "SPANdesign PRO BV",
   street: "Ringbaan Oost 94",
   postcode: "5013 CD Tilburg",
   phone: "013 52 11 087",
@@ -143,4 +144,28 @@ test("the trailing-slash helpers round-trip, including the root", () => {
   // A path that is nothing but slashes must not collapse to the empty string,
   // which would render href="" and reload the current page.
   assert.equal(withoutTrailingSlash("///"), "/");
+});
+
+/**
+ * W-1, 22-10-2026. Michael moved the company to Laren and gave a new name, phone and
+ * email (WhatsApp 22-10-2026, W-A1 to W-A4 in `directives/decisions_log.md`). The old
+ * details were typed out in nine places beyond the contact block, so this checks
+ * the whole of both message files, not only the block.
+ */
+test("the company details match Michael's 22-10-2026 message, in both languages", () => {
+  for (const locale of ["nl", "en"]) {
+    const raw = readFileSync(new URL(`../../messages/${locale}.json`, import.meta.url), "utf8");
+    for (const old of ["Ringbaan", "013 52 11 087", "13 52 11 087", "+31135211087", "info@spandesign.nl", "SPANdesign BV", "5013 CD"]) {
+      assert.ok(!raw.includes(old), `${locale}.json still carries the old detail "${old}"`);
+    }
+    const contact = JSON.parse(raw).contact;
+    assert.equal(contact.company, "SPANdesign PRO BV");
+    assert.equal(contact.street, "Mendes Da Costalaan 26");
+    assert.equal(contact.postcode, "1251 NP Laren");
+    assert.equal(contact.phoneHref, "tel:+31641072376");
+    assert.equal(contact.email, "michael@spandesign.pro");
+  }
+  const org = organizationLd({ ...FACTS, company: "SPANdesign PRO BV", postcode: "1251 NP Laren" });
+  assert.equal(org.legalName, "SPANdesign PRO BV");
+  assert.equal((org.address as Record<string, string>).addressLocality, "Laren");
 });

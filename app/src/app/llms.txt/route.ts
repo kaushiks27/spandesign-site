@@ -51,7 +51,7 @@ export function GET(): Response {
     ``,
     `> ${nl.meta.description}`,
     ``,
-    `SPANdesign BV levert en monteert spanplafonds, akoestische plafonds, gespannen wanden en lichtobjecten in Nederland. Gevestigd aan ${nl.contact.street}, ${nl.contact.postcode}. Telefoon ${nl.contact.phone}, e-mail ${nl.contact.email}.`,
+    `${nl.contact.company} levert en monteert spanplafonds, akoestische plafonds, gespannen wanden en lichtobjecten in Nederland. Gevestigd aan ${nl.contact.street}, ${nl.contact.postcode}. Telefoon ${nl.contact.phone}, e-mail ${nl.contact.email}.`,
     ``,
     `De Nederlandse site staat op \`/\`, de Engelse op \`/en/\`.`,
     ``,

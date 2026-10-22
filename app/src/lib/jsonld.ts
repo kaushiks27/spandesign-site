@@ -21,8 +21,14 @@ import { absoluteUrl, SITE_URL } from "./seo.ts";
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
-/** The company facts, all of which come from `messages/*.json` -> `site_text/contact.md`. */
+/**
+ * The company facts, all from the `contact` block in `messages/*.json`. Since
+ * 22-10-2026 that block holds Michael's new details (WhatsApp 22-10-2026, logged as
+ * W-A1 to W-A4 in `directives/decisions_log.md`), no longer `site_text/contact.md`.
+ * `phone` is the international form (+31...), which is what schema.org asks for.
+ */
 export type OrgFacts = {
+  company: string;
   street: string;
   postcode: string;
   phone: string;
@@ -48,8 +54,8 @@ export function splitPostcode(value: string): { postalCode: string; locality: st
 }
 
 /**
- * The organisation. Typed `LocalBusiness` because SPANdesign has one address in
- * Tilburg that customers visit, which is exactly what that type means, and
+ * The organisation. Typed `LocalBusiness` because SPANdesign has one business address
+ * (Laren since 22-10-2026), which is exactly what that type means, and
  * `Organization` alongside it so a consumer looking for that word finds it.
  */
 export function organizationLd(facts: OrgFacts): Json {
@@ -66,7 +72,7 @@ export function organizationLd(facts: OrgFacts): Json {
     "@type": ["Organization", "LocalBusiness"],
     "@id": ORG_ID,
     name: "SPANdesign",
-    legalName: "SPANdesign BV",
+    legalName: facts.company,
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/brand/spandesign-logo.png`,
     image: `${SITE_URL}/brand/spandesign-logo.png`,

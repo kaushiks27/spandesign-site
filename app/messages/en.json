@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Stretch ceilings and acoustics for large rooms | SPANdesign",
-    "description": "Stretch ceilings, acoustic ceilings, stretched walls and light objects for pools, offices, schools, hotels, museums and care buildings. Based in Tilburg, working across the Netherlands."
+    "description": "Stretch ceilings, acoustic ceilings, stretched walls and light objects for pools, offices, schools, hotels, museums and care buildings. Based in Laren, working across the Netherlands."
   },
   "nav": {
     "languageLabel": "Language",
@@ -193,16 +193,16 @@
     "addressLabel": "Address",
     "phoneLabel": "Phone",
     "emailLabel": "Email",
-    "company": "SPANdesign BV",
-    "street": "Ringbaan Oost 94",
-    "postcode": "5013 CD Tilburg",
-    "phone": "013 52 11 087",
-    "phoneHref": "tel:+31135211087",
-    "email": "info@spandesign.nl",
+    "company": "SPANdesign PRO BV",
+    "street": "Mendes Da Costalaan 26",
+    "postcode": "1251 NP Laren",
+    "phone": "+31 6 41 07 23 76",
+    "phoneHref": "tel:+31641072376",
+    "email": "michael@spandesign.pro",
     "cta": "Tell us about your room"
   },
   "footer": {
-    "rights": "SPANdesign BV, Tilburg",
+    "rights": "SPANdesign PRO BV, Laren",
     "companyHeading": "Company",
     "sitemapLabel": "Site overview",
     "consumerLine": "A stretch ceiling at home? We work for businesses, but you can see ceilings and walls in person at the Wuijts Wooncomfort showroom on the AaBe-fabriek home furnishing boulevard in Tilburg:",
@@ -606,8 +606,8 @@
     "faqHeading": "Common questions about this room"
   },
   "aboutPage": {
-    "metaTitle": "About SPANdesign, Tilburg | SPANdesign",
-    "metaDescription": "SPANdesign makes ceilings, walls and light objects from stretched sheet, from design stage to site supervision. Based in Tilburg, working across the Netherlands.",
+    "metaTitle": "About SPANdesign, Laren | SPANdesign",
+    "metaDescription": "SPANdesign makes ceilings, walls and light objects from stretched sheet, from design stage to site supervision. Based in Laren, working across the Netherlands.",
     "eyebrow": "About us",
     "heading": "From design stage to site supervision",
     "lead": "SPANdesign makes ceilings, walls and light objects from stretched sheet. We think along about the material, the dimensions and the design, and stay involved until it hangs.",
@@ -710,8 +710,8 @@
     }
   },
   "contactPage": {
-    "metaTitle": "Contact | SPANdesign, Tilburg",
-    "metaDescription": "SPANdesign, Ringbaan Oost 94, 5013 CD Tilburg, the Netherlands. Call +31 13 52 11 087 or email info@spandesign.nl.",
+    "metaTitle": "Contact | SPANdesign, Laren",
+    "metaDescription": "SPANdesign, Mendes Da Costalaan 26, 1251 NP Laren, the Netherlands. Call +31 6 41 07 23 76 or email michael@spandesign.pro.",
     "eyebrow": "Contact",
     "heading": "Let us talk about your room",
     "lead": "Tell us what is going on: the reverberation, the damp, a ceiling that is finished, or a design you need a contractor for. We think along about the material and the acoustics."
@@ -761,7 +761,7 @@
       {
         "heading": "Who we are",
         "body": [
-          "SPANdesign BV, Ringbaan Oost 94, 5013 CD Tilburg, the Netherlands. Telephone 013 52 11 087, email info@spandesign.nl.",
+          "SPANdesign PRO BV, Mendes Da Costalaan 26, 1251 NP Laren, the Netherlands. Telephone +31 6 41 07 23 76, email michael@spandesign.pro.",
           "We decide what happens to the data that reaches us through this site, and you can hold us to that."
         ]
       },
@@ -814,7 +814,7 @@
       {
         "heading": "What you can ask for",
         "body": [
-          "Send an email to info@spandesign.nl and we will reply within a month. You can ask us to:"
+          "Send an email to michael@spandesign.pro and we will reply within a month. You can ask us to:"
         ],
         "items": [
           "show you what data we hold about you,",

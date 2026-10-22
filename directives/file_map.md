@@ -288,3 +288,12 @@ plan named is on disk: `checkpoints/b4_tools/`, `.claude/skills/dataforseo-seo/`
 | `directives/19102026_launch/pagespeed_19102026.png` | Michael's PageSpeed image, .nl vs .pro, medians of 3, 19-10-2026. |
 | `directives/19102026_launch/whatsapp_golive_michael.md` | The go-live WhatsApp texts for Michael (long + 50-word), humanizer-passed. |
 | `directives/checkpoints/launch_in_progress.md` | Rolling checkpoint for the launch batch. Read first when resuming it. |
+
+## Michael's website changes (`22102026_web_changes`, batch 6)
+
+| File | What it is |
+|---|---|
+| `directives/22102026_web_changes/slicing_plan.md` | W-1 company details ✅, W-2 pictures 🗄️. |
+| `directives/22102026_web_changes/changes.md` | Kaushik's notes: Michael's new details + "audit the lead alerts before locking". |
+| `directives/22102026_web_changes/image.png` | Michael's WhatsApp, 22-10-2026, the source of W-1. **Not committed** (client chat). |
+| `directives/checkpoints/web_changes_in_progress.md` | Rolling checkpoint for batch 6. |

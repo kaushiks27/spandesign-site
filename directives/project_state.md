@@ -8,13 +8,13 @@
 - **App name:** spandesign-site
 - **Phase (one line):** **Launch batch (batch 5) on spandesign.pro: L-0 ✅, L-1 ✅, L-2 ✅ (site live), L-3 ⏳ next.** Website S-0 to S-5 ✅, S-6 superseded. Batch 3 ✅. Batch 4: B4-0 to B4-4 ✅, **B4-5 and B4-5b 🟡 still at their verify gates, uncommitted**, B4-6 ⏳.
 - **Why the target moved.** On 25-09-2026 Michael split the business: spandesign.nl stays exactly as it is, spandesign.pro is big projects. The new site goes live on spandesign.pro and becomes SPANdesign PRO later (R-1). Evidence: `25092026_span_rebrand_web/image.png` (a WhatsApp screenshot, deliberately not committed).
-- **L-2 ✅ (commit `9101107`, verified by Kaushik 19-10-2026).** spandesign.pro is LIVE and indexable: robots Allow, `index, follow`,
-  canonical/hreflang/sitemap on .pro; www and fly.dev 308 to it in one hop; price published on Kaushik's dated approval
-  (#15 open for Michael's own word); IndexNow key in place. PSI medians: .pro mobile 94/100/100/100, Agentic 3/3; .nl
-  mobile 49/94/69/100, 0/2 ([`19102026_launch/pagespeed_19102026.png`](19102026_launch/pagespeed_19102026.png)).
-  Rollback: redeploy image `deployment-01M34S3Z6JXD23C2S18VN9G9NA`. L-1 and L-0 history in `project_state_part_2.md`.
-- **Decisions that bind the next three slices** ([`19102026_launch/decisions_log_launch.md`](19102026_launch/decisions_log_launch.md)): launch as-is, no rebrand first; duplicate text with .nl accepted for now; **price published on Kaushik's dated approval** (#15 test widened, never deleted, at L-2); same company details; no Google accounts yet, but the site opens to crawlers; spandesign.pro is the main address; Michael's 25-09 "Perfect" is the go-live OK.
-- **Lead alerts:** EMAIL ONLY, to Kaushik and Michael (addresses in the Fly secret `ALERT_EMAIL_TO`; verified by test lead id 3, 19-10-2026).
+- **W-1 ✅ (22-10-2026, Fly release v16, self-verified on Kaushik's W-A8).** Michael's new company details are live on
+  every page, NL + EN: SPANdesign PRO BV, Mendes Da Costalaan 26, 1251 NP Laren, 06 41 07 23 76 (EN +31 6 41 07 23 76),
+  michael@spandesign.pro. Lead alert email now goes to Kaushik + michael@spandesign.pro (test lead id 5). PDFs keep the
+  old details by decision (W-A6). Plan [`22102026_web_changes/slicing_plan.md`](22102026_web_changes/slicing_plan.md); W-2 (pictures) waits for Michael's list.
+  L-2 history in `project_state_part_2.md`.
+- **Decisions that bind the next three slices** ([`19102026_launch/decisions_log_launch.md`](19102026_launch/decisions_log_launch.md)): launch as-is, no rebrand first; duplicate text with .nl accepted for now; **price published on Kaushik's dated approval** (#15 test widened, never deleted, at L-2); company details superseded by W-1 (22-10-2026); no Google accounts yet, but the site opens to crawlers; spandesign.pro is the main address; Michael's 25-09 "Perfect" is the go-live OK.
+- **Lead alerts:** EMAIL ONLY, to kaushiksm7@gmail.com + michael@spandesign.pro (Fly secret `ALERT_EMAIL_TO`, set 22-10-2026; verified by test lead id 5).
   SMS off (`ALERT_CHANNEL=off`): Twilio refused every SMS to Michael's +31 number (21408). Backlog X-9.
 - **Twilio token still leaked, shared by four Fly apps.** Rotation deferred by Kaushik: backlog X-8.
 - **Active slicing plan:** [`19102026_launch/slicing_plan.md`](19102026_launch/slicing_plan.md) (LOCKED 19-10-2026). Batch 4: [`22092026_2pager/slicing_plan.md`](22092026_2pager/slicing_plan.md).

@@ -75,9 +75,10 @@ export default async function LocaleLayout({
   const tm = await getTranslations({ locale, namespace: "meta" });
   const siteNodes = [
     organizationLd({
+      company: tc("company"),
       street: tc("street"),
       postcode: tc("postcode"),
-      phone: tc("phone"),
+      phone: tc("phoneHref").replace(/^tel:/, ""),
       email: tc("email"),
       description: tm("description"),
     }),
